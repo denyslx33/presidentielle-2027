@@ -5,7 +5,35 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen s'apprête à lancer le mouvement jeune de sa campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T17:40:59Z",
+"d": "2026-11-28T18:00:29Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Pour Nathalie Arthaud, candidate Lutte ouvrière à l'élection présidentielle, Jean-Luc Mélenchon \"propose une politique dans le cadre du système capitaliste, ce en quoi je ne crois absolument pas\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle-jean-luc-melenchon-propose-une-politique-dans-le-cadre-du-systeme-capitaliste-ce-en-quoi-je-ne-crois-absolument-pas_VN-202611280382.html",
+"d": "2026-11-28T17:45:27Z",
+"qui": [
+"arthaud",
+"melenchon"
+]
+},
+{
+"t": "Colère sociale: \"Cette société capitaliste, il faut la changer de fond en comble\", déclare Nathalie Arthaud, candidate Lutte ouvrière à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-cette-societe-capitaliste-il-faut-la-changer-de-fond-en-comble-declare-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle_VN-202611280377.html",
+"d": "2026-11-28T17:40:46Z",
+"qui": [
+"arthaud"
+]
+},
+{
+"t": "DIRECT. “Il faut être conquérant”: Marine Le Pen ne veut “pas entendre” les jeunes s’engageant dans sa campagne “se plaindre”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
+"d": "2026-11-28T17:37:51Z",
 "qui": [
 "lepen"
 ]
@@ -85,15 +113,6 @@
 "d": "2026-11-28T16:37:32Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal n’envisage “pas du tout” de retirer sa candidature",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
-"d": "2026-11-28T16:35:25Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -540,16 +559,6 @@
 "d": "2026-11-28T06:18:51Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "\"On ne peut pas toujours avoir le vent dans le dos\": pris entre les accusations d’antisémitisme et l’affaire Moutouh, la mauvaise passe du Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/on-ne-peut-pas-toujours-avoir-le-vent-dans-le-dos-pris-entre-les-accusations-d-antisemitisme-et-l-affaire-moutouh-la-mauvaise-passe-du-rassemblement-national_AN-202611280089.html",
-"d": "2026-11-28T06:03:00Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1803,34 +1812,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard et sa position face au RN, propos de Teddy Riner sur l'Ukraine",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/politique/20261126-david-lisnard-et-sa-position-face-au-rn-propos-de-teddy-riner-sur-l-ukraine",
-"d": "2026-11-26T18:36:31Z",
-"qui": [
-"lisnard",
-"riner"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
 "franceinfo": 10,
-"Libération": 21,
+"Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 56,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 25,
+"BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T17:45:29Z"
+"maj": "2026-11-28T18:00:29Z"
 }
