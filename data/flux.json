@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T20:06:17Z",
+"d": "2026-11-28T20:29:11Z",
 "qui": [
 "lepen"
 ]
@@ -358,6 +358,15 @@
 "d": "2026-11-28T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "« Je ne veux pas vous entendre vous plaindre » : Marine Le Pen met en garde la jeunesse RN contre la « victimisation »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-met-en-garde-la-jeunesse-rn-contre-la-victimisation-28-11-2026-I6RWYWGR3VFEZEJTY3VFBWJCPI.php",
+"d": "2026-11-28T12:00:00Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1808,13 +1817,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il faut chercher à gauche la solution », demande le socialiste François Bonneau",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-faut-chercher-a-gauche-la-solution-demande-le-socialiste-francois-bonneau-6e0f05b6-df71-11f1-9a29-f4bab172af08?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T06:30:28Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1822,14 +1824,14 @@
 "franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 6,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T20:15:30Z"
+"maj": "2026-11-28T20:30:30Z"
 }
