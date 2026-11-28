@@ -2,21 +2,39 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
-"d": "2026-11-28T21:22:35Z",
+"t": "Quelques dizaines de manifestants se sont regroupés autour du Chalet du Lac avant le discours à la jeunesse de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-quelques-dizaines-de-manifestants-se-sont-regroupes-autour-du-chalet-du-lac-avant-le-discours-a-la-jeunesse-de-marine-le-pen_VN-202611280444.html",
+"d": "2026-11-28T21:42:09Z",
 "qui": [
-"attal"
+"lepen"
 ]
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T21:22:00Z",
+"d": "2026-11-28T21:40:52Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : à défaut d’une primaire, Gabriel Attal veut que les « modalités de départage » soient fixées avant Noël",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-defaut-dune-primaire-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel-4f14c36a-eb71-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-28T21:37:10Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+"d": "2026-11-28T21:22:33Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -602,7 +620,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : François Hollande prendra sa décision « au mois de janvier ou février »...",
+"t": "Présidentielle 2027 : 12.500 personnes ont défilé à Paris contre les violences faites aux femmes",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande?at_medium=display&at_campaign=149",
 "d": "2026-11-28T07:17:05Z",
@@ -1799,24 +1817,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Raphaël Glucksmann cherche à tisser un réseau d’élus locaux",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-raphael-glucksmann-cherche-a-tisser-un-reseau-d-elus-locaux_6815814_823448.html",
-"d": "2026-11-27T07:43:17Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"David Lisnard pourrait embarquer avec nous, s'il veut se débarrasser du macronisme\", estime Sébastien Chenu, le vice-président RN de l'Assemblée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-27-novembre-2026_8291366.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T07:42:12Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1826,12 +1826,12 @@
 "Le Figaro": 6,
 "Le Parisien": 56,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T21:30:28Z"
+"maj": "2026-11-28T21:45:30Z"
 }
