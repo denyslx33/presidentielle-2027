@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T22:27:15Z",
+"d": "2026-11-28T22:42:37Z",
 "qui": [
 "lepen"
 ]
@@ -91,16 +91,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-28T19:43:19Z",
 "qui": []
-},
-{
-"t": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html",
-"d": "2026-11-28T19:26:15Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027. Elle leur demande d’être « optimistes », « généreux » : Marine Le Pen lance le mouvement jeune de sa campagne",
@@ -1815,6 +1805,18 @@
 "qui": [
 "philippe"
 ]
+},
+{
+"t": "Présidentielle 2027: huit députés LR soutiennent David Lisnard",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-huit-deputes-lr-soutiennent-david-lisnard-446012",
+"d": "2026-11-27T07:46:57Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"retailleau"
+]
 }
 ],
 "sources": {
@@ -1831,5 +1833,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T22:30:31Z"
+"maj": "2026-11-28T22:45:30Z"
 }
