@@ -5,9 +5,19 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T19:58:06Z",
+"d": "2026-11-28T20:06:17Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027: \"Je préfère Raphaël Glucksmann à David Lisnard\", déclare Bernard Henri-Lévy, écrivain et philosophe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-prefere-raphael-glucksmann-a-david-lisnard-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280427.html",
+"d": "2026-11-28T20:02:32Z",
+"qui": [
+"glucksmann",
+"lisnard"
 ]
 },
 {
@@ -1805,15 +1815,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-faut-chercher-a-gauche-la-solution-demande-le-socialiste-francois-bonneau-6e0f05b6-df71-11f1-9a29-f4bab172af08?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-11-27T06:30:28Z",
 "qui": []
-},
-{
-"t": "L’obsession antiallemande de Jean-Luc Mélenchon, en visite ce vendredi à Berlin",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/l-obsession-antiallemande-de-jean-luc-melenchon-en-visite-ce-vendredi-a-berlin-20261127",
-"d": "2026-11-27T05:30:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1824,11 +1825,11 @@
 "Le Parisien": 55,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T20:00:29Z"
+"maj": "2026-11-28T20:15:30Z"
 }
