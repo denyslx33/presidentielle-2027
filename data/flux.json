@@ -5,9 +5,19 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T19:32:21Z",
+"d": "2026-11-28T19:37:31Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html",
+"d": "2026-11-28T19:26:15Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -35,6 +45,15 @@
 "t": "\"Je ne veux pas vous entendre vous plaindre\": Marine Le Pen appelle les jeunes du RN à ne \"jamais se présenter comme des victimes\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-appelle-les-jeunes-du-rn-a-ne-jamais-se-presenter-comme-des-victimes_AD-202611280399.html",
+"d": "2026-11-28T18:54:19Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-11-28T18:54:19Z",
 "qui": [
 "lepen"
@@ -75,15 +94,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-28T18:10:53Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1807,15 +1817,6 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "France: Jean-Luc Mélenchon en visite à Berlin, malgré sa méfiance envers l'Allemagne",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261127-france-jean-luc-m%C3%A9lenchon-en-visite-%C3%A0-berlin-malgr%C3%A9-sa-m%C3%A9fiance-envers-l-allemagne",
-"d": "2026-11-27T03:24:29Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1826,11 +1827,11 @@
 "Le Parisien": 55,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 25,
+"BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T19:39:09Z"
+"maj": "2026-11-28T19:45:29Z"
 }
