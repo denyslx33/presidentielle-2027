@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html",
+"d": "2026-11-28T21:22:35Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T21:16:06Z",
+"d": "2026-11-28T21:22:00Z",
 "qui": [
 "lepen"
 ]
@@ -1808,15 +1817,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Riner et l’Ukraine : il faut éviter toute «naïveté» ou «irresponsabilité», tacle Macron",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/riner-et-lukraine-il-faut-eviter-toute-naivete-ou-irresponsabilite-tacle-macron-20261127_D6W43COQORHLJFWWLXVD6AGTII/",
-"d": "2026-11-27T06:43:56Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1833,5 +1833,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T21:23:18Z"
+"maj": "2026-11-28T21:30:28Z"
 }
