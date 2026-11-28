@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T19:27:09Z",
+"d": "2026-11-28T19:32:21Z",
 "qui": [
 "lepen"
 ]
@@ -50,6 +50,15 @@
 ]
 },
 {
+"t": "DIRECT. “Il faut être conquérant”: Marine Le Pen ne veut “pas entendre” les jeunes s’engageant dans sa campagne “se plaindre”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
+"d": "2026-11-28T18:11:04Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -69,6 +78,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-28T18:10:53Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Pour Nathalie Arthaud, candidate Lutte ouvrière à l'élection présidentielle, Jean-Luc Mélenchon \"propose une politique dans le cadre du système capitaliste, ce en quoi je ne crois absolument pas\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle-jean-luc-melenchon-propose-une-politique-dans-le-cadre-du-systeme-capitaliste-ce-en-quoi-je-ne-crois-absolument-pas_VN-202611280382.html",
@@ -85,15 +103,6 @@
 "d": "2026-11-28T17:40:46Z",
 "qui": [
 "arthaud"
-]
-},
-{
-"t": "DIRECT. “Il faut être conquérant”: Marine Le Pen ne veut “pas entendre” les jeunes s’engageant dans sa campagne “se plaindre”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
-"d": "2026-11-28T17:37:51Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -450,15 +459,6 @@
 "d": "2026-11-28T08:53:51Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1826,11 +1826,11 @@
 "Le Parisien": 55,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 25,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T19:30:30Z"
+"maj": "2026-11-28T19:39:09Z"
 }
