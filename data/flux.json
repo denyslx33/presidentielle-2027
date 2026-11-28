@@ -2,13 +2,20 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+"t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T19:37:31Z",
+"d": "2026-11-28T19:58:06Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-28T19:43:19Z",
+"qui": []
 },
 {
 "t": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
@@ -1807,31 +1814,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Le Pen dévoile son plan pour l'Outre-mer, Lisnard répond à l'équipe de Philippe",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266172-20261127-direct-presidentielle-2027-zemmour-fait-savoir-derniere-campagne?at_medium=display&at_campaign=149",
-"d": "2026-11-27T04:45:00Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
 "franceinfo": 9,
-"Libération": 20,
+"Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 55,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T19:45:29Z"
+"maj": "2026-11-28T20:00:29Z"
 }
