@@ -5,9 +5,55 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen s'apprête à lancer le mouvement jeune de sa campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T18:40:29Z",
+"d": "2026-11-28T18:50:41Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "\"Je comprenais ce qu'il disait\": Mario Barravecchia, soutien de David Lisnard, explique pourquoi il soutient le candidat Nouvelle Énergie à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-comprenais-ce-qu-il-disait-mario-barravecchia-soutien-de-david-lisnard-explique-pourquoi-il-soutient-le-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202611280395.html",
+"d": "2026-11-28T18:28:32Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. “Il faut être conquérant”: Marine Le Pen ne veut “pas entendre” les jeunes s’engageant dans sa campagne “se plaindre”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
+"d": "2026-11-28T18:11:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-28T18:10:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-28T18:10:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "En cas de second tour Marine Le Pen - Jean-Luc Mélenchon, le péril de l’abstention: l’édito politique de Guillaume Daret",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/en-cas-de-second-tour-marine-le-pen-jean-luc-melenchon-le-peril-de-l-abstention-l-edito-politique-de-guillaume-daret_AD-202611280388.html",
+"d": "2026-11-28T18:10:53Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -68,15 +114,6 @@
 "camp": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. “Il faut être conquérant”: Marine Le Pen ne veut “pas entendre” les jeunes s’engageant dans sa campagne “se plaindre”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
-"d": "2026-11-28T17:04:06Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -419,24 +456,6 @@
 "d": "2026-11-28T08:40:06Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1794,24 +1813,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Europe, Ukraine… Les questions internationales qui pourraient empêcher le ralliement des Ecologistes à Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/europe-ukraine-les-questions-internationales-qui-pourraient-empecher-le-ralliement-des-ecologistes-a-melenchon-20261126_OAHVPOB3YNHHBIGD6TZH7QK5CI/",
-"d": "2026-11-26T19:21:03Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: David Lisnard, candidat de l'automne ou ascension durable?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996",
-"d": "2026-11-26T19:17:17Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1822,11 +1823,11 @@
 "Le Parisien": 55,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 25,
+"BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T18:45:29Z"
+"maj": "2026-11-28T18:50:51Z"
 }
