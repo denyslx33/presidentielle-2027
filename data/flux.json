@@ -5,9 +5,21 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen s'apprête à lancer le mouvement jeune de sa campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T18:55:43Z",
+"d": "2026-11-28T19:11:42Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "\"Jean-Luc Mélenchon est dans une stratégie d'aspiration\", observe Laurence Sailliet, ancienne eurodéputée LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-est-dans-une-strategie-d-aspiration-observe-laurence-sailliet-ancienne-eurodeputee-lr_VN-202611280404.html",
+"d": "2026-11-28T19:05:50Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -1804,15 +1816,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Pas créer de doute et de trouble\": Emmanuel Macron recadre Teddy Riner sur l'aide à l'Ukraine",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/pas-creer-de-doute-et-de-trouble-emmanuel-macron-recadre-teddy-riner-sur-l-aide-a-l",
-"d": "2026-11-26T21:45:47Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1829,5 +1832,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T19:00:31Z"
+"maj": "2026-11-28T19:15:31Z"
 }
