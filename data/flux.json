@@ -5,9 +5,20 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T22:15:51Z",
+"d": "2026-11-28T22:27:15Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Manifestation contre le banquet du Canon français: les réactions de Jordan Bardella, Marine Le Pen, Bruno Retailleau et Éric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-manifestation-contre-le-banquet-du-canon-francais-les-reactions-de-jordan-bardella-marine-le-pen-bruno-retailleau-et-eric-zemmour_VN-202611280459.html",
+"d": "2026-11-28T22:21:53Z",
+"qui": [
+"lepen",
+"retailleau",
+"zemmour"
 ]
 },
 {
@@ -1804,16 +1815,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"Je ne mettrai jamais un bulletin pour un parti extrême\", déclare Bruno Le Maire, en cas de duel Le Pen/Mélenchon au second tour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-mettrai-jamais-un-bulletin-pour-un-parti-extreme-declare-bruno-le-maire-en-cas-de-duel-le-pen-melenchon-au-second-tour_VN-202611270362.html",
-"d": "2026-11-27T08:01:56Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1830,5 +1831,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-28T22:19:44Z"
+"maj": "2026-11-28T22:30:31Z"
 }
