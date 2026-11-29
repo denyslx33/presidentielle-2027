@@ -1,10 +1,35 @@
 name: Robot sondages (Commission)
 on:
+  workflow_run:
+    workflows: ["Fil d'actu"]
+    types: [completed]
   workflow_dispatch:
+    inputs:
+      notice:
+        description: "Numéro de fichier d'une notice à retraiter (essai)"
+        required: false
+concurrency:
+  group: sondages-cs
+  cancel-in-progress: false
+permissions:
+  contents: write
 jobs:
-  lire:
+  sondages:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: pip install pdfplumber -q
-      - run: python3 .github/scripts/sondages_cs.py --pdf
+      - run: python3 .github/scripts/sondages_cs.py
+        env:
+          PUSH_API: ${{ vars.PUSH_API }}
+          SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
+          CS_NOTICE: ${{ github.event.inputs.notice }}
+          CS_PUBLIER: "0"
+      - name: Enregistrer
+        run: |
+          git config user.name denyslx33
+          git config user.email denyslx33@users.noreply.github.com
+          for f in data/cs-etat.json data/cs-essai.json data/ajouts.csv; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "Robot sondages : passage automatique"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done

@@ -51,6 +51,17 @@ export default {
     // À partir d'ici : réservé à la GitHub Action (mot de passe)
     if (req.headers.get('Authorization') !== `Bearer ${env.SEND_TOKEN}`) return json({ ok: false }, 401);
 
+    // IA gratuite de Cloudflare (Workers AI), pour les robots : { system, prompt, max? } -> { texte }
+    if (url.pathname === '/ai' && req.method === 'POST') {
+      if (!env.AI) return json({ ok: false, erreur: 'liaison AI absente' }, 500);
+      const m = await req.json();
+      const r = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
+        messages: [{ role: 'system', content: m.system || '' }, { role: 'user', content: m.prompt || '' }],
+        max_tokens: Math.min(m.max || 1500, 4000), temperature: 0,
+      });
+      return json({ texte: r.response || '' });
+    }
+
     if (url.pathname === '/stats') {
       const rows = (await env.DB.prepare('SELECT topics, favs FROM subs').all()).results;
       const sujets = {}; let fav = {}, nfav = 0;

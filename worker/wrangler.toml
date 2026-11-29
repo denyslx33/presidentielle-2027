@@ -20,3 +20,6 @@ VAPID_PUBLIC = "BJEbVp5yTeOJzm_kVrmUVwPSL5dKHQF3Ufd8Qf57o1LJRcnqjW-bNTX_Gm9qxdSC
 [triggers]
 crons = ["*/15 * * * *"]  # réveil de GitHub toutes les 15 minutes
 # secret supplémentaire : GH_TOKEN (wrangler secret put GH_TOKEN)
+
+[ai]
+binding = "AI"
