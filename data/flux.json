@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « David Lisnard a encore envie d’une primaire », assure Hervé Morin",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/presidentielle-2027-david-lisnard-a-encore-envie-dune-primaire-assure-herve-morin-2fa93dc6-ec07-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-29T16:30:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
@@ -1805,15 +1814,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "« Il n’est pas câblé comme nous » : à Béziers, la curieuse campagne de Teddy Riner chez Robert Ménard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/il-nest-pas-cable-comme-nous-a-beziers-la-curieuse-campagne-de-teddy-riner-chez-robert-menard-27-11-2026-XUCPLIL5PNEETJYHLVR56KOGJU.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1823,12 +1823,12 @@
 "Le Figaro": 6,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T16:15:29Z"
+"maj": "2026-11-29T16:30:30Z"
 }
