@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html",
+"d": "2026-11-29T16:45:10Z",
+"qui": [],
+"camp": [
+"glucksmann"
+]
+},
+{
+"t": "\"Édouard Philippe dit qu'il faut un rassemblement de la droite et du centre\", affirme Julie Boillot, porte-parole du candidat Horizons",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-dit-qu-il-faut-un-rassemblement-de-la-droite-et-du-centre-affirme-julie-boillot-porte-parole-du-candidat-horizons_VN-202611290335.html",
+"d": "2026-11-29T16:37:58Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T16:36:22Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jad Zahab, porte-parole de Gabriel Attal: \"Tous ceux qui refusent la primaire sont irresponsables\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jad-zahab-porte-parole-de-gabriel-attal-tous-ceux-qui-refusent-la-primaire-sont-irresponsables_VN-202611290332.html",
+"d": "2026-11-29T16:32:52Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Présidentielle 2027 : « David Lisnard a encore envie d’une primaire », assure Hervé Morin dans l’émission Le Grand Jury",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/presidentielle-2027-david-lisnard-a-encore-envie-dune-primaire-assure-herve-morin-2fa93dc6-ec07-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -26,15 +63,6 @@
 "d": "2026-11-29T14:28:17Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T13:56:39Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1786,40 +1814,12 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Soutien de députés LR à David Lisnard: \"Mon ralliement n'est pas contre Bruno Retailleau\", assure Justine Gruet, députée du Jura et vice-présidente du groupe Droite républicaine à l'Assemblée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-soutien-de-deputes-lr-a-david-lisnard-mon-ralliement-n-est-pas-contre-bruno-retailleau-assure-justine-gruet-deputee-du-jura-et-vice-presidente-du-groupe-droite-republicaine-a-l-assemblee_VN-202611270563.html",
-"d": "2026-11-27T12:13:51Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "« C’est ma dernière campagne » : Éric Zemmour annonce qu’il ne briguera plus l’Élysée après la Présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/cest-ma-derniere-campagne-eric-zemmour-annonce-quil-ne-briguera-plus-lelysee-apres-la-presidentielle-2027-27-11-2026-IH6CFANF7FGSNGZZ47MCRJSVGM.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Présidentielle 2027 : en cas de second tour entre Mélenchon et Le Pen, Benoît Payan annonce qu’il votera « sans problème » pour l’Insoumis",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-cas-de-second-tour-entre-melenchon-et-le-pen-benoit-payan-annonce-quil-votera-sans-probleme-pour-linsoumis-27-11-2026-XUMI2DOVNVBGNEIQENV3IVV6P4.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 7,
-"Libération": 17,
+"Libération": 16,
 "Le Figaro": 6,
 "Le Parisien": 52,
 "20 Minutes": 11,
@@ -1830,5 +1830,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T16:45:30Z"
+"maj": "2026-11-29T17:00:29Z"
 }
