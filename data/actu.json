@@ -1,6 +1,70 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-11-29",
  "items": [
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "attal",
+    "philippe"
+   ],
+   "texte": "Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire de la droite et du centre.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Le socialiste Jérôme Durain, soutien de Raphaël Glucksmann, appelle à « lever un nouvel espoir ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-de-raphael-glucksmann-le-socialiste-jerome-durain-appelle-a-lever-un-nouvel-espoir-5ad2ec06-e269-11f1-a3b1-0c6de532ce7d"
+  },
+  {
+   "date": "2026-11-28",
+   "qui": [
+    "attal"
+   ],
+   "texte": "Faute d'accord sur une primaire, Gabriel Attal souhaite que les « modalités de départage » des candidats de la droite et du centre soient fixées avant Noël.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html"
+  },
+  {
+   "date": "2026-11-28",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen appelle les jeunes engagés dans sa campagne à ne « jamais se présenter comme des victimes ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-appelle-les-jeunes-du-rn-a-ne-jamais-se-presenter-comme-des-victimes_AD-202611280399.html"
+  },
+  {
+   "date": "2026-11-28",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "La soirée de lancement du mouvement de jeunesse de la campagne de Marine Le Pen est perturbée par des militants antifascistes.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html"
+  },
+  {
+   "date": "2026-11-28",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "La présidente du Planning familial répond à Marine Le Pen : « Si dénoncer des discriminations, c'est politique, oui nous sommes politiques ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/droits-des-femmes/si-denoncer-des-discriminations-c-est-politique-oui-nous-sommes-politiques-repond-la-presidente-du-planning-familial-a-marine-le-pen_8305155.html"
+  },
+  {
+   "date": "2026-11-28",
+   "qui": [
+    "arthaud"
+   ],
+   "texte": "Nathalie Arthaud déclare : « Cette société capitaliste, il faut la changer de fond en comble ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-cette-societe-capitaliste-il-faut-la-changer-de-fond-en-comble-declare-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle_VN-202611280377.html"
+  },
   {
    "date": "2026-11-28",
    "qui": [
@@ -482,68 +546,6 @@
    "texte": "Face au porte-parole du RN Laurent Jacobelli, Thomas Elexhauser, porte-parole de Nouvelle Énergie, affirme que David Lisnard « ne sera jamais ministre de Marine Le Pen ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-david-lisnard-ne-sera-jamais-ministre-de-marine-le-pen-affirme-thomas-elexhauser-porte-parole-de-nouvelle-energie-face-au-porte-parole-du-rn-laurent-jacobelli_VN-202611260980.html"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "zemmour"
-   ],
-   "texte": "Éric Zemmour annonce que la présidentielle de 2027 sera sa « dernière campagne ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Depuis Bruxelles, Emmanuel Macron reproche à Marine Le Pen une « drôle d'arrogance » de penser « qu'elle serait déjà en charge du destin de la France », après ses critiques sur le budget de l'Union européenne.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/26/emmanuel-macron-rabroue-marine-le-pen-et-sa-drole-d-arrogance_6815601_823448.html"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Après les propos de Teddy Riner sur l'Ukraine, Emmanuel Macron estime qu'il ne « faut pas créer de doute et de trouble » sur l'aide française.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/pas-creer-de-doute-et-de-trouble-emmanuel-macron-recadre-teddy-riner-sur-l-aide-a-l"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "dupont-aignan"
-   ],
-   "texte": "Nicolas Dupont-Aignan se dit opposé à l'entrée de l'Ukraine dans l'Union européenne et à l'avancée de l'Otan en Ukraine.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-guerre-en-ukraine-je-ne-veux-pas-que-l-otan-avance-en-ukraine-je-ne-veux-pas-que-l-ukraine-rentre-dans-l-union-europeenne-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202611260935.html"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Après de nouvelles révélations sur des écrits antisémites attribués à Jordan Bardella, qui les conteste, Raphaël Glucksmann déclare qu'« il est clair que Jordan Bardella a menti ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ecrits-antisemites-attribues-a-jordan-bardella-il-est-clair-que-jordan-bardella-a-menti-declare-raphael-glucksmann_VN-202611260524.html"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Le think tank Terra Nova juge le programme énergétique de LFI « ambitieux » mais « dépourvu de moyens ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-terra-nova-juge-le-programme-energetique-de-lfi-ambitieux-mais-depourvu-de-moyens-26-11-2026-43NMGCW6VBGNVAMYSXGMAUBVKE.php",
-   "parti": true
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [],
-   "texte": "Hervé Morin juge qu'« une primaire pour éliminer » n'est « pas un accord de gouvernement ».",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261126-pr%C3%A9sidentielle-2027-une-primaire-pour-%C3%A9liminer-n-est-pas-un-accord-de-gouvernement-affirme-herv%C3%A9-morin"
   }
  ]
 }

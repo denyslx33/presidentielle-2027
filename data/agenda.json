@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-11-29",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -172,6 +172,32 @@
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
    "commune": "Verdun",
    "dep": "55"
+  },
+  {
+   "date": "2026-11-29",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Marine Le Pen à la foire des Hérolles",
+   "lieu": "Coulonges (Vienne)",
+   "chaine": null,
+   "qui": [
+    "lepen"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+   "commune": "Coulonges",
+   "dep": "86"
+  },
+  {
+   "date": "2026-11-29",
+   "heure": "20h",
+   "type": "emission",
+   "titre": "Teddy Riner présente son projet présidentiel au 20h, face à Laurent Delahousse",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [
+    "riner"
+   ],
+   "url": "https://www.francetvpro.fr/contenu-de-presse/79491608"
   },
   {
    "date": "2026-11-30",
