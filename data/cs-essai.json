@@ -19,5 +19,352 @@
   "institut": "OpinionWay",
   "fin": "2026-11-26",
   "quand": "2026-11-29T11:57Z"
+ },
+ {
+  "notice": {
+   "id": 2424,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+   "titre": "10400 Pres IV Vague 5 OPINIONWAY 26 novembre"
+  },
+  "statut": "déjà présent",
+  "institut": "OpinionWay",
+  "fin": "2026-11-26",
+  "problemes": [],
+  "extrait": {
+   "institut": "OpinionWay",
+   "commanditaire": "",
+   "debut": "2026-11-25",
+   "fin": "2026-11-26",
+   "echantillon": 912,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 16,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 1,
+      "Raphaël Glucksmann": 10,
+      "Karim Bouamrane": 0.5,
+      "Dominique de Villepin": 2,
+      "Gabriel Attal": 4,
+      "Édouard Philippe": 8,
+      "Teddy Riner": 2,
+      "Bruno Retailleau": 4,
+      "David Lisnard": 12,
+      "Nicolas Dupont-Aignan": 2,
+      "Éric Zemmour": 3,
+      "Marine Le Pen": 33
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard Philippe": 41,
+      "Marine Le Pen": 59
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 31,
+      "Marine Le Pen": 69
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 42,
+      "Marine Le Pen": 58
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "David Lisnard": 45,
+      "Marine Le Pen": 55
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    16
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    1
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    10
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Karim Bouamrane",
+    "Parti Socialiste",
+    0.5
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "",
+    2
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    4
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    8
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Teddy Riner",
+    "",
+    2
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    4
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    12
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_1",
+    "Édouard Philippe",
+    "Horizon",
+    41
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    59
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    31
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    69
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    42
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    58
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    45
+   ],
+   [
+    "2026-11-25",
+    "2026-11-26",
+    "OpinionWay",
+    "",
+    912,
+    "2nd Tour",
+    "H2_4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    55
+   ]
+  ],
+  "quand": "2026-11-29T11:57Z"
  }
 ]
