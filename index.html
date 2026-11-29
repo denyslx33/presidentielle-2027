@@ -2867,6 +2867,13 @@ function renderAlertes() {
   }
   body.append(el('p', 'alnote', 'Aucun compte, aucune donnée personnelle. Vous pouvez tout couper ici à tout moment.'));
 }
+// À l'ouverture de l'appli : on efface la pastille rouge de l'icône
+function effacePastille() {
+  try { if (navigator.clearAppBadge) navigator.clearAppBadge(); } catch (e) {}
+  try { if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage('pastille-zero'); } catch (e) {}
+}
+effacePastille();
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') effacePastille(); });
 (function initAlertes() {
   const btn = document.getElementById('b-alert'), sh = document.getElementById('al-sheet');
   if (!btn) return;
