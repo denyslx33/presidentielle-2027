@@ -2975,13 +2975,13 @@ function gcCount(path, title, event) {
   if (vu) return;
   setTimeout(() => {
     if (document.querySelector('.ipop')) return;
-    try { sessionStorage.setItem('instPop', '1'); } catch (e) {}
     const ov = el('div', 'ipop'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
     const box = el('div', 'ipop-in');
     const ico = el('img', 'ipop-ic'); ico.src = 'icon-180.png'; ico.alt = '';
     const avant = el('ul', 'ipop-l');
     [['🔔', 'Une alerte avant les débats, les nouveaux sondages et les annonces de vos candidats'], ['⚡', 'L’appli s’ouvre d’un geste depuis votre écran d’accueil'], ['🆓', 'Gratuite, sans compte, sans publicité']].forEach(([i, t]) => { const li = el('li'); li.append(el('span', null, i), el('span', null, t)); avant.append(li); });
-    const fermer = () => { ov.remove(); document.body.style.overflow = ''; };
+    // « Vue » seulement quand la personne la ferme : si la page se recharge (mise à jour de l'appli), la fenêtre revient
+    const fermer = () => { ov.remove(); document.body.style.overflow = ''; try { sessionStorage.setItem('instPop', '1'); } catch (e) {} };
     const plus = el('button', 'ipop-n', 'Plus tard'); plus.type = 'button'; plus.onclick = () => { fermer(); gcCount('install-pop-plus-tard', 'Fenêtre d’installation : plus tard', true); };
     box.append(ico, el('h2', null, 'Installez Nous votons sur votre téléphone'), avant);
     if (deferred && !inApp) {
