@@ -3073,7 +3073,17 @@ const start = (location.hash || '').slice(1); if (start.startsWith('c-')) openFi
   // Liens des alertes : #sondages, #actu, #flux, #agenda
   const dl = { sondages: ['sondages'], actu: ['actu', 'infos'], flux: ['actu', 'flux'], agenda: ['actu', 'agenda'] }[start];
   if (dl) { showView(dl[0]); if (dl[1]) { const b = document.querySelector('#aseg [data-a="' + dl[1] + '"]'); if (b) b.click(); } } }
-load();
+// Après « tirer pour actualiser » : on revient exactement là où était la personne
+const PTR_ETAT = (() => { try { const x = JSON.parse(sessionStorage.getItem('ptrEtat') || 'null'); sessionStorage.removeItem('ptrEtat'); return x; } catch (e) { return null; } })();
+Promise.resolve(load()).then(() => {
+  if (!PTR_ETAT) return;
+  try {
+    const e = PTR_ETAT;
+    if (e.v === 'fiche' && e.f) openFiche(e.f, true);
+    else if (e.v) { showViewNoHist(e.v); if (e.v === 'actu' && e.a) setAMode(e.a); if (e.v === 'candidats' && e.c) setCMode(e.c); }
+    setTimeout(() => scrollTo(0, e.y || 0), 50);
+  } catch (err) {}
+});
 
 // Bouton « remonter » sur l'onglet Actualités
 (function () { const b = $('totop'); if (!b) return; const upd = () => { const on = $('v-actu').classList.contains('on') && scrollY > 600; b.hidden = !on; };
@@ -3100,7 +3110,13 @@ load();
   addEventListener('touchend', () => {
     if (y0 === null || !actif) { y0 = null; return; }
     y0 = null;
-    if (d >= SEUIL) { ind.classList.add('tourne'); ind.style.transform = 'translate(-50%, 54px)'; try { gcCount('tirer-actualiser', 'Tirer pour actualiser', true); } catch (e) {} setTimeout(() => location.reload(), 350); }
+    if (d >= SEUIL) {
+      try {
+        const v = (document.querySelector('section.view.on') || {}).id || 'v-accueil';
+        const c = document.querySelector('#cseg button.on');
+        sessionStorage.setItem('ptrEtat', JSON.stringify({ v: v.slice(2), f: v === 'v-fiche' ? CUR : null, a: typeof AMODE !== 'undefined' ? AMODE : null, c: c ? c.dataset.c : null, y: 0 }));
+      } catch (e) {}
+      ind.classList.add('tourne'); ind.style.transform = 'translate(-50%, 54px)'; try { gcCount('tirer-actualiser', 'Tirer pour actualiser', true); } catch (e) {} setTimeout(() => location.reload(), 350); }
     else { ind.style.transform = ''; ind.style.opacity = 0; }
   }, { passive: true });
 })();
