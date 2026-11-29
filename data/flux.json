@@ -2,21 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. \"Beaucoup de dividendes sur le dos de la guerre”: Fabien Roussel estime que Patrick Pouyanné, le patron de Total, “a trahi la nation”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T19:09:13Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-29T19:04:52Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-29T18:50:20Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "DIRECT. \"Beaucoup de dividendes sur le dos de la guerre”: Fabien Roussel estime que Patrick Pouyanné, le patron de Total, “a trahi la nation”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T18:08:04Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -1808,15 +1817,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
-"d": "2026-11-27T12:35:22Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1833,5 +1833,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T19:00:30Z"
+"maj": "2026-11-29T19:15:28Z"
 }
