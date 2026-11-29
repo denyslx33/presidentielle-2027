@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T17:06:15Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html",
@@ -18,15 +27,6 @@
 "d": "2026-11-29T16:37:58Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T16:36:22Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -734,7 +734,7 @@
 ]
 },
 {
-"t": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
+"t": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
 "d": "2026-11-28T14:52:22Z",
@@ -1821,7 +1821,7 @@
 "franceinfo": 7,
 "Libération": 16,
 "Le Figaro": 6,
-"Le Parisien": 52,
+"Le Parisien": 0,
 "20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 20,
@@ -1830,5 +1830,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T17:00:29Z"
+"maj": "2026-11-29T17:09:17Z"
 }
