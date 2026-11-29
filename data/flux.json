@@ -161,6 +161,15 @@
 ]
 },
 {
+"t": "« Apparemment, mon style ne plaît pas à certains » : Teddy Riner, une campagne contre vents et marées",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/apparemment-mon-style-ne-plait-pas-a-certains-teddy-riner-une-campagne-contre-vents-et-marees-29-11-2026-GWCY574LSJA7FDEYH7MRQ53UGE.php",
+"d": "2026-11-29T12:00:00Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "\"Nous respectons la démocratie, nous serons en opposition républicaine\", répond Sébastien Chenu à l'hypothèse de la victoire de Jean-Luc Mélenchon en 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-respectons-la-democratie-nous-serons-en-opposition-republicaine-repond-sebastien-chenu-a-l-hypothese-de-la-victoire-de-jean-luc-melenchon-en-2027_VN-202611290237.html",
@@ -1805,15 +1814,6 @@
 "u": "https://www.la-croix.com/politique/presidentielle-2027-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-des-enquetes-20261127",
 "d": "2026-11-27T12:35:19Z",
 "qui": []
-},
-{
-"t": "Ecrits antisémites de Jordan Bardella : Marine Le Pen renouvelle sa confiance au président du RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/27/ecrits-antisemites-de-jordan-bardella-marine-le-pen-renouvelle-sa-confiance-au-president-du-rassemblement-national_6815858_823448.html",
-"d": "2026-11-27T12:25:05Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1821,14 +1821,14 @@
 "franceinfo": 7,
 "Libération": 16,
 "Le Figaro": 6,
-"Le Parisien": 0,
+"Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 9,
 "La Croix": 24,
-"LCP": 49,
+"LCP": 48,
 "RFI": 7
 },
-"maj": "2026-11-29T17:09:17Z"
+"maj": "2026-11-29T17:15:29Z"
 }
