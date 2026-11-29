@@ -5,7 +5,17 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T02:45:29Z",
+"d": "2026-11-29T02:53:32Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
+"d": "2026-11-29T02:45:22Z",
 "qui": [
 "attal",
 "philippe"
@@ -1810,13 +1820,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027. « On a vraiment les moyens d’être le leader européen » : en crise, le secteur du jeu vidéo interpelle les candidats",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-crise-le-secteur-du-jeu-video-interpelle-les-candidats-712af0e4-ea38-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T08:35:27Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1825,7 +1828,7 @@
 "Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 56,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 24,
 "France 24": 10,
@@ -1833,5 +1836,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-29T02:45:29Z"
+"maj": "2026-11-29T02:53:32Z"
 }
