@@ -97,12 +97,21 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Raphaël Glucksmann a fait « de la figuration » sur le tournage d’OSS 117 en 2005, raconte Bérénice Bejo",
+"t": "Présidentielle 2027 : Bérénice Bejo votera pour Raphaël Glucksmann, rencontré alors qu’il faisait « de la figuration » sur le tournage d’OSS 117",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php",
 "d": "2026-11-29T12:00:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : imaginer un rapprochement de David Lisnard et Marine Le Pen est « juste honteux », s’insurge Hervé Morin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-imaginer-un-rapprochement-de-david-lisnard-et-marine-le-pen-est-juste-honteux-sinsurge-herve-morin-29-11-2026-AEB4GLOBLBBT7IGXZUN6XW3VQA.php",
+"d": "2026-11-29T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1805,19 +1814,12 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Présidentielle 2027 : Manon Aubry considère qu’« il y a une aspiration dans le pays » à une union « derrière un programme de rupture »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-manon-aubry-considere-qu-il-y-a-une-aspiration-dans-le-pays-a-une-union-derriere-un-programme-de-rupture-27-11-2026-J3B6FYXOOVHY5P7Q7XRB4CMSHE.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 7,
-"Libération": 18,
+"Libération": 17,
 "Le Figaro": 6,
 "Le Parisien": 52,
 "20 Minutes": 11,
@@ -1828,5 +1830,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T14:30:16Z"
+"maj": "2026-11-29T15:00:29Z"
 }
