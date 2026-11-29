@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T04:30:29Z",
+"d": "2026-11-29T04:45:30Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,25 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T04:27:53Z",
+"d": "2026-11-29T04:43:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
+"d": "2026-11-29T04:30:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
+"d": "2026-11-29T04:30:13Z",
 "qui": [
 "lepen"
 ]
@@ -1802,28 +1820,10 @@
 "qui": [
 "dupont-aignan"
 ]
-},
-{
-"t": "Présidentielle 2027 : l'expérience de David Lisnard dans le privé est-elle une réussite ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-l-experience-de-david-lisnard-dans-le-prive-est-elle-une-reussite_8301930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T08:54:20Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Gérald Darmanin appelle Edouard Philippe à présenter « un projet, une vision »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-gerald-darmanin-appelle-edouard-philippe-a-presenter-un-projet-une-vision_6815820_823448.html",
-"d": "2026-11-27T08:51:22Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 6,
@@ -1836,5 +1836,5 @@
 "LCP": 48,
 "RFI": 8
 },
-"maj": "2026-11-29T04:30:29Z"
+"maj": "2026-11-29T04:45:30Z"
 }
