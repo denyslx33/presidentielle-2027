@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Teddy Riner affirme avoir une centaine de parrainages, le président du Crif se méfie du RN",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266594-20261129-presidentielle-2027-teddy-riner-affirme-avoir-centaine-parrainages-president-crif-mefie-rn?at_medium=display&at_campaign=149",
+"d": "2026-11-29T20:43:41Z",
+"qui": [
+"riner"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027. La candidature de Teddy Riner, c’est une réponse à « un monde dangereux », déclare-t-il au 20 h de France 2",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -401,12 +413,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Glucksmann s'exprime sur la violence de la campagne... Riner au JT de France 2 ce dimanche soir...",
+"t": "EN DIRECT Présidentielle 2027 : Riner au JT de France 2 ce dimanche soir... Mathilde Panot veut interdire les banquets du Canon français...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
 "d": "2026-11-29T07:44:30Z",
 "qui": [
-"glucksmann",
 "riner"
 ]
 },
@@ -1808,15 +1819,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: \"On est heureux du chemin parcouru\", se réjouit Hervé Morin, président du parti Les Centristes de la région Normandie et soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-on-est-heureux-du-chemin-parcouru-se-rejouit-herve-morin-president-du-parti-les-centristes-de-la-region-normandie-et-soutien-de-david-lisnard_VN-202611270570.html",
-"d": "2026-11-27T12:36:55Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1833,5 +1835,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T20:45:29Z"
+"maj": "2026-11-29T20:50:37Z"
 }
