@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T12:37:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
@@ -16,16 +26,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
 "d": "2026-11-29T12:19:39Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T12:10:31Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1824,11 +1824,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 21,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T12:30:29Z"
+"maj": "2026-11-29T12:45:29Z"
 }
