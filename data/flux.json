@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T10:00:29Z",
+"d": "2026-11-29T10:15:29Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
-"d": "2026-11-29T10:00:29Z",
+"d": "2026-11-29T10:15:29Z",
 "qui": [
 "lepen",
 "riner"
@@ -25,7 +25,7 @@
 "t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
-"d": "2026-11-29T10:00:29Z",
+"d": "2026-11-29T10:15:29Z",
 "qui": [
 "melenchon"
 ]
@@ -34,9 +34,28 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T09:57:18Z",
+"d": "2026-11-29T10:12:36Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Banquet du Canon français, meeting du RN: \"Ces rassemblements sont tenus par des gens qui autorisent en leur sein des propos racistes, comprenez que ça suscite un émoi\", réagit Pouria Amirshahi, député Écologiste et Social",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-banquet-du-canon-francais-meeting-du-rn-ces-rassemblements-sont-tenus-par-des-gens-qui-autorisent-en-leur-sein-des-propos-racistes-comprenez-que-ca-suscite-un-emoi-reagit-pouria-amirshahi-depute-ecologiste-et-social_VN-202611290204.html",
+"d": "2026-11-29T10:06:40Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-11-29T10:06:18Z",
+"qui": [
+"zemmour"
 ]
 },
 {
@@ -167,15 +186,6 @@
 "d": "2026-11-29T07:54:03Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -1803,15 +1813,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen réitère sa confiance à Jordan Bardella, après de nouveaux éléments sur des écrits antisémites attribués au patron du RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/marine-le-pen-reitere-sa-confiance-a-jordan-bardella-apres-de-nouveaux-elements-sur-des-ecrits-antisemites-attribues-au-patron-du-rn_8303001.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T11:50:47Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1828,5 +1829,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T10:00:29Z"
+"maj": "2026-11-29T10:15:29Z"
 }
