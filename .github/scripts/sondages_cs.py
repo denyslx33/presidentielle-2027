@@ -181,7 +181,7 @@ def traiter(n, mv_rows, ref):
     lignes, pb = valider(res, ref, mv_rows)
     inst = institut_mv(res.get("institut", ""), mv_rows)
     if lignes and deja_la(inst, res.get("fin"), mv_rows):
-        return {"notice": n, "statut": "déjà présent", "institut": inst, "fin": res.get("fin")}
+        return {"notice": n, "statut": "déjà présent", "institut": inst, "fin": res.get("fin"), "problemes": pb, "extrait": res, "lignes": lignes}
     return {"notice": n, "statut": "valide" if lignes else "rejeté", "problemes": pb, "extrait": res, "lignes": lignes}
 
 
