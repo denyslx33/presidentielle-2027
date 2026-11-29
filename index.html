@@ -945,6 +945,48 @@ details.gacc a { color:#022E7B; } details.gacc .muted { font-size:12px; color:#6
 .totop[hidden] { display:none; }
 #v-actu .fbtn.fav .av { box-shadow:0 0 0 2px #F8F8F8, 0 0 0 4px #D4A72C; }
 #v-actu .fbtn.fav.on .av { box-shadow:0 0 0 2px #F8F8F8, 0 0 0 4px #022E7B, 0 0 0 6px #D4A72C; }
+/* Maquettes d'Inès du 29/11 */
+details.sec.acc > summary { font:500 24px/28px 'Asap', sans-serif; }
+details.sec.acc > summary svg { margin-top:4px; }
+.ctitle { min-height:56px; }
+.cseg-wrap { display:flex; justify-content:flex-end; }
+.aseg { display:flex; gap:0; width:100%; max-width:345px; background:#fff; border-radius:8px; padding:4px; box-sizing:border-box; }
+#aseg { max-width:274px; }
+.aseg button { flex:1 1 0; width:auto; height:38px; border-radius:8px; gap:0; padding:2px 0; justify-content:center; }
+#aseg button { height:38px; }
+#aseg button .si { width:20px; height:20px; }
+#v-actu .fbtn.on .av { box-shadow:0 0 0 3px #022E7B; }
+#v-actu .fbtn.fav .av { box-shadow:0 0 0 3px #E9DC4A; }
+#v-actu .fbtn.fav.on .av { box-shadow:0 0 0 3px #022E7B, 0 0 0 6px #E9DC4A; }
+#h-favs h2.sect { display:flex; align-items:center; gap:4px; margin-bottom:24px; }
+#h-favs h2.sect svg { flex:none; }
+#h-favs-in { display:flex; flex-direction:column; gap:16px; }
+.favblk { display:flex; flex-direction:column; gap:16px; }
+.favblk + .favblk { border-top:0; margin-top:8px; padding-top:0; }
+.favhd { gap:12px; padding:0; }
+.favhd .av { width:50px; height:50px; border:3px solid #E9DC4A; box-sizing:border-box; }
+.favhd .n { font:500 18px/22px 'Asap', sans-serif; color:#000; }
+.favhd .fsc { font:500 20px 'Capriola', 'Asap', sans-serif; font-style:normal; color:#022A70; }
+#h-favs .ncard { margin:0; }
+#h-favs .ncard .avs { display:none; }
+#h-favs .ncard .bd, #h-favs .ncard .avs:has(.av + .av) + .bd { padding:8px; border-radius:10px; }
+#h-favs .flk { display:inline-flex; align-items:center; align-self:flex-start; background:none; border:0; padding:0; font:500 16px 'Asap', sans-serif; color:#022E7B; cursor:pointer; text-align:left; }
+#h-favs .flk span { text-decoration:underline; text-decoration-thickness:7.5%; text-underline-offset:3px; }
+#h-favs .flk svg { margin-left:-2px; flex:none; }
+#h-favs > .muted { margin:12px 0 0; }
+.hfil { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; margin:-4px -16px 24px 0; padding-right:16px; }
+.hfil::-webkit-scrollbar { display:none; }
+.hfil button { flex:none; display:inline-flex; align-items:center; gap:4px; height:24px; padding:2px 8px 2px 2px; border:0; border-radius:100px; background:#FDFDFD; color:#022E7B; font:400 16px 'Asap', sans-serif; cursor:pointer; white-space:nowrap; }
+.hfil button.t { padding-left:8px; }
+.hfil button svg { flex:none; }
+.hfil button.on { background:#022E7B; color:#FDFDFD; }
+.hfil button.on svg rect { fill:#FDFDFD; } .hfil button.on svg path { stroke:#022E7B; }
+.hfil button.t.on svg path { stroke:#FDFDFD; }
+#h-actu .hfnone { font:400 16px 'Asap', sans-serif; color:#626161; margin:0 0 6px; }
+#v-fiche .ftags { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 4px; margin:24px 0 0; }
+#v-fiche .ftags span { display:inline-flex; align-items:center; justify-content:center; min-width:97px; box-sizing:border-box; padding:2px 8px; border-radius:100px; font:400 12px 'Asap', sans-serif; color:#fff; }
+#v-fiche .ftags span.cl { color:#011944; }
+#v-fiche .fnote { margin-top:24px; }
 </style>
 </head>
 <body>
@@ -989,7 +1031,7 @@ details.gacc a { color:#022E7B; } details.gacc .muted { font-size:12px; color:#6
     <div id="h-silence"></div>
     <div class="hnew" id="h-new" hidden><button type="button" class="go" id="h-new-go"><span class="ic">✨</span><span><b>Nouveau dans l’appli</b><br><small>Meetings près de chez vous, favoris, test enrichi…</small></span><span class="chev">›</span></button><button type="button" class="x" id="h-new-x" aria-label="Masquer">×</button></div>
     <div class="hsec" id="h-favs" hidden>
-      <h2 class="sect">Mes favoris</h2>
+      <h2 class="sect"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M11.2133 1.33331H4.78667C3.36667 1.33331 2.21333 2.49331 2.21333 3.90665V13.3C2.21333 14.5 3.07333 15.0066 4.12667 14.4266L7.38 12.62C7.72667 12.4266 8.28667 12.4266 8.62667 12.62L11.88 14.4266C12.9333 15.0133 13.7933 14.5066 13.7933 13.3V3.90665C13.7867 2.49331 12.6333 1.33331 11.2133 1.33331Z" fill="#022E7B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>Mes favoris</h2>
       <div id="h-favs-in"></div>
     </div>
     <div class="hsec" id="h-poll">
@@ -1011,6 +1053,7 @@ details.gacc a { color:#022E7B; } details.gacc .muted { font-size:12px; color:#6
     </div>
     <div class="hsec">
       <h2 class="sect">Dernières actus</h2>
+      <div class="hfil" id="h-fil" role="group" aria-label="Type d’actualité"></div>
       <div id="h-actu"></div>
       <button type="button" class="lnk" id="h-actus"><span>Toute l’actu</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.45435 4.92175L12.5456 10.013M12.5326 9.99997L7.45435 15.0782" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></button>
     </div>
@@ -1262,7 +1305,7 @@ details.gacc a { color:#022E7B; } details.gacc .muted { font-size:12px; color:#6
   <button type="button" id="totop" class="totop" aria-label="Remonter en haut de la page" hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.667 12.784L10.793 7.216M10.779 7.230L16.333 12.784" stroke-width="2" stroke-linecap="round" stroke="#FDFDFD"/></svg></button>
   <section class="view" id="v-actu">
     <div class="frow" id="chips"></div>
-    <div class="cseg-wrap"><div class="aseg" id="aseg"><button type="button" data-a="infos" class="on"><span class="si"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.89" y="6.29" width="16.21" height="11.42" rx="2.4" stroke-width="1.2" stroke="currentColor"/><path d="M7.41 13.67H16.59M7.41 10.33H16.59" stroke-width="1.2" stroke-linecap="round" stroke="currentColor"/></svg></span>L'essentiel</button><button type="button" data-a="flux"><span class="si"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.37517 13.5682H10.5255C10.8533 13.5682 11.0924 13.8784 11.009 14.1955L10.0332 17.9035C9.90061 18.4074 10.5307 18.7527 10.8841 18.3699L16.6766 12.0947C16.9722 11.7745 16.7451 11.2556 16.3092 11.2556H13.5243C13.1071 11.2556 12.8734 10.7748 13.1311 10.4467L15.4941 7.43928C15.7519 7.11122 15.5182 6.63037 15.1009 6.63037H10.4855C10.2995 6.63037 10.1289 6.73361 10.0426 6.89837L6.93226 12.8362C6.75787 13.1691 6.99935 13.5682 7.37517 13.5682Z" stroke-width="1.2" stroke-linejoin="round" stroke="currentColor"/></svg></span>En direct</button><button type="button" data-a="agenda"><span class="si"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g fill="currentColor"><rect x="14.96" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="14.96" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="10.87" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="10.87" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="6.78" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="6.78" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="14.96" y="4" width="1.11" height="4.04" rx="0.55"/><rect x="7.93" y="4" width="1.11" height="4.04" rx="0.55"/></g><rect x="3.43" y="6.02" width="17.14" height="13.37" rx="2.4" stroke-width="1.2" stroke="currentColor"/></svg></span>Agenda</button></div></div>
+    <div class="cseg-wrap"><div class="aseg" id="aseg"><button type="button" data-a="infos" class="on"><span class="si"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.89" y="6.29" width="16.21" height="11.42" rx="2.4" stroke-width="1.2" stroke="currentColor"/><path d="M7.41 13.67H16.59M7.41 10.33H16.59" stroke-width="1.2" stroke-linecap="round" stroke="currentColor"/></svg></span>L'essentiel</button><button type="button" data-a="flux"><span class="si"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M8.3454 5.79339C8.4317 5.62863 8.60233 5.52539 8.78832 5.52539H12.4127C12.8299 5.52539 13.0636 6.00624 12.8058 6.3343L11.0485 8.57085C10.7908 8.89891 11.0245 9.37976 11.4417 9.37976H13.4006C13.8365 9.37976 14.0637 9.89861 13.7681 10.2189L8.47994 15.9477C8.33858 16.1008 8.08652 15.9627 8.13956 15.7611L9.14665 11.9342C9.23008 11.6171 8.99095 11.3069 8.66311 11.3069H6.2837C5.90787 11.3069 5.6664 10.9079 5.84078 10.5749L8.3454 5.79339Z" fill="#E9DC4A" stroke-width="1.2" stroke-linejoin="round" stroke="currentColor"/></svg></span>En direct</button><button type="button" data-a="agenda"><span class="si"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g fill="currentColor"><rect x="14.96" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="14.96" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="10.87" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="10.87" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="6.78" y="9.89" width="2.26" height="2.33" rx="1.13"/><rect x="6.78" y="14.04" width="2.26" height="2.33" rx="1.13"/><rect x="14.96" y="4" width="1.11" height="4.04" rx="0.55"/><rect x="7.93" y="4" width="1.11" height="4.04" rx="0.55"/></g><rect x="3.43" y="6.02" width="17.14" height="13.37" rx="2.4" stroke-width="1.2" stroke="currentColor"/></svg></span>Agenda</button></div></div>
     <div id="actu-infos">
     <div id="newslist"></div>
     <p class="muted" id="actu-maj" style="margin-top:12px"></p>
@@ -1330,7 +1373,7 @@ const fdateLong = (s) => { const [y, m, d] = s.split('-'); return +d + ' ' + MOI
 const nomFamille = (n) => n.split(' ').slice(1).join(' ').replace(/^de /, '');
 const AVC = ['#204A94','#4D87F4','#7DC3FB','#06A067','#74C566','#C7E7A4','#DBE64C','#AB8AE8','#403F7A','#675BCF','#ACB9FF','#D5A5E3','#D83041','#A52A3D','#EE9E42'];
 // Une couleur fixe par candidat (palette d'Inès), la même partout : avatars, pastilles, courbes, barres.
-const CAND_COL = { lepen:'#204A94', melenchon:'#D83041', lisnard:'#EE9E42', glucksmann:'#06A067', philippe:'#675BCF', attal:'#4D87F4', retailleau:'#A52A3D', riner:'#403F7A', zemmour:'#AB8AE8', tondelier:'#74C566', villepin:'#7DC3FB', roussel:'#D5A5E3', polony:'#ACB9FF', 'dupont-aignan':'#C7E7A4', arthaud:'#DBE64C', bouamrane:'#E8558A' };
+const CAND_COL = { bouamrane:'#8A73E9', attal:'#00B19B', lepen:'#2C448E', melenchon:'#FB3205', retailleau:'#4849F9', 'dupont-aignan':'#A79DFD', philippe:'#E1F5FE', glucksmann:'#EE85D5', polony:'#EA51A1', lisnard:'#0063FA', riner:'#DDF444', roussel:'#FF801F', arthaud:'#CA414D', tondelier:'#5BA55A', villepin:'#91BEFF', zemmour:'#32589B' };
 const avColor = (id) => { if (CAND_COL[id]) return CAND_COL[id]; let h = 0; for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return AVC[h % AVC.length]; };
 const avatar = (c) => {
   const a = el('span', 'av', c.nom.split(' ').filter((w) => /^[A-ZÉÈ]/.test(w)).map((w) => w[0]).slice(0, 2).join(''));
@@ -1877,9 +1920,9 @@ function renderFavs() {
     const b = el('button', 'favhd'); b.type = 'button'; b.append(avatar(c), el('span', 'n', c.nom));
     const ls = silence() ? null : latestScore(c.nom); if (ls) { b.append(el('span', 'fsc', fmt(ls.v) + ' %')); sc = true; }
     b.onclick = () => openFiche(id); blk.append(b);
-    const news = (ACTU ? ACTU.items : []).filter((n) => n.qui.includes(id) && !(silence() && /sondage/i.test(n.texte))).slice(0, 2);
+    const news = (ACTU ? ACTU.items : []).filter((n) => n.qui.includes(id) && !(silence() && /sondage/i.test(n.texte))).slice(0, 1);
     if (news.length) news.forEach((n) => blk.append(newsCard(n, byId))); else blk.append(el('p', 'muted', 'Pas d’actu récente.'));
-    const m = el('button', 'more', 'Toute l’actu de ' + c.nom + ' ›'); m.type = 'button';
+    const m = el('button', 'flk'); m.type = 'button'; m.append(el('span', null, 'Toute l’actu de ' + c.nom), svgI('chev'));
     m.onclick = () => { FILTRE = id; setAMode('infos'); renderActu(); renderAgenda(); goView('actu'); };
     blk.append(m); out.push(blk);
   }
@@ -2120,7 +2163,32 @@ function renderAccueil() {
     if (lst.length) fblur(scw, 2);
   }
   renderFavs(); renderHomeTP(); renderPres();
-  if (ACTU) $('h-actu').replaceChildren(...ACTU.items.filter((n) => !(silence() && /sondage/i.test(n.texte))).slice(0, 3).map((n) => newsCard(n, byId)));
+  renderHomeActu(byId);
+}
+const HF = [
+  ['', 'Tout', '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M8.33333 5H13.3333M8.33333 11.6667H13.3333M8.33333 8.33333H18.3333M8.33333 15H18.3333M2.5 8.33333H4.16667C4.62691 8.33333 5 7.96024 5 7.5V5.83333C5 5.3731 4.62691 5 4.16667 5H2.5C2.03976 5 1.66667 5.3731 1.66667 5.83333V7.5C1.66667 7.96024 2.03976 8.33333 2.5 8.33333ZM2.5 15H4.16667C4.62691 15 5 14.6269 5 14.1667V12.5C5 12.0398 4.62691 11.6667 4.16667 11.6667H2.5C2.03976 11.6667 1.66667 12.0398 1.66667 12.5V14.1667C1.66667 14.6269 2.03976 15 2.5 15Z" stroke-linecap="round" stroke="#022E7B"/></svg>'],
+  ['sondages', 'Sondages', '<svg width="20" height="20" viewBox="0 0 20 21" fill="none" aria-hidden="true"><rect width="20" height="20.2129" rx="10" fill="#E4E1FE"/><path d="M7.45738 11.3947L8.14532 10.2329C8.55119 9.54741 9.50718 9.48225 10 10.1065C10.4928 10.7307 11.4488 10.6655 11.8547 9.98006L12.5426 8.81824M10 13.9712V16.5476M4.91476 6.24179H15.0852C15.7874 6.24179 16.3565 5.66503 16.3565 4.95356C16.3565 4.24209 15.7874 3.66533 15.0852 3.66533H4.91476C4.21263 3.66533 3.64345 4.24209 3.64345 4.95356C3.64345 5.66503 4.21263 6.24179 4.91476 6.24179ZM4.2791 6.24179H15.7209V12.6829C15.7209 13.3944 15.1517 13.9712 14.4496 13.9712H5.55041C4.84829 13.9712 4.2791 13.3944 4.2791 12.6829V6.24179Z" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>'],
+  ['meetings', 'Meetings', '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect width="20" height="20" rx="10" fill="#F4F8C0"/><path d="M14.0163 5.98371L15.6228 4.3772M14.0163 14.0163L15.6228 15.6228M15.6228 10H17.2293M5.18046 11.6065H6.78697L10.046 13.5619C10.3793 13.7619 10.8033 13.5218 10.8033 13.1332V6.86681C10.8033 6.47816 10.3793 6.2381 10.046 6.43806L6.78697 8.39349H4.3772C3.48994 8.39349 2.77068 9.11275 2.77068 10C2.77068 10.8873 3.48994 11.6065 4.3772 11.6065H5.18046Z" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>'],
+  ['debats', 'Débats', '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect width="20" height="20" rx="10" fill="#FFD8BA"/><path d="M13.4713 7.5272C15.2326 8.31817 16.4611 10.1042 16.4611 12.1807V14.3613C16.4611 15.1642 15.8183 15.8151 15.0253 15.8151H10.7179C8.84243 15.8151 7.2469 14.6015 6.65558 12.9075M6.65558 12.9075H9.2821C11.661 12.9075 13.5895 10.9549 13.5895 8.54628C13.5895 8.19536 13.5486 7.85413 13.4713 7.5272C13.018 5.61011 11.3144 4.18501 9.2821 4.18501H8.5642C5.78878 4.18501 3.53886 6.46305 3.53886 9.27316V11.4538C3.53886 12.2567 4.1817 12.9075 4.97467 12.9075H6.65558Z" stroke-linejoin="round" stroke="#022E7B"/></svg>']
+];
+const HF_RX = { meetings: /\bmeetings?\b|rassemblement|réunion publique|en déplacement|déplacement de|tournée|foire|salon/i, debats: /débat (télévisé|présidentiel|entre)|débats (télévisés|présidentiels)|grand débat|face-à-face|face à face|duel télévisé|grand oral/i };
+let HFIL = '';
+function renderHomeActu(byId) {
+  const fil = $('h-fil'); if (!fil) return;
+  const opts = HF.filter((o) => !(silence() && o[0] === 'sondages'));
+  if (!opts.some((o) => o[0] === HFIL)) HFIL = '';
+  fil.replaceChildren(...opts.map(([k, lab, ic]) => { const b = el('button', (k ? '' : 't') + (k === HFIL ? ' on' : '')); b.type = 'button'; b.setAttribute('aria-pressed', k === HFIL); const t = document.createElement('template'); t.innerHTML = ic; b.append(t.content.firstChild, el('span', null, lab)); b.onclick = () => { HFIL = k; renderHomeActu(byId); if (k) gcCount('/accueil-filtre-' + k, 'Accueil filtre ' + lab); }; return b; }));
+  let cards = [];
+  if (!HFIL) { if (ACTU) cards = ACTU.items.filter((n) => !(silence() && /sondage/i.test(n.texte))).slice(0, 3).map((n) => newsCard(n, byId)); }
+  else if (HFIL === 'sondages') {
+    cards = (POLLS || []).slice(0, 3).map((p) => { const a = newsCard({ texte: 'Nouveau sondage ' + p.institut + (p.commanditaire ? ' pour ' + p.commanditaire : '') + ', enquête terminée le ' + fdateLong(p.date) + '.', source: '', url: '', qui: [] }, byId); a.href = '#sondages'; a.onclick = (e) => { e.preventDefault(); goView('sondages'); }; const go = a.querySelector('.go span'); if (go) go.textContent = 'Voir le sondage'; return a; });
+  } else {
+    const rx = HF_RX[HFIL]; const seen = new Set(); const out = [];
+    for (const n of (ACTU ? ACTU.items : [])) if (rx.test(n.texte) && !seen.has(n.url)) { seen.add(n.url); out.push(n); }
+    for (const n of (FLUX && FLUX.items ? FLUX.items : [])) if (rx.test(n.t) && !seen.has(n.u)) { seen.add(n.u); out.push({ texte: n.t, source: n.s, url: n.u, qui: (n.qui || []).concat(n.camp || []) }); }
+    cards = out.slice(0, 3).map((n) => newsCard(n, byId));
+  }
+  $('h-actu').replaceChildren(...(cards.length ? cards : [el('p', 'hfnone', 'Rien de récent dans cette catégorie pour le moment.')]));
 }
 
 
@@ -2157,6 +2225,23 @@ function openAgenda() { setAMode('agenda'); showView('actu'); }
 
 function sortedCands() { return CAND.principaux.slice().sort((a, b) => nomFamille(a.nom).localeCompare(nomFamille(b.nom), 'fr')); }
 let CUR = null;
+// Code couleur de l'échiquier (Inès) : extrême gauche → extrême droite
+const ECHIQ = { eg: '#E0061C', g: '#F8394C', cg: '#FB8D98', c: '#E9E7E8', cd: '#B1BED6', d: '#355895', ed: '#022A70' };
+const BLOC_COL = { eg: '#E0061C', g: '#F8394C', c: '#D4D2D3', d: '#355895', ed: '#022A70' };
+// Courants : infobox « Ideology » de l'article Wikipédia (anglais) du parti ; couleur = première position indiquée dans « Political position ».
+const COURANTS = {
+  arthaud: { pos: 'eg', t: ['Trotskisme'], url: 'https://en.wikipedia.org/wiki/Lutte_Ouvri%C3%A8re' },
+  melenchon: { pos: 'g', t: ['Socialisme démocratique', 'Écosocialisme', 'Populisme de gauche', 'Euroscepticisme modéré'], url: 'https://en.wikipedia.org/wiki/La_France_Insoumise' },
+  roussel: { pos: 'g', t: ['Communisme', 'Euroscepticisme modéré'], url: 'https://en.wikipedia.org/wiki/French_Communist_Party' },
+  bouamrane: { pos: 'cg', t: ['Social-démocratie'], url: 'https://en.wikipedia.org/wiki/Socialist_Party_(France)' },
+  glucksmann: { pos: 'cg', t: ['Social-démocratie', 'Fédéralisme européen'], url: 'https://en.wikipedia.org/wiki/Place_Publique' },
+  tondelier: { pos: 'cg', t: ['Écologie politique', 'Altermondialisme'], url: 'https://en.wikipedia.org/wiki/The_Ecologists_(France)' },
+  attal: { pos: 'c', t: ['Libéralisme'], url: 'https://en.wikipedia.org/wiki/Renaissance_(French_political_party)' },
+  retailleau: { pos: 'cd', t: ['Conservatisme', 'Néogaullisme'], url: 'https://en.wikipedia.org/wiki/The_Republicans_(France)' },
+  'dupont-aignan': { pos: 'd', t: ['Nationalisme français', 'Conservatisme national', 'Gaullisme', 'Populisme de droite', 'Euroscepticisme', 'Souverainisme'], url: 'https://en.wikipedia.org/wiki/Debout_la_France' },
+  lepen: { pos: 'ed', t: ['Nationalisme français', 'Conservatisme national', 'Populisme de droite'], url: 'https://en.wikipedia.org/wiki/National_Rally' },
+  zemmour: { pos: 'ed', t: ['Conservatisme national', 'Populisme de droite', 'Euroscepticisme', 'Protectionnisme'], url: 'https://en.wikipedia.org/wiki/Reconqu%C3%AAte' }
+};
 const BLOCS = [['eg', 'Extrême gauche'], ['g', 'Gauche'], ['c', 'Centre'], ['d', 'Droite'], ['ed', 'Extrême droite']];
 const FICS = {
   fav: '<svg width="31" height="31" viewBox="0 0 31 31" fill="none" aria-hidden="true"><circle cx="15.5" cy="15.5" r="15.5" fill="#fff"/><path class="bm" d="M18.7163 8.83624H12.2896C10.8696 8.83624 9.71631 9.99624 9.71631 11.4096V20.8029C9.71631 22.0029 10.5763 22.5096 11.6296 21.9296L14.883 20.1229C15.2296 19.9296 15.7896 19.9296 16.1296 20.1229L19.383 21.9296C20.4363 22.5162 21.2963 22.0096 21.2963 20.8029V11.4096C21.2896 9.99624 20.1363 8.83624 18.7163 8.83624Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>',
@@ -2171,13 +2256,16 @@ const GAUGE = ['M40.0927 79.5272C21.0159 106.69 10.7815 139.06 10.7815 172.235H6
 function hemicycle(c) {
   const box = el('div', 'fgauge'); const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', '0 0 345 183'); svg.setAttribute('role', 'img');
-  BLOCS.forEach(([k], i) => { const p = document.createElementNS(ns, 'path'); p.setAttribute('d', GAUGE[i]); p.setAttribute('fill', c.bloc === k ? '#355895' : '#E7E9F1'); svg.append(p); });
+  BLOCS.forEach(([k], i) => { const p = document.createElementNS(ns, 'path'); p.setAttribute('d', GAUGE[i]); p.setAttribute('fill', c.bloc === k ? BLOC_COL[k] : '#E7E9F1'); svg.append(p); });
   const t = document.createElementNS(ns, 'text'); t.setAttribute('x', '172.5'); t.setAttribute('y', '172'); t.setAttribute('text-anchor', 'middle'); t.setAttribute('class', 'gt');
   t.textContent = c.bloc ? BLOCS.find((b) => b[0] === c.bloc)[1] : 'Non classé'; svg.append(t);
   svg.setAttribute('aria-label', 'Position : ' + t.textContent); box.append(svg);
   const lg = el('div', 'gl'); lg.append(el('span', null, 'Extrême gauche'), el('span', null, 'Extrême droite')); box.append(lg);
+  const cr = COURANTS[c.parti_id || c.id];
+  if (cr) { const tg = el('div', 'ftags'); const col = ECHIQ[cr.pos]; for (const t of cr.t) { const sp = el('span', ['cg', 'c', 'cd'].includes(cr.pos) ? 'cl' : null, t); sp.style.background = col; tg.append(sp); } box.append(tg); }
   const n = el('p', 'fnote');
   n.append(c.bloc ? 'Position de son parti selon la grille officielle du ministère de l’Intérieur, qui range les partis en grands blocs pour publier les résultats des élections. Ce classement est administratif et peut être contesté par les partis. ' : 'Sans parti classé dans la grille officielle du ministère de l’Intérieur, qui range les partis en grands blocs pour publier les résultats des élections. ', link('Grille des nuances', 'https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2026-02-27/512694'));
+  if (cr) n.append('. Courants politiques du parti selon ', link('Wikipédia', cr.url), '.');
   box.append(n); return box;
 }
 function fSrc(txt, url) { const a = link(txt, url); a.className = 'fsrc'; a.append(fsvg('th')); return a; }
@@ -2223,7 +2311,7 @@ function renderFiche() {
   if (ul0.children.length) h.append(ul0);
   d.append(h);
   // Échiquier
-  const s1 = fSec('Sur l’échiquier<br>politique'); s1.append(hemicycle(c)); d.append(s1);
+  const s1 = fSec('Sur l’échiquier politique'); s1.append(hemicycle(c)); d.append(s1);
   // Sondages
   const spk = silence() ? null : sparkChart(c.nom, avColor(c.id)); if (spk) { const s2 = fSec('Dans les sondages'); s2.append(spk); d.append(s2); }
   // Mesures phares
