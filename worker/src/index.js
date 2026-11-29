@@ -2,7 +2,9 @@
 // Gratuit : Workers (100 000 requêtes/jour) + D1 (base de données).
 import { sendPush } from './webpush.js';
 
-const TOPICS = ['favoris', 'majeur', 'sondages', 'tv', 'test', 'tout']; // test : téléphones en mode test ; tout : rythme « Tout suivre »
+const TOPICS = ['favoris', 'majeur', 'sondages', 'tv', 'test', 'tout', 'gardien'];
+// gardien : alertes techniques, réservées au téléphone qui a la clé secrète (seule son empreinte est ici)
+const GARDIEN = 'f4e8a30e561ab53db2cfe5b49b323936'; // test : téléphones en mode test ; tout : rythme « Tout suivre »
 // Plafond par type d'alerte, par personne et par jour. « Tout suivre » triple les plafonds. Les essais ne comptent pas.
 const PLAFOND = { favoris: 6, majeur: 2, sondages: 2, tv: 1 };
 const LOT = 40;           // envois par appel (limite gratuite : 50 sous-requêtes)
@@ -35,9 +37,11 @@ export default {
       const s = b && b.subscription;
       if (!s || !s.endpoint || !s.keys || !s.keys.p256dh || !s.keys.auth || !/^https:\/\//.test(s.endpoint)) return cors(env, json({ ok: false }, 400));
       const id = await idOf(s.endpoint);
+      let tp = clean(b.topics, TOPICS).filter((t) => t !== 'gardien');
+      if (b.gardien && (await idOf(String(b.gardien))) === GARDIEN) tp.push('gardien');
       await env.DB.prepare(`INSERT INTO subs (id, endpoint, p256dh, auth, topics, favs, created) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)
         ON CONFLICT(id) DO UPDATE SET p256dh = ?3, auth = ?4, topics = ?5, favs = ?6`)
-        .bind(id, s.endpoint, s.keys.p256dh, s.keys.auth, JSON.stringify(clean(b.topics, TOPICS)), JSON.stringify(clean(b.favs)), jourParis()).run();
+        .bind(id, s.endpoint, s.keys.p256dh, s.keys.auth, JSON.stringify(tp), JSON.stringify(clean(b.favs)), jourParis()).run();
       return cors(env, json({ ok: true }));
     }
 
@@ -91,10 +95,10 @@ export default {
         let cpt = {}; try { const d = JSON.parse(s.day || '{}'); if (d.d === day) cpt = d.c || {}; } catch (e) {}
         const tout = JSON.parse(s.topics || '[]').includes('tout');
         const max = (PLAFOND[m.topic] || 2) * (tout ? 3 : 1);
-        if ((cpt[m.topic] || 0) >= max && !m.urgent && m.topic !== 'test') { skipped++; return; }
+        if ((cpt[m.topic] || 0) >= max && !m.urgent && m.topic !== 'test' && m.topic !== 'gardien') { skipped++; return; }
         const st = await sendPush(s, payload, env).catch(() => 0);
         if (st === 404 || st === 410) { dead++; await env.DB.prepare('DELETE FROM subs WHERE id = ?1').bind(s.id).run(); return; }
-        if (st >= 200 && st < 300) { sent++; if (m.topic !== 'test') { cpt[m.topic] = (cpt[m.topic] || 0) + 1; await env.DB.prepare('UPDATE subs SET day = ?2, n = ?3 WHERE id = ?1').bind(s.id, JSON.stringify({ d: day, c: cpt }), Object.values(cpt).reduce((a, b) => a + b, 0)).run(); } }
+        if (st >= 200 && st < 300) { sent++; if (m.topic !== 'test' && m.topic !== 'gardien') { cpt[m.topic] = (cpt[m.topic] || 0) + 1; await env.DB.prepare('UPDATE subs SET day = ?2, n = ?3 WHERE id = ?1').bind(s.id, JSON.stringify({ d: day, c: cpt }), Object.values(cpt).reduce((a, b) => a + b, 0)).run(); } }
       }));
       return json({ sent, skipped, dead, next: rows.length === LOT ? rows[rows.length - 1].id : null });
     }

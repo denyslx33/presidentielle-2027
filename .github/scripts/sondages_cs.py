@@ -155,7 +155,7 @@ def deja_la(inst, fin, mv_rows):
 def alerte(titre, corps):
     if not (API and TOK):
         return
-    msg = {"topic": "test", "title": titre, "body": corps, "url": "./#sondages", "tag": "robot-sondages", "urgent": True}
+    msg = {"topic": "gardien", "title": titre, "body": corps, "url": "./#sondages", "tag": "robot-sondages", "urgent": True}
     try:
         get(API + "/send", data=json.dumps(msg).encode(), headers={"Content-Type": "application/json", "Authorization": "Bearer " + TOK, "User-Agent": "NousVotons-Alertes/1.0"})
     except Exception as e:

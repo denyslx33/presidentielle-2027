@@ -24,7 +24,7 @@ ANNONCE = re.compile(r"(annonce|officialise|declare|confirme|lance) sa candidatu
 def alerte(titre, corps):
     api, tok = os.environ.get('PUSH_API', '').rstrip('/'), os.environ.get('SEND_TOKEN', '')
     if not (api and tok): return
-    msg = {'topic': 'test', 'title': titre, 'body': corps, 'url': './#candidats', 'tag': 'reserve', 'urgent': True}
+    msg = {'topic': 'gardien', 'title': titre, 'body': corps, 'url': './#candidats', 'tag': 'reserve', 'urgent': True}
     req = urllib.request.Request(api + '/send', data=json.dumps(msg).encode(), headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + tok, 'User-Agent': 'NousVotons-Alertes/1.0'})
     try: urllib.request.urlopen(req, timeout=30)
     except Exception as e: print('alerte non envoyée', e)

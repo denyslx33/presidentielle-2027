@@ -1300,6 +1300,7 @@ details.gacc a { color:#022E7B; } details.gacc .muted { font-size:12px; color:#6
 
 <script>
 const AL_PREVIEW = location.search.includes('alertes'); // aperçu interne des alertes
+const GARDIEN_CLE = location.hash.startsWith('#gardien-') ? location.hash.slice(9) : null; // lien secret de Dénys pour les alertes techniques
 const DEJA_VENU = (() => { try { return ['visite', 'iconNV', 'iconV2', 'quizSeen', 'quizRun', 'mv', 'ca'].some((k) => localStorage.getItem(k) !== null); } catch (e) { return false; } })();
 // iPhone installé avant le nouveau logo : prévenir une seule fois pour réinstaller (icône figée par iOS)
 (() => { try {
@@ -2813,7 +2814,7 @@ async function alSync(topics) {
     if (Notification.permission !== 'granted' && (await Notification.requestPermission()) !== 'granted') { alErr('refus'); return false; }
     etape = 'abonnement'; const sub = await alSub(true);
     etape = 'serveur';
-    const r = await fetch(PUSH_API + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ subscription: sub.toJSON(), topics, favs: getFavs() }) });
+    const r = await fetch(PUSH_API + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ subscription: sub.toJSON(), topics, favs: getFavs(), gardien: lsGet('alGardien') || undefined }) });
     if (r.ok) { lsSet('alTopics', topics); gcCount('alertes-' + topics.length, 'Alertes activées', true); return true; }
     alErr('serveur-' + r.status); return false;
   } catch (e) { alErr(etape + '-' + ((e && e.name) || 'erreur')); AL_DET = ((e && e.name) || '') + ((e && e.message) ? ' : ' + String(e.message).slice(0, 80) : ''); return false; }
@@ -2859,6 +2860,17 @@ function renderAlertes() {
   // Mode test secret : 5 touches rapides sur le logo
   let taps = []; const logo = document.querySelector('.brand');
   if (logo) logo.addEventListener('click', () => { const n = Date.now(); taps = taps.filter((t) => n - t < 2500); taps.push(n); if (taps.length >= 5) { taps = []; const on = !lsGet('alTest'); lsSet('alTest', on); toast(on ? 'Mode test des alertes activé' : 'Mode test désactivé'); if (!on) { const t = lsGet('alTopics') || []; if (t.includes('test')) alSync(t.filter((x) => x !== 'test')); } showBell(); } });
+  if (GARDIEN_CLE) {
+    history.replaceState(null, '', location.pathname + location.search);
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode(GARDIEN_CLE)).then((h) => {
+      const hex = [...new Uint8Array(h)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('');
+      if (hex !== 'f4e8a30e561ab53db2cfe5b49b323936') return;
+      lsSet('alGardien', GARDIEN_CLE);
+      const t = lsGet('alTopics') || [];
+      if (t.length) alSync(t).then((ok) => toast(ok ? 'Alertes du gardien activées sur ce téléphone' : 'Gardien : activez d’abord les alertes, puis rouvrez le lien'));
+      else toast('Gardien : activez d’abord les alertes avec la cloche, puis rouvrez le lien');
+    });
+  }
   function showBell() { const vis = PUSH_API && (ALERTES_POUR_TOUS || lsGet('alTest') || AL_PREVIEW); btn.hidden = !vis; btn.querySelector('.adot').hidden = (lsGet('alTopics') || []).length > 0; }
   showBell();
   if (!PUSH_API) return;
