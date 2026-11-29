@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
+"d": "2026-11-29T12:26:59Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
@@ -1804,16 +1814,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Présidentielle 2027 : ni « cohésion » ni « confiance mutuelle », le climat est tendu entre LFI et ses ex de « L’Après »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ni-cohesion-ni-confiance-mutuelle-le-climat-est-tendu-entre-lfi-et-ses-ex-de-lapres-27-11-2026-3QRZXODDVFDP3ESV6Z2MCYD53A.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1830,5 +1830,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T12:26:08Z"
+"maj": "2026-11-29T12:30:29Z"
 }
