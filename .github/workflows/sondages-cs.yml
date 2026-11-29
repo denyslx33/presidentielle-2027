@@ -1,0 +1,10 @@
+name: Robot sondages (Commission)
+on:
+  workflow_dispatch:
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pdfplumber -q
+      - run: python3 .github/scripts/sondages_cs.py --pdf
