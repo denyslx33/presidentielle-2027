@@ -199,8 +199,27 @@ def main():
         etat["vus"] = sorted(n["id"] for n in ns)
         json.dump(etat, open(ETAT, "w", encoding="utf-8"), indent=1)
         print("premier passage : notices existantes mémorisées", len(ns)); return
+    def recente(n):
+        """Notice publiée il y a moins de 10 jours (date lue dans le titre, ex. « 26 novembre »)."""
+        m = re.search(r"(\d{1,2})(?:er)? (" + "|".join(MOIS) + r")", norm(n["titre"]))
+        if not m:
+            return True
+        aujourd = dt.date.today()
+        for an in (aujourd.year, aujourd.year - 1):
+            try:
+                d = dt.date(an, MOIS.index(m.group(2)) + 1, int(m.group(1)))
+            except ValueError:
+                return True
+            if d <= aujourd + dt.timedelta(days=1):
+                return (aujourd - d).days <= 10
+        return True
+    for n in ns:
+        if n["id"] not in vus and not recente(n):
+            vus.add(n["id"])
     a_faire = [n for n in ns if str(n["id"]) == force] if force else [n for n in ns if n["id"] not in vus]
     if not a_faire:
+        etat["vus"] = sorted(vus)
+        json.dump(etat, open(ETAT, "w", encoding="utf-8"), indent=1)
         print("rien de nouveau"); return
     if not (API and TOK):
         print("PUSH_API ou SEND_TOKEN manquant"); return
