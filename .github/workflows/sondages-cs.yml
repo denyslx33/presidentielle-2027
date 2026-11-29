@@ -24,7 +24,7 @@ jobs:
           PUSH_API: ${{ vars.PUSH_API }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
           CS_NOTICE: ${{ github.event.inputs.notice }}
-          CS_PUBLIER: "0"
+          CS_PUBLIER: "1"
       - name: Enregistrer
         run: |
           git config user.name denyslx33
