@@ -2255,19 +2255,23 @@ let CUR = null;
 // Code couleur de l'échiquier (Inès) : extrême gauche → extrême droite
 const ECHIQ = { eg: '#E0061C', g: '#F8394C', cg: '#FB8D98', c: '#E9E7E8', cd: '#B1BED6', d: '#355895', ed: '#022A70' };
 const BLOC_COL = { eg: '#E0061C', g: '#F8394C', c: '#D4D2D3', d: '#355895', ed: '#022A70' };
-// Courants : infobox « Ideology » de l'article Wikipédia (anglais) du parti ; couleur = première position indiquée dans « Political position ».
+// Valeurs revendiquées : les trois premières valeurs citées par chaque parti dans son propre texte fondateur (statuts, charte, manifeste ou présentation officielle).
+// Couleur = position du parti dans la grille officielle du ministère de l'Intérieur (gris si non classé).
 const COURANTS = {
-  arthaud: { pos: 'eg', t: ['Trotskisme'], url: 'https://en.wikipedia.org/wiki/Lutte_Ouvri%C3%A8re' },
-  melenchon: { pos: 'g', t: ['Socialisme démocratique', 'Écosocialisme', 'Populisme de gauche', 'Euroscepticisme modéré'], url: 'https://en.wikipedia.org/wiki/La_France_Insoumise' },
-  roussel: { pos: 'g', t: ['Communisme', 'Euroscepticisme modéré'], url: 'https://en.wikipedia.org/wiki/French_Communist_Party' },
-  bouamrane: { pos: 'cg', t: ['Social-démocratie'], url: 'https://en.wikipedia.org/wiki/Socialist_Party_(France)' },
-  glucksmann: { pos: 'cg', t: ['Social-démocratie', 'Fédéralisme européen'], url: 'https://en.wikipedia.org/wiki/Place_Publique' },
-  tondelier: { pos: 'cg', t: ['Écologie politique', 'Altermondialisme'], url: 'https://en.wikipedia.org/wiki/The_Ecologists_(France)' },
-  attal: { pos: 'c', t: ['Libéralisme'], url: 'https://en.wikipedia.org/wiki/Renaissance_(French_political_party)' },
-  retailleau: { pos: 'cd', t: ['Conservatisme', 'Néogaullisme'], url: 'https://en.wikipedia.org/wiki/The_Republicans_(France)' },
-  'dupont-aignan': { pos: 'd', t: ['Nationalisme français', 'Conservatisme national', 'Gaullisme', 'Populisme de droite', 'Euroscepticisme', 'Souverainisme'], url: 'https://en.wikipedia.org/wiki/Debout_la_France' },
-  lepen: { pos: 'ed', t: ['Nationalisme français', 'Conservatisme national', 'Populisme de droite'], url: 'https://en.wikipedia.org/wiki/National_Rally' },
-  zemmour: { pos: 'ed', t: ['Conservatisme national', 'Populisme de droite', 'Euroscepticisme', 'Protectionnisme'], url: 'https://en.wikipedia.org/wiki/Reconqu%C3%AAte' }
+  arthaud: { t: ['Communiste', 'Révolutionnaire', 'Internationaliste'], src: 'Lutte ouvrière, « Qui sommes-nous ? »', url: 'https://www.lutte-ouvriere.org' },
+  melenchon: { t: ['Souveraineté populaire', 'Justice sociale', 'Laïcité'], src: 'Principes de La France insoumise', url: 'https://jitroyes.github.io/lfi_local/principes.pdf' },
+  roussel: { t: ['Émancipation', 'Dépassement du capitalisme', 'Communisme'], src: 'Statuts du PCF, préambule', url: 'https://assets.nationbuilder.com/pcf/pages/15897/attachments/original/1684999315/document_-_Statuts_39e_Congr%C3%A8s.pdf' },
+  bouamrane: { t: ['Égalité', 'Liberté', 'Solidarité'], src: 'Charte éthique du Parti socialiste', url: 'https://parti-socialiste.fr/wp-content/uploads/2026/06/charte-ethique_2025.pdf' },
+  glucksmann: { t: ['Écologie', 'Égalité', 'Démocratie'], src: 'Site de Place publique', url: 'https://place-publique.eu' },
+  tondelier: { t: ['Sagesse écologique', 'Justice sociale', 'Équité des genres'], src: 'Statuts des Écologistes, article 3', url: 'https://lesecologistes.fr/document/6NA11XjDXy2z7GAyj7D36u/valeurs-et-principes-les-ecologistes.pdf' },
+  attal: { t: ['Humanisme', 'République', 'Progressisme'], src: 'Statuts de Renaissance, article 3', url: 'https://utilisateur.parti-renaissance.fr/assets/static/Statuts-Renaissance.pdf' },
+  philippe: { t: ['Unité de la France', 'Transformation du pays', 'Liberté'], src: 'Manifeste d’Horizons', url: 'https://horizonsleparti.fr/wp-content/uploads/2021/10/manifeste-horizons-le-parti.pdf' },
+  villepin: { t: ['Humanisme', 'Justice sociale', 'Ordre républicain'], src: 'La France humaniste', url: 'https://lafrancehumaniste.fr' },
+  retailleau: { t: ['Souveraineté nationale', 'Démocratie', 'Gaullisme'], src: 'Statuts des Républicains, article 2', url: 'https://republicains.fr/wp-content/uploads/2025/11/2025-08-29-lR-congres-statuts-projet.pdf' },
+  lisnard: { t: ['Liberté', 'Responsabilité', 'Autorité de l’État'], src: 'Credo de Nouvelle Énergie', url: 'https://www.unenouvelleenergie.fr/wp-content/uploads/2023/06/CREDO_Nouvelle_Energie.pdf' },
+  'dupont-aignan': { t: ['Indépendance', 'Souveraineté nationale', 'Gaullisme'], src: 'Site de Debout la France', url: 'https://www.debout-la-france.fr' },
+  lepen: { t: ['Souveraineté', 'Indépendance', 'Identité de la nation'], src: 'Statuts du Rassemblement national, article 1er', url: 'https://www.politicalpartydb.org/wp-content/uploads/2023/03/France_RassemblementNational_Statuts_2022.pdf' },
+  zemmour: { t: ['Sécurité', 'Prospérité', 'Liberté'], src: 'Site de Reconquête', url: 'https://www.parti-reconquete.fr' }
 };
 const BLOCS = [['eg', 'Extrême gauche'], ['g', 'Gauche'], ['c', 'Centre'], ['d', 'Droite'], ['ed', 'Extrême droite']];
 const FICS = {
@@ -2289,10 +2293,10 @@ function hemicycle(c) {
   svg.setAttribute('aria-label', 'Position : ' + t.textContent); box.append(svg);
   const lg = el('div', 'gl'); lg.append(el('span', null, 'Extrême gauche'), el('span', null, 'Extrême droite')); box.append(lg);
   const cr = COURANTS[c.parti_id || c.id];
-  if (cr) { const tg = el('div', 'ftags'); const col = ECHIQ[cr.pos]; for (const t of cr.t) { const sp = el('span', ['cg', 'c', 'cd'].includes(cr.pos) ? 'cl' : null, t); sp.style.background = col; tg.append(sp); } box.append(tg); }
+  if (cr) { const tg = el('div', 'ftags'); const pos = c.bloc || 'c'; const col = ECHIQ[pos]; for (const t of cr.t) { const sp = el('span', ['cg', 'c', 'cd'].includes(pos) ? 'cl' : null, t); sp.style.background = col; tg.append(sp); } box.append(tg); }
   const n = el('p', 'fnote');
   n.append(c.bloc ? 'Position de son parti selon la grille officielle du ministère de l’Intérieur, qui range les partis en grands blocs pour publier les résultats des élections. Ce classement est administratif et peut être contesté par les partis. ' : 'Sans parti classé dans la grille officielle du ministère de l’Intérieur, qui range les partis en grands blocs pour publier les résultats des élections. ', link('Grille des nuances', 'https://www.conseil-etat.fr/fr/arianeweb/CE/analyse/2026-02-27/512694'));
-  if (cr) n.append('. Courants politiques du parti selon ', link('Wikipédia', cr.url), '.');
+  if (cr) n.append('. Valeurs revendiquées par le parti lui-même : ', link(cr.src, cr.url), '.');
   box.append(n); return box;
 }
 function fSrc(txt, url) { const a = link(txt, url); a.className = 'fsrc'; a.append(fsvg('th')); return a; }
