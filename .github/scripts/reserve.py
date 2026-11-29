@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Petits candidats en réserve : un candidat passe tout seul dans l'appli (fiche, liste, actu)
 dès qu'il atteint au moins 1 % dans au moins 2 sondages différents des 60 derniers jours.
+Et l'inverse : un candidat de la liste principale testé dans au moins 2 sondages des 60 derniers jours,
+mais à 1 % ou plus dans moins de 2 d'entre eux, repasse dans « Les autres candidats ».
 Sans IA. Prévient les téléphones « Alertes de test » (Dénys) quand ça arrive."""
 import csv, json, os, re, unicodedata, urllib.request
 from datetime import date, timedelta
@@ -50,7 +52,6 @@ def officialise(d):
 def main():
     d = json.load(open(F, encoding='utf-8'))
     res = d.get('reserve', [])
-    if not res: return
     faits = officialise(d)
     if faits:
         d['maj'] = date.today().isoformat()
@@ -58,21 +59,34 @@ def main():
         print('Candidature officielle :', ', '.join(faits))
         alerte('Candidature officielle', ', '.join(faits) + ' : annonce reprise par plusieurs médias, ajouté à « Les autres candidats ». Vérifie sa fiche.')
     lim = (date.today() - timedelta(days=JOURS)).isoformat()
-    vus = {}
+    vus, testes = {}, {}
     for r in polls():
         if (r.get('fin_enquete') or '') < lim or not (r.get('tour') or '').startswith('1'): continue
         try: v = float(str(r.get('intentions', '')).replace(',', '.'))
         except ValueError: continue
-        if v >= SEUIL: vus.setdefault(r['complete_name'], set()).add((r['nom_institut'], r['fin_enquete']))
-    promus = [c for c in res if c.get('officiel') and len(vus.get(c['nom'], ())) >= NB]
-    if not promus: print('Aucun candidat de réserve à ajouter'); return
+        k, n = (r['nom_institut'], r['fin_enquete']), norm(r['complete_name'])
+        testes.setdefault(n, set()).add(k)
+        if v >= SEUIL: vus.setdefault(n, set()).add(k)
+    nb = lambda dic, c: len(dic.get(norm(c['nom']), ()))
+    promus = [c for c in res if c.get('officiel') and nb(vus, c) >= NB]
     for c in promus:
-        res.remove(c); c['promu_auto'] = date.today().isoformat(); d['principaux'].append(c)
+        res.remove(c); c['promu_auto'] = date.today().isoformat(); c.pop('retour_reserve', None); d['principaux'].append(c)
+    # Descente : seulement si le candidat a bien été testé dans assez de sondages récents
+    descendus = [c for c in d['principaux'] if c not in promus and nb(testes, c) >= NB and nb(vus, c) < NB]
+    for c in descendus:
+        d['principaux'].remove(c); c['officiel'] = True; c['retour_reserve'] = date.today().isoformat(); c.pop('promu_auto', None); res.append(c)
+    d['reserve'] = res
+    if not promus and not descendus: print('Aucun changement entre liste principale et autres candidats'); return
     d['principaux'].sort(key=lambda c: c['id']); d['maj'] = date.today().isoformat()
     json.dump(d, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    noms = ', '.join(c['nom'] for c in promus)
-    print('Ajouté(s) dans l\'appli :', noms)
-    alerte('Nouveau candidat dans l\'appli', f'{noms} atteint 1 % dans plusieurs sondages : sa fiche est en ligne. Pense à sa photo.')
+    if promus:
+        noms = ', '.join(c['nom'] for c in promus)
+        print('Ajouté(s) dans la liste principale :', noms)
+        alerte('Nouveau candidat dans l\'appli', f'{noms} atteint 1 % dans plusieurs sondages : sa fiche est en ligne. Pense à sa photo.')
+    if descendus:
+        noms = ', '.join(c['nom'] for c in descendus)
+        print('Repassé(s) dans « Les autres candidats » :', noms)
+        alerte('Candidat déplacé', f'{noms} est sous 1 % dans les sondages récents : déplacé dans « Les autres candidats ».')
 
 if __name__ == '__main__':
     main()
