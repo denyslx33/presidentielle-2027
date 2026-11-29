@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "France : le judoka Teddy Riner veut aller «au bout» de sa candidature à la présidentielle",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261129-france-le-judoka-teddy-riner-veut-aller-au-bout-de-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle",
+"d": "2026-11-29T21:37:32Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "«Je n’ai jamais commencé un combat pour ne pas le finir» : après un début de campagne poussif, Teddy Riner tente de rectifier le tir",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/je-nai-jamais-commence-un-combat-pour-ne-pas-le-finir-apres-un-debut-de-campagne-poussif-teddy-riner-tente-de-rectifier-le-tir-20261129_OO6HCJDQJFFEFJ6E4FQNZS3CFU/",
@@ -1808,15 +1817,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle 2027 : attraction et soumission, le rassemblement façon Mélenchon",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-attraction-et-soumission-le-rassemblement-facon-melenchon-20261126",
-"d": "2026-11-27T13:23:43Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1831,7 +1831,7 @@
 "France 24": 9,
 "La Croix": 23,
 "LCP": 48,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-11-29T21:33:36Z"
+"maj": "2026-11-29T21:45:29Z"
 }
