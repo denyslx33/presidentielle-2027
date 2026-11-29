@@ -3096,12 +3096,16 @@ Promise.resolve(load()).then(() => {
   if (!app) return;
   const ind = el('div', 'ptr'); ind.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4h-4" stroke="#022E7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   document.body.append(ind);
-  const SEUIL = 75; let y0 = null, d = 0, actif = false;
+  const SEUIL = 75; let y0 = null, x0 = 0, d = 0, actif = false, sens = null;
   const bloque = (t) => document.querySelector('.ipop, .iguide, .invpop') || [...document.querySelectorAll('.sheet')].some((x) => !x.hidden) || (t && t.closest && t.closest('.frow, .hfil, .chips, #chart, input, textarea, select'));
-  addEventListener('touchstart', (e) => { if (scrollY > 0 || e.touches.length !== 1 || bloque(e.target)) { y0 = null; return; } y0 = e.touches[0].clientY; d = 0; actif = false; }, { passive: true });
+  addEventListener('touchstart', (e) => { if (scrollY > 0 || e.touches.length !== 1 || bloque(e.target)) { y0 = null; return; } y0 = e.touches[0].clientY; x0 = e.touches[0].clientX; d = 0; actif = false; sens = null; }, { passive: true });
   addEventListener('touchmove', (e) => {
     if (y0 === null) return;
-    d = e.touches[0].clientY - y0;
+    d = e.touches[0].clientY - y0; const dx = Math.abs(e.touches[0].clientX - x0);
+    // On décide du sens au début du geste : seul un vrai glissé vers le bas compte, un glissé sur le côté annule tout
+    if (!sens && (dx > 8 || Math.abs(d) > 8)) sens = (d > 0 && d > dx * 2) ? 'bas' : 'autre';
+    if (sens === 'autre' || dx > 40) { y0 = null; ind.style.transform = ''; ind.style.opacity = 0; actif = false; return; }
+    if (sens !== 'bas') return;
     if (d <= 0 || scrollY > 0) { ind.style.transform = ''; ind.style.opacity = 0; actif = false; return; }
     actif = true; const p = Math.min(d, 140);
     ind.style.opacity = Math.min(1, p / SEUIL); ind.style.transform = `translate(-50%, ${p * 0.6}px) rotate(${p * 3}deg)`;
