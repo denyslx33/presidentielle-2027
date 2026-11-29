@@ -4,6 +4,60 @@
   {
    "date": "2026-11-29",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Douze personnes sont interpellées samedi soir aux abords de la convention des jeunes de la campagne de Marine Le Pen, lors de heurts qui ont fait des blessés.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen est en déplacement à la foire des Hérolles, dans la Vienne.",
+   "source": "France 3 Nouvelle-Aquitaine",
+   "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/poitiers/marine-marine-marine-le-pen-acclamee-par-ses-supporters-a-la-foire-des-herolles-3457940.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Clémentine Autain, Alexis Corbière et Raquel Garrido, membres de L'Après, se rapprochent de Jean-Luc Mélenchon.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Sébastien Chenu, président du groupe RN à l'Assemblée, réagit à la candidature de David Lisnard : « Quand on veut rompre avec le macronisme, on ne fait pas de primaire avec des macronistes ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-veut-rompre-avec-le-macronisme-on-ne-fait-pas-de-primaire-avec-des-macronistes-reagit-sebastien-chenu-a-la-candidature-a-la-presidentielle-de-david-lisnard_VN-202611290232.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "lepen",
+    "melenchon"
+   ],
+   "texte": "Sébastien Chenu déclare que le RN serait dans une « opposition républicaine » en cas de victoire de Jean-Luc Mélenchon.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-respectons-la-democratie-nous-serons-en-opposition-republicaine-repond-sebastien-chenu-a-l-hypothese-de-la-victoire-de-jean-luc-melenchon-en-2027_VN-202611290237.html",
+   "parti": true
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [],
+   "texte": "Ouest-France rappelle comment vérifier son inscription sur les listes électorales avant la présidentielle.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-comment-verifier-quon-est-bien-inscrit-sur-les-listes-electorales-et-quon-pourra-voter-298a17ba-e4f7-11f1-afa7-9a0bb82a33d1"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
     "attal",
     "philippe"
    ],
@@ -492,60 +546,6 @@
    "texte": "Le maire de Marseille, Benoît Payan, annonce qu'il votera « sans problème » pour Jean-Luc Mélenchon en cas de second tour face à Marine Le Pen.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-cas-de-second-tour-entre-melenchon-et-le-pen-benoit-payan-annonce-quil-votera-sans-probleme-pour-linsoumis-27-11-2026-XUMI2DOVNVBGNEIQENV3IVV6P4.php"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Gérald Darmanin appelle Édouard Philippe à présenter « un projet, une vision ».",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-gerald-darmanin-appelle-edouard-philippe-a-presenter-un-projet-une-vision_6815820_823448.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lepen",
-    "melenchon"
-   ],
-   "texte": "Bruno Le Maire déclare qu'il ne mettra « jamais un bulletin pour un parti extrême » en cas de second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-mettrai-jamais-un-bulletin-pour-un-parti-extreme-declare-bruno-le-maire-en-cas-de-duel-le-pen-melenchon-au-second-tour_VN-202611270362.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Bruno Le Maire juge que Teddy Riner « a tort » sur l'aide à l'Ukraine.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-le-maire-juge-que-teddy-riner-a-tort-sur-l-aide-a-l-ukraine_VN-202611270341.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann cherche à constituer un réseau d'élus locaux pour sa campagne.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-raphael-glucksmann-cherche-a-tisser-un-reseau-d-elus-locaux_6815814_823448.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [],
-   "texte": "Le secteur du jeu vidéo, en crise, interpelle les candidats à la présidentielle.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-crise-le-secteur-du-jeu-video-interpelle-les-candidats-712af0e4-ea38-11f1-8e4e-f44a9b15a834"
-  },
-  {
-   "date": "2026-11-26",
-   "qui": [
-    "lisnard",
-    "lepen"
-   ],
-   "texte": "Face au porte-parole du RN Laurent Jacobelli, Thomas Elexhauser, porte-parole de Nouvelle Énergie, affirme que David Lisnard « ne sera jamais ministre de Marine Le Pen ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-david-lisnard-ne-sera-jamais-ministre-de-marine-le-pen-affirme-thomas-elexhauser-porte-parole-de-nouvelle-energie-face-au-porte-parole-du-rn-laurent-jacobelli_VN-202611260980.html"
   }
  ]
 }
