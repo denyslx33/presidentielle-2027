@@ -1,4 +1,4 @@
-const CACHE = 'presidentielle-2027-v175';
+const CACHE = 'presidentielle-2027-v176';
 const IMG = 'nous-votons-images';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'logo-header.svg', 'logo-appli.svg', 'favicon-32.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))); self.skipWaiting(); });
@@ -19,12 +19,26 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(fetch(e.request.url, { cache: 'no-cache' }).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request, { ignoreSearch: true })));
 });
 // Alertes : affichage d'une notification reçue, et ouverture de l'appli au toucher
+// Anti-doublon : si la même alerte (même titre, même texte) arrive deux fois, on remplace la première au lieu d'en empiler deux.
+// On affiche toujours une notification (règle d'Apple), mais une seule reste visible et la pastille ne compte qu'une fois.
 self.addEventListener('push', (e) => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch (er) { d = { title: 'Nous votons', body: e.data ? e.data.text() : '' }; }
-  e.waitUntil(Promise.all([
-    self.registration.showNotification(d.title || 'Nous votons', { body: d.body || '', tag: d.tag || 'nv', icon: 'icon-192.png', badge: 'icon-192.png', data: { url: d.url || './' } }),
-    pastille(1),
-  ]));
+  const titre = d.title || 'Nous votons', corps = d.body || '';
+  const cle = titre + '|' + corps;
+  e.waitUntil((async () => {
+    let doublon = false;
+    try {
+      const deja = await self.registration.getNotifications();
+      for (const n of deja) if ((n.data && n.data.cle) === cle || (n.title === titre && n.body === corps)) { doublon = true; n.close(); }
+    } catch (er) {}
+    try {
+      const c = await caches.open('nv-pastille'); const r = await c.match('vu'); const vu = r ? JSON.parse(await r.text()) : {};
+      const t = Date.now(); for (const k in vu) if (t - vu[k] > 10 * 60 * 1000) delete vu[k];
+      if (vu[cle]) doublon = true; vu[cle] = t; await c.put('vu', new Response(JSON.stringify(vu)));
+    } catch (er) {}
+    await self.registration.showNotification(titre, { body: corps, tag: d.tag || 'nv', renotify: false, icon: 'icon-192.png', badge: 'icon-192.png', data: { url: d.url || './', cle } });
+    if (!doublon) await pastille(1);
+  })());
 });
 // Pastille rouge sur l'icône de l'appli : nombre d'alertes reçues depuis la dernière ouverture
 async function pastille(plus) {
