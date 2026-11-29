@@ -5,18 +5,47 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T09:30:29Z",
+"d": "2026-11-29T09:45:30Z",
 "qui": [
 "attal",
 "philippe"
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
+"d": "2026-11-29T09:45:30Z",
+"qui": [
+"lepen",
+"riner"
+]
+},
+{
+"t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
+"d": "2026-11-29T09:45:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T09:26:35Z",
+"d": "2026-11-29T09:43:06Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T09:35:17Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -144,16 +173,6 @@
 "d": "2026-11-29T07:54:03Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
-"d": "2026-11-29T07:15:05Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1791,24 +1810,6 @@
 "lisnard",
 "zemmour"
 ]
-},
-{
-"t": "Affaires autour du RN: \"Je ne suis cernée par rien du tout\", assure Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-affaires-autour-du-rn-je-ne-suis-cernee-par-rien-du-tout-assure-marine-le-pen_VN-202611270526.html",
-"d": "2026-11-27T11:36:07Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "France : Emmanuel Macron critique la “drôle d’arrogance” de Marine Le Pen",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261127-france-emmanuel-macron-critique-la-dr%C3%B4le-d-arrogance-de-marine-le-pen",
-"d": "2026-11-27T11:26:17Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1818,12 +1819,12 @@
 "Le Figaro": 6,
 "Le Parisien": 53,
 "20 Minutes": 10,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 24,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T09:30:29Z"
+"maj": "2026-11-29T09:45:30Z"
 }
