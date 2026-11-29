@@ -5,24 +5,17 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T08:30:34Z",
+"d": "2026-11-29T08:45:28Z",
 "qui": [
 "attal",
 "philippe"
 ]
 },
 {
-"t": "ENTRETIEN. Présidentielle 2027. L’historienne Marion Fontaine analyse pourquoi la gauche a perdu le vote des classes populaires",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/entretien-presidentielle-2027-lhistorienne-marion-fontaine-analyse-pourquoi-la-gauche-a-perdu-le-vote-des-classes-populaires-5fbf5c94-e8e6-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T08:30:03Z",
-"qui": []
-},
-{
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T08:24:51Z",
+"d": "2026-11-29T08:42:36Z",
 "qui": [
 "lepen"
 ]
@@ -31,12 +24,19 @@
 "t": "DIRECT. Présidentielle: Marine Le Pen à la Foire des Hérolles, Fabien Roussel invité du Grand Oral et Teddy Riner au 20h",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T08:20:10Z",
+"d": "2026-11-29T08:40:43Z",
 "qui": [
 "lepen",
 "riner",
 "roussel"
 ]
+},
+{
+"t": "ENTRETIEN. Présidentielle 2027. L’historienne Marion Fontaine analyse pourquoi la gauche a perdu le vote des classes populaires",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/entretien-presidentielle-2027-lhistorienne-marion-fontaine-analyse-pourquoi-la-gauche-a-perdu-le-vote-des-classes-populaires-5fbf5c94-e8e6-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-29T08:30:03Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027: malgré ses déboires judiciaires, Nicolas Sarkozy garde un œil attentif sur la campagne et ses enjeux",
@@ -1830,9 +1830,9 @@
 "Ouest-France": 1,
 "BFMTV": 24,
 "France 24": 10,
-"La Croix": 26,
+"La Croix": 25,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T08:30:34Z"
+"maj": "2026-11-29T08:45:28Z"
 }
