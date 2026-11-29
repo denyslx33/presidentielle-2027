@@ -1559,7 +1559,11 @@ function candByNom(nom) {
   if (!CAND) return null; const k = nNom(nom === 'Jordan Bardella' ? 'Marine Le Pen' : nom);
   return CAND.principaux.find((x) => nNom(x.nom) === k) || CAND.principaux.find((x) => k.endsWith(nNom(x.nom.split(' ').slice(-1)[0]))) || null;
 }
-function colorFor(nom) { const c = candByNom(nom); return c ? avColor(c.id) : '#8B9FC2'; }
+// Les couleurs très claires de la palette (Philippe, Riner) sont foncées sur les graphiques pour rester lisibles sur fond blanc
+function lum(hex) { const n = parseInt(String(hex).slice(1), 16); const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(n >> 16 & 255) + 0.7152 * f(n >> 8 & 255) + 0.0722 * f(n & 255); }
+function mix(a, b, t) { const A = parseInt(a.slice(1), 16), B = parseInt(b.slice(1), 16); const c = (sh) => Math.round((A >> sh & 255) * (1 - t) + (B >> sh & 255) * t); return '#' + ((1 << 24) + (c(16) << 16) + (c(8) << 8) + c(0)).toString(16).slice(1); }
+function chartCol(c) { if (!/^#[0-9a-f]{6}$/i.test(c)) return c; let o = c, i = 0; while (lum(o) > 0.45 && i++ < 8) o = mix(o, '#022A70', 0.15); return o; }
+function colorFor(nom) { const c = candByNom(nom); return c ? chartCol(avColor(c.id)) : '#8B9FC2'; }
 function duelRow(o) {
   const [a, b] = o.last.s; const tot = a.v + b.v;
   const r = el('div', 'duel');
@@ -1580,7 +1584,8 @@ function renderDuels() {
   $('duels-more-w').hidden = !rest.length; $('duels-more').replaceChildren(...rest.map(duelRow));
 }
 
-function sparkChart(nom, color) {
+function sparkChart(nom, color0) {
+  const color = chartCol(color0);
   const NS = 'http://www.w3.org/2000/svg';
   const pts = (POLLS || []).slice().reverse().map((p) => { const s = p.scores.find((x) => x.nom === nom); return s ? [p.date, s.v, p.institut] : null; }).filter(Boolean);
   if (pts.length < 2) return null;
