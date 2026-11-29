@@ -2985,12 +2985,19 @@ function gcCount(path, title, event) {
       box.append(go, st);
     } else {
       const st = el('div', 'ipop-s'); st.append(el('b', null, 'C’est rapide, en 3 gestes :'), ...contenu()); box.append(st);
+      // Android : si Chrome propose l'installation juste après l'ouverture de la fenêtre, on remplace les étapes par le bouton
+      addEventListener('beforeinstallprompt', () => setTimeout(() => {
+        if (!deferred || !st.isConnected) return;
+        const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
+        go.onclick = async () => { gcCount('install-pop-oui', 'Fenêtre d’installation : installer', true); deferred.prompt(); try { const r = await deferred.userChoice; if (r.outcome === 'accepted') { banner.hidden = true; fermer(); } } catch (e) {} deferred = null; };
+        st.replaceWith(go);
+      }, 0), { once: true });
     }
     box.append(plus); ov.append(box);
     ov.onclick = (e) => { if (e.target === ov) fermer(); };
     document.body.append(ov); document.body.style.overflow = 'hidden';
     gcCount('install-pop-vue', 'Fenêtre d’installation affichée', true);
-  }, 2500);
+  }, 700);
 })();
 (function () { let last = 0; document.addEventListener('touchend', (e) => { const n = Date.now(); if (n - last < 350 && !(e.target.closest && e.target.closest('input, textarea, select, #ab-title, .brand'))) e.preventDefault(); last = n; }, { passive: false }); document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false }); })();
 try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock('portrait').catch(() => {}); } catch (e) {}
