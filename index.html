@@ -2107,6 +2107,8 @@ function showNews() {
     const revenu = DEJA_VENU; localStorage.setItem('visite', '1');
     if (!revenu) { localStorage.setItem('newsV', NEWS.v); return; }
     if (localStorage.getItem('newsV') === NEWS.v || !$('icon-sheet').hidden) return;
+    // Dans le navigateur, c'est la fenêtre d'installation qui passe en premier : les nouveautés seulement dans l'appli installée
+    if (!((window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true)) return;
     localStorage.setItem('newsV', NEWS.v);
     const ul = el('ul', 'newsl'); NEWS.items.forEach((t) => ul.append(el('li', null, t)));
     const ok = el('button', 'qbtn', 'Super !'); ok.type = 'button'; ok.style.width = '100%'; ok.onclick = () => { $('inst-sheet').hidden = true; };
