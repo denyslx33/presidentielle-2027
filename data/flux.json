@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen dénonce une \"bande d'extrême gauche qui pourrit la vie des braves gens\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-marine-le-pen-denonce-une-bande-d-extreme-gauche-qui-pourrit-la-vie-des-braves-gens_VN-202611290274.html",
+"d": "2026-11-29T13:42:54Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -1804,15 +1813,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-vraiment-les-moyens-detre-le-leader-europeen-le-secteur-du-jeu-video-interpelle-les-candidats-27-11-2026-6WQ2AW5BMZCOXH5VPKCT7DSSOY.php",
 "d": "2026-11-27T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : meeting, tracts par millions, porte-à-porte géant… Fabien Roussel à la relance",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-meeting-tracts-par-millions-porte-a-porte-geant-fabien-roussel-a-la-relance-27-11-2026-5Z75OVDU5RDC3IPDU26DBRE4ZA.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1829,5 +1829,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T13:40:59Z"
+"maj": "2026-11-29T13:45:29Z"
 }
