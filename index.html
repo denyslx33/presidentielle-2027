@@ -1020,6 +1020,35 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
 .invpop { position:fixed; left:12px; right:12px; bottom:calc(84px + env(safe-area-inset-bottom)); z-index:1001; max-width:480px; margin:0 auto; animation:invup .25s ease-out; }
 .invpop .invc { box-shadow:0 8px 30px rgba(1,25,68,.22); }
 @keyframes invup { from { transform:translateY(20px); opacity:0; } to { transform:none; opacity:1; } }
+/* Fenêtre d'installation */
+.ipop { position:fixed; inset:0; z-index:2000; background:rgba(1,19,52,.55); display:flex; align-items:center; justify-content:center; padding:20px; animation:ipf .2s ease-out; }
+@keyframes ipf { from { opacity:0; } to { opacity:1; } }
+.ipop-in { background:#F5F5F5; border-radius:16px; width:100%; max-width:380px; max-height:calc(100vh - 40px); overflow:auto; padding:24px 20px 16px; text-align:center; box-shadow:0 20px 60px rgba(1,19,52,.35); animation:ipu .25s ease-out; }
+@keyframes ipu { from { transform:translateY(16px) scale(.98); } to { transform:none; } }
+.ipop-ic { width:72px; height:72px; border-radius:16px; box-shadow:0 4px 14px rgba(1,25,68,.18); }
+.ipop-in h2 { font:600 24px/28px 'Asap', sans-serif; color:#011944; margin:14px 0 16px; }
+.ipop-l { list-style:none; margin:0 0 18px; padding:0; text-align:left; display:flex; flex-direction:column; gap:10px; }
+.ipop-l li { display:flex; gap:10px; align-items:flex-start; font:400 16px/21px 'Asap', sans-serif; color:#011944; }
+.ipop-l li span:first-child { flex:none; width:24px; text-align:center; }
+.ipop-s { background:#fff; border-radius:10px; padding:12px 14px; text-align:left; font:400 15px/20px 'Asap', sans-serif; color:#011944; }
+.ipop-s > b { display:block; margin-bottom:6px; font-weight:600; }
+.ipop-s ol { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:6px; }
+.ipop-s .muted { margin:8px 0 0; font-size:13px; }
+.ipop-y { width:100%; border:0; border-radius:100px; background:#022E7B; color:#FDFDFD; font:600 17px 'Asap', sans-serif; padding:14px; cursor:pointer; }
+.ipop-n { border:0; background:none; color:#5573A7; font:500 15px 'Asap', sans-serif; text-decoration:underline; padding:14px 8px 4px; cursor:pointer; }
+/* Guide d'installation iPhone */
+.iguide { position:fixed; inset:0; z-index:2001; background:rgba(1,19,52,.6); display:flex; flex-direction:column; justify-content:center; align-items:center; padding:20px; }
+.iguide-c { background:#fff; border-radius:16px; width:100%; max-width:360px; padding:20px; box-shadow:0 20px 60px rgba(1,19,52,.35); }
+.iguide-t { display:block; font:600 22px 'Asap', sans-serif; color:#011944; margin-bottom:14px; text-align:center; }
+.iguide-r { display:flex; gap:12px; align-items:flex-start; margin-bottom:14px; }
+.iguide-n { flex:none; width:30px; height:30px; border-radius:50%; background:#022E7B; color:#fff; font:600 16px/30px 'Asap', sans-serif; text-align:center; }
+.iguide-l { display:block; font:500 17px/22px 'Asap', sans-serif; color:#011944; }
+.iguide-r small { display:block; font:400 13px/17px 'Asap', sans-serif; color:#626161; margin-top:2px; }
+.iguide-x { width:100%; border:0; border-radius:100px; background:#022E7B; color:#fff; font:600 16px 'Asap', sans-serif; padding:12px; margin-top:4px; cursor:pointer; }
+.iguide-f { position:fixed; left:50%; bottom:max(14px, env(safe-area-inset-bottom)); transform:translateX(-50%); animation:igb 1s ease-in-out infinite; }
+.iguide-f.haut { bottom:auto; top:6px; left:auto; right:14px; transform:rotate(180deg); animation:igh 1s ease-in-out infinite; }
+@keyframes igb { 0%,100% { transform:translate(-50%,0); } 50% { transform:translate(-50%,10px); } }
+@keyframes igh { 0%,100% { transform:rotate(180deg) translateY(0); } 50% { transform:rotate(180deg) translateY(10px); } }
 </style>
 </head>
 <body>
@@ -2882,19 +2911,71 @@ function gcCount(path, title, event) {
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; });
   addEventListener('appinstalled', () => { banner.hidden = true; sheet.hidden = true; });
   const steps = (arr) => { const ol = el('ol'); arr.forEach((h) => { const li = el('li'); li.innerHTML = h; ol.append(li); }); return ol; };
-  const show = () => {
+  const contenu = () => {
     let content;
     if (inApp) content = [el('p', null, "Vous avez ouvert le lien depuis une autre appli (Instagram, WhatsApp, Messenger…). Il faut d'abord l'ouvrir dans votre navigateur :"), steps(ios ? ["Touchez <span class='k'>⋯</span> ou <span class='k'>⬆︎</span> en haut ou en bas de l'écran", "Choisissez <b>Ouvrir dans Safari</b> (ou dans le navigateur)", "Puis touchez à nouveau <b>Ajouter</b> sur la page"] : ["Touchez <span class='k'>⋮</span> en haut à droite", "Choisissez <b>Ouvrir dans Chrome</b> (ou dans le navigateur)", "Puis touchez à nouveau <b>Ajouter</b> sur la page"])];
     else if (ios) content = [steps(["Touchez le bouton <b>Partager</b> <span class='k'>⬆︎</span> (en bas dans Safari, en haut dans Chrome)", "Faites défiler et choisissez <b>Sur l'écran d'accueil</b>", "Touchez <b>Ajouter</b> en haut à droite"]), el('p', 'muted', "L'icône apparaît sur votre écran d'accueil, comme une appli.")];
     else content = [steps(["Touchez <span class='k'>⋮</span> en haut à droite du navigateur", "Choisissez <b>Installer l'application</b> ou <b>Ajouter à l'écran d'accueil</b>", "Confirmez avec <b>Installer</b>"]), (() => { const x = el('p', 'muted'); x.innerHTML = "Sur Samsung Internet : menu <span class='k'>☰</span> en bas, puis « Ajouter la page à », puis « Écran d'accueil »."; return x; })()];
+    return content;
+  };
+  const show = () => {
+    const content = contenu();
     body.replaceChildren(...content); sheet.querySelector('h2').textContent = "Ajouter l'appli";
     sheet.classList.remove("vsheet"); sheet.hidden = false;
   };
   $('inst-btn').addEventListener('click', async () => {
+    if (ios && !inApp) { guideIOS(); return; }
     if (deferred) { deferred.prompt(); try { const r = await deferred.userChoice; if (r.outcome === 'accepted') banner.hidden = true; } catch (e) {} deferred = null; return; }
     show();
   });
   $('inst-x').addEventListener('click', () => { banner.hidden = true; try { sessionStorage.setItem('instX', '1'); } catch (e) {} });
+  // iPhone : Apple n'autorise pas l'installation directe, on guide geste par geste avec une flèche vers le bouton Partager de Safari
+  function guideIOS() {
+    const chrome = /CriOS/.test(ua);
+    const g = el('div', 'iguide');
+    const etapes = [
+      ['1', chrome ? 'Touchez le bouton Partager ⬆︎ en haut à droite' : 'Touchez le bouton Partager ⬆︎ en bas de l’écran', 'Sur les iPhone récents, il est parfois caché derrière ⋯'],
+      ['2', 'Faites défiler et choisissez « Sur l’écran d’accueil »', 'Le carré avec un ＋'],
+      ['3', 'Touchez « Ajouter » en haut à droite', 'Puis ouvrez Nous votons depuis son icône']
+    ];
+    const card = el('div', 'iguide-c');
+    card.append(el('b', 'iguide-t', 'Plus que 3 gestes'));
+    etapes.forEach(([n, t, d]) => { const r = el('div', 'iguide-r'); const tx = el('div'); tx.append(el('span', 'iguide-l', t), el('small', null, d)); r.append(el('span', 'iguide-n', n), tx); card.append(r); });
+    const ok = el('button', 'iguide-x', 'J’ai compris'); ok.type = 'button'; ok.onclick = () => g.remove(); card.append(ok);
+    const fl = el('div', 'iguide-f' + (chrome ? ' haut' : '')); fl.innerHTML = '<svg width="44" height="56" viewBox="0 0 44 56" fill="none" aria-hidden="true"><path d="M22 4v44M8 34l14 14 14-14" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    g.append(card, fl); g.onclick = (e) => { if (e.target === g) g.remove(); };
+    document.body.append(g);
+  }
+  // Grande fenêtre d'installation au milieu de l'écran, une fois par visite, tant que l'appli n'est pas installée
+  let vu = false; try { vu = sessionStorage.getItem('instPop') === '1'; } catch (e) {}
+  if (vu) return;
+  setTimeout(() => {
+    if (document.querySelector('.ipop')) return;
+    try { sessionStorage.setItem('instPop', '1'); } catch (e) {}
+    const ov = el('div', 'ipop'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+    const box = el('div', 'ipop-in');
+    const ico = el('img', 'ipop-ic'); ico.src = 'icon-180.png'; ico.alt = '';
+    const avant = el('ul', 'ipop-l');
+    [['🔔', 'Une alerte avant les débats, les nouveaux sondages et les annonces de vos candidats'], ['⚡', 'L’appli s’ouvre d’un geste depuis votre écran d’accueil'], ['🆓', 'Gratuite, sans compte, sans publicité']].forEach(([i, t]) => { const li = el('li'); li.append(el('span', null, i), el('span', null, t)); avant.append(li); });
+    const fermer = () => { ov.remove(); document.body.style.overflow = ''; };
+    const plus = el('button', 'ipop-n', 'Plus tard'); plus.type = 'button'; plus.onclick = () => { fermer(); gcCount('install-pop-plus-tard', 'Fenêtre d’installation : plus tard', true); };
+    box.append(ico, el('h2', null, 'Installez Nous votons sur votre téléphone'), avant);
+    if (deferred && !inApp) {
+      const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
+      go.onclick = async () => { gcCount('install-pop-oui', 'Fenêtre d’installation : installer', true); deferred.prompt(); try { const r = await deferred.userChoice; if (r.outcome === 'accepted') { banner.hidden = true; fermer(); } } catch (e) {} deferred = null; };
+      box.append(go);
+    } else if (ios && !inApp) {
+      const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
+      go.onclick = () => { gcCount('install-pop-oui', 'Fenêtre d’installation : installer', true); fermer(); guideIOS(); };
+      box.append(go);
+    } else {
+      const st = el('div', 'ipop-s'); st.append(el('b', null, inApp ? 'Pour l’installer' : 'C’est rapide, en 3 gestes :'), ...contenu()); box.append(st);
+    }
+    box.append(plus); ov.append(box);
+    ov.onclick = (e) => { if (e.target === ov) fermer(); };
+    document.body.append(ov); document.body.style.overflow = 'hidden';
+    gcCount('install-pop-vue', 'Fenêtre d’installation affichée', true);
+  }, 2500);
 })();
 (function () { let last = 0; document.addEventListener('touchend', (e) => { const n = Date.now(); if (n - last < 350 && !(e.target.closest && e.target.closest('input, textarea, select, #ab-title, .brand'))) e.preventDefault(); last = n; }, { passive: false }); document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false }); })();
 try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock('portrait').catch(() => {}); } catch (e) {}
