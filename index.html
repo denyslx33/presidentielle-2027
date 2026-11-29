@@ -3072,12 +3072,12 @@ function renderInvSondages() {
   box.append(invCarte('Recevoir les prochains sondages ?', 'Une alerte dès qu’un nouveau sondage national sort.', 'Activer', 'Non merci',
     async () => { if (await alAjoute('sondages', 'Alertes sondages activées')) { lsSet('invSond', 1); box.replaceChildren(); } }, () => { lsSet('invSond', 1); box.replaceChildren(); gcCount('invitation-non-sondages', 'Invitation sondages refusée', true); }));
 }
-// 4. Carte d'accueil : appli installée, aucune alerte, à partir de la 2e ouverture
+// 4. Carte d'accueil : appli installée, aucune alerte, dès la première ouverture
 try { if (alStandalone() && !sessionStorage.getItem('nvOuv')) { sessionStorage.setItem('nvOuv', '1'); lsSet('nbOuv', (lsGet('nbOuv') || 0) + 1); } } catch (e) {}
 function renderInvAccueil() {
   const box = $('h-inv'); if (!box) return; box.replaceChildren(); box.className = '';
   if (!PUSH_API || !alSupport() || !alStandalone() || Notification.permission === 'denied') return;
-  if ((lsGet('alTopics') || []).length || (lsGet('nbOuv') || 0) < 2) return;
+  if ((lsGet('alTopics') || []).length) return;
   const st = lsGet('invAcc') || {}; if (st.fini || (st.plusTard && Date.now() - st.plusTard < 7 * 864e5)) return;
   box.className = 'hsec';
   box.append(invCarte('Ne ratez rien de la campagne', 'Un nouveau sondage, un débat à la télé, une annonce de votre candidat : on vous prévient.', 'Activer les alertes', 'Plus tard',
