@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T12:19:39Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T12:10:31Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Canon français, meeting du RN perturbé... Sébastien Chenu était l'invité de BFM Politique",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-canon-francais-meeting-du-rn-perturbe-sebastien-chenu-etait-l-invite-de-bfm-politique_VN-202611290242.html",
+"d": "2026-11-29T12:02:19Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
@@ -28,16 +58,6 @@
 "d": "2026-11-29T12:00:00Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T11:57:26Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -142,16 +162,6 @@
 "qui": [
 "attal"
 ],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
-"d": "2026-11-29T09:35:17Z",
-"qui": [],
 "camp": [
 "lepen"
 ]
@@ -1804,15 +1814,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon se défend d’être germanophobe et loue Karl Marx et Ludwig van Beethoven",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-se-defend-detre-germanophobe-et-loue-karl-marx-et-ludwig-van-beethoven-27-11-2026-TYNQD2HDAFAPLLQ7KSCVHHI2BY.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1820,14 +1821,14 @@
 "franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 53,
+"Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T12:00:30Z"
+"maj": "2026-11-29T12:26:08Z"
 }
