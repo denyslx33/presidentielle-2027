@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-29T18:50:20Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "DIRECT. \"Beaucoup de dividendes sur le dos de la guerre”: Fabien Roussel estime que Patrick Pouyanné, le patron de Total, “a trahi la nation”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T18:47:50Z",
+"d": "2026-11-29T18:08:04Z",
 "qui": [
 "roussel"
 ]
@@ -1808,13 +1817,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen veut obliger les journalistes à respecter le secret des enquêtes",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-des-enquetes-20261127",
-"d": "2026-11-27T12:35:19Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1831,5 +1833,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T18:53:10Z"
+"maj": "2026-11-29T19:00:30Z"
 }
