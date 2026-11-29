@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T11:25:52Z",
+"d": "2026-11-29T11:30:30Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
-"d": "2026-11-29T11:25:52Z",
+"d": "2026-11-29T11:30:30Z",
 "qui": [
 "lepen",
 "riner"
@@ -25,9 +25,39 @@
 "t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
-"d": "2026-11-29T11:25:52Z",
+"d": "2026-11-29T11:30:30Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Meeting du RN perturbé: Sébastien Chenu considère que le ministre de l’Intérieur “sous-estime” les menaces contre le Rassemblement national",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-sebastien-chenu-considere-que-le-ministre-de-l-interieur-sous-estime-les-menaces-contre-le-rassemblement-national_VN-202611290225.html",
+"d": "2026-11-29T11:21:27Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Sébastien Chenu estime que le ministre de l'Intérieur \"sous-estime\" les menaces contre le Rassemblement national",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T11:21:25Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Meeting du RN perturbé: \"Nos jeunes militants ont subi la violence de l'extrême gauche mélenchoniste\", affirme Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-du-rn-perturbe-nos-jeunes-militants-ont-subi-la-violence-de-l-extreme-gauche-melenchoniste-affirme-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202611290224.html",
+"d": "2026-11-29T11:20:15Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -78,6 +108,15 @@
 ]
 },
 {
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-11-29T10:06:18Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "Meeting du RN perturbé: \"On voit les prémices de ce conflit entre les deux extrêmes dans notre pays\", analyse Julien Cornillet, porte-parole de la campagne de Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-on-voit-les-premices-de-ce-conflit-entre-les-deux-extremes-dans-notre-pays-analyse-julien-cornillet-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611290195.html",
@@ -85,6 +124,16 @@
 "qui": [
 "attal"
 ],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T09:35:17Z",
+"qui": [],
 "camp": [
 "lepen"
 ]
@@ -120,17 +169,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Marine Le Pen à la Foire des Hérolles, Fabien Roussel invité du Grand Oral et Teddy Riner au 20h",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T08:40:43Z",
-"qui": [
-"lepen",
-"riner",
-"roussel"
-]
-},
-{
 "t": "ENTRETIEN. Présidentielle 2027. L’historienne Marion Fontaine analyse pourquoi la gauche a perdu le vote des classes populaires",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/entretien-presidentielle-2027-lhistorienne-marion-fontaine-analyse-pourquoi-la-gauche-a-perdu-le-vote-des-classes-populaires-5fbf5c94-e8e6-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -151,15 +189,6 @@
 "d": "2026-11-29T08:00:42Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -212,16 +241,6 @@
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
 "d": "2026-11-29T07:44:30Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
-"d": "2026-11-29T07:15:05Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -401,16 +420,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-28T19:43:19Z",
 "qui": []
-},
-{
-"t": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html",
-"d": "2026-11-28T19:26:15Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027. Elle leur demande d’être « optimistes », « généreux » : Marine Le Pen lance le mouvement jeune de sa campagne",
@@ -619,16 +628,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-28T14:34:56Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Ces choses sont fragiles\" : le Planning familial célèbre ses 70 ans sur fond de menaces du Rassemblement national",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/societe/droits-des-femmes/ces-choses-sont-fragiles-le-planning-familial-celebre-ses-70-ans-sur-fond-de-menaces-du-rassemblement-national_8304648.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T13:46:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1820,7 +1819,7 @@
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 9,
+"franceinfo": 8,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 53,
@@ -1832,5 +1831,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T11:25:52Z"
+"maj": "2026-11-29T11:30:30Z"
 }
