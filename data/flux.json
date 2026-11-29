@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. La candidature de Teddy Riner, c’est « une réponse à un monde dangereux », déclare-t-il au 20 h de France 2",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-29T19:44:59Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "«Il fait le pronostic que Le Pen va gagner» : Nicolas Sarkozy, celui qui veut pousser la droite dans les bras du RN",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/il-fait-le-pronostic-que-le-pen-va-gagner-nicolas-sarkozy-celui-qui-veut-pousser-la-droite-dans-les-bras-du-rn-20261129_ZCXJPZWWNBAEVPEPW3J35PU43Q/",
@@ -1808,15 +1817,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "«Vous vous prenez pour Jean Moulin, mais vous êtes proches de Staline» : Bardella et Le Pen s’enfoncent dans le déni et menacent le secret des sources",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/vous-vous-prenez-pour-jean-moulin-mais-vous-etes-proches-de-staline-bardella-et-le-pen-senfoncent-dans-le-deni-et-menacent-le-secret-des-sources-20261127_D7OWV2BIMVDHDCKI5S275G2JIM/",
-"d": "2026-11-27T12:36:28Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1826,12 +1826,12 @@
 "Le Figaro": 6,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
-"France 24": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 23,
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T19:30:29Z"
+"maj": "2026-11-29T19:45:29Z"
 }
