@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T10:30:30Z",
+"d": "2026-11-29T10:45:30Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
-"d": "2026-11-29T10:30:30Z",
+"d": "2026-11-29T10:45:30Z",
 "qui": [
 "lepen",
 "riner"
@@ -25,7 +25,7 @@
 "t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
-"d": "2026-11-29T10:30:30Z",
+"d": "2026-11-29T10:45:30Z",
 "qui": [
 "melenchon"
 ]
@@ -34,7 +34,26 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T10:20:59Z",
+"d": "2026-11-29T10:42:42Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. 12 interpellations, un policier blessé à la mâchoire, 2 membres du service d’ordre du RN blessés … le bilan des tensions en marge du meeting du RN hier à Paris (info BFMTV)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T10:40:34Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-29T10:28:44Z",
 "qui": [
 "lepen"
 ]
@@ -90,16 +109,6 @@
 ]
 },
 {
-"t": "DIRECT. 12 interpellations, un policier blessé à la mâchoire, 2 membres du service d’ordre du RN blessés … le bilan des tensions en marge du meeting du RN hier à Paris (info BFMTV)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T09:24:04Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027: si un maire est candidat... peut-il se parrainer lui-même?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-si-un-maire-est-candidat-peut-il-se-parrainer-lui-meme_AN-202611290056.html",
@@ -119,15 +128,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau-1146e7f6-ebd1-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-11-29T09:04:37Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T08:58:27Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "Soupçons de fuite vers le RN, accusations d'antisémitisme: la candidate à l'élection présidentielle Marine Le Pen fragilisée par ces polémiques?",
@@ -204,6 +204,16 @@
 "d": "2026-11-29T07:54:03Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Le président du Crif tacle le RN sur l’antisémitisme…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
+"d": "2026-11-29T07:44:30Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1804,15 +1814,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "MIDI ÉCO - Fiscalité, allocation, logement, emploi, garde...les propositions d'Édouard Philippe pour la natalité",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-midi-eco-fiscalite-allocation-logement-emploi-garde-les-propositions-d-edouard-philippe-pour-la-natalite_VN-202611270539.html",
-"d": "2026-11-27T11:53:32Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1821,7 +1822,7 @@
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 53,
-"20 Minutes": 10,
+"20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 25,
 "France 24": 9,
@@ -1829,5 +1830,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T10:30:30Z"
+"maj": "2026-11-29T10:45:30Z"
 }
