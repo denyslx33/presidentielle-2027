@@ -2,13 +2,22 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Hervé Morin estime “juste honteux” de présenter David Lisnard comme un potentiel allié de Marine Le Pen",
+"t": "Budget 2027: Sébastien Chenu affirme que le RN \"ne s'interdit rien\" concernant la censure tout en \"gardant en tête l'esprit de responsabilité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/budget-2027-sebastien-chenu-affirme-que-le-rn-ne-s-interdit-rien-concernant-la-censure-tout-en-gardant-en-tete-l-esprit-de-responsabilite_AD-202611290298.html",
+"d": "2026-11-29T14:28:17Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
 "d": "2026-11-29T13:56:39Z",
 "qui": [
-"lepen",
-"lisnard"
+"lepen"
 ]
 },
 {
@@ -85,6 +94,15 @@
 "d": "2026-11-29T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Raphaël Glucksmann a fait « de la figuration » sur le tournage d’OSS 117 en 2005, raconte Bérénice Bejo",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php",
+"d": "2026-11-29T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1794,22 +1812,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-manon-aubry-considere-qu-il-y-a-une-aspiration-dans-le-pays-a-une-union-derriere-un-programme-de-rupture-27-11-2026-J3B6FYXOOVHY5P7Q7XRB4CMSHE.php",
 "d": "2026-11-27T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : « Il pourrait même embarquer avec nous », Sébastien Chenu tend la main à David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-pourrait-meme-embarquer-avec-nous-sebastien-chenu-tend-la-main-a-david-lisnard-27-11-2026-TNIIP3FCBZEUTNMRSLG7T4PRDI.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « On a vraiment les moyens d’être le leader européen », le secteur du jeu vidéo interpelle les candidats",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-vraiment-les-moyens-detre-le-leader-europeen-le-secteur-du-jeu-video-interpelle-les-candidats-27-11-2026-6WQ2AW5BMZCOXH5VPKCT7DSSOY.php",
-"d": "2026-11-27T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1817,14 +1819,14 @@
 "franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 9,
-"La Croix": 25,
+"La Croix": 24,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T14:15:30Z"
+"maj": "2026-11-29T14:30:16Z"
 }
