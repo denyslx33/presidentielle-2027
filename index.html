@@ -2932,7 +2932,7 @@ function gcCount(path, title, event) {
     sheet.classList.remove("vsheet"); sheet.hidden = false;
   };
   $('inst-btn').addEventListener('click', async () => {
-    if (ios && !inApp && autreNav) { guideAutre(); return; }
+    if (autreNav) { guideAutre(); return; }
     if (ios && !inApp) { guideIOS(); return; }
     if (deferred) { deferred.prompt(); try { const r = await deferred.userChoice; if (r.outcome === 'accepted') banner.hidden = true; } catch (e) {} deferred = null; return; }
     show();
@@ -2963,16 +2963,26 @@ function gcCount(path, title, event) {
     g.append(card, fl); g.onclick = (e) => { if (e.target === g) g.remove(); };
     document.body.append(g);
   }
-  // Autres navigateurs sur iPhone : ils ont presque tous « Partager » puis « Sur l'écran d'accueil » dans leur menu
-  const autreNav = /FxiOS|EdgiOS|OPiOS|OPT\/|Ecosia|DuckDuckGo|Ddg\/|YaBrowser|Brave/i.test(ua);
+  // Autres navigateurs sur iPhone : guide propre à chacun, sans passer par Safari
+  const googleApp = ios && /GSA\//.test(ua);
+  const autreNav = ios && (googleApp || /FxiOS|EdgiOS|OPiOS|OPT\/|Ecosia|DuckDuckGo|Ddg\/|YaBrowser/i.test(ua));
+  function navInfo() {
+    const r = (nom, fl, etapes, note) => ({ nom, fl, etapes, note });
+    if (googleApp) return r('l’appli Google', 'basd', [['1', 'Touchez ⋯ ou le bouton Partager ⬆︎', 'En bas à droite de la page'], ['2', 'Choisissez « Ouvrir dans Chrome » ou « Ouvrir dans Safari »', 'L’appli Google ne sait pas installer d’appli elle-même'], ['3', 'Touchez « Installer l’appli » dans la fenêtre qui s’affiche', 'Le guide s’adapte au navigateur choisi']]);
+    if (/EdgiOS/.test(ua)) return r('Edge', '', [['1', 'Touchez ⋯ en bas au milieu', 'Le menu d’Edge'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+    if (/FxiOS/.test(ua)) return r('Firefox', 'basd', [['1', 'Touchez ☰ en bas à droite', 'Le menu de Firefox'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+    if (/Ecosia/i.test(ua)) return r('Ecosia', 'basd', [['1', 'Touchez ⋯ en bas à droite', 'Le menu d’Ecosia'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+    if (/DuckDuckGo|Ddg\//i.test(ua)) return r('DuckDuckGo', 'basd', [['1', 'Touchez ⋯ en bas à droite', 'Le menu de DuckDuckGo'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+    if (/OPiOS|OPT\//.test(ua)) return r('Opera', 'basd', [['1', 'Ouvrez le menu d’Opera', 'Le bouton ☰ en bas à droite'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+    return r('votre navigateur', 'basd', [['1', 'Ouvrez le menu du navigateur', 'Le bouton ☰ ou ⋯, souvent en bas à droite'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']]);
+  }
   function guideAutre() {
-    const nom = /Ecosia/i.test(ua) ? 'Ecosia' : /FxiOS/.test(ua) ? 'Firefox' : /EdgiOS/.test(ua) ? 'Edge' : /OPiOS|OPT\//.test(ua) ? 'Opera' : /DuckDuckGo|Ddg\//i.test(ua) ? 'DuckDuckGo' : 'votre navigateur';
+    const n = navInfo();
     const g = el('div', 'iguide'); const card = el('div', 'iguide-c');
-    card.append(el('b', 'iguide-t', 'Installer depuis ' + nom));
-    [['1', 'Ouvrez le menu du navigateur', 'Le bouton ☰ ou ⋯, souvent en bas à droite'], ['2', 'Touchez « Partager »', 'L’icône carrée avec une flèche ⬆︎'], ['3', 'Choisissez « Sur l’écran d’accueil »', 'Puis « Ajouter » en haut à droite']].forEach(([n, t, d]) => { const r = el('div', 'iguide-r'); const tx = el('div'); tx.append(el('span', 'iguide-l', t), el('small', null, d)); r.append(el('span', 'iguide-n', n), tx); card.append(r); });
-    card.append(el('p', 'iguide-p', 'Si l’option n’existe pas, le lien est copié : collez-le dans Safari, c’est là que ça marche le mieux.'));
+    card.append(el('b', 'iguide-t', googleApp ? 'Installer depuis l’appli Google' : 'Installer depuis ' + n.nom));
+    n.etapes.forEach(([k, t, d]) => { const r = el('div', 'iguide-r'); const tx = el('div'); tx.append(el('span', 'iguide-l', t), el('small', null, d)); r.append(el('span', 'iguide-n', k), tx); card.append(r); });
     const ok = el('button', 'iguide-x', 'J’ai compris'); ok.type = 'button'; ok.onclick = () => g.remove(); card.append(ok);
-    const fl = el('div', 'iguide-f basd'); fl.innerHTML = '<svg width="44" height="56" viewBox="0 0 44 56" fill="none" aria-hidden="true"><path d="M22 4v44M8 34l14 14 14-14" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const fl = el('div', 'iguide-f' + (n.fl ? ' ' + n.fl : '')); fl.innerHTML = '<svg width="44" height="56" viewBox="0 0 44 56" fill="none" aria-hidden="true"><path d="M22 4v44M8 34l14 14 14-14" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     g.append(card, fl); g.onclick = (e) => { if (e.target === g) g.remove(); };
     document.body.append(g);
   }
@@ -3011,16 +3021,9 @@ function gcCount(path, title, event) {
       const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
       go.onclick = async () => { gcCount('install-pop-oui', 'Fenêtre d’installation : installer', true); deferred.prompt(); try { const r = await deferred.userChoice; if (r.outcome === 'accepted') { banner.hidden = true; fermer(); } } catch (e) {} deferred = null; };
       box.append(go);
-    } else if (ios && !inApp && autreNav) {
-      // Firefox, Edge, Ecosia, Opera, DuckDuckGo… sur iPhone : le plus simple est de passer par Safari
-      const url = location.origin + location.pathname;
-      const go = el('button', 'ipop-y', 'Ouvrir dans Safari pour installer'); go.type = 'button';
-      go.onclick = () => {
-        gcCount('install-pop-navigateur', 'Fenêtre d’installation : ouvrir dans le navigateur', true);
-        try { navigator.clipboard.writeText(url).catch(() => {}); } catch (e) {}
-        location.href = 'x-safari-' + url;
-        setTimeout(() => { if (document.visibilityState === 'visible') { fermer(); guideAutre(); } }, 900);
-      };
+    } else if (autreNav) {
+      const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
+      go.onclick = () => { gcCount('install-pop-oui', 'Fenêtre d’installation : installer', true); fermer(); guideAutre(); };
       box.append(go);
     } else if (ios && !inApp) {
       const go = el('button', 'ipop-y', 'Installer l’appli'); go.type = 'button';
