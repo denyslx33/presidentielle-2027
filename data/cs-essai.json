@@ -366,5 +366,516 @@
    ]
   ],
   "quand": "2026-11-29T11:57Z"
+ },
+ {
+  "notice": {
+   "id": 2416,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2416",
+   "titre": "10392 Pres IV IFOP Sud Radio 20 novembre"
+  },
+  "statut": "déjà présent",
+  "institut": "IFOP",
+  "fin": "2026-11-04",
+  "problemes": [],
+  "extrait": {
+   "institut": "IFOP",
+   "commanditaire": "Sud Radio",
+   "debut": "2026-11-02",
+   "fin": "2026-11-04",
+   "echantillon": 1834,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 18,
+      "Fabien Roussel": 3,
+      "Marine Tondelier": 3,
+      "Raphaël Glucksmann": 13,
+      "Edouard Philippe": 19,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Marine Le Pen": 37,
+      "Éric Zemmour": 5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 18,
+      "Fabien Roussel": 3,
+      "Marine Tondelier": 3.5,
+      "Raphaël Glucksmann": 17,
+      "Bruno Retailleau": 14,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 38,
+      "Éric Zemmour": 4
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 3.5,
+      "Marine Tondelier": 3.5,
+      "Raphaël Glucksmann": 18,
+      "David Lisnard": 14,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 37,
+      "Éric Zemmour": 4
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 18,
+      "Fabien Roussel": 3,
+      "Marine Tondelier": 3,
+      "Raphaël Glucksmann": 16,
+      "Gabriel Attal": 13,
+      "Nicolas Dupont-Aignan": 3,
+      "Marine Le Pen": 38,
+      "Éric Zemmour": 5
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    19
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    37
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    17
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Bruno Retailleau",
+    "Les Républicains",
+    14
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    38
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    18
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    14
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    37
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    16
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Gabriel Attal",
+    "Renaissance",
+    13
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    38
+   ],
+   [
+    "2026-11-02",
+    "2026-11-04",
+    "IFOP",
+    "Sud Radio",
+    1834,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ]
+  ],
+  "quand": "2026-11-29T11:58Z"
  }
 ]
