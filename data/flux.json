@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "«Il fait le pronostic que Le Pen va gagner» : Nicolas Sarkozy, celui qui veut pousser la droite dans les bras du RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/il-fait-le-pronostic-que-le-pen-va-gagner-nicolas-sarkozy-celui-qui-veut-pousser-la-droite-dans-les-bras-du-rn-20261129_ZCXJPZWWNBAEVPEPW3J35PU43Q/",
+"d": "2026-11-29T19:18:50Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. \"Beaucoup de dividendes sur le dos de la guerre”: Fabien Roussel estime que Patrick Pouyanné, le patron de Total, “a trahi la nation”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T19:09:13Z",
+"d": "2026-11-29T19:17:35Z",
 "qui": [
 "roussel"
 ]
@@ -143,12 +152,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «On ne règle pas les problèmes par la violence», réagit Fabien Roussel suite aux affrontements de Biarritz",
+"t": "DIRECT. Présidentielle 2027 : « Je sais dans quoi je me suis engagé », déclare Teddy Riner au 20 Heures de France 2",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
 "d": "2026-11-29T12:00:00Z",
 "qui": [
-"roussel"
+"riner"
 ]
 },
 {
@@ -1808,23 +1817,14 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle : « Oui… » Le Pen redit sa confiance à Bardella malgré de nouvelles révélations sur des écrits antisémites",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266283-20261127-presidentielle-oui-pen-redit-confiance-bardella-malgre-nouvelles-revelations-ecrits-antisemites?at_medium=display&at_campaign=149",
-"d": "2026-11-27T12:36:03Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 7,
-"Libération": 16,
+"Libération": 17,
 "Le Figaro": 6,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 20,
@@ -1833,5 +1833,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T19:15:28Z"
+"maj": "2026-11-29T19:30:29Z"
 }
