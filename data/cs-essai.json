@@ -6884,5 +6884,1688 @@
    ]
   ],
   "quand": "2026-11-29T12:27Z"
+ },
+ {
+  "notice": {
+   "id": 2357,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2357",
+   "titre": "10338 Pres IV IPSOS BVA Le Parisien 24 octobre"
+  },
+  "statut": "déjà présent",
+  "institut": "Ipsos BVA",
+  "fin": "2026-10-22",
+  "problemes": [],
+  "extrait": {
+   "institut": "Ipsos",
+   "commanditaire": "Le Parisien",
+   "debut": "2026-10-21",
+   "fin": "2026-10-22",
+   "echantillon": 1500,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 3.5,
+      "Raphaél Glucksmann": 13,
+      "Gabriel Attal": 4,
+      "Edouard Philippe": 13,
+      "Bruno Retailleau": 7.5,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Marine Le Pen": 33.5,
+      "Eric Zemmour": 4.5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 3.5,
+      "Raphaél Glucksmann": 14,
+      "Edouard Philippe": 15,
+      "Bruno Retailleau": 8,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 33.5,
+      "Eric Zemmour": 4.5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2.5,
+      "Marine Tondelier": 3.5,
+      "Raphaél Glucksmann": 15.5,
+      "Gabriel Attal": 9.5,
+      "Bruno Retailleau": 11.5,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 33.5,
+      "Eric Zemmour": 4.5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2.5,
+      "Marine Tondelier": 3.5,
+      "Raphaél Glucksmann": 13,
+      "Edouard Philippe": 14,
+      "Bruno Retailleau": 5.5,
+      "David Lisnard": 6.5,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Marine Le Pen": 32,
+      "Eric Zemmour": 4
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    4
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    13
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    7.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    4.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    14
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Édouard Philippe",
+    "Horizon",
+    15
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Bruno Retailleau",
+    "Les Républicains",
+    8
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    4.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    15.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Gabriel Attal",
+    "Renaissance",
+    9.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Bruno Retailleau",
+    "Les Républicains",
+    11.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    4.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Édouard Philippe",
+    "Horizon",
+    14
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Bruno Retailleau",
+    "Les Républicains",
+    5.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    6.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "Ipsos BVA",
+    "Le Parisien",
+    1500,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ]
+  ],
+  "quand": "2026-11-29T12:31Z"
+ },
+ {
+  "notice": {
+   "id": 2352,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2352",
+   "titre": "10333 Pres IV OPINIONWAY Cnews 22 octobre"
+  },
+  "statut": "déjà présent",
+  "institut": "OpinionWay",
+  "fin": "2026-10-22",
+  "problemes": [],
+  "extrait": {
+   "institut": "OpinionWay",
+   "commanditaire": "CNEWS",
+   "debut": "2026-10-21",
+   "fin": "2026-10-22",
+   "echantillon": 973,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 16,
+      "Fabien Roussel": 1,
+      "Marine Tondelier": 1,
+      "Raphaël Glucksmann": 13,
+      "Karim Bouamrane": 0.5,
+      "Gabriel Attal": 4,
+      "Édouard Philippe": 12,
+      "Bruno Retailleau": 6,
+      "David Lisnard": 6,
+      "Nicolas Dupont-Aignan": 1,
+      "Éric Zemmour": 4,
+      "Marine Le Pen": 36
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 31,
+      "Marine Le Pen": 69
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard Philippe": 44,
+      "Marine Le Pen": 56
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 44,
+      "Marine Le Pen": 56
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    16
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    1
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    1
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Karim Bouamrane",
+    "Parti Socialiste",
+    0.5
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    4
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    12
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    6
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    6
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    36
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    31
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    69
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_2",
+    "Édouard Philippe",
+    "Horizon",
+    44
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    56
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    44
+   ],
+   [
+    "2026-10-21",
+    "2026-10-22",
+    "OpinionWay",
+    "CNEWS",
+    973,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    56
+   ]
+  ],
+  "quand": "2026-11-29T12:31Z"
+ },
+ {
+  "notice": {
+   "id": 2351,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2351",
+   "titre": "10332 Pres IV TOLUNA HARRIS INTERACTIVE 23 octobre"
+  },
+  "statut": "déjà présent",
+  "institut": "Harris Interactive",
+  "fin": "2026-10-21",
+  "problemes": [
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)"
+  ],
+  "extrait": {
+   "institut": "Toluna Harris Interactive",
+   "commanditaire": "M6 & RTL",
+   "debut": "2026-10-19",
+   "fin": "2026-10-21",
+   "echantillon": 2094,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 2,
+      "Raphaël Glucksmann": 12,
+      "Édouard Philippe": 15,
+      "Dominique de Villepin": 1,
+      "David Lisnard": 7,
+      "Bruno Retailleau": 4,
+      "Nicolas Dupont-Aignan": 1,
+      "Marine Le Pen": 33,
+      "Éric Zemmour": 5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 2,
+      "Raphaël Glucksmann": 14,
+      "Gabriel Attal": 10,
+      "Dominique de Villepin": 2,
+      "David Lisnard": 8,
+      "Bruno Retailleau": 5,
+      "Nicolas Dupont-Aignan": 1,
+      "Marine Le Pen": 33,
+      "Éric Zemmour": 5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 1,
+      "Marine Tondelier": 2,
+      "Raphaël Glucksmann": 12,
+      "Gabriel Attal": 5,
+      "Édouard Philippe": 13,
+      "Bruno Retailleau": 6,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 35,
+      "Éric Zemmour": 6
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 19,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 2,
+      "Raphaël Glucksmann": 13,
+      "Gabriel Attal": 11,
+      "Bruno Retailleau": 9,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 35,
+      "Éric Zemmour": 6
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 17,
+      "Fabien Roussel": 2,
+      "Marine Tondelier": 2,
+      "Raphaël Glucksmann": 12,
+      "Édouard Philippe": 16,
+      "Bruno Retailleau": 7,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 35,
+      "Éric Zemmour": 5
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Gabriel Attal": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard Philippe": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Bruno Retailleau": 0,
+      "Marine Le Pen": 0
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    15
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    7
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    4
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    14
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Gabriel Attal",
+    "Renaissance",
+    10
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Dominique de Villepin",
+    "",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    8
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Bruno Retailleau",
+    "Les Républicains",
+    5
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Gabriel Attal",
+    "Renaissance",
+    5
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Édouard Philippe",
+    "Horizon",
+    13
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Bruno Retailleau",
+    "Les Républicains",
+    6
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    35
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    6
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    19
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Gabriel Attal",
+    "Renaissance",
+    11
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Bruno Retailleau",
+    "Les Républicains",
+    9
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    35
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    6
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Édouard Philippe",
+    "Horizon",
+    16
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Bruno Retailleau",
+    "Les Républicains",
+    7
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Marine Le Pen",
+    "Rassemblement National",
+    35
+   ],
+   [
+    "2026-10-19",
+    "2026-10-21",
+    "Harris Interactive",
+    "M6 & RTL",
+    2094,
+    "1er Tour",
+    "H5",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ]
+  ],
+  "quand": "2026-11-29T12:31Z"
  }
 ]
