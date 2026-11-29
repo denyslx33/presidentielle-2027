@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Je n’ai jamais commencé un combat pour ne pas le finir» : après un début de campagne poussif, Teddy Riner tente de rectifier le tir",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/je-nai-jamais-commence-un-combat-pour-ne-pas-le-finir-apres-un-debut-de-campagne-poussif-teddy-riner-tente-de-rectifier-le-tir-20261129_OO6HCJDQJFFEFJ6E4FQNZS3CFU/",
+"d": "2026-11-29T21:25:51Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "\"Il faut aller au bout\": Teddy Riner assure qu'il ne se retirera pas de la course à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/il-faut-aller-au-bout-teddy-riner-assure-qu-il-ne-se-retirera-pas-de-la-course-a-la-presidentielle_AD-202611290418.html",
@@ -35,15 +44,6 @@
 "d": "2026-11-29T21:01:15Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "«Je n’ai jamais commencé un combat pour ne pas le finir» : après un début de campagne poussif, Teddy Riner tente de rectifier le tir",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/je-nai-jamais-commence-un-combat-pour-ne-pas-le-finir-apres-un-debut-de-campagne-poussif-teddy-riner-tente-de-rectifier-le-tir-20261129_OO6HCJDQJFFEFJ6E4FQNZS3CFU/",
-"d": "2026-11-29T20:51:11Z",
-"qui": [
-"riner"
 ]
 },
 {
@@ -1826,12 +1826,12 @@
 "Le Figaro": 6,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 19,
 "France 24": 9,
 "La Croix": 23,
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-29T21:15:29Z"
+"maj": "2026-11-29T21:30:29Z"
 }
