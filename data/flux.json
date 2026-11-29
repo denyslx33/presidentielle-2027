@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T07:45:30Z",
+"d": "2026-11-29T08:00:29Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T07:33:46Z",
+"d": "2026-11-29T07:59:16Z",
 "qui": [
 "lepen"
 ]
@@ -24,9 +24,54 @@
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-29T07:15:05Z",
+"d": "2026-11-29T07:54:03Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-11-29T07:54:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-29T07:54:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-29T07:54:03Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-11-29T07:54:03Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-11-29T07:54:03Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -54,6 +99,17 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-candidats-a-l-assaut-de-la-jeunesse_VN-202611290131.html",
 "d": "2026-11-29T06:34:41Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen à la Foire des Hérolles, Fabien Roussel invité du Grand Oral et Teddy Riner au 20h",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T06:31:00Z",
+"qui": [
+"lepen",
+"riner",
+"roussel"
+]
 },
 {
 "t": "Présidentielle 2027 : soutien de Raphaël Glucksmann, le socialiste Jérôme Durain appelle à « lever un nouvel espoir »",
@@ -162,15 +218,6 @@
 ]
 },
 {
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-11-28T21:51:06Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Primaire de la droite et du centre: Gabriel Attal veut que les \"modalités de départage\" soient fixées avant Noël",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/primaire-de-la-droite-et-du-centre-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel_AD-202611280446.html",
@@ -270,15 +317,6 @@
 "d": "2026-11-28T18:28:32Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-28T18:10:53Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -673,33 +711,6 @@
 "d": "2026-11-28T08:53:51Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-11-28T08:40:06Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1812,15 +1823,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "\"On ne gagne pas en faisant des tableaux Excel\": Gérald Darmanin estime qu'il faut mettre \"plus d'émotion et d'instinct\" dans la campagne d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-ne-gagne-pas-en-faisant-des-tableaux-excel-gerald-darmanin-estime-qu-il-faut-mettre-plus-d-emotion-et-d-instinct-dans-la-campagne-d-edouard-philippe_AV-202611270475.html",
-"d": "2026-11-27T10:35:32Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1828,14 +1830,14 @@
 "franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 54,
+"Le Parisien": 53,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 10,
 "La Croix": 26,
 "LCP": 49,
 "RFI": 8
 },
-"maj": "2026-11-29T07:45:30Z"
+"maj": "2026-11-29T08:00:29Z"
 }
