@@ -90,7 +90,20 @@ def phrase_ok(p, titres):
     return None
 
 
+def noms():
+    c = json.load(open("data/candidats.json", encoding="utf-8"))
+    out = {}
+    for x in c.get("principaux", []) + c.get("reserve", []):
+        n = norm(x["nom"]).split()
+        out[x["id"]] = " ".join(n[-2:]) if n[-2:-1] in (["le"], ["de"]) else n[-1]
+    return out
+
+
+NOMS = {}
+
+
 def main():
+    NOMS.update(noms())
     if not (API and TOK):
         print("PUSH_API ou SEND_TOKEN manquant"); return
     flux = json.load(open("data/flux.json", encoding="utf-8")).get("items", [])
@@ -121,9 +134,15 @@ def main():
         print(("OK  " if not pb else "NON ") + (pb or ""), "|", p, "|", len(sources), "médias")
         if pb:
             continue
-        ref = sorted(g["items"], key=lambda i: (PRIO.index(i["s"]) if i["s"] in PRIO else 99, i["d"]))[0]
+        # Candidats réellement cités dans la phrase, et article le plus proche de la phrase
+        qui = [c for c in sorted(g["qui"]) if NOMS.get(c) and NOMS[c] in norm(p)]
+        if not qui:
+            print("NON aucun candidat cité dans la phrase"); continue
+        mp = mots(p)
+        proches = [i for i in g["items"] if len(mots(i["t"]) & mp) >= 2 and set(i.get("qui", [])) & set(qui)] or g["items"]
+        ref = sorted(proches, key=lambda i: (-len(mots(i["t"]) & mp) // 2, PRIO.index(i["s"]) if i["s"] in PRIO else 99, i["d"]))[0]
         jour = dt.datetime.fromisoformat(ref["d"].replace("Z", "+00:00")).astimezone(PARIS).date().isoformat()
-        nouveaux.append({"date": jour, "qui": sorted(g["qui"]), "texte": p, "source": ref["s"], "url": ref["u"], "auto": True})
+        nouveaux.append({"date": jour, "qui": qui, "texte": p, "source": ref["s"], "url": ref["u"], "auto": True})
         deja_mots.append(mots(p))
         if len(nouveaux) >= 5:
             break
