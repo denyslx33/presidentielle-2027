@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T07:00:28Z",
+"d": "2026-11-29T07:11:44Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,9 +15,18 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T06:52:37Z",
+"d": "2026-11-29T07:08:09Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Salles pleines et inflation: les insoumis face aux conséquences financières de la \"dynamique\" de Jean-Luc Mélenchon",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la",
+"d": "2026-11-29T07:05:13Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1811,15 +1820,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Outre-Mer: si elle est élue, Marine Le Pen \"fera voter\" une \"grande loi programme\" sur 12 ans",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-outre-mer-si-elle-est-elue-marine-le-pen-fera-voter-une-grande-loi-programme-sur-12-ans_VN-202611270470.html",
-"d": "2026-11-27T10:25:27Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1833,8 +1833,8 @@
 "BFMTV": 23,
 "France 24": 10,
 "La Croix": 26,
-"LCP": 48,
+"LCP": 49,
 "RFI": 8
 },
-"maj": "2026-11-29T07:00:28Z"
+"maj": "2026-11-29T07:11:44Z"
 }
