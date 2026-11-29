@@ -35,6 +35,9 @@ def age_h(iso):
 
 
 problemes = {}
+if os.environ.get("GARDIEN_ESSAI"):
+    r = post("/send", {"topic": "gardien", "title": "Gardien Nous votons", "body": "Alerte d'essai : si tu lis ça, le gardien est bien branché sur ton téléphone.", "url": "./", "tag": "gardien-essai", "urgent": True})
+    print("essai :", r); raise SystemExit
 
 # 1. Chaque robot : 3 échecs d'affilée, ou plus aucun passage depuis trop longtemps
 for f, nom in ROBOTS.items():

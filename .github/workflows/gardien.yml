@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      essai:
+        description: "1 = envoyer une alerte d'essai"
+        required: false
 permissions:
   contents: write
   actions: read
@@ -16,6 +20,7 @@ jobs:
           PUSH_API: ${{ vars.PUSH_API }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          GARDIEN_ESSAI: ${{ github.event.inputs.essai }}
       - name: Enregistrer
         run: |
           git config user.name denyslx33
