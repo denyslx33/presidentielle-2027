@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T11:30:30Z",
+"d": "2026-11-29T11:45:29Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,7 +15,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen attendue dans la Vienne, Teddy Riner va s'exprimer à 20 heures",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
-"d": "2026-11-29T11:30:30Z",
+"d": "2026-11-29T11:45:29Z",
 "qui": [
 "lepen",
 "riner"
@@ -25,9 +25,19 @@
 "t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
-"d": "2026-11-29T11:30:30Z",
+"d": "2026-11-29T11:45:29Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T11:40:11Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -35,16 +45,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-sebastien-chenu-considere-que-le-ministre-de-l-interieur-sous-estime-les-menaces-contre-le-rassemblement-national_VN-202611290225.html",
 "d": "2026-11-29T11:21:27Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Sébastien Chenu estime que le ministre de l'Intérieur \"sous-estime\" les menaces contre le Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T11:21:25Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -620,16 +620,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
 "d": "2026-11-28T14:52:22Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T14:34:56Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -1815,21 +1805,30 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "« Il n’est pas câblé comme nous » : à Béziers, la curieuse campagne de Teddy Riner chez Robert Ménard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/il-nest-pas-cable-comme-nous-a-beziers-la-curieuse-campagne-de-teddy-riner-chez-robert-menard-27-11-2026-XUCPLIL5PNEETJYHLVR56KOGJU.php",
+"d": "2026-11-27T12:00:00Z",
+"qui": [
+"riner"
+]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 53,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T11:30:30Z"
+"maj": "2026-11-29T11:45:29Z"
 }
