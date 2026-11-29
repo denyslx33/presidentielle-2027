@@ -283,13 +283,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le président du Crif tacle le RN sur l’antisémitisme…",
+"t": "EN DIRECT Présidentielle 2027 : Glucksmann s'exprime sur la violence de la campagne... Riner au JT de France 2 ce dimanche soir...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
 "d": "2026-11-29T07:44:30Z",
-"qui": [],
-"camp": [
-"lepen"
+"qui": [
+"glucksmann",
+"riner"
 ]
 },
 {
@@ -348,7 +348,7 @@
 ]
 },
 {
-"t": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
+"t": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
 "d": "2026-11-29T04:30:09Z",
@@ -729,9 +729,6 @@
 "d": "2026-11-28T12:00:00Z",
 "qui": [
 "glucksmann"
-],
-"camp": [
-"bouamrane"
 ]
 },
 {
@@ -1829,5 +1826,5 @@
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T14:00:31Z"
+"maj": "2026-11-29T14:15:30Z"
 }
