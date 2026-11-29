@@ -218,6 +218,20 @@
    "auto": true
   },
   {
+   "date": "2026-12-01",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de La France insoumise pour la présidentielle",
+   "lieu": "Besançon (Doubs)",
+   "chaine": null,
+   "qui": [
+    "melenchon"
+   ],
+   "url": "https://www.macommune.info/presidentielle-2027-grand-meeting-de-la-france-insoumise-le-1er-decembre-a-besancon/",
+   "commune": "Besançon",
+   "dep": "25"
+  },
+  {
    "date": "2026-12-02",
    "heure": "8h45",
    "type": "evenement",
