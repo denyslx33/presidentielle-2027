@@ -21,6 +21,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen dénonce les violences d’hier à Biarritz et à Paris et les impute à “des milices d’extrême gauche armées”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
+"d": "2026-11-29T13:56:39Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Marine Le Pen dénonce une \"bande d'extrême gauche qui pourrit la vie des braves gens\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-marine-le-pen-denonce-une-bande-d-extreme-gauche-qui-pourrit-la-vie-des-braves-gens_VN-202611290274.html",
@@ -30,10 +39,29 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-29T13:05:13Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
 "d": "2026-11-29T12:26:59Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T12:19:39Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -124,16 +152,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Sébastien Chenu estime que le ministre de l'Intérieur \"sous-estime\" les menaces contre le Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T11:21:25Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Meeting du RN perturbé: \"Nos jeunes militants ont subi la violence de l'extrême gauche mélenchoniste\", affirme Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-du-rn-perturbe-nos-jeunes-militants-ont-subi-la-violence-de-l-extreme-gauche-melenchoniste-affirme-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202611290224.html",
@@ -212,16 +230,6 @@
 ]
 },
 {
-"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
-"d": "2026-11-29T09:35:17Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027: si un maire est candidat... peut-il se parrainer lui-même?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-si-un-maire-est-candidat-peut-il-se-parrainer-lui-meme_AN-202611290056.html",
@@ -270,15 +278,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-29T08:00:42Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-29T07:54:03Z",
 "qui": [
 "lepen"
 ]
@@ -503,16 +502,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-28T19:43:19Z",
 "qui": []
-},
-{
-"t": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html",
-"d": "2026-11-28T19:26:15Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027. Elle leur demande d’être « optimistes », « généreux » : Marine Le Pen lance le mouvement jeune de sa campagne",
@@ -1816,6 +1805,15 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "« Il n’est pas câblé comme nous » : à Béziers, la curieuse campagne de Teddy Riner chez Robert Ménard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/il-nest-pas-cable-comme-nous-a-beziers-la-curieuse-campagne-de-teddy-riner-chez-robert-menard-27-11-2026-XUCPLIL5PNEETJYHLVR56KOGJU.php",
+"d": "2026-11-27T12:00:00Z",
+"qui": [
+"riner"
+]
 }
 ],
 "sources": {
@@ -1826,11 +1824,11 @@
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 25,
+"BFMTV": 20,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 49,
 "RFI": 7
 },
-"maj": "2026-11-29T15:15:34Z"
+"maj": "2026-11-29T15:18:23Z"
 }
