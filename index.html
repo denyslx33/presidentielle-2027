@@ -1050,6 +1050,10 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
 .iguide-f.haut { bottom:auto; top:6px; left:auto; right:14px; transform:rotate(180deg); animation:igh 1s ease-in-out infinite; }
 @keyframes igb { 0%,100% { transform:translate(-50%,0); } 50% { transform:translate(-50%,10px); } }
 @keyframes igh { 0%,100% { transform:rotate(180deg) translateY(0); } 50% { transform:rotate(180deg) translateY(10px); } }
+.iguide-f.hautd { bottom:auto; top:4px; left:auto; right:10px; transform:rotate(180deg); animation:igh 1s ease-in-out infinite; }
+.iguide-f.basd { left:auto; right:14px; transform:none; animation:igb2 1s ease-in-out infinite; }
+@keyframes igb2 { 0%,100% { transform:translateY(0); } 50% { transform:translateY(10px); } }
+.iguide-p { font:400 13px/17px 'Asap', sans-serif; color:#626161; margin:0 0 10px; text-align:center; }
 </style>
 </head>
 <body>
@@ -2949,6 +2953,23 @@ function gcCount(path, title, event) {
     g.append(card, fl); g.onclick = (e) => { if (e.target === g) g.remove(); };
     document.body.append(g);
   }
+  // Navigateur intégré d'une autre appli : on montre où se trouve « Ouvrir dans le navigateur »
+  function guideInApp() {
+    const fb = /FBAN|FBAV|Messenger/i.test(ua), insta = /Instagram/i.test(ua), wa = /WhatsApp/i.test(ua);
+    const nav = ios ? 'Safari' : 'Chrome';
+    const g = el('div', 'iguide');
+    const card = el('div', 'iguide-c');
+    card.append(el('b', 'iguide-t', 'Ouvrez la page dans ' + nav));
+    const etapes = wa
+      ? [['1', 'Touchez l’icône ' + (ios ? 'Safari 🧭 en bas à droite' : '⋮ en haut à droite'), 'Dans la barre de la page'], ['2', 'La page s’ouvre dans ' + nav, 'Puis touchez « Installer l’appli »']]
+      : [['1', 'Touchez ⋯ en haut à droite', fb ? 'Dans la barre noire de Messenger' : insta ? 'Dans la barre d’Instagram' : 'Dans la barre de la page'], ['2', 'Choisissez « Ouvrir dans ' + (ios ? 'Safari' : 'le navigateur') + ' »', insta ? 'Parfois « Ouvrir dans le navigateur externe »' : 'Parfois « Ouvrir dans le navigateur »'], ['3', 'Touchez « Installer l’appli »', 'Dans la fenêtre qui s’affiche']];
+    etapes.forEach(([n, t, d]) => { const r = el('div', 'iguide-r'); const tx = el('div'); tx.append(el('span', 'iguide-l', t), el('small', null, d)); r.append(el('span', 'iguide-n', n), tx); card.append(r); });
+    card.append(el('p', 'iguide-p', 'Le lien est aussi copié : vous pouvez le coller dans ' + nav + '.'));
+    const ok = el('button', 'iguide-x', 'J’ai compris'); ok.type = 'button'; ok.onclick = () => g.remove(); card.append(ok);
+    const fl = el('div', 'iguide-f ' + (wa && ios ? 'basd' : 'hautd')); fl.innerHTML = '<svg width="44" height="56" viewBox="0 0 44 56" fill="none" aria-hidden="true"><path d="M22 4v44M8 34l14 14 14-14" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    g.append(card, fl); g.onclick = (e) => { if (e.target === g) g.remove(); };
+    document.body.append(g);
+  }
   // Grande fenêtre d'installation au milieu de l'écran, une fois par visite, tant que l'appli n'est pas installée
   let vu = false; try { vu = sessionStorage.getItem('instPop') === '1'; } catch (e) {}
   if (vu) return;
@@ -2977,12 +2998,13 @@ function gcCount(path, title, event) {
       const go = el('button', 'ipop-y', ios ? 'Ouvrir dans Safari' : 'Ouvrir dans Chrome'); go.type = 'button';
       go.onclick = () => {
         gcCount('install-pop-navigateur', 'Fenêtre d’installation : ouvrir dans le navigateur', true);
+        try { navigator.clipboard.writeText(url).catch(() => {}); } catch (e) {}
         if (ios) location.href = 'x-safari-' + url;
         else location.href = 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
-        setTimeout(() => { if (document.visibilityState === 'visible') { try { navigator.clipboard.writeText(url); } catch (e) {} st.hidden = false; go.textContent = 'Lien copié : collez-le dans ' + (ios ? 'Safari' : 'Chrome'); } }, 1500);
+        // Si l'appli (Messenger, Facebook…) bloque l'ouverture : flèche vers son menu ⋯
+        setTimeout(() => { if (document.visibilityState === 'visible') { fermer(); guideInApp(); } }, 900);
       };
-      const st = el('div', 'ipop-s'); st.hidden = true; st.append(el('b', null, 'Si rien ne s’ouvre'), ...contenu());
-      box.append(go, st);
+      box.append(go);
     } else {
       const st = el('div', 'ipop-s'); st.append(el('b', null, 'C’est rapide, en 3 gestes :'), ...contenu()); box.append(st);
       // Android : si Chrome propose l'installation juste après l'ouverture de la fenêtre, on remplace les étapes par le bouton
