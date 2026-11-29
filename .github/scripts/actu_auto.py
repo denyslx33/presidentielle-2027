@@ -10,6 +10,7 @@ import json, os, re, unicodedata, urllib.request, datetime as dt
 API = os.environ.get("PUSH_API", "").rstrip("/")
 TOK = os.environ.get("SEND_TOKEN", "")
 PUBLIER = os.environ.get("ACTU_PUBLIER") == "1"
+TEST = os.environ.get("ACTU_TEST") == "1"
 SORTIE = "data/actu.json" if PUBLIER else "data/actu-essai.json"
 PARIS = dt.timezone(dt.timedelta(hours=1))
 PRIO = ["AFP", "Le Monde", "franceinfo", "Le Figaro", "Libération", "Ouest-France", "Le Parisien", "20 Minutes",
@@ -49,7 +50,13 @@ Règles strictes :
 - N'ajoute aucune information absente des titres. Aucun avis, aucun adjectif de jugement.
 - Aucun chiffre ni pourcentage de sondage.
 - Pas de tiret comme séparateur. Les citations entre « » seulement si elles figurent dans les titres.
-- Entre 60 et 200 caractères, terminée par un point. Commence par le nom de la personne concernée quand c'est possible.
+- Entre 80 et 200 caractères, terminée par un point. Commence par le nom de la personne concernée.
+- La phrase doit dire précisément qui fait quoi : reprends les éléments concrets des titres (personnes, lieux, objets, citations courtes).
+Exemples du ton attendu :
+Titres : « Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de "torpiller" la primaire » / « Attal s'en prend à Philippe sur la primaire »
+Réponse : {"texte": "Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire de la droite et du centre."}
+Titres : « Marine Le Pen lance le mouvement jeunes de sa campagne » / « Le Pen face aux jeunes du RN : "ne jamais se présenter comme des victimes" »
+Réponse : {"texte": "Marine Le Pen lance le mouvement de jeunesse de sa campagne et appelle ses membres à ne « jamais se présenter comme des victimes »."}
 Réponds uniquement avec un JSON : {"texte": "..."}"""
 
 
@@ -93,7 +100,7 @@ def main():
     except FileNotFoundError:
         sortie = {"maj": "", "items": []}
     maintenant = dt.datetime.now(dt.timezone.utc)
-    recents = [i for i in flux if i.get("qui") and (maintenant - dt.datetime.fromisoformat(i["d"].replace("Z", "+00:00"))).total_seconds() < 18 * 3600]
+    recents = [i for i in flux if i.get("qui") and (maintenant - dt.datetime.fromisoformat(i["d"].replace("Z", "+00:00"))).total_seconds() < (48 if TEST else 18) * 3600]
     deja_urls = {i["url"] for i in actu["items"] + sortie["items"]}
     deja_mots = [mots(i["texte"]) for i in (actu["items"] + sortie["items"])[:40]]
     nouveaux = []
@@ -101,8 +108,10 @@ def main():
         sources = {i["s"] for i in g["items"]}
         if len(sources) < 2:
             continue
-        if any(i["u"] in deja_urls for i in g["items"]) or any(len(g["mots"] & m) >= 4 for m in deja_mots):
+        if not TEST and (any(i["u"] in deja_urls for i in g["items"]) or any(len(g["mots"] & m) >= 4 for m in deja_mots)):
             continue
+        if TEST:
+            print("TITRES :", " / ".join(i["t"][:90] for i in g["items"][:4]))
         titres = [i["t"] for i in g["items"]][:5]
         try:
             p = ia(SYSTEM, "Titres :\n" + "\n".join("- " + t for t in titres)).strip()
@@ -118,8 +127,8 @@ def main():
         deja_mots.append(mots(p))
         if len(nouveaux) >= 5:
             break
-    if not nouveaux:
-        print("rien de nouveau"); return
+    if not nouveaux or TEST:
+        print("rien de nouveau" if not nouveaux else "test : rien écrit"); return
     sortie["items"] = (nouveaux + sortie["items"])[:60]
     sortie["maj"] = maintenant.astimezone(PARIS).date().isoformat()
     json.dump(sortie, open(SORTIE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

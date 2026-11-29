@@ -4,6 +4,10 @@ on:
     workflows: ["Fil d'actu"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      test:
+        description: "1 = essai sur les derniers faits, sans rien écrire"
+        required: false
 concurrency:
   group: actu-auto
   cancel-in-progress: false
@@ -19,6 +23,7 @@ jobs:
           PUSH_API: ${{ vars.PUSH_API }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
           ACTU_PUBLIER: "0"
+          ACTU_TEST: ${{ github.event.inputs.test }}
       - name: Enregistrer
         run: |
           git config user.name denyslx33
