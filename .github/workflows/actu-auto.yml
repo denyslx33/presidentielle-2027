@@ -1,0 +1,29 @@
+name: L'essentiel automatique
+on:
+  workflow_run:
+    workflows: ["Fil d'actu"]
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: actu-auto
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  actu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/actu_auto.py
+        env:
+          PUSH_API: ${{ vars.PUSH_API }}
+          SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
+          ACTU_PUBLIER: "0"
+      - name: Enregistrer
+        run: |
+          git config user.name denyslx33
+          git config user.email denyslx33@users.noreply.github.com
+          for f in data/actu.json data/actu-essai.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -qm "L'essentiel : passage automatique"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done

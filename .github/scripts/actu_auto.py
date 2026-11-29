@@ -1,0 +1,130 @@
+"""« L'essentiel » écrit sans Claude.
+Regroupe les titres du fil d'actu qui parlent du même fait (au moins 2 médias différents),
+demande à l'IA gratuite de Cloudflare une phrase neutre qui résume le fait, puis vérifie la phrase :
+pas de chiffre de sondage, pas de tiret, aucun nom propre absent des titres, longueur raisonnable.
+
+Mode ESSAI (par défaut) : écrit dans data/actu-essai.json, l'appli ne change pas.
+Mode PUBLIER (ACTU_PUBLIER=1) : ajoute en tête de data/actu.json."""
+import json, os, re, unicodedata, urllib.request, datetime as dt
+
+API = os.environ.get("PUSH_API", "").rstrip("/")
+TOK = os.environ.get("SEND_TOKEN", "")
+PUBLIER = os.environ.get("ACTU_PUBLIER") == "1"
+SORTIE = "data/actu.json" if PUBLIER else "data/actu-essai.json"
+PARIS = dt.timezone(dt.timedelta(hours=1))
+PRIO = ["AFP", "Le Monde", "franceinfo", "Le Figaro", "Libération", "Ouest-France", "Le Parisien", "20 Minutes",
+        "Public Sénat", "LCP", "France 24", "RFI", "Les Échos", "L'Opinion", "La Croix", "BFMTV", "TF1 Info", "Europe 1", "RTL"]
+VIDES = set("""le la les un une des du de d l au aux et ou en dans sur pour par avec sans sous ce cette ces son sa ses leur leurs
+qui que quoi dont est sont a ont pas plus ne se s il elle ils elles on nous vous je tu y apres avant contre entre vers chez
+presidentielle 2027 direct video info exclusif candidat candidate election campagne selon face veut dit fait""".split())
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn").replace("’", "'")
+
+
+def mots(t):
+    return {w for w in re.findall(r"[a-z0-9]+", norm(t)) if len(w) > 3 and w not in VIDES}
+
+
+def ia(system, prompt):
+    req = urllib.request.Request(API + "/ai", data=json.dumps({"system": system, "prompt": prompt, "max": 300}).encode(),
+                                 headers={"Content-Type": "application/json", "Authorization": "Bearer " + TOK, "User-Agent": "NousVotons-Actu/1.0"})
+    r = json.loads(urllib.request.urlopen(req, timeout=90).read()).get("texte", "")
+    if isinstance(r, dict):
+        return r.get("texte") or ""
+    m = re.search(r"\{.*\}", r, re.S)
+    if m:
+        try:
+            return json.loads(m.group(0)).get("texte", "")
+        except Exception:
+            pass
+    return r.strip()
+
+
+SYSTEM = """Tu rédiges une seule phrase d'actualité, en français, pour une application neutre sur l'élection présidentielle 2027.
+On te donne plusieurs titres de presse qui racontent le même fait. Écris UNE phrase factuelle et neutre qui résume ce fait commun.
+Règles strictes :
+- N'ajoute aucune information absente des titres. Aucun avis, aucun adjectif de jugement.
+- Aucun chiffre ni pourcentage de sondage.
+- Pas de tiret comme séparateur. Les citations entre « » seulement si elles figurent dans les titres.
+- Entre 60 et 200 caractères, terminée par un point. Commence par le nom de la personne concernée quand c'est possible.
+Réponds uniquement avec un JSON : {"texte": "..."}"""
+
+
+def groupes(items):
+    """Regroupe les titres d'un même fait : candidat commun et au moins 3 mots importants en commun."""
+    gs = []
+    for it in items:
+        m = mots(it["t"])
+        for g in gs:
+            if set(it.get("qui", [])) & g["qui"] and len(m & g["mots"]) >= 3:
+                g["items"].append(it); g["mots"] |= m; g["qui"] |= set(it.get("qui", [])); break
+        else:
+            gs.append({"items": [it], "mots": set(m), "qui": set(it.get("qui", []))})
+    return gs
+
+
+def phrase_ok(p, titres):
+    if not 50 <= len(p) <= 230 or not p.endswith("."):
+        return "longueur"
+    if re.search(r"[—–]| - ", p):
+        return "tiret"
+    if "%" in p or re.search(r"\bpour ?cent\b", norm(p)):
+        return "pourcentage"
+    source = norm(" ".join(titres))
+    for w in re.findall(r"(?<![.!?] )(?<!^)\b([A-ZÀ-Ý][\w'’-]{2,})", p):
+        if norm(w).split("'")[-1] not in source:
+            return "nom absent des titres : " + w
+    for n in re.findall(r"\d+", p):
+        if n not in source:
+            return "nombre absent des titres : " + n
+    return None
+
+
+def main():
+    if not (API and TOK):
+        print("PUSH_API ou SEND_TOKEN manquant"); return
+    flux = json.load(open("data/flux.json", encoding="utf-8")).get("items", [])
+    actu = json.load(open("data/actu.json", encoding="utf-8"))
+    try:
+        sortie = json.load(open(SORTIE, encoding="utf-8")) if not PUBLIER else actu
+    except FileNotFoundError:
+        sortie = {"maj": "", "items": []}
+    maintenant = dt.datetime.now(dt.timezone.utc)
+    recents = [i for i in flux if i.get("qui") and (maintenant - dt.datetime.fromisoformat(i["d"].replace("Z", "+00:00"))).total_seconds() < 18 * 3600]
+    deja_urls = {i["url"] for i in actu["items"] + sortie["items"]}
+    deja_mots = [mots(i["texte"]) for i in (actu["items"] + sortie["items"])[:40]]
+    nouveaux = []
+    for g in sorted(groupes(recents), key=lambda g: -len({i["s"] for i in g["items"]})):
+        sources = {i["s"] for i in g["items"]}
+        if len(sources) < 2:
+            continue
+        if any(i["u"] in deja_urls for i in g["items"]) or any(len(g["mots"] & m) >= 4 for m in deja_mots):
+            continue
+        titres = [i["t"] for i in g["items"]][:5]
+        try:
+            p = ia(SYSTEM, "Titres :\n" + "\n".join("- " + t for t in titres)).strip()
+        except Exception as e:
+            print("IA indisponible :", e); break
+        pb = phrase_ok(p, titres)
+        print(("OK  " if not pb else "NON ") + (pb or ""), "|", p, "|", len(sources), "médias")
+        if pb:
+            continue
+        ref = sorted(g["items"], key=lambda i: (PRIO.index(i["s"]) if i["s"] in PRIO else 99, i["d"]))[0]
+        jour = dt.datetime.fromisoformat(ref["d"].replace("Z", "+00:00")).astimezone(PARIS).date().isoformat()
+        nouveaux.append({"date": jour, "qui": sorted(g["qui"]), "texte": p, "source": ref["s"], "url": ref["u"], "auto": True})
+        deja_mots.append(mots(p))
+        if len(nouveaux) >= 5:
+            break
+    if not nouveaux:
+        print("rien de nouveau"); return
+    sortie["items"] = (nouveaux + sortie["items"])[:60]
+    sortie["maj"] = maintenant.astimezone(PARIS).date().isoformat()
+    json.dump(sortie, open(SORTIE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(len(nouveaux), "ajout(s) dans", SORTIE)
+
+
+if __name__ == "__main__":
+    main()
