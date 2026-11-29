@@ -1002,6 +1002,12 @@ details.sec.acc > summary svg { margin-top:4px; }
 .hsec { margin-top:32px; }
 section.view.on:not(#v-accueil) { margin-top:32px; }
 section.view > .ctitle:first-child, section.view > .back:first-child { margin-top:0; }
+/* Agenda : positions d'Inès (29/11) */
+#v-actu .frow { padding:4px 16px 4px 32px; margin:0 -16px 28px 0; }
+#v-actu .cseg-wrap { margin:0 0 32px; }
+#v-actu .agchips { justify-content:flex-start; padding-left:0; margin:0 0 24px; }
+#v-actu #ag-loc .locbar { justify-content:flex-start; margin:-12px 0 24px; }
+#v-actu .agt { margin:0 0 24px; }
 </style>
 </head>
 <body>
@@ -1331,8 +1337,8 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
     <p class="muted" id="flux-maj" style="margin-top:12px"></p>
     </div>
     <div id="actu-agenda" hidden>
-    <div id="ag-loc"></div>
     <div class="chips agchips" id="ag-chips"></div>
+    <div id="ag-loc"></div>
     <h2 class="sect agt">Prochainement</h2>
     <div id="aglist"></div>
     <h2 class="sect agt">Rendez-vous réguliers</h2>
@@ -2004,6 +2010,7 @@ async function geoAgenda() {
 function setLoc(v) { LOC = v; try { if (v) localStorage.setItem('maVille', JSON.stringify(v)); else localStorage.removeItem('maVille'); } catch (e) {} if (!v && AGF === 'pres') AGF = ''; renderAgenda(); renderPres(); }
 function renderLocBar() {
   const box = $('ag-loc'); if (!box) return;
+  if (!LOC || AGF !== 'pres') { box.replaceChildren(); return; }
   const d = el('div', 'locbar');
   if (LOC) { d.insertAdjacentHTML('beforeend', PIN_SVG); d.append(el('b', null, LOC.nom), ' · ' + LOC.r + ' km'); const b = el('button', null, 'Modifier'); b.type = 'button'; b.onclick = () => villeSheet(); d.append(b); }
   else { const b = el('button', null, 'Indiquer ma ville pour voir les meetings près de chez moi'); b.insertAdjacentHTML('afterbegin', PIN_SVG); b.type = 'button'; b.onclick = () => villeSheet(() => { AGF = 'pres'; renderAgenda(); }); d.append(b); }
