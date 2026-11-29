@@ -1055,6 +1055,10 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
 .iguide-f.basd { left:auto; right:14px; transform:none; animation:igb2 1s ease-in-out infinite; }
 @keyframes igb2 { 0%,100% { transform:translateY(0); } 50% { transform:translateY(10px); } }
 .iguide-p { font:400 13px/17px 'Asap', sans-serif; color:#626161; margin:0 0 10px; text-align:center; }
+.ptr { position:fixed; top:calc(env(safe-area-inset-top) + 4px); left:50%; transform:translate(-50%, 0); width:40px; height:40px; border-radius:50%; background:#fff; box-shadow:0 4px 14px rgba(1,25,68,.18); display:flex; align-items:center; justify-content:center; opacity:0; z-index:1500; pointer-events:none; transition:opacity .15s; }
+.ptr.pret svg path { stroke:#E0061C; }
+.ptr.tourne svg { animation:ptrt .7s linear infinite; }
+@keyframes ptrt { to { transform:rotate(360deg); } }
 </style>
 </head>
 <body>
@@ -3076,6 +3080,30 @@ load();
   addEventListener('scroll', upd, { passive: true }); new MutationObserver(upd).observe($('v-actu'), { attributes: true, attributeFilter: ['class'] });
   b.onclick = () => { scrollTo({ top: 0, behavior: 'smooth' }); }; })();
 
+// Tirer vers le bas pour actualiser (appli installée : le téléphone ne le fait pas tout seul)
+(function () {
+  const app = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  if (!app) return;
+  const ind = el('div', 'ptr'); ind.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4h-4" stroke="#022E7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.body.append(ind);
+  const SEUIL = 75; let y0 = null, d = 0, actif = false;
+  const bloque = (t) => document.querySelector('.ipop, .iguide, .invpop') || [...document.querySelectorAll('.sheet')].some((x) => !x.hidden) || (t && t.closest && t.closest('.frow, .hfil, .chips, #chart, input, textarea, select'));
+  addEventListener('touchstart', (e) => { if (scrollY > 0 || e.touches.length !== 1 || bloque(e.target)) { y0 = null; return; } y0 = e.touches[0].clientY; d = 0; actif = false; }, { passive: true });
+  addEventListener('touchmove', (e) => {
+    if (y0 === null) return;
+    d = e.touches[0].clientY - y0;
+    if (d <= 0 || scrollY > 0) { ind.style.transform = ''; ind.style.opacity = 0; actif = false; return; }
+    actif = true; const p = Math.min(d, 140);
+    ind.style.opacity = Math.min(1, p / SEUIL); ind.style.transform = `translate(-50%, ${p * 0.6}px) rotate(${p * 3}deg)`;
+    ind.classList.toggle('pret', d >= SEUIL);
+  }, { passive: true });
+  addEventListener('touchend', () => {
+    if (y0 === null || !actif) { y0 = null; return; }
+    y0 = null;
+    if (d >= SEUIL) { ind.classList.add('tourne'); ind.style.transform = 'translate(-50%, 54px)'; try { gcCount('tirer-actualiser', 'Tirer pour actualiser', true); } catch (e) {} setTimeout(() => location.reload(), 350); }
+    else { ind.style.transform = ''; ind.style.opacity = 0; }
+  }, { passive: true });
+})();
 // ===== Alertes (notifications). Masqué tant que PUSH_API est vide. =====
 const PUSH_API = 'https://nousvotons-push.denyslx.workers.dev';
 const ALERTES_POUR_TOUS = true; // false : cloche visible seulement en mode test (5 touches rapides sur le logo)
