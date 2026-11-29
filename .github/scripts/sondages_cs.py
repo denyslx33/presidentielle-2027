@@ -168,13 +168,16 @@ def traiter(n, mv_rows, ref):
     utiles = [p for p in pages if re.search(r"intentions? de vote|premier tour|1er tour|second tour|2nd tour", p, re.I)]
     corps = ("\n\n---- page ----\n".join(utiles or pages))[:24000]
     brut = ia(SYSTEM, f"Titre de la notice : {n['titre']}\n\nTexte du PDF :\n{corps}")
-    m = re.search(r"\{.*\}", brut, re.S)
-    if not m:
-        return {"notice": n, "statut": "illisible", "ia": brut[:500]}
-    try:
-        res = json.loads(m.group(0))
-    except Exception:
-        return {"notice": n, "statut": "json invalide", "ia": brut[:500]}
+    if isinstance(brut, dict):
+        res = brut
+    else:
+        m = re.search(r"\{.*\}", str(brut), re.S)
+        if not m:
+            return {"notice": n, "statut": "illisible", "ia": str(brut)[:500]}
+        try:
+            res = json.loads(m.group(0))
+        except Exception:
+            return {"notice": n, "statut": "json invalide", "ia": str(brut)[:500]}
     lignes, pb = valider(res, ref, mv_rows)
     inst = institut_mv(res.get("institut", ""), mv_rows)
     if lignes and deja_la(inst, res.get("fin"), mv_rows):
