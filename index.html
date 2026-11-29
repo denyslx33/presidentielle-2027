@@ -1008,6 +1008,18 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
 #v-actu .agchips { justify-content:flex-start; padding-left:0; margin:0 0 24px; }
 #v-actu #ag-loc .locbar { justify-content:flex-start; margin:-12px 0 24px; }
 #v-actu .agt { margin:0 0 24px; }
+.invc { display:flex; gap:12px; align-items:flex-start; background:#fff; border-radius:10px; padding:12px; box-shadow:0 2px 10px rgba(1,25,68,.06); }
+.invi { flex:none; width:36px; height:36px; border-radius:50%; background:#E4E1FE; display:flex; align-items:center; justify-content:center; }
+.invt { flex:1; min-width:0; }
+.invt b { display:block; font:600 18px/22px 'Asap', sans-serif; color:#011944; }
+.invt p { margin:4px 0 10px; font:400 15px/20px 'Asap', sans-serif; color:#011944; }
+.invb { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.invy { border:0; border-radius:100px; background:#022E7B; color:#FDFDFD; font:500 15px 'Asap', sans-serif; padding:8px 14px; cursor:pointer; }
+.invn { border:0; background:none; color:#5573A7; font:500 15px 'Asap', sans-serif; text-decoration:underline; padding:8px 4px; cursor:pointer; }
+#s-inv:not(:empty) { margin:16px 0 24px; }
+.invpop { position:fixed; left:12px; right:12px; bottom:calc(84px + env(safe-area-inset-bottom)); z-index:1001; max-width:480px; margin:0 auto; animation:invup .25s ease-out; }
+.invpop .invc { box-shadow:0 8px 30px rgba(1,25,68,.22); }
+@keyframes invup { from { transform:translateY(20px); opacity:0; } to { transform:none; opacity:1; } }
 </style>
 </head>
 <body>
@@ -1051,6 +1063,7 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
   <section class="view on" id="v-accueil">
     <div id="h-silence"></div>
     <div class="hnew" id="h-new" hidden><button type="button" class="go" id="h-new-go"><span class="ic">✨</span><span><b>Nouveau dans l’appli</b><br><small>Meetings près de chez vous, favoris, test enrichi…</small></span><span class="chev">›</span></button><button type="button" class="x" id="h-new-x" aria-label="Masquer">×</button></div>
+    <div id="h-inv"></div>
     <div class="hsec" id="h-poll">
       <h2 class="sect">Sur le podium<br>des sondages*</h2>
       <div class="podium" id="h-pod"></div>
@@ -1107,6 +1120,7 @@ section.view > .ctitle:first-child, section.view > .back:first-child { margin-to
     <button class="back fback" id="sback" type="button"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10.0594 3.89185L5.9407 8.01053M5.95126 7.99997L10.0594 12.1081" stroke-width="1.5" stroke-linecap="round" stroke="#5573A7"/></svg>Accueil</button>
     <div id="silence-s"></div>
     <p id="lede"></p>
+    <div id="s-inv"></div>
     <div class="block">
       <h2>Dernier sondage</h2>
       <p class="muted" id="source"></p>
@@ -1933,7 +1947,7 @@ function getFavs() { const f = lsGet('favs'); return Array.isArray(f) ? f : []; 
 function favBtn(c) {
   const b = el('button', 'favb'); b.type = 'button';
   const upd = () => { const on = getFavs().includes(c.id); b.textContent = on ? '★ Dans mes favoris' : '☆ Ajouter à mes favoris'; b.classList.toggle('on', on); };
-  b.onclick = () => { let f = getFavs(); if (f.includes(c.id)) f = f.filter((i) => i !== c.id); else { if (f.length >= 2) { toast('Deux favoris au maximum : retirez-en un d’abord'); return; } f.push(c.id); gcCount('favori-ajoute', 'Favori ajouté', true); toast('Ses actus s’affichent en haut de l’accueil'); } lsSet('favs', f); upd(); renderFavs(); renderActu(); alFavsChanged(); };
+  b.onclick = () => { let f = getFavs(); if (f.includes(c.id)) f = f.filter((i) => i !== c.id); else { if (f.length >= 2) { toast('Deux favoris au maximum : retirez-en un d’abord'); return; } f.push(c.id); gcCount('favori-ajoute', 'Favori ajouté', true); toast('Ses actus s’affichent en haut de l’accueil'); setTimeout(() => invFavori(c), 900); } lsSet('favs', f); upd(); renderFavs(); renderActu(); alFavsChanged(); };
   upd(); return b;
 }
 function renderFavs() {
@@ -2321,7 +2335,7 @@ function renderFiche() {
   const acts = el('div', 'facts');
   const fb = el('button', 'fic'); fb.type = 'button'; fb.append(fsvg('fav'));
   const upd = () => { const on = getFavs().includes(c.id); fb.classList.toggle('on', on); fb.setAttribute('aria-label', on ? 'Retirer de mes favoris' : 'Ajouter à mes favoris'); fb.setAttribute('aria-pressed', on); };
-  fb.onclick = () => { let f = getFavs(); if (f.includes(c.id)) { f = f.filter((x) => x !== c.id); toast('Retiré de vos favoris'); } else { if (f.length >= 2) { toast('Deux favoris au maximum : retirez-en un d’abord'); return; } f.push(c.id); gcCount('favori-ajoute', 'Favori ajouté', true); toast('Ses actus s’affichent en haut de l’accueil'); } lsSet('favs', f); upd(); renderFavs(); renderActu(); alFavsChanged(); };
+  fb.onclick = () => { let f = getFavs(); if (f.includes(c.id)) { f = f.filter((x) => x !== c.id); toast('Retiré de vos favoris'); } else { if (f.length >= 2) { toast('Deux favoris au maximum : retirez-en un d’abord'); return; } f.push(c.id); gcCount('favori-ajoute', 'Favori ajouté', true); toast('Ses actus s’affichent en haut de l’accueil'); setTimeout(() => invFavori(c), 900); } lsSet('favs', f); upd(); renderFavs(); renderActu(); alFavsChanged(); };
   upd();
   const sb = el('button', 'fic'); sb.type = 'button'; sb.setAttribute('aria-label', 'Partager cette fiche'); sb.append(fsvg('share'));
   sb.onclick = async () => { const url = APP_URL + '#c-' + c.id; gcCount('partage-fiche', 'Partage fiche', true); if (navigator.share) { try { await navigator.share({ title: c.nom + ' · Nous votons', url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } } try { await navigator.clipboard.writeText(url); toast('Lien copié'); } catch (e) { shareApp(); } };
@@ -3020,6 +3034,58 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 // Les favoris changent : on prévient le serveur pour les alertes « favoris »
 // À chaque ouverture : on renvoie au serveur les choix et favoris actuels (au cas où ils auraient changé, ou si le téléphone a renouvelé son abonnement)
 setTimeout(() => { try { const t = lsGet('alTopics') || []; if (PUSH_API && t.length && 'Notification' in window && Notification.permission === 'granted') alSync(t); } catch (e) {} }, 4000);
+// Invitations à activer les alertes, au bon moment et jamais en boucle
+function alPeutDemander(topic) {
+  if (!PUSH_API || !alSupport()) return false;
+  if (alIOS() && !alStandalone()) return false;
+  if (Notification.permission === 'denied') return false;
+  return !(lsGet('alTopics') || []).includes(topic);
+}
+async function alAjoute(topic, lab) {
+  const t = lsGet('alTopics') || []; const next = t.includes(topic) ? t : [...t, topic];
+  const ok = await alSync(next);
+  if (ok) { toast(lab); gcCount('invitation-ok-' + topic, 'Alerte activée depuis une invitation', true); const d = document.querySelector('#b-alert .adot'); if (d) d.hidden = true; }
+  else toast(alErrTexte());
+  return ok;
+}
+function invCarte(titre, texte, oui, non, onOui, onNon) {
+  const d = el('div', 'invc'); const ic = el('span', 'invi'); ic.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.6L4.5 16h15L18 12.6V9a6 6 0 0 0-6-6Z" stroke="#022E7B" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.5 19a2.5 2.5 0 0 0 5 0" stroke="#022E7B" stroke-width="1.5" stroke-linecap="round"/></svg>';
+  const tx = el('div', 'invt'); tx.append(el('b', null, titre), el('p', null, texte));
+  const bt = el('div', 'invb'); const b1 = el('button', 'invy', oui); b1.type = 'button'; const b2 = el('button', 'invn', non); b2.type = 'button';
+  b1.onclick = onOui; b2.onclick = onNon; bt.append(b1, b2); tx.append(bt); d.append(ic, tx); return d;
+}
+// 1. Juste après l'ajout d'un favori (une seule fois)
+function invFavori(c) {
+  if (!alPeutDemander('favoris') || lsGet('invFav')) return;
+  lsSet('invFav', 1); document.querySelectorAll('.invpop').forEach((x) => x.remove());
+  const w = el('div', 'invpop');
+  const close = () => w.remove();
+  w.append(invCarte('Être prévenu quand ' + c.nom + ' fait l’actu ?', 'Une alerte quand une grosse information tombe sur vos candidats favoris.', 'Oui, me prévenir', 'Non merci',
+    async () => { close(); await alAjoute('favoris', 'Alertes favoris activées'); }, () => { close(); gcCount('invitation-non-favoris', 'Invitation favoris refusée', true); }));
+  document.body.append(w); gcCount('invitation-vue-favoris', 'Invitation favoris affichée', true);
+  setTimeout(close, 15000);
+}
+// 3. Sur la page Sondages
+function renderInvSondages() {
+  const box = $('s-inv'); if (!box) return; box.replaceChildren();
+  if (!alPeutDemander('sondages') || lsGet('invSond') || silence()) return;
+  box.append(invCarte('Recevoir les prochains sondages ?', 'Une alerte dès qu’un nouveau sondage national sort.', 'Activer', 'Non merci',
+    async () => { if (await alAjoute('sondages', 'Alertes sondages activées')) { lsSet('invSond', 1); box.replaceChildren(); } }, () => { lsSet('invSond', 1); box.replaceChildren(); gcCount('invitation-non-sondages', 'Invitation sondages refusée', true); }));
+}
+// 4. Carte d'accueil : appli installée, aucune alerte, à partir de la 2e ouverture
+try { if (alStandalone() && !sessionStorage.getItem('nvOuv')) { sessionStorage.setItem('nvOuv', '1'); lsSet('nbOuv', (lsGet('nbOuv') || 0) + 1); } } catch (e) {}
+function renderInvAccueil() {
+  const box = $('h-inv'); if (!box) return; box.replaceChildren(); box.className = '';
+  if (!PUSH_API || !alSupport() || !alStandalone() || Notification.permission === 'denied') return;
+  if ((lsGet('alTopics') || []).length || (lsGet('nbOuv') || 0) < 2) return;
+  const st = lsGet('invAcc') || {}; if (st.fini || (st.plusTard && Date.now() - st.plusTard < 7 * 864e5)) return;
+  box.className = 'hsec';
+  box.append(invCarte('Ne ratez rien de la campagne', 'Un nouveau sondage, un débat à la télé, une annonce de votre candidat : on vous prévient.', 'Activer les alertes', 'Plus tard',
+    () => { gcCount('invitation-ok-accueil', 'Carte alertes de l’accueil touchée', true); renderAlertes(); $('al-sheet').hidden = false; },
+    () => { lsSet('invAcc', st.plusTard ? { fini: 1 } : { plusTard: Date.now() }); renderInvAccueil(); }));
+}
+setTimeout(() => { renderInvAccueil(); renderInvSondages(); }, 1500);
+document.addEventListener('click', (e) => { if (e.target && (e.target.id === 'al-x' || e.target.id === 'al-sheet')) setTimeout(() => { renderInvAccueil(); renderInvSondages(); }, 50); });
 function alFavsChanged() { const t = lsGet('alTopics') || []; if (PUSH_API && t.includes('favoris')) alSync(t); }
 
 // Bandeau « version bêta » : masquable, revient au bout de 7 jours
