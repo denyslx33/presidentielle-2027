@@ -1,0 +1,12 @@
+[
+ {
+  "notice": {
+   "id": 2424,
+   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+   "titre": "10400 Pres IV Vague 5 OPINIONWAY 26 novembre"
+  },
+  "statut": "erreur",
+  "erreur": "expected string or bytes-like object, got 'dict'",
+  "quand": "2026-11-29T11:56Z"
+ }
+]
