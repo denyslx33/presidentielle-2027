@@ -987,6 +987,16 @@ details.sec.acc > summary svg { margin-top:4px; }
 #v-fiche .ftags span { display:inline-flex; align-items:center; justify-content:center; min-width:97px; box-sizing:border-box; padding:2px 8px; border-radius:100px; font:400 12px 'Asap', sans-serif; color:#fff; }
 #v-fiche .ftags span.cl { color:#011944; }
 #v-fiche .fnote { margin-top:24px; }
+#h-favs details.favblk { background:#fff; border-radius:10px; padding:8px; gap:0; }
+#h-favs details.favblk > summary { list-style:none; display:flex; align-items:center; cursor:pointer; }
+#h-favs details.favblk > summary::-webkit-details-marker { display:none; }
+#h-favs details.favblk > summary::before { display:none; }
+#h-favs .favhd .fch { flex:none; color:#022E7B; transition:transform .15s; }
+#h-favs details.favblk[open] .fch { transform:rotate(90deg); }
+#h-favs details.favblk[open] > summary { margin-bottom:12px; }
+#h-favs details.favblk > :not(summary) + :not(summary) { margin-top:12px; }
+#h-favs details.favblk .ncard .bd { background:#F5F5F5; }
+#h-favs-in { gap:8px; }
 </style>
 </head>
 <body>
@@ -1030,16 +1040,22 @@ details.sec.acc > summary svg { margin-top:4px; }
   <section class="view on" id="v-accueil">
     <div id="h-silence"></div>
     <div class="hnew" id="h-new" hidden><button type="button" class="go" id="h-new-go"><span class="ic">✨</span><span><b>Nouveau dans l’appli</b><br><small>Meetings près de chez vous, favoris, test enrichi…</small></span><span class="chev">›</span></button><button type="button" class="x" id="h-new-x" aria-label="Masquer">×</button></div>
-    <div class="hsec" id="h-favs" hidden>
-      <h2 class="sect"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M11.2133 1.33331H4.78667C3.36667 1.33331 2.21333 2.49331 2.21333 3.90665V13.3C2.21333 14.5 3.07333 15.0066 4.12667 14.4266L7.38 12.62C7.72667 12.4266 8.28667 12.4266 8.62667 12.62L11.88 14.4266C12.9333 15.0133 13.7933 14.5066 13.7933 13.3V3.90665C13.7867 2.49331 12.6333 1.33331 11.2133 1.33331Z" fill="#022E7B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>Mes favoris</h2>
-      <div id="h-favs-in"></div>
-    </div>
     <div class="hsec" id="h-poll">
       <h2 class="sect">Sur le podium<br>des sondages*</h2>
       <div class="podium" id="h-pod"></div>
       <div class="rklist" id="h-top"></div>
       <p class="foot" id="h-meta"></p>
       <button type="button" class="lnk" id="h-sond2"><span>Courbes et sondages</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.45435 4.92175L12.5456 10.013M12.5326 9.99997L7.45435 15.0782" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></button>
+    </div>
+    <div class="hsec" id="h-favs" hidden>
+      <h2 class="sect"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M11.2133 1.33331H4.78667C3.36667 1.33331 2.21333 2.49331 2.21333 3.90665V13.3C2.21333 14.5 3.07333 15.0066 4.12667 14.4266L7.38 12.62C7.72667 12.4266 8.28667 12.4266 8.62667 12.62L11.88 14.4266C12.9333 15.0133 13.7933 14.5066 13.7933 13.3V3.90665C13.7867 2.49331 12.6333 1.33331 11.2133 1.33331Z" fill="#022E7B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#022E7B"/></svg>Mes favoris</h2>
+      <div id="h-favs-in"></div>
+    </div>
+    <div class="hsec">
+      <h2 class="sect">Dernières actus</h2>
+      <div class="hfil" id="h-fil" role="group" aria-label="Type d’actualité"></div>
+      <div id="h-actu"></div>
+      <button type="button" class="lnk" id="h-actus"><span>Toute l’actu</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.45435 4.92175L12.5456 10.013M12.5326 9.99997L7.45435 15.0782" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></button>
     </div>
     <div class="hsec">
       <h2 class="sect">Rendez-vous télé</h2>
@@ -1050,12 +1066,6 @@ details.sec.acc > summary svg { margin-top:4px; }
       <h2 class="sect">Près de chez vous</h2><p class="sub" id="h-pres-sub"></p>
       <div id="h-pres-in"></div>
       <button type="button" class="lnk" id="h-pres-more"><span>Tous les rendez-vous près de chez moi</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.45435 4.92175L12.5456 10.013M12.5326 9.99997L7.45435 15.0782" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></button>
-    </div>
-    <div class="hsec">
-      <h2 class="sect">Dernières actus</h2>
-      <div class="hfil" id="h-fil" role="group" aria-label="Type d’actualité"></div>
-      <div id="h-actu"></div>
-      <button type="button" class="lnk" id="h-actus"><span>Toute l’actu</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7.45435 4.92175L12.5456 10.013M12.5326 9.99997L7.45435 15.0782" stroke-width="1.5" stroke-linecap="round" stroke="currentColor"/></svg></button>
     </div>
     <div class="hsec" id="h-dates">
       <h2 class="sect">Les dates clés</h2>
@@ -1921,10 +1931,10 @@ function renderFavs() {
   const f = getFavs().filter((i) => byId.has(i)); box.hidden = !f.length; if (!f.length) return;
   const out = []; let sc = false;
   for (const id of f) {
-    const c = byId.get(id); const blk = el('div', 'favblk');
-    const b = el('button', 'favhd'); b.type = 'button'; b.append(avatar(c), el('span', 'n', c.nom));
+    const c = byId.get(id); const blk = el('details', 'favblk');
+    const b = el('summary', 'favhd'); b.append(avatar(c), el('span', 'n', c.nom));
     const ls = silence() ? null : latestScore(c.nom); if (ls) { b.append(el('span', 'fsc', fmt(ls.v) + ' %')); sc = true; }
-    b.onclick = () => openFiche(id); blk.append(b);
+    const chv = svgI('chev'); chv.classList.add('fch'); b.append(chv); blk.append(b);
     const news = (ACTU ? ACTU.items : []).filter((n) => n.qui.includes(id) && !(silence() && /sondage/i.test(n.texte))).slice(0, 1);
     if (news.length) news.forEach((n) => blk.append(newsCard(n, byId))); else blk.append(el('p', 'muted', 'Pas d’actu récente.'));
     const m = el('button', 'flk'); m.type = 'button'; m.append(el('span', null, 'Toute l’actu de ' + c.nom), svgI('chev'));
