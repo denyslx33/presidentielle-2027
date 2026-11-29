@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T07:15:28Z",
+"d": "2026-11-29T07:30:29Z",
 "qui": [
 "attal",
 "philippe"
@@ -15,8 +15,27 @@
 "t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T07:10:05Z",
+"d": "2026-11-29T07:23:34Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-29T07:15:05Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T07:15:05Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -239,15 +258,6 @@
 "t": "\"Je ne veux pas vous entendre vous plaindre\": Marine Le Pen appelle les jeunes du RN à ne \"jamais se présenter comme des victimes\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-appelle-les-jeunes-du-rn-a-ne-jamais-se-presenter-comme-des-victimes_AD-202611280399.html",
-"d": "2026-11-28T18:54:19Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-11-28T18:54:19Z",
 "qui": [
 "lepen"
@@ -1811,15 +1821,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Les subtiles oscillations de David Lisnard, du vote Macron à la main tendue au RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/11/27/les-subtiles-oscillations-de-david-lisnard-du-vote-macron-a-la-main-tendue-au-rn_6815839_4355770.html",
-"d": "2026-11-27T10:30:09Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1836,5 +1837,5 @@
 "LCP": 49,
 "RFI": 8
 },
-"maj": "2026-11-29T07:15:28Z"
+"maj": "2026-11-29T07:30:29Z"
 }
