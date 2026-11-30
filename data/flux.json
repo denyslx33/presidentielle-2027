@@ -5,10 +5,29 @@
 "t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T07:45:28Z",
+"d": "2026-11-30T08:00:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : dîner autour de Gérard Larcher ; Teddy Riner ira « au bout »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T07:53:19Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+"d": "2026-11-30T07:47:45Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -32,15 +51,6 @@
 "d": "2026-11-30T06:30:17Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -96,13 +106,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T06:11:16Z",
-"qui": []
 },
 {
 "t": "David Lisnard, Mathieu Pigasse... Des candidats ou possibles candidats à l'élection présidentielle ont déposé des noms de domaine plusieurs années ou mois avant le scrutin",
@@ -354,10 +357,29 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-29T13:05:13Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
 "d": "2026-11-29T12:26:59Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
+"d": "2026-11-29T12:19:39Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1794,29 +1816,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Les débauchages, ça ne m'émeut pas\", réagit Bruno Retailleau, après le ralliement de huit députés LR à David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-marine-le-pen-va-presenter-son-programme-pour-les-outre-mer-en-pleine-tourmente-sur-les-ecrits-antisemites-attribues-a-jordan-bardella_8302521.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T14:54:51Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "Jordan Bardella et Marine Le Pen réagissent aux nouvelles révélations dans l’affaire des écrits antisémites",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/11/27/ecrits-antisemites-jordan-bardella-et-marine-le-pen-reagissent-en-images-aux-nouvelles-revelations_6815877_823448.html",
-"d": "2026-11-27T14:45:47Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 6,
@@ -1829,5 +1832,5 @@
 "LCP": 48,
 "RFI": 7
 },
-"maj": "2026-11-30T07:45:28Z"
+"maj": "2026-11-30T08:00:31Z"
 }
