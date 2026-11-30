@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: \"Ce sera le relèvement, le sursaut ou le chaos\", estime Bruno Retailleau, candidat \"Les Républicains\" à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-bruno-retailleau-candidat-les-republicains-a-l-election-presidentielle_VN-202611300862.html",
+"d": "2026-11-30T21:52:51Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/",
@@ -73,6 +82,15 @@
 ]
 },
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T20:38:38Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Marine Tondelier annonce un \"accord de coalition\" pour la présidentielle avec La France insoumise qui sera soumis au vote des Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-tondelier-annonce-un-accord-de-coalition-pour-la-presidentielle-avec-la-france-insoumise-qui-sera-soumis-au-vote-des-ecologistes_AP-202611300817.html",
@@ -81,6 +99,15 @@
 "tondelier"
 ],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T20:28:15Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -336,15 +363,6 @@
 "d": "2026-11-30T15:04:39Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T14:09:32Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -654,15 +672,6 @@
 "d": "2026-11-30T06:30:17Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1841,16 +1850,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Dans l'affaire des fuites au profit du RN, le bureau et le domicile d'Ambroise de Rancourt, coordinateur du programme présidentiel du parti, ont été perquisitionnés",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/dans-l-affaire-des-fuites-au-profit-du-rn-le-bureau-et-le-domicile-d-ambroise-de-rancourt-coordinateur-du-programme-presidentiel-du-parti-ont-ete-perquisitionnes_8304285.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T06:29:53Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1861,11 +1860,11 @@
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 18,
 "France 24": 8,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T22:00:33Z"
+"maj": "2026-11-30T22:15:30Z"
 }
