@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T14:09:32Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Éco-régions, sortie \"progressive\" du nucléaire... Les principales mesures du programme de Jean-Luc Mélenchon pour une \"bifurcation écologique\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/eco-regions-sortie-progressive-du-nucleaire-les-principales-mesures-du-programme-de-jean-luc-melenchon-pour-une-bifurcation-ecologique_AN-202611300525.html",
@@ -17,6 +26,15 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-11-30T13:54:07Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -247,24 +265,6 @@
 "d": "2026-11-30T06:30:17Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1835,14 +1835,14 @@
 "franceinfo": 2,
 "Libération": 17,
 "Le Figaro": 5,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T14:45:36Z"
+"maj": "2026-11-30T15:00:31Z"
 }
