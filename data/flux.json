@@ -2,6 +2,83 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Mario Barravecchia, finaliste de la première Star Academy, s’engage pour soutenir David Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266999-20261130-presidentielle-2027-mario-barravecchia-finaliste-premiere-star-academy-engage-soutenir-david-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-11-30T20:56:37Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" l'élection présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T20:55:12Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle : écologistes et insoumis tombent d’accord sur une coalition",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
+"d": "2026-11-30T20:39:19Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T20:38:38Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit \"disposé\" à discuter d'\"un système de départage\" à certaines conditions",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-toujours-oppose-a-une-primaire-edouard-philippe-se-dit-dispose-a-discuter-d-un-systeme-de-departage-a-certaines-conditions_AN-202611300822.html",
+"d": "2026-11-30T20:38:38Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon salue une \"très bonne nouvelle\" après l'accord de coalition entre LFI et les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+"d": "2026-11-30T20:29:25Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T20:28:15Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Tondelier annonce un \"accord de coalition\" pour la présidentielle avec La France insoumise qui sera soumis au vote des Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-tondelier-annonce-un-accord-de-coalition-pour-la-presidentielle-avec-la-france-insoumise-qui-sera-soumis-au-vote-des-ecologistes_AP-202611300817.html",
+"d": "2026-11-30T20:28:15Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : candidats, déclaration… Notre direct du lundi 30 novembre 2026",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -9,7 +86,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Marine Tondelier annonce un accord de « coalition » avec LFI qui sera soumis au vote des adhérents",
+"t": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
 "d": "2026-11-30T20:12:07Z",
@@ -43,13 +120,12 @@
 ]
 },
 {
-"t": "Présidentielle : écologistes et insoumis tombent d’accord sur une coalition",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
-"d": "2026-11-30T19:55:06Z",
-"qui": [],
-"camp": [
-"melenchon"
+"t": "Présidentielle: Édouard Philippe se dit \"disposé\" sur BFMTV à “un système de départage”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-edouard-philippe-se-dit-dispose-sur-bfmtv-a-un-systeme-de-departage_VN-202611300825.html",
+"d": "2026-11-30T19:51:40Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -63,10 +139,19 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit favorable sur BFMTV à “un système de départage”",
+"t": "Présidentielle: David Lisnard \"est celui qui est le plus en phase avec la réalité\", estime Patrick Sébastien",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T19:41:27Z",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-est-celui-qui-est-le-plus-en-phase-avec-la-realite-estime-patrick-sebastien_VN-202611300814.html",
+"d": "2026-11-30T19:33:51Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Édouard Philippe, candidat Horizons à l'élection présidentielle, \"disposé\" à évoquer \"un système de départage\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-dispose-a-evoquer-un-systeme-de-departage_VN-202611300810.html",
+"d": "2026-11-30T19:27:33Z",
 "qui": [
 "philippe"
 ]
@@ -215,15 +300,6 @@
 "d": "2026-11-30T15:04:39Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T14:09:32Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -542,15 +618,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
@@ -578,14 +645,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau…",
+"t": "EN DIRECT Présidentielle 2027 : « On fera campagne de toutes nos forces pour » que Mélenchon gagne, annonce Tondelier…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
 "d": "2026-11-30T05:25:22Z",
 "qui": [
-"attal",
-"lisnard",
-"retailleau"
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1774,86 +1840,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : l’extrême droite française a-t-elle vraiment changé ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/podcasts/article/2026/11/28/presidentielle-2027-l-extreme-droite-francaise-a-t-elle-vraiment-change_6816057_5463015.html",
-"d": "2026-11-28T04:00:13Z",
-"qui": []
-},
-{
-"t": "Présidentielle: François-Xavier Bellamy assure qu'\"il n'y a pas de divergence de ligne\" entre Bruno Retailleau et David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/direct-presidentielle-2027-a-bruxelles-emmanuel-macron-tacle-la-drole-d-arrogance-de-marine-le-pen-et-reagit-aux-propos-de-teddy-riner_LN-202611270192.html",
-"d": "2026-11-27T23:20:03Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "\"La pauvreté du choix politique à droite fait que David Lisnard occupe l'espace\", analyse Carlos Martens Bilongo, député LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-pauvrete-du-choix-politique-a-droite-fait-que-david-lisnard-occupe-l-espace-analyse-carlos-martens-bilongo-depute-lfi_VN-202611270951.html",
-"d": "2026-11-27T22:57:14Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: \"Les Français veulent qu'on s'occupe d'eux et qu'on arrête la tambouille\", affirme Patrick Vignal, conseiller politique de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-francais-veulent-qu-on-s-occupe-d-eux-et-qu-on-arrete-la-tambouille-affirme-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202611270950.html",
-"d": "2026-11-27T22:56:55Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Soupçons de fuite vers le RN: le bureau et le domicile de l'ex-directeur de Marine Le Pen ont été perquisitionnés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-soupcons-de-fuite-vers-le-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-marine-le-pen-ont-ete-perquisitionnes_VN-202611270949.html",
-"d": "2026-11-27T22:56:38Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "En déplacement en Allemagne, Jean-Luc Mélenchon affirme vouloir refuser \"d'aider les Américains à faire la guerre aux Chinois\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/en-deplacement-en-allemagne-jean-luc-melenchon-affirme-vouloir-refuser-d-aider-les-americains-a-faire-la-guerre-aux-chinois_AD-202611270940.html",
-"d": "2026-11-27T22:28:11Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"Un projet exigeant, solide et ambitieux\": l'analyse du programme de Bruno Retailleau par François-Xavier Bellamy, vice-président des Républicains",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-un-projet-exigeant-solide-et-ambitieux-l-analyse-du-programme-de-bruno-retailleau-par-francois-xavier-bellamy-vice-president-des-republicains_VN-202611270939.html",
-"d": "2026-11-27T22:25:08Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 1,
+"franceinfo": 2,
 "Libération": 17,
 "Le Figaro": 5,
-"Le Parisien": 51,
+"Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 15,
+"BFMTV": 18,
 "France 24": 8,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T20:45:37Z"
+"maj": "2026-11-30T21:00:31Z"
 }
