@@ -2,6 +2,88 @@
 "v": 4,
 "items": [
 {
+"t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
+"d": "2026-11-30T06:30:30Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : la présidente de La Réunion, Huguette Bello, soutiendra-t-elle à nouveau Jean-Luc Mélenchon ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-presidente-de-la-reunion-huguette-bello-soutiendra-t-elle-a-nouveau-jean-luc-melenchon-0ca740c0-eb44-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-30T06:30:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-11-30T06:17:28Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -16,6 +98,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Gérard Larcher réunit ce lundi soir les candidats de la droite et du centre pour trancher sur le mode de départage",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+"d": "2026-11-30T06:00:18Z",
+"qui": []
 },
 {
 "t": "« Si ça n’aboutit pas, j’espère que ça ne sera pas trop dur pour lui » : les sportifs réagissent à la candidature de Teddy Riner",
@@ -247,29 +336,10 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-29T13:05:13Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
 "d": "2026-11-29T12:26:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Déterminés à perturber l'événement\": la première convention nationale de la jeunesse du RN perturbée par des groupes d'individus",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/determines-a-perturber-l-evenement-la-premiere-convention-nationale-de-la-jeunesse-du-rn-perturbee-par-des-militants-antifascistes_AV-202611290144.html",
-"d": "2026-11-29T12:19:39Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -426,15 +496,6 @@
 ]
 },
 {
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-11-29T10:06:18Z",
-"qui": [
-"zemmour"
-]
-},
-{
 "t": "Meeting du RN perturbé: \"On voit les prémices de ce conflit entre les deux extrêmes dans notre pays\", analyse Julien Cornillet, porte-parole de la campagne de Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-on-voit-les-premices-de-ce-conflit-entre-les-deux-extremes-dans-notre-pays-analyse-julien-cornillet-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611290195.html",
@@ -497,33 +558,6 @@
 "d": "2026-11-29T08:00:42Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1415,15 +1449,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-11-27T19:18:46Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html",
@@ -1789,31 +1814,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Présidentielle 2027 : Éric Zemmour placé sous le statut de témoin assisté dans une affaire de prêts à Reconquête",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266329-20261127-presidentielle-2027-eric-zemmour-place-sous-statut-temoin-assiste-affaire-prets-reconquete?at_medium=display&at_campaign=149",
-"d": "2026-11-27T14:36:46Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Paul Larrouturou, ancien journaliste de « Quotidien » et de TF1, va lancer son propre média en vue de la présidentielle de 2027",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/actualites/paul-larrouturou-ancien-journaliste-de-quotidien-et-de-tf1-va-lancer-son-propre-media-en-vue-de-la-presidentielle-de-2027-bd2debee-ea57-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T14:30:05Z",
-"qui": []
-},
-{
-"t": "Eric Zemmour placé sous le statut de témoin assisté dans l'affaire des prêts accordés au parti Reconquête",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T14:27:08Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1821,14 +1821,14 @@
 "franceinfo": 8,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 23,
 "LCP": 48,
 "RFI": 7
 },
-"maj": "2026-11-30T06:17:23Z"
+"maj": "2026-11-30T06:30:30Z"
 }
