@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Tondelier annonce un accord de « coalition » avec LFI qui sera soumis au vote des adhérents",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
+"d": "2026-11-30T20:12:09Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: Marine Tondelier annonce un accord avec La France insoumise",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
@@ -1831,19 +1843,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html",
-"d": "2026-11-27T20:49:07Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 2,
 "Libération": 17,
 "Le Figaro": 5,
@@ -1856,5 +1859,5 @@
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T20:00:37Z"
+"maj": "2026-11-30T20:15:30Z"
 }
