@@ -1828,17 +1828,17 @@
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 4,
+"franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 48,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T13:00:31Z"
+"maj": "2026-11-30T13:15:30Z"
 }
