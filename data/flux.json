@@ -320,6 +320,15 @@
 ]
 },
 {
+"t": "« Il a cru qu’il allait y passer » : l’agresseur d’Éric Zemmour au meeting de Villepinte en 2021 condamné à huit mois ferme",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/seine-saint-denis-93/il-a-cru-quil-allait-y-passer-lagresseur-deric-zemmour-au-meeting-de-villepinte-en-2021-condamne-a-huit-mois-ferme-30-11-2026-3NIQYFEZEJDHRL37SCTW6GT7KE.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "Présidentielle 2027: de quoi vont parler Attal, Philippe, Retailleau et Lisnard autour de Larcher ce lundi soir?",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de",
@@ -1821,15 +1830,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon: \"Si les Français m'élisent, je leur donnerai le moyen de me révoquer\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-si-les-francais-m-elisent-je-leur-donnerai-le-moyen-de-me-revoquer_VN-202611270888.html",
-"d": "2026-11-27T19:50:36Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1837,7 +1837,7 @@
 "franceinfo": 2,
 "Libération": 16,
 "Le Figaro": 5,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 15,
@@ -1846,5 +1846,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T18:30:35Z"
+"maj": "2026-11-30T18:45:31Z"
 }
