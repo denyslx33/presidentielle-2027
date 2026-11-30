@@ -750,7 +750,8 @@
        "Constituante pour une 6e République",
        "Référendum d'initiative citoyenne",
        "Proportionnelle à l'Assemblée",
-       "Supprimer le 49.3"
+       "Supprimer le 49.3",
+       "Redessiner la carte des régions en éco-régions"
       ]
      },
      {
@@ -1334,7 +1335,7 @@
    },
    "finances": null,
    "programme": {
-    "url": "https://lafrancehumaniste.fr/france2027.html",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
     "note": null,
     "recap": null,
     "themes": [

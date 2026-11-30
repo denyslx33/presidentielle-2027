@@ -218,6 +218,18 @@
    "auto": true
   },
   {
+   "date": "2026-11-30",
+   "heure": "20h",
+   "type": "emission",
+   "titre": "Marine Tondelier invitée du journal de 20 heures",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [
+    "tondelier"
+   ],
+   "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html"
+  },
+  {
    "date": "2026-12-01",
    "heure": null,
    "type": "meeting",
