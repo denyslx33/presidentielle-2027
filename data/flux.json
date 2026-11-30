@@ -2,6 +2,20 @@
 "v": 4,
 "items": [
 {
+"t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
+"d": "2026-11-30T16:11:16Z",
+"qui": []
+},
+{
+"t": "Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères : « Les candidats à la présidentielle doivent s’engager à convoquer un référendum proposant d’instaurer un scrutin proportionnel et le vote à 16 ans »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/11/30/jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-les-candidats-a-la-presidentielle-doivent-s-engager-a-convoquer-un-referendum-proposant-d-instaurer-un-scrutin-proportionnel-et-le-vote-a-16-ans_6816652_3232.html",
+"d": "2026-11-30T16:00:11Z",
+"qui": []
+},
+{
 "t": "Référendums \"réguliers\", soutien à l'Ukraine, vote à 16 ans... Les mesures phares du programme de Dominique de Villepin pour la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/referendums-reguliers-soutien-a-l-ukraine-vote-a-16-ans-les-mesures-phares-du-programme-de-dominique-de-villepin-pour-la-presidentielle_AN-202611300581.html",
@@ -1810,28 +1824,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "« On m’a fait une réputation absurde de germanophobe » : pourquoi Jean-Luc Mélenchon est accusé d’avoir une obsession contre l’Allemagne",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/on-ma-fait-une-reputation-absurde-de-germanophobe-pourquoi-jean-luc-melenchon-est-accuse-davoir-une-obsession-contre-lallemagne-5528adb0-ea6e-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T17:47:09Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: \"Je pense que Raphaël Glucksmann va aller jusqu'au bout\", estime Ségolène Royal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-pense-que-raphael-glucksmann-va-aller-jusqu-au-bout-estime-segolene-royal_VN-202611270786.html",
-"d": "2026-11-27T17:36:45Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 2,
 "Libération": 17,
 "Le Figaro": 5,
@@ -1844,5 +1840,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T15:45:31Z"
+"maj": "2026-11-30T16:15:37Z"
 }
