@@ -5,17 +5,26 @@
 "t": "Glucksmann, Philippe, Lisnard : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T11:15:29Z",
+"d": "2026-11-30T11:30:29Z",
 "qui": [
 "glucksmann",
 "lisnard"
 ]
 },
 {
+"t": "Fête du Bruit 2027 à Saint-Nolff : Gaëtan Roussel, Ninho, Jean-Louis Aubert, Suzane et Tiakola en têtes d’affiche",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/festivals/fete-du-bruit/fete-du-bruit-2027-a-saint-nolff-gaetan-roussel-ninho-jean-louis-aubert-suzane-et-tiakola-en-tetes-daffiche-6d7ac10c-ec97-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-30T11:29:25Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html",
-"d": "2026-11-30T11:00:07Z",
+"d": "2026-11-30T11:00:06Z",
 "qui": [
 "melenchon"
 ]
@@ -1808,16 +1817,6 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "Campagne de Teddy Riner: \"C'est un exercice qu'il ne maîtrise pas, il apprend les codes\", pointe Céline Géraud, porte-parole de campagne de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-de-teddy-riner-c-est-un-exercice-qu-il-ne-maitrise-pas-il-apprend-les-codes-pointe-celine-geraud-porte-parole-de-campagne-de-gabriel-attal_VN-202611270708.html",
-"d": "2026-11-27T16:04:51Z",
-"qui": [
-"attal",
-"riner"
-]
 }
 ],
 "sources": {
@@ -1827,12 +1826,12 @@
 "Le Figaro": 6,
 "Le Parisien": 48,
 "20 Minutes": 12,
-"Ouest-France": 0,
-"BFMTV": 17,
+"Ouest-France": 1,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 22,
 "LCP": "erreur: TimeoutError",
 "RFI": 6
 },
-"maj": "2026-11-30T11:15:29Z"
+"maj": "2026-11-30T11:30:29Z"
 }
