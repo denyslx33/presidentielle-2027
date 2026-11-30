@@ -64,6 +64,26 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : « on va y arriver », Manon Aubry estime qu’un accord LFI-Les Écologistes est « en bonne voie »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-va-y-arriver-manon-aubry-estime-quun-accord-lfi-les-ecologistes-est-en-bonne-voie-30-11-2026-6UGWMV5335C5RNL442PJX5HIEM.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027 : « ça avance bien », Teddy Riner assure avoir déjà « à peu près » cent parrainages",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-avance-bien-teddy-riner-assure-avoir-deja-a-peu-pres-cent-parrainages-30-11-2026-LWCASZQ7JRBI5GKQYXKXLFPEMU.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
@@ -1808,24 +1828,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Position de Teddy Riner sur l'Ukraine: \"Sur des sujets complexes, il faut accepter la diversité des points de vue\", estime Ségolène Royal, ancienne ministre socialiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-position-de-teddy-riner-sur-l-ukraine-sur-des-sujets-complexes-il-faut-accepter-la-diversite-des-points-de-vue-estime-segolene-royal-ancienne-ministre-socialiste_VN-202611270744.html",
-"d": "2026-11-27T17:00:12Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027: \"On est sur un candidat neuf\", explique Christophe Naegelen, président du groupe LIOT à l’Assemblée, soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-on-est-sur-un-candidat-neuf-explique-christophe-naegelen-president-du-groupe-liot-a-l-assemblee-soutien-de-david-lisnard_VN-202611270742.html",
-"d": "2026-11-27T16:57:55Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1833,7 +1835,7 @@
 "franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 17,
@@ -1842,5 +1844,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T13:30:30Z"
+"maj": "2026-11-30T13:45:29Z"
 }
