@@ -5,10 +5,19 @@
 "t": "Glucksmann, Philippe, Lisnard : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T11:00:29Z",
+"d": "2026-11-30T11:15:29Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html",
+"d": "2026-11-30T11:00:07Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1809,18 +1818,11 @@
 "attal",
 "riner"
 ]
-},
-{
-"t": "Election présidentielle de 2027 : «Si la gauche fait campagne contre la gauche, elle sera coupable»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/election-presidentielle-de-2027-si-la-gauche-fait-campagne-contre-la-gauche-elle-sera-coupable-20261127_6ZUJYLYC5RHARIFBEZE5SAJLWI/",
-"d": "2026-11-27T15:50:08Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 5,
+"Le Monde": 7,
+"franceinfo": 4,
 "Libération": 17,
 "Le Figaro": 6,
 "Le Parisien": 48,
@@ -1832,5 +1834,5 @@
 "LCP": "erreur: TimeoutError",
 "RFI": 6
 },
-"maj": "2026-11-30T11:00:29Z"
+"maj": "2026-11-30T11:15:29Z"
 }
