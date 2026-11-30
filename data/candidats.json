@@ -83,6 +83,44 @@
    }
   },
   {
+   "id": "asselineau",
+   "nom": "François Asselineau",
+   "parti": "Union populaire républicaine (UPR)",
+   "role": "Fondateur et président de l'UPR, candidat en 2017.",
+   "annonce": "Candidat déclaré.",
+   "mesures": [
+    "Sortir de l'Union européenne, de l'euro et de l'OTAN"
+   ],
+   "source_mesures": {
+    "nom": "Public Sénat",
+    "url": "https://www.publicsenat.fr/article/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898"
+   },
+   "parrainages": {
+    "texte": "Aucun chiffre revendiqué. 524 parrainages en 2017, écarté en 2022 avec 293.",
+    "source": null,
+    "url": null
+   },
+   "finances": null,
+   "programme": {
+    "url": null,
+    "note": "Programme 2027 pas encore publié : ces positions viennent de ses déclarations publiques.",
+    "recap": null,
+    "themes": [
+     {
+      "theme": "Europe et international",
+      "mesures": [
+       "Sortir de l'Union européenne, de l'euro et de l'OTAN"
+      ]
+     }
+    ]
+   },
+   "bloc": "d",
+   "a_verifier": "Mesures tirées de sa campagne 2017 : vérifier qu'elles sont reprises en 2027.",
+   "vu_sondage": "2026-11-10",
+   "officiel": true,
+   "promu_auto": "2026-11-30"
+  },
+  {
    "id": "attal",
    "nom": "Gabriel Attal",
    "parti": "Renaissance",
@@ -1548,43 +1586,6 @@
   "Europe et international"
  ],
  "reserve": [
-  {
-   "id": "asselineau",
-   "nom": "François Asselineau",
-   "parti": "Union populaire républicaine (UPR)",
-   "role": "Fondateur et président de l'UPR, candidat en 2017.",
-   "annonce": "Candidat déclaré.",
-   "mesures": [
-    "Sortir de l'Union européenne, de l'euro et de l'OTAN"
-   ],
-   "source_mesures": {
-    "nom": "Public Sénat",
-    "url": "https://www.publicsenat.fr/article/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898"
-   },
-   "parrainages": {
-    "texte": "Aucun chiffre revendiqué. 524 parrainages en 2017, écarté en 2022 avec 293.",
-    "source": null,
-    "url": null
-   },
-   "finances": null,
-   "programme": {
-    "url": null,
-    "note": "Programme 2027 pas encore publié : ces positions viennent de ses déclarations publiques.",
-    "recap": null,
-    "themes": [
-     {
-      "theme": "Europe et international",
-      "mesures": [
-       "Sortir de l'Union européenne, de l'euro et de l'OTAN"
-      ]
-     }
-    ]
-   },
-   "bloc": "d",
-   "a_verifier": "Mesures tirées de sa campagne 2017 : vérifier qu'elles sont reprises en 2027.",
-   "vu_sondage": "2026-11-10",
-   "officiel": true
-  },
   {
    "id": "philippot",
    "nom": "Florian Philippot",
