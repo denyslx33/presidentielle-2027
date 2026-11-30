@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Après le « traître à la nation » de Fabien Roussel au PDG Patrick Pouyanné, TotalEnergies se défend",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266978-20261130-apres-traitre-nation-fabien-roussel-pdg-patrick-pouyanne-totalenergies-defend?at_medium=display&at_campaign=149",
+"d": "2026-11-30T17:37:59Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
@@ -255,7 +264,7 @@
 ]
 },
 {
-"t": "« François, reviens ! La France a besoin de toi ! » : 30 soutiens de François Hollande l’appellent à être candidat en 2027",
+"t": "Présidentielle 2027 : « François, reviens ! La France a besoin de toi ! », 30 soutiens de François Hollande l’appellent à être candidat",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/francois-reviens-la-france-a-besoin-de-toi-30-soutiens-de-francois-hollande-lappellent-a-etre-candidat-en-2027-30-11-2026-SALVF6OG2ZHSPH3CCSQYVYVAUY.php",
 "d": "2026-11-30T12:00:00Z",
@@ -1821,15 +1830,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"La porte n'est pas fermée\": Ségolène Royal n'exclut pas un ralliement de son mouvement à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/la-porte-n-est-pas-fermee-segolene-royal-n-exclut-pas-un-ralliement-de-son-mouvement-a-jean-luc-melenchon_AV-202611270874.html",
-"d": "2026-11-27T19:18:46Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1838,7 +1838,7 @@
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 52,
-"20 Minutes": 11,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 15,
 "France 24": 8,
@@ -1846,5 +1846,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T17:36:11Z"
+"maj": "2026-11-30T17:45:30Z"
 }
