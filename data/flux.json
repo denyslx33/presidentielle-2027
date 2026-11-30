@@ -5,7 +5,7 @@
 "t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T08:01:48Z",
+"d": "2026-11-30T08:15:34Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,23 @@
 "t": "DIRECT. Présidentielle 2027: Gérard Larcher réunit ce lundi soir les candidats de la droite et du centre pour trancher sur le mode de départage",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T07:58:16Z",
+"d": "2026-11-30T08:14:14Z",
+"qui": []
+},
+{
+"t": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T07:58:56Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T07:55:10Z",
 "qui": []
 },
 {
@@ -31,18 +47,11 @@
 "t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
-"d": "2026-11-30T07:47:45Z",
+"d": "2026-11-30T07:47:41Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T07:36:05Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : la présidente de La Réunion, Huguette Bello, soutiendra-t-elle à nouveau Jean-Luc Mélenchon ?",
@@ -283,7 +292,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : \"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+"t": "\"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-29T19:04:52Z",
@@ -1806,15 +1815,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Éric Zemmour placé sous le statut de témoin assisté dans une affaire de prêts à Reconquête",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266329-20261127-presidentielle-2027-eric-zemmour-place-sous-statut-temoin-assiste-affaire-prets-reconquete?at_medium=display&at_campaign=149",
-"d": "2026-11-27T14:36:46Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1828,8 +1828,8 @@
 "BFMTV": 18,
 "France 24": 9,
 "La Croix": 23,
-"LCP": 48,
+"LCP": 47,
 "RFI": 7
 },
-"maj": "2026-11-30T08:01:48Z"
+"maj": "2026-11-30T08:15:34Z"
 }
