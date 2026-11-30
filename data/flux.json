@@ -2,10 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : candidats, déclaration… Notre direct du lundi 30 novembre 2026",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T20:20:54Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Marine Tondelier annonce un accord de « coalition » avec LFI qui sera soumis au vote des adhérents",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
-"d": "2026-11-30T20:12:09Z",
+"d": "2026-11-30T20:12:07Z",
 "qui": [
 "tondelier"
 ],
@@ -36,18 +43,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Tondelier annonce un accord entre les Écologistes et LFI",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T19:50:41Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : l’écologiste Marine Tondelier annonce un accord de coalition avec Jean-Luc Mélenchon",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -55,15 +50,6 @@
 "qui": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "DIRECT. Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit favorable sur BFMTV à “un système de départage”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T19:41:27Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -100,6 +86,15 @@
 "d": "2026-11-30T17:37:59Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+"d": "2026-11-30T17:30:19Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1847,7 +1842,7 @@
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 2,
+"franceinfo": 1,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 51,
@@ -1859,5 +1854,5 @@
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T20:15:30Z"
+"maj": "2026-11-30T20:30:12Z"
 }
