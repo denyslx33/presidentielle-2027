@@ -5,10 +5,20 @@
 "t": "Glucksmann, Philippe, Lisnard : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T10:15:29Z",
+"d": "2026-11-30T10:30:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "Présidentielle : pourquoi LFI veut augmenter le plafond des dépenses des candidats",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
+"d": "2026-11-30T10:20:17Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1807,21 +1817,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Si vous attendez de moi que je sache tout, ça n'arrivera jamais\": Teddy Riner, candidat à l'élection présidentielle, veut rassembler \"une équipe de France pour remettre le bateau à flot\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-si-vous-attendez-de-moi-que-je-sache-tout-ca-n-arrivera-jamais-teddy-riner-candidat-a-l-election-presidentielle-veut-rassembler-une-equipe-de-france-pour-remettre-le-bateau-a-flot_VN-202611270699.html",
-"d": "2026-11-27T15:44:28Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 6,
-"Libération": 18,
+"franceinfo": 5,
+"Libération": 17,
 "Le Figaro": 6,
 "Le Parisien": 48,
 "20 Minutes": 12,
@@ -1830,7 +1831,7 @@
 "France 24": 9,
 "La Croix": 22,
 "LCP": 47,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-11-30T10:15:29Z"
+"maj": "2026-11-30T10:30:31Z"
 }
