@@ -1502,18 +1502,20 @@ function build(raw, extra) {
   const have = new Set(raw.filter((r) => r.tour === '1er Tour').map((r) => r.fin_enquete + '|' + r.nom_institut));
   const ext = extra.filter((r) => !have.has(r.fin_enquete + '|' + r.nom_institut)).map((r) => ({ ...r, manuel: true }));
   const agg = new Map();
+  let ordre = 0;
   for (const r of raw.concat(ext)) {
     if (r.tour !== '1er Tour' || r.fin_enquete < '2026-01-01' || EXCLUS.has(r.commanditaire)) continue;
     const v = parseFloat(r.intentions); if (isNaN(v)) continue;
     const k = r.fin_enquete + '|' + r.nom_institut + '|' + r.commanditaire;
     if (!agg.has(k)) agg.set(k, { date: r.fin_enquete, debut: r.debut_enquete || '', n: parseInt(r.echantillon) || 0, institut: r.nom_institut, commanditaire: r.commanditaire, manuel: !!r.manuel, src: r.source || '', c: new Map() });
-    const p = agg.get(k);
+    const p = agg.get(k); p.ord = ++ordre;
     if (!p.c.has(r.complete_name)) p.c.set(r.complete_name, { parti: r.parti, v: [], e: [] });
     p.c.get(r.complete_name).v.push(v); const er = parseFloat(r.erreur_sup); if (!isNaN(er)) p.c.get(r.complete_name).e.push(er);
   }
   const polls = [...agg.values()].map((p) => ({ ...p, key: p.date + '|' + p.institut,
     scores: [...p.c].map(([nom, o]) => { const v = o.v.reduce((a, b) => a + b, 0) / o.v.length; return { nom, parti: o.parti, v, e: o.e.length ? o.e.reduce((a, b) => a + b, 0) / o.e.length : marg(v, p.n) }; }) }));
-  polls.sort((a, b) => a.key < b.key ? 1 : -1);
+  // même date de fin : le dernier publié (ajouté en dernier) passe devant
+  polls.sort((a, b) => a.date !== b.date ? (a.date < b.date ? 1 : -1) : b.ord - a.ord);
   return polls;
 }
 
