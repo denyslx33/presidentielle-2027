@@ -117,7 +117,22 @@
 ]
 },
 "zemmour": "2026-11-27",
-"retailleau": "2026-11-27",
+"retailleau": {
+"d": "2026-11-30",
+"n": 1,
+"t": "2026-11-30T14:30+01:00",
+"w": [
+[
+"candidats",
+"centre",
+"droite",
+"gerard",
+"larcher",
+"lundi",
+"reunis"
+]
+]
+},
 "glucksmann": {
 "d": "2026-11-30",
 "n": 2,
