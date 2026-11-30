@@ -5,11 +5,25 @@
 "t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T09:00:36Z",
+"d": "2026-11-30T09:15:29Z",
 "qui": [
 "glucksmann",
 "lisnard"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Gérard Larcher réunit ce lundi soir les candidats de la droite et du centre pour trancher sur le mode de départage",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+"d": "2026-11-30T09:09:54Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T09:02:42Z",
+"qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : dîner autour de Gérard Larcher ; Teddy Riner ira « au bout »",
@@ -18,6 +32,16 @@
 "d": "2026-11-30T08:53:07Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "\"On va y arriver\": Manon Aubry affirme que l'accord entre LFI et les Écologistes est \"en bonne voie\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-va-y-arriver-manon-aubry-affirme-que-l-accord-lfi-et-les-ecologistes-est-en-bonne-voie_AN-202611300324.html",
+"d": "2026-11-30T08:51:59Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -45,20 +69,6 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T07:55:10Z",
-"qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027: Gérard Larcher réunit ce lundi soir les candidats de la droite et du centre pour trancher sur le mode de départage",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T07:50:47Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
@@ -1805,15 +1815,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Prêts consentis au parti Reconquête : Eric Zemmour placé sous le statut de témoin assisté",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/prets-consentis-au-parti-reconquete-eric-zemmour-place-sous-le-statut-de-temoin-assiste-20261127_QLJIEHRDZFEU3CPDABPUOLK25Y/",
-"d": "2026-11-27T15:28:10Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1824,11 +1825,11 @@
 "Le Parisien": 50,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 19,
 "France 24": 9,
-"La Croix": 23,
+"La Croix": 22,
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-11-30T09:00:36Z"
+"maj": "2026-11-30T09:15:29Z"
 }
