@@ -1,6 +1,98 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "items": [
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "attal",
+    "lisnard",
+    "philippe",
+    "retailleau"
+   ],
+   "texte": "Gérard Larcher réunit lundi soir Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trancher sur le mode de départage des candidats de la droite et du centre.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le ministère du Travail critique la réforme des retraites présentée par le RN, chiffres et scénario à l'appui.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Jordan Bardella, président du RN, est en visite aux Antilles.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+   "parti": true
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [],
+   "texte": "Les candidats sont interpellés sur 12 mesures pour une « alimentation saine, durable et choisie ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Selon franceinfo, des candidats ou possibles candidats à la présidentielle, dont David Lisnard et Matthieu Pigasse, ont déposé des noms de domaine.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/des-candidats-ou-possibles-candidats-a-l-election-presidentielle-ont-depose-des-noms-de-domaine-plusieurs-annees-avant-le-scrutin_8301561.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Invité du 20 heures de France 2, Teddy Riner assure qu'il ira « au bout » de sa candidature, qu'il présente comme une réponse à « un monde dangereux ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner affirme avoir « à peu près 100 » promesses de parrainage.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4266594-20261129-presidentielle-2027-teddy-riner-affirme-avoir-centaine-parrainages-president-crif-mefie-rn"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Jean-Louis Borloo assure n'avoir joué « aucun rôle » dans la candidature de Teddy Riner.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-a-la-presidentielle-jean-louis-borloo-ancien-ministre-assure-n-avoir-joue-aucun-role-dans-la-candidature-du-judoka_VN-202611290411.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel affirme que « notre pays est devenu dépendant à cause de personnages » comme Patrick Pouyanné, patron de TotalEnergies.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/parti-communiste-francais/notre-pays-est-devenu-dependant-a-cause-de-personnages-comme-lui-fabien-roussel-affirme-que-le-patron-de-total-energies-patrick-pouyanne-a-trahi-la-nation_AV-202611290410.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "zemmour"
+   ],
+   "texte": "Éric Zemmour se dit « le seul à vouloir l'union des droites ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html"
+  },
   {
    "date": "2026-11-29",
    "qui": [
@@ -453,96 +545,7 @@
    ],
    "texte": "Le programme de David Lisnard prévoit notamment une retraite par capitalisation obligatoire et moins de normes.",
    "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4266335-20261127-presidentielle-2027-capitalisation-obligatoire-moins-normes-resume-programme-david-lisnard?at_medium=display&at_campaign=149"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Christophe Naegelen, président du groupe LIOT à l'Assemblée, apporte son soutien à David Lisnard.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-on-est-sur-un-candidat-neuf-explique-christophe-naegelen-president-du-groupe-liot-a-l-assemblee-soutien-de-david-lisnard_VN-202611270742.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lisnard",
-    "lepen"
-   ],
-   "texte": "Le vice-président RN de l'Assemblée Sébastien Chenu tend la main à David Lisnard : « Il pourrait même embarquer avec nous ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-pourrait-meme-embarquer-avec-nous-sebastien-chenu-tend-la-main-a-david-lisnard-27-11-2026-TNIIP3FCBZEUTNMRSLG7T4PRDI.php"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe détaille ses propositions pour la natalité : fiscalité, allocation, logement, emploi et garde d'enfants.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-midi-eco-fiscalite-allocation-logement-emploi-garde-les-propositions-d-edouard-philippe-pour-la-natalite_VN-202611270539.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "riner"
-   ],
-   "texte": "À Béziers, Teddy Riner assure que son programme proposera « plus de sport à l'école ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-presente-son-programme-outre-mer-teddy-riner-en-deplacement-a-beziers-27-11-2026-EBTMQ2B3ZRCJVGQH37E24B5G5Y.php"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Sur les prisons, Teddy Riner déclare : « Il faut que les peines soient faites ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-prisons-il-faut-que-les-peines-soient-faites-on-a-un-devoir-de-securiser-la-population-qui-vit-a-l-exterieur-declare-teddy-riner-candidat-a-la-presidentielle_VN-202611270597.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "À Berlin, où il présente son livre, Jean-Luc Mélenchon se défend d'être germanophobe.",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Ségolène Royal n'exclut pas de soutenir Jean-Luc Mélenchon : « La porte n'est pas fermée ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-porte-n-est-pas-fermee-segolene-royal-n-exclut-pas-de-soutenir-jean-luc-melenchon-a-l-election-presidentielle_VN-202611270779.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel relance sa campagne avec un meeting, des millions de tracts et une opération de porte-à-porte.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-meeting-tracts-par-millions-porte-a-porte-geant-fabien-roussel-a-la-relance-27-11-2026-5Z75OVDU5RDC3IPDU26DBRE4ZA.php"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [],
-   "texte": "Les aéroports français plaident contre une éventuelle politique de « décroissance » du transport aérien après la présidentielle.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/economie/aeronautique/les-aeroports-francais-plaident-contre-une-eventuelle-politique-de-decroissance-apres-lelection-presidentielle-de-2027-c97754b0-ea7c-11f1-8e4e-f44a9b15a834"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen présente son programme pour les outre-mer : si elle est élue, elle « fera voter » une « grande loi programme » sur 12 ans.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-outre-mer-si-elle-est-elue-marine-le-pen-fera-voter-une-grande-loi-programme-sur-12-ans_VN-202611270470.html"
+   "url": "https://www.20minutes.fr/politique/4266335-20261127-presidentielle-2027-capitalisation-obligatoire-moins-normes-resume-programme-david-lisnard"
   }
  ]
 }
