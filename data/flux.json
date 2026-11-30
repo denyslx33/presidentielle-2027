@@ -215,6 +215,18 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : le RN accuse David Lisnard « de propos misogynes et orduriers » après des anciens tweets visant Marine Le Pen",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-accuse-david-lisnard-de-propos-misogynes-et-orduriers-apres-des-anciens-tweets-visant-marine-le-pen-30-11-2026-53PBXNNMRRCFVILHBHI426MX5Q.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
@@ -1815,17 +1827,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Quand il s'agit de l'Ukraine, il parle comme Jean-Luc Mélenchon et Marine Le Pen\", pointe Jérémie Patrier-Leitus, porte-parole d’Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-il-s-agit-de-l-ukraine-il-parle-comme-jean-luc-melenchon-et-marine-le-pen-pointe-jeremie-patrier-leitus-porte-parole-d-edouard-philippe_VN-202611270825.html",
-"d": "2026-11-27T18:08:35Z",
-"qui": [
-"lepen",
-"melenchon",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1833,7 +1834,7 @@
 "franceinfo": 2,
 "Libération": 17,
 "Le Figaro": 5,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1842,5 +1843,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T16:30:31Z"
+"maj": "2026-11-30T16:34:25Z"
 }
