@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T14:09:32Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Éco-régions, sortie \"progressive\" du nucléaire... Les principales mesures du programme de Jean-Luc Mélenchon pour une \"bifurcation écologique\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/eco-regions-sortie-progressive-du-nucleaire-les-principales-mesures-du-programme-de-jean-luc-melenchon-pour-une-bifurcation-ecologique_AN-202611300525.html",
+"d": "2026-11-30T14:09:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Une note du ministère du Travail étrille la réforme des retraites proposée par Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T14:00:21Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -247,15 +274,6 @@
 "d": "2026-11-30T06:17:28Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1810,22 +1828,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "«L’Ukraine, c’est pas notre guerre» : Teddy Riner et les faux-monnayeurs, par Daniel Schneidermann",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/opinions/lukraine-cest-pas-notre-guerre-teddy-riner-et-les-faux-monnayeurs-par-daniel-schneidermann-20261127_JVFRUTAQUVGUTMGYJLSM3MKE64/",
-"d": "2026-11-27T17:12:15Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Les aéroports français plaident contre une éventuelle politique de « décroissance » après l’élection présidentielle de 2027",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/aeronautique/les-aeroports-francais-plaident-contre-une-eventuelle-politique-de-decroissance-apres-lelection-presidentielle-de-2027-c97754b0-ea7c-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T17:10:40Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1837,10 +1839,10 @@
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T14:00:30Z"
+"maj": "2026-11-30T14:10:46Z"
 }
