@@ -2,6 +2,20 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le groupe Libertés, indépendants, outre-mer et territoires rattrapé par ses divisions à cinq mois du scrutin",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-groupe-libertes-independants-outre-mer-et-territoires-rattrape-par-ses-divisions-a-cinq-mois-du-scrutin_6816659_823448.html",
+"d": "2026-11-30T16:47:55Z",
+"qui": []
+},
+{
+"t": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T16:43:07Z",
+"qui": []
+},
+{
 "t": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130",
@@ -18,13 +32,6 @@
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
 "d": "2026-11-30T16:39:04Z",
-"qui": []
-},
-{
-"t": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T16:31:23Z",
 "qui": []
 },
 {
@@ -243,6 +250,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : François Hollande représentant du PS ? Raphaël Glucksmann est « notre candidat », répond Olivier Faure",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-francois-hollande-representant-du-ps-raphael-glucksmann-est-notre-candidat-repond-olivier-faure-30-11-2026-62YWW7J26VEWROQ3F44GMWVZHE.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1812,39 +1828,21 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "\"On le décidera collectivement\" : Ségolène Royal n'exclut pas de soutenir Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-le-decidera-collectivement-segolene-royal-n-exclut-pas-de-soutenir-jean-luc-melenchon_VN-202611270845.html",
-"d": "2026-11-27T18:47:13Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Fuite d’informations confidentielles vers le RN : Ambroise de Rancourt, le responsable du programme présidentiel de Marine Le Pen, soupçonné d’être le principal destinataire",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/11/27/ambroise-de-rancourt-le-responsable-du-programme-presidentiel-de-marine-le-pen-soupconne-d-etre-le-principal-destinataire-de-la-fuite-de-documents-de-beauvau-vers-le-rn_6815924_3224.html",
-"d": "2026-11-27T18:35:49Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": 9,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 23,
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T16:45:29Z"
+"maj": "2026-11-30T17:00:31Z"
 }
