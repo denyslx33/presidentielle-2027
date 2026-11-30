@@ -1830,8 +1830,8 @@
 "BFMTV": 18,
 "France 24": 9,
 "La Croix": 23,
-"LCP": 48,
+"LCP": "erreur: TimeoutError",
 "RFI": 7
 },
-"maj": "2026-11-30T02:30:30Z"
+"maj": "2026-11-30T04:00:31Z"
 }
