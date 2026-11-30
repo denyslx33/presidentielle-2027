@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Référendums \"réguliers\", soutien à l'Ukraine, vote à 16 ans... Les mesures phares du programme de Dominique de Villepin pour la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/referendums-reguliers-soutien-a-l-ukraine-vote-a-16-ans-les-mesures-phares-du-programme-de-dominique-de-villepin-pour-la-presidentielle_AN-202611300581.html",
+"d": "2026-11-30T15:34:03Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "Gaëtan Dussausaye, porte-parole RN: «Il y a une volonté de déstabiliser cette campagne, mais nous tiendrons bon»",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261130-ga%C3%ABtan-dussausaye-porte-parole-rn-il-y-a-une-volont%C3%A9-de-d%C3%A9stabiliser-cette-campagne-mais-nous-tiendrons-bon",
@@ -1819,15 +1828,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Quand vous critiquez davantage LFI que le bilan d'Emmanuel Macron qui est catastrophique, ça pose un problème\": Ségolène Royal charge Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-vous-critiquez-davantage-lfi-que-le-bilan-d-emmanuel-macron-qui-est-catastrophique-ca-pose-un-probleme-segolene-royal-charge-raphael-glucksmann_VN-202611270784.html",
-"d": "2026-11-27T17:35:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1844,5 +1844,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T15:15:30Z"
+"maj": "2026-11-30T15:45:31Z"
 }
