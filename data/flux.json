@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Larcher rassemble les prétendants de droite autour d’un dîner",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T13:20:03Z",
+"qui": []
+},
+{
 "t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -46,6 +53,17 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Lisnard, Philippe, Retailleau, Attal… Les candidats du centre et de la droite réunis lundi soir par Gérard Larcher",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lisnard-philippe-retailleau-attal-les-candidats-du-centre-et-de-la-droite-reunis-lundi-soir-par-gerard-larcher-30-11-2026-7MEXPA27XRGXXD4SQT7X2ZCHX4.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"attal",
+"lisnard",
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
@@ -82,13 +100,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T10:47:02Z",
-"qui": []
 },
 {
 "t": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
@@ -1815,15 +1826,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe",
-"d": "2026-11-27T16:48:40Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1840,5 +1842,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-11-30T13:15:30Z"
+"maj": "2026-11-30T13:30:30Z"
 }
