@@ -4,6 +4,61 @@
   {
    "date": "2026-11-30",
    "qui": [
+    "melenchon",
+    "tondelier"
+   ],
+   "texte": "Manon Aubry, eurodéputée LFI, affirme que l'accord entre La France insoumise et Les Écologistes est « en bonne voie ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/on-va-y-arriver-manon-aubry-affirme-que-l-accord-lfi-et-les-ecologistes-est-en-bonne-voie_AN-202611300324.html",
+   "parti": true
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [],
+   "texte": "Olivier Faure, premier secrétaire du PS, appelle François Hollande à dire « s'il est candidat ou non ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Un militant de la campagne de Raphaël Glucksmann est agressé à la sortie d'un marché, après avoir été traité de « sale gauchiste ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-traite-de-sale-gauchiste-un-militant-de-la-campagne-de-raphael-glucksmann-agresse-a-la-sortie-dun-marche-30-11-2026-SMJRXHI2BREOVNQODIXOD6RPPU.php"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Robert Ménard, maire de Béziers, promet de parrainer Teddy Riner s'il se rend en Ukraine.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bien-sur-que-cest-notre-guerre-robert-menard-promet-de-parrainer-teddy-riner-sil-se-rend-en-ukraine-30-11-2026-W45G2YBZ4BDFNEBX5AFRBZ2SGQ.php"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "La France insoumise veut augmenter le plafond des dépenses de campagne des candidats à la présidentielle.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
+   "parti": true
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Dans l'enquête pour détournement de fonds publics présumé au Havre, la lanceuse d'alerte assure que ce n'est pas « une vendetta » contre Édouard Philippe.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html"
+  },
+  {
+   "date": "2026-11-30",
+   "qui": [
     "attal",
     "lisnard",
     "philippe",
@@ -47,6 +102,31 @@
    "texte": "Selon franceinfo, des candidats ou possibles candidats à la présidentielle, dont David Lisnard et Matthieu Pigasse, ont déposé des noms de domaine.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/des-candidats-ou-possibles-candidats-a-l-election-presidentielle-ont-depose-des-noms-de-domaine-plusieurs-annees-avant-le-scrutin_8301561.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "attal"
+   ],
+   "texte": "Jad Zahab, porte-parole de Gabriel Attal, déclare : « Tous ceux qui refusent la primaire sont irresponsables ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jad-zahab-porte-parole-de-gabriel-attal-tous-ceux-qui-refusent-la-primaire-sont-irresponsables_VN-202611290332.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Julie Boillot, porte-parole d'Édouard Philippe, affirme que le candidat juge nécessaire « un rassemblement de la droite et du centre ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-dit-qu-il-faut-un-rassemblement-de-la-droite-et-du-centre-affirme-julie-boillot-porte-parole-du-candidat-horizons_VN-202611290335.html"
+  },
+  {
+   "date": "2026-11-29",
+   "qui": [],
+   "texte": "Les candidats à la présidentielle sont appelés à réformer le modèle de l'eau.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau-1146e7f6-ebd1-11f1-bb2d-c71dc7920c2a"
   },
   {
    "date": "2026-11-29",
@@ -459,93 +539,6 @@
    "texte": "Le porte-parole de David Lisnard, Thomas Elexhauser, détaille son programme pénal : 30 000 places de prison et 5 000 postes de greffiers et de juges.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-programme-de-david-lisnard-sur-la-politique-penale-nous-promettons-la-creation-de-30-000-places-de-prison-et-5-000-postes-de-greffiers-et-juges-detaille-thomas-elexhauser-son-porte-parole_VN-202611270827.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Ségolène Royal reproche à Raphaël Glucksmann de critiquer « davantage LFI que le bilan d'Emmanuel Macron » et estime qu'il « va aller jusqu'au bout ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-vous-critiquez-davantage-lfi-que-le-bilan-d-emmanuel-macron-qui-est-catastrophique-ca-pose-un-probleme-segolene-royal-charge-raphael-glucksmann_VN-202611270784.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "zemmour"
-   ],
-   "texte": "Éric Zemmour est placé sous le statut de témoin assisté dans l'enquête sur des prêts consentis au parti Reconquête.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau présente son programme pour l'enseignement supérieur et propose de supprimer Parcoursup.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/27/presidentielle-2027-bruno-retailleau-devoile-son-programme-pour-l-enseignement-superieur-en-souhaitant-la-suppression-de-parcoursup_6815889_6205049.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen propose, si elle est élue, d'obliger les journalistes à respecter le secret de l'instruction.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-contraindre-les-journalistes-a-respecter-le-secret-de-l-instruction_6815863_823448.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "attal",
-    "lisnard",
-    "philippe",
-    "retailleau"
-   ],
-   "texte": "Une réunion entre Édouard Philippe, Gabriel Attal, David Lisnard et Bruno Retailleau est prévue lundi 30 novembre au soir autour de Gérard Larcher.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/direct-presidentielle-2027-a-bruxelles-emmanuel-macron-tacle-la-drole-d-arrogance-de-marine-le-pen-et-reagit-aux-propos-de-teddy-riner_LN-202611270192.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "retailleau",
-    "lisnard"
-   ],
-   "texte": "Les Républicains ne sanctionneront pas les huit députés signataires d'une tribune en soutien à David Lisnard.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-presidentielle-lr-ne-sanctionnera-pas-les-huit-deputes-signataires-d-une-tribune-en-soutien-a-david-lisnard_AN-202611270580.html",
-   "parti": "Les Républicains"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "retailleau",
-    "lisnard"
-   ],
-   "texte": "Après le ralliement de huit députés LR à David Lisnard, Bruno Retailleau déclare : « Les débauchages, ça ne m'émeut pas ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-marine-le-pen-va-presenter-son-programme-pour-les-outre-mer-en-pleine-tourmente-sur-les-ecrits-antisemites-attribues-a-jordan-bardella_8302521.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Selon sa porte-parole Laurence Garnier, Bruno Retailleau sera candidat au premier tour si la primaire de la droite et du centre n'a pas lieu.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-si-la-primaire-n-a-pas-lieu-bruno-retailleau-portera-sa-candidature-au-premier-tour-assure-laurence-garnier-senatrice-lr-et-porte-parole-du-candidat-lr-a-l-election_VN-202611270577.html"
-  },
-  {
-   "date": "2026-11-27",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Le programme de David Lisnard prévoit notamment une retraite par capitalisation obligatoire et moins de normes.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4266335-20261127-presidentielle-2027-capitalisation-obligatoire-moins-normes-resume-programme-david-lisnard"
   }
  ]
 }
