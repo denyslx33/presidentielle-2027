@@ -2,6 +2,32 @@
 "v": 4,
 "items": [
 {
+"t": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130",
+"d": "2026-11-30T16:39:10Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Larcher rassemble les prétendants de droite autour d’un dîner",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T16:39:04Z",
+"qui": []
+},
+{
+"t": "Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle de 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T16:31:23Z",
+"qui": []
+},
+{
 "t": "Économie, droits des femmes, alliances… Ce qui sépare le RN de son allié espagnol Vox",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/economie-droits-des-femmes-alliances-ce-qui-separe-le-rn-de-son-allie-espagnol-vox",
@@ -98,13 +124,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Larcher rassemble les prétendants de droite autour d’un dîner",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T13:20:03Z",
-"qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
@@ -1811,27 +1830,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: les quatre candidats de la droite et du centre se réuniront lundi autour de Gérard Larcher pour trouver un mode de départage",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-quatre-candidats-de-la-droite-et-du-centre-se-reuniront-lundi-autour-de-gerard-larcher-pour-trouver-un-mode-de-departage_AN-202611270837.html",
-"d": "2026-11-27T18:26:53Z",
-"qui": []
-},
-{
-"t": "Programme de David Lisnard sur la politique pénale: \"Nous promettons la création de 30.000 places de prison et 5.000 postes de greffiers et juges\", détaille Thomas Elexhauser, son porte-parole",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-programme-de-david-lisnard-sur-la-politique-penale-nous-promettons-la-creation-de-30-000-places-de-prison-et-5-000-postes-de-greffiers-et-juges-detaille-thomas-elexhauser-son-porte-parole_VN-202611270827.html",
-"d": "2026-11-27T18:12:46Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 2,
+"franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 51,
@@ -1843,5 +1846,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T16:34:25Z"
+"maj": "2026-11-30T16:45:29Z"
 }
