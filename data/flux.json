@@ -5,11 +5,27 @@
 "t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T08:30:32Z",
+"d": "2026-11-30T08:45:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : dîner autour de Gérard Larcher ; Teddy Riner ira « au bout »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T08:40:27Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : le défilé des candidats dans les outre-mer, terres de suffrages convoités",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html",
+"d": "2026-11-30T08:30:09Z",
+"qui": []
 },
 {
 "t": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
@@ -43,15 +59,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-30T07:55:10Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : dîner autour de Gérard Larcher ; Teddy Riner ira « au bout »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T07:53:19Z",
-"qui": [
-"riner"
-]
 },
 {
 "t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
@@ -145,7 +152,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau...",
+"t": "EN DIRECT Présidentielle 2027 : Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
 "d": "2026-11-30T05:25:22Z",
@@ -196,7 +203,7 @@
 "t": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
-"d": "2026-11-30T04:00:12Z",
+"d": "2026-11-30T04:00:09Z",
 "qui": []
 },
 {
@@ -1807,20 +1814,11 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen prône une « autonomie économique » pour les territoires d’outre-mer et insiste sur leur importance stratégique",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/27/presidentielle-2027-marine-le-pen-prone-une-autonomie-economique-pour-les-territoires-d-outre-mer-et-insiste-sur-leur-importance-strategique_6815880_6205049.html",
-"d": "2026-11-27T15:04:58Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
-"franceinfo": 7,
+"Le Monde": 6,
+"franceinfo": 6,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 50,
@@ -1832,5 +1830,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-11-30T08:30:32Z"
+"maj": "2026-11-30T08:45:31Z"
 }
