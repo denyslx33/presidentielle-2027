@@ -2,7 +2,7 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Gérard Larcher rapporter que \"les divergences demeurent\" après la réunion des candidats de la droite et du centre",
+"t": "DIRECT. Présidentielle: Gérard Larcher rapporte que \"les divergences demeurent\" après la réunion des candidats de la droite et du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
 "d": "2026-11-30T22:29:31Z",
@@ -547,6 +547,15 @@
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Le prime de ma carrière dans le cinéma », Raphaël Glucksmann ironise sur son apparition dans « OSS 117 »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-prime-de-ma-carriere-dans-le-cinema-raphael-glucksmann-ironise-sur-son-apparition-dans-oss-117-30-11-2026-PMD5Q3YFFNC3XCB6W2N5ZGELIU.php",
+"d": "2026-11-30T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1839,15 +1848,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : soutien d’Édouard Philippe, Christelle Morançais « porte sur cette campagne un regard amer »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-dedouard-philippe-christelle-morancais-porte-sur-cette-campagne-un-regard-amer-0d03e192-e3fe-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-28T06:30:18Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1855,7 +1855,7 @@
 "franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 19,
@@ -1864,5 +1864,5 @@
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T22:42:12Z"
+"maj": "2026-11-30T22:45:37Z"
 }
