@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/",
+"d": "2026-11-30T21:22:37Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
@@ -107,6 +117,15 @@
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
 "d": "2026-11-30T20:20:54Z",
 "qui": []
+},
+{
+"t": "Présidentielle: Édouard Philippe \"disposé\" à évoquer \"un système de départage\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-dispose-a-evoquer-un-systeme-de-departage_VN-202611300834.html",
+"d": "2026-11-30T20:12:11Z",
+"qui": [
+"philippe"
+]
 },
 {
 "t": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
@@ -1827,23 +1846,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Stéphane Peu : «Tous les électeurs du RN sont racistes !»",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/l-atelier-politique/20261128-st%C3%A9phane-peu-tous-les-%C3%A9lecteurs-du-rn-sont-racistes",
-"d": "2026-11-28T06:00:49Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-28T05:00:32Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1854,11 +1856,11 @@
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 19,
 "France 24": 9,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T21:15:30Z"
+"maj": "2026-11-30T21:28:31Z"
 }
