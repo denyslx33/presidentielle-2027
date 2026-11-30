@@ -2,10 +2,46 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Gérard Larcher rapporte que \"les divergences demeurent\" après la réunion des candidats de la droite et du centre",
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Banquet du canon français: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\", déclare sur X, Raphaël Glucksmann, candidat PS à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
+"d": "2026-11-30T22:49:35Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle: Gérard Larcher rapporte que \"les divergences demeurent\" après la réunion des candidats de la droite et du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T22:29:31Z",
+"d": "2026-11-30T22:47:22Z",
 "qui": []
 },
 {
@@ -83,15 +119,6 @@
 "t": "Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit \"disposé\" à discuter d'\"un système de départage\" à certaines conditions",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-toujours-oppose-a-une-primaire-edouard-philippe-se-dit-dispose-a-discuter-d-un-systeme-de-departage-a-certaines-conditions_AN-202611300822.html",
-"d": "2026-11-30T20:38:38Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
 "d": "2026-11-30T20:38:38Z",
 "qui": [
 "philippe"
@@ -627,16 +654,6 @@
 ]
 },
 {
-"t": "\"On va y arriver\": Manon Aubry affirme que l'accord entre LFI et les Écologistes est \"en bonne voie\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-va-y-arriver-manon-aubry-affirme-que-l-accord-lfi-et-les-ecologistes-est-en-bonne-voie_AN-202611300324.html",
-"d": "2026-11-30T08:51:59Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : le défilé des candidats dans les outre-mer, terres de suffrages convoités",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html",
@@ -688,15 +705,6 @@
 "d": "2026-11-30T06:17:28Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1188,15 +1196,6 @@
 "d": "2026-11-29T08:00:42Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-11-29T07:54:03Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1858,11 +1857,11 @@
 "Le Parisien": 51,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 5
 },
-"maj": "2026-11-30T22:45:37Z"
+"maj": "2026-11-30T23:00:34Z"
 }
