@@ -5,10 +5,29 @@
 "t": "Lisnard, Philippe, Glucksmann : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T08:15:34Z",
+"d": "2026-11-30T08:30:32Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T08:24:36Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T08:16:39Z",
+"qui": [],
+"camp": [
+"glucksmann"
 ]
 },
 {
@@ -17,15 +36,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
 "d": "2026-11-30T08:14:14Z",
 "qui": []
-},
-{
-"t": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T07:58:56Z",
-"qui": [
-"philippe"
-]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
@@ -1806,15 +1816,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon en Allemagne : pour Die Linke, l’allié français qu’on préfère cacher",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/jean-luc-melenchon-en-allemagne-pour-die-linke-lallie-francais-quon-prefere-cacher-20261126_UDVDINBZPRCRDIN5S6WUHQGERQ/",
-"d": "2026-11-27T15:03:38Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1831,5 +1832,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-11-30T08:15:34Z"
+"maj": "2026-11-30T08:30:32Z"
 }
