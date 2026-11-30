@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T06:11:16Z",
+"qui": []
+},
+{
+"t": "David Lisnard, Mathieu Pigasse... Des candidats ou possibles candidats à l'élection présidentielle ont déposé des noms de domaine plusieurs années ou mois avant le scrutin",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/des-candidats-ou-possibles-candidats-a-l-election-presidentielle-ont-depose-des-noms-de-domaine-plusieurs-annees-avant-le-scrutin_8301561.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-11-30T06:03:45Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "« Si ça n’aboutit pas, j’espère que ça ne sera pas trop dur pour lui » : les sportifs réagissent à la candidature de Teddy Riner",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/judo/teddy-riner/si-ca-naboutit-pas-jespere-que-ca-ne-sera-pas-trop-dur-pour-lui-les-sportifs-reagissent-a-la-candidature-de-teddy-riner-b6cf554e-e9ad-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1798,39 +1814,21 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "ÉDITO. Marine Le Pen peut-elle finir par lâcher Jordan Bardella ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/edito-marine-le-pen-peut-elle-finir-par-lacher-jordan-bardella_8303214.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T14:09:09Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret des enquêtes",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-des-enquetes-0871f7f8-ea67-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-27T13:51:15Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 18,
 "France 24": 9,
-"La Croix": 22,
+"La Croix": 23,
 "LCP": 48,
 "RFI": 7
 },
-"maj": "2026-11-30T06:00:30Z"
+"maj": "2026-11-30T06:15:30Z"
 }
