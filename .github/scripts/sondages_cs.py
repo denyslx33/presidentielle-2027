@@ -243,7 +243,9 @@ def main():
                 for l in r["lignes"]:
                     w.writerow(l + [n["url"]])
             top = sorted({(l[7], l[9]) for l in r["lignes"] if l[6] == "H1"}, key=lambda x: -x[1])[:3]
-            alerte("Sondage ajouté automatiquement", f"{r['lignes'][0][2]}, fin {r['lignes'][0][1]} : " + ", ".join(f"{a} {b:g} %" for a, b in top))
+            j = r['lignes'][0][1].split("-")
+            fr = lambda v: f"{v:g}".replace(".", ",")
+            alerte("Sondage ajouté, à vérifier", f"{r['lignes'][0][2]} du {j[2]}/{j[1]}. En tête : " + ", ".join(f"{a} {fr(b)} %" for a, b in top) + ".")
         elif r["statut"] in ("rejeté", "illisible", "json invalide", "erreur"):
             alerte("Robot sondages : à vérifier", f"{n['titre']} : {r['statut']}. Mieux Voter prendra le relais.")
         essais.append(r)
