@@ -20,6 +20,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+"d": "2026-11-30T17:30:19Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Présidentielle 2027 : le responsable des parrainages dans l’équipe de Teddy Riner claque la porte",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-responsable-des-parrainages-dans-lequipe-de-teddy-riner-claque-la-porte-20261130_JVML7I6ED5A73NFFX2YAG5ELHQ/",
@@ -82,6 +91,16 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
+"d": "2026-11-30T16:18:34Z",
+"qui": [],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -296,15 +315,6 @@
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lukraine-a-ete-une-position-tres-surprenante-dans-la-difficulte-teddy-riner-perd-plusieurs-de-ses-soutiens-30-11-2026-35UEYUK5SVDEXEV2VSODNGBDFY.php",
 "d": "2026-11-30T12:00:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "DIRECT. Présidentielle: le site de campagne de Teddy Riner mis en ligne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
-"d": "2026-11-30T11:53:42Z",
 "qui": [
 "riner"
 ]
@@ -1820,15 +1830,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Défense, UE, rigueur budgétaire: comment Jean-Luc Mélenchon est-il perçu en Allemagne?",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261127-d%C3%A9fense-ue-rigueur-budg%C3%A9taire-comment-jean-luc-m%C3%A9lenchon-est-il-per%C3%A7u-en-allemagne",
-"d": "2026-11-27T17:28:01Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1845,5 +1846,5 @@
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-11-30T18:15:31Z"
+"maj": "2026-11-30T18:30:35Z"
 }
