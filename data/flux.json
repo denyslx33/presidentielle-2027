@@ -2,22 +2,56 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: Marine Tondelier annonce un accord avec La France insoumise",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
+"d": "2026-11-30T19:59:11Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle : écologistes et insoumis tombent d’accord sur une coalition",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
+"d": "2026-11-30T19:55:06Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Marine Tondelier annonce un accord entre les Écologistes et LFI",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T19:50:41Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : l’écologiste Marine Tondelier annonce un accord de coalition avec Jean-Luc Mélenchon",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-11-30T19:45:54Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "DIRECT. Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit favorable sur BFMTV à “un système de départage”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
 "d": "2026-11-30T19:41:27Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Présidentielle : écolos et insoumis tombent d’accord sur une coalition",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
-"d": "2026-11-30T19:38:36Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -103,13 +137,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Larcher rassemble les prétendants de droite autour d’un dîner",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T16:39:04Z",
-"qui": []
 },
 {
 "t": "Économie, droits des femmes, alliances… Ce qui sépare le RN de son allié espagnol Vox",
@@ -1813,24 +1840,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "REPLAY. \"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/direct-david-lisnard-les-secrets-d-une-percee-eclair-regardez-le-documentaire-de-franceinfo-consacre-aux-coulisses-de-l-entree-en-campagne-presidentielle-du-maire-de-cannes_8301420.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-27T20:45:15Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "LIGNE ROUGE - David Lisnard: les coulisses d'une percée éclair",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-david-lisnard-les-coulisses-d-une-percee-eclair_VN-202611270909.html",
-"d": "2026-11-27T20:37:38Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1840,12 +1849,12 @@
 "Le Figaro": 5,
 "Le Parisien": 51,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 15,
 "France 24": 8,
 "La Croix": 23,
 "LCP": 47,
-"RFI": 6
+"RFI": 5
 },
-"maj": "2026-11-30T19:43:05Z"
+"maj": "2026-11-30T20:00:37Z"
 }
