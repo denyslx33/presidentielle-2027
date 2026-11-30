@@ -5,10 +5,27 @@
 "t": "Glucksmann, Philippe, Lisnard : la bataille de la troisième place aura bien lieu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T10:45:29Z",
+"d": "2026-11-30T10:50:09Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-11-30T10:47:02Z",
+"qui": []
+},
+{
+"t": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
+"d": "2026-11-30T10:46:24Z",
+"qui": [],
+"camp": [
+"glucksmann"
 ]
 },
 {
@@ -52,13 +69,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
 "d": "2026-11-30T09:34:05Z",
-"qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T08:53:07Z",
 "qui": []
 },
 {
@@ -1806,19 +1816,10 @@
 "u": "https://www.liberation.fr/politique/election-presidentielle-de-2027-si-la-gauche-fait-campagne-contre-la-gauche-elle-sera-coupable-20261127_6ZUJYLYC5RHARIFBEZE5SAJLWI/",
 "d": "2026-11-27T15:50:08Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Capitalisation obligatoire, moins de normes… On vous résume le programme de David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266335-20261127-presidentielle-2027-capitalisation-obligatoire-moins-normes-resume-programme-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-11-27T15:44:50Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 5,
 "Libération": 17,
 "Le Figaro": 6,
@@ -1828,8 +1829,8 @@
 "BFMTV": 17,
 "France 24": 9,
 "La Croix": 22,
-"LCP": 47,
+"LCP": "erreur: TimeoutError",
 "RFI": 6
 },
-"maj": "2026-11-30T10:45:29Z"
+"maj": "2026-11-30T10:50:09Z"
 }
