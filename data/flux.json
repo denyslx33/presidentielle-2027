@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Visite de Jordan Bardella aux Antilles : un vote RN qui progresse malgré la faiblesse des structures locales du parti",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+"d": "2026-11-30T04:30:04Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "« Il passe de légende à clown » : pourquoi la candidature de Teddy Riner à la présidentielle divise-t-elle le monde du judo ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/judo/teddy-riner/il-passe-de-legende-a-clown-pourquoi-la-candidature-de-teddy-riner-a-la-presidentielle-divise-t-elle-le-monde-du-judo-d0599714-eb28-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1806,15 +1816,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard: comment le président réélu de l'AMF poursuit son ascension dans la course à la présidentielle?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-comment-le-president-reelu-de-l-amf-poursuit-son-ascension-dans-la-course-a-la-presidentielle_VN-202611270600.html",
-"d": "2026-11-27T13:41:26Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1831,5 +1832,5 @@
 "LCP": 48,
 "RFI": 7
 },
-"maj": "2026-11-30T04:15:29Z"
+"maj": "2026-11-30T04:45:29Z"
 }
