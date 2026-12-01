@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T18:44:07Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
+"t": "Pourquoi le déplacement de Marine Le Pen à Rome signe un rapprochement avec Giorgia Meloni",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
+"d": "2026-12-01T18:40:56Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : après l’accord entre LFI et Les Écologistes, pas de « ré-union » de la gauche en vue… pour le moment",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-laccord-entre-lfi-et-les-ecologistes-pas-de-re-union-de-la-gauche-en-vue-pour-le-moment-258b3a4e-ed68-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -9,18 +30,6 @@
 "qui": [],
 "camp": [
 "melenchon",
-"tondelier"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T17:56:52Z",
-"qui": [
-"melenchon"
-],
-"camp": [
 "tondelier"
 ]
 },
@@ -1877,20 +1886,11 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle: Teddy Riner annonce avoir \"à peu près 100\" promesses de parrainages",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
-"d": "2026-11-29T21:34:38Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 15,
 "Le Figaro": 7,
 "Le Parisien": 57,
@@ -1902,5 +1902,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T18:28:39Z"
+"maj": "2026-12-01T18:45:30Z"
 }
