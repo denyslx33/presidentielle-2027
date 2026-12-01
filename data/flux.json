@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T10:02:45Z",
+"d": "2026-12-01T10:15:35Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T10:02:45Z",
+"d": "2026-12-01T10:15:35Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T10:02:45Z",
+"d": "2026-12-01T10:15:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,8 +31,18 @@
 "t": "Jean-Noël Barrot étrille Mélenchon et son discours « honteux » sur l’Allemagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/jean-noel-barrot-etrille-melenchon-et-son-discours-honteux-sur-lallemagne-01-12-2026-HX77CMFH5NESZHIOMLYRV45C64.php",
-"d": "2026-12-01T10:02:45Z",
+"d": "2026-12-01T10:15:35Z",
 "qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+"d": "2026-12-01T10:13:52Z",
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -40,10 +50,19 @@
 "t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T10:01:53Z",
+"d": "2026-12-01T10:08:02Z",
 "qui": [
 "melenchon",
 "tondelier"
+]
+},
+{
+"t": "«Ses propos remettant en cause l’aide à l’Ukraine constituent une ligne rouge» : une visite de Teddy Riner annulée par un maire des Yvelines",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/ses-propos-remettant-en-cause-laide-a-lukraine-constituent-une-ligne-rouge-une-visite-de-teddy-riner-annulee-par-un-maire-des-yvelines-20261201_7VOME4NN2NB5JK226ZHRESHTUE/",
+"d": "2026-12-01T10:02:06Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -167,16 +186,6 @@
 "u": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
 "d": "2026-12-01T09:06:34Z",
 "qui": []
-},
-{
-"t": "\"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-jordan-bardella_8308251.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:04:18Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
@@ -417,16 +426,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DOCUMENT FRANCEINFO. Jordan Bardella continue de contester \"formellement les accusations de Mediapart\" sur des écrits antisémites et assure n'avoir \"jamais douté\" de sa stratégie de défense",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T05:15:11Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1874,17 +1873,17 @@
 ],
 "sources": {
 "Le Monde": 11,
-"franceinfo": 9,
+"franceinfo": "erreur: HTTPError",
 "Libération": 15,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 15,
-"Ouest-France": 1,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 20,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 23,
-"LCP": 47,
-"RFI": 6
+"LCP": 48,
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-01T10:02:45Z"
+"maj": "2026-12-01T10:15:35Z"
 }
