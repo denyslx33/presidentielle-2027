@@ -2,20 +2,20 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T12:14:05Z",
-"qui": []
-},
-{
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen va rencontrer la Première ministre italienne, Giorgia Meloni, dimanche à Rome",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T12:10:34Z",
+"d": "2026-12-01T12:25:54Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T12:15:29Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
@@ -147,16 +147,6 @@
 "qui": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "Il a été paraphé mardi, après douze jours de travail : ce que contient l’accord des Écologistes avec la France insoumise",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/decryptage/il-a-ete-paraphe-mardi-apres-douze-jours-de-travail-ce-que-contient-laccord-des-ecologistes-avec-la-france-insoumise-ecee3a8a-ed65-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T11:26:32Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1877,6 +1867,16 @@
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
+"d": "2026-11-29T02:45:22Z",
+"qui": [
+"attal",
+"philippe"
+]
 }
 ],
 "sources": {
@@ -1885,13 +1885,13 @@
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 53,
-"20 Minutes": 15,
-"Ouest-France": 1,
+"20 Minutes": 14,
+"Ouest-France": 0,
 "BFMTV": 19,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T12:15:36Z"
+"maj": "2026-12-01T12:30:29Z"
 }
