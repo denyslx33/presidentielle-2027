@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T06:30:31Z",
+"d": "2026-12-01T06:45:37Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,8 +14,17 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T06:30:31Z",
+"d": "2026-12-01T06:45:37Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : soutien d’Edouard Philippe, Franck Leroy appelle l’État « à remettre de l’ordre dans ses finances »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-dedouard-philippe-franck-leroy-appelle-letat-a-remettre-de-lordre-dans-ses-finances-ae83dbf8-ec9b-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T06:30:22Z",
+"qui": [
+"philippe"
+]
 },
 {
 "t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
@@ -43,51 +52,6 @@
 "d": "2026-12-01T05:39:03Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -151,12 +115,15 @@
 "qui": []
 },
 {
-"t": "Marine Tondelier ouvre la voie à son retrait de la présidentielle de 2027",
+"t": "Présidentielle 2027 : Marine Tondelier ouvre la voie au retrait de sa candidature après avoir trouvé un accord de « coalition » avec LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html",
-"d": "2026-12-01T04:00:13Z",
+"d": "2026-12-01T04:00:05Z",
 "qui": [
 "tondelier"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -201,6 +168,33 @@
 "attal",
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -304,6 +298,15 @@
 "d": "2026-11-30T20:38:38Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T20:28:15Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -512,6 +515,16 @@
 ]
 },
 {
+"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
+"d": "2026-11-30T16:18:34Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
@@ -569,6 +582,15 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-11-30T13:54:07Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1830,20 +1852,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: \"Qu'est-ce que vous pensez que je fais?\", François Hollande assume de mettre \"les deux pieds\" dans la campagne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-qu-est-ce-que-vous-pensez-que-je-fais-francois-hollande-assume-de-mettre-les-deux-pieds-dans-la-campagne_VN-202611280249.html",
-"d": "2026-11-28T10:45:04Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: \"Au mois de janvier ou février, il y aura une prise de décision\", déclare François Hollande sur sa potentielle candidature",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-au-mois-de-janvier-il-y-aura-une-prise-de-decision-declare-francois-hollande-sur-sa-potentielle-candidature_VN-202611280247.html",
-"d": "2026-11-28T10:42:34Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1853,12 +1861,12 @@
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": 8,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T06:30:31Z"
+"maj": "2026-12-01T06:45:37Z"
 }
