@@ -2,6 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : que contient l’accord de coalition entre les écologistes et les insoumis ?",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-que-contient-l-accord-de-coalition-entre-les-ecologistes-et-les-insoumis-20261201",
+"d": "2026-12-01T16:56:29Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: l’impossible compromis entre les candidats de la droite et du centre",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-l-impossible-compromis-entre-les-candidats-de-la-droite-et-du-centre",
+"d": "2026-12-01T16:53:57Z",
+"qui": []
+},
+{
+"t": "« Un débat noble » : interpellé sur le droit de vote à 16 ans, Sébastien Lecornu exclut l’idée avant la présidentielle 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/un-debat-noble-interpelle-sur-le-droit-de-vote-a-16-ans-sebastien-lecornu-exclut-lidee-avant-la-presidentielle-2027-64e9211c-ed93-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T16:48:56Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a \"aucune chance d'arriver au pouvoir\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
@@ -163,6 +187,18 @@
 "d": "2026-12-01T14:46:11Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T14:40:26Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
 ]
 },
 {
@@ -444,15 +480,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T11:33:00Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1857,34 +1884,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Le porte-parole du PS affirme que Glucksmann serait prêt à soutenir François Hollande",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266588-20261129-presidentielle-2027-porte-parole-ps-affirme-glucksmann-pret-soutenir-francois-hollande?at_medium=display&at_campaign=149",
-"d": "2026-11-29T15:10:28Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Budget 2027: Sébastien Chenu affirme que le RN \"ne s'interdit rien\" concernant la censure tout en \"gardant en tête l'esprit de responsabilité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/budget-2027-sebastien-chenu-affirme-que-le-rn-ne-s-interdit-rien-concernant-la-censure-tout-en-gardant-en-tete-l-esprit-de-responsabilite_AD-202611290298.html",
-"d": "2026-11-29T14:28:17Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen dénonce une \"bande d'extrême gauche qui pourrit la vie des braves gens\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-marine-le-pen-denonce-une-bande-d-extreme-gauche-qui-pourrit-la-vie-des-braves-gens_VN-202611290274.html",
-"d": "2026-11-29T13:42:54Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1895,11 +1894,11 @@
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 18,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-01T16:45:31Z"
+"maj": "2026-12-01T17:00:35Z"
 }
