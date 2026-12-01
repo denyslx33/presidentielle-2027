@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T10:30:30Z",
+"d": "2026-12-01T10:45:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T10:30:30Z",
+"d": "2026-12-01T10:45:30Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T10:30:30Z",
+"d": "2026-12-01T10:45:30Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,7 +31,7 @@
 "t": "Jean-Noël Barrot étrille Mélenchon et son discours « honteux » sur l’Allemagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/jean-noel-barrot-etrille-melenchon-et-son-discours-honteux-sur-lallemagne-01-12-2026-HX77CMFH5NESZHIOMLYRV45C64.php",
-"d": "2026-12-01T10:30:30Z",
+"d": "2026-12-01T10:45:30Z",
 "qui": [
 "melenchon"
 ]
@@ -40,10 +40,32 @@
 "t": "Présidentielle 2027 : nucléaire, ISF, sortie de l’Otan… Que contient le projet d’accord « historique » entre LFI et Les Écologistes ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nucleaire-isf-sortie-de-lotan-que-contient-le-projet-daccord-historique-entre-lfi-et-les-ecologistes-01-12-2026-II6KZ2U2MJDCPGVY7QTNRHQMEY.php",
-"d": "2026-12-01T10:30:30Z",
+"d": "2026-12-01T10:45:30Z",
 "qui": [],
 "camp": [
 "melenchon",
+"tondelier"
+]
+},
+{
+"t": "Après l’agression d’Éric Zemmour lors de la campagne présidentielle de 2022, un homme condamné à huit mois de prison ferme",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/eric-zemmour/apres-lagression-deric-zemmour-lors-de-la-campagne-presidentielle-de-2022-un-homme-condamne-a-huit-mois-de-prison-ferme-fc0a4f26-ed70-11f1-a537-0ce2713191ee?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T10:38:04Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Les Écologistes font \"allégeance au programme présidentiel de Jean-Luc Mélenchon\", affirme Laurence Rossignol, sénatrice PS et porte-parole de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-ecologistes-font-allegeance-au-programme-presidentiel-de-jean-luc-melenchon-affirme-laurence-rossignol-senatrice-ps-et-porte-parole-de-raphael-glucksmann_VN-202612010421.html",
+"d": "2026-12-01T10:30:17Z",
+"qui": [
+"glucksmann",
+"melenchon"
+],
+"camp": [
 "tondelier"
 ]
 },
@@ -1850,42 +1872,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Jean-Luc Mélenchon est dans une stratégie d'aspiration\", observe Laurence Sailliet, ancienne eurodéputée LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-est-dans-une-strategie-d-aspiration-observe-laurence-sailliet-ancienne-eurodeputee-lr_VN-202611280404.html",
-"d": "2026-11-28T19:05:50Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "\"Je ne veux pas vous entendre vous plaindre\": Marine Le Pen appelle les jeunes du RN à ne \"jamais se présenter comme des victimes\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-appelle-les-jeunes-du-rn-a-ne-jamais-se-presenter-comme-des-victimes_AD-202611280399.html",
-"d": "2026-11-28T18:54:19Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 11,
+"Le Monde": 10,
 "franceinfo": 9,
 "Libération": 15,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 15,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-12-01T10:30:30Z"
+"maj": "2026-12-01T10:45:30Z"
 }
