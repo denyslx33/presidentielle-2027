@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a \"aucune chance d'arriver au pouvoir\"",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+"d": "2026-12-01T16:41:34Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
 "t": "Présidentielle 2027. Guerre en Ukraine, Europe, OTAN… L’international au cœur du protocole d’accord entre les Écologistes et LFI",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-guerre-en-ukraine-europe-otan-linternational-au-cur-du-protocole-daccord-entre-les-ecologistes-et-lfi-72b51c3a-ed9b-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -17,18 +27,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-climatique-on-ne-peut-pas-demander-les-memes-efforts-a-des-personnes-qui-n-ont-pas-les-memes-revenus-affirme-marine-tondelier_VN-202612010679.html",
 "d": "2026-12-01T16:18:55Z",
 "qui": [
-"tondelier"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T16:14:36Z",
-"qui": [
-"melenchon"
-],
-"camp": [
 "tondelier"
 ]
 },
@@ -430,6 +428,15 @@
 ]
 },
 {
+"t": "Qui est David Lisnard, le candidat de droite qui chamboule la campagne ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/podcasts/code-source/qui-est-david-lisnard-le-candidat-de-droite-qui-chamboule-la-campagne-01-12-2026-5CKO6H66D5CJHBSLGWOBMB3V64.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -437,6 +444,15 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T11:33:00Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -533,6 +549,18 @@
 ]
 },
 {
+"t": "\"La trahison serait d'abandonner toutes celles et ceux qui seraient les premières victimes du RN\": Léa Balage El Mariky, députée Les Écologistes, sur l'accord avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-trahison-serait-d-abandonner-toutes-celles-et-ceux-qui-seraient-les-premieres-victimes-du-rn-lea-balage-el-mariky-deputee-les-ecologistes-sur-l-accord-avec-lfi_VN-202612010412.html",
+"d": "2026-12-01T10:24:40Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -608,6 +636,16 @@
 ]
 },
 {
+"t": "Accord de coalition entre les Écologistes et LFI: la réaction de Yannick Jadot",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-de-coalition-entre-les-ecologistes-et-lfi-la-reaction-de-yannick-jadot_VN-202612010371.html",
+"d": "2026-12-01T09:28:11Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: la mairie écologiste de Carrière-sous-Poissy annule une visite de Teddy Riner après ses positions sur l'Ukraine",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-mairie-ecologiste-de-carriere-sous-poissy-annule-une-visite-de-teddy-riner-apres-ses-positions-sur-l-ukraine_AD-202612010368.html",
@@ -666,6 +704,16 @@
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-01T09:01:13Z",
 "qui": []
+},
+{
+"t": "Coalition gouvernementale, 95 circonscriptions, Ukraine... Que contient l'accord entre LFI et les Écologistes?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/coalition-gouvernementale-95-circonscriptions-ukraine-que-contient-l-accord-entre-lfi-et-les-ecologistes_AN-202612010347.html",
+"d": "2026-12-01T08:56:02Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "François Hollande \"abîme son camp\" et \"doit arrêter de semer la confusion partout\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
@@ -1837,54 +1885,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Budget 2027: opposé à une loi spéciale, Sébastien Lecornu (RN) estime pour autant que \"voter ce budget, c'est hors de question\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-oppose-a-une-loi-speciale-sebastien-lecornu-rn-estime-pour-autant-que-voter-ce-budget-c-est-hors-de-question_VN-202611290245.html",
-"d": "2026-11-29T12:26:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Canon français, meeting du RN perturbé... Sébastien Chenu était l'invité de BFM Politique",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-canon-francais-meeting-du-rn-perturbe-sebastien-chenu-etait-l-invite-de-bfm-politique_VN-202611290242.html",
-"d": "2026-11-29T12:02:19Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal veut des « modalités de départage » avant Noël et met en garde Édouard Philippe",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-veut-des-modalites-de-departage-avant-noel-et-met-en-garde-edouard-philippe-29-11-2026-D44CY5WWZBD7XLZQTDX3P7VYNA.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"attal",
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je sais dans quoi je me suis engagé », déclare Teddy Riner au 20 Heures de France 2",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-attendue-dans-la-vienne-teddy-riner-va-sexprimer-a-20-heures-29-11-2026-36HCP6HNNVG3ZPS3AI2OSQ6HUU.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Autain, Corbière, Garrido… se rapprochent de Mélenchon : le retour vers l’avant de « L’Après »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/autain-corbiere-garrido-se-rapprochent-de-melenchon-le-retour-vers-lavant-de-lapres-29-11-2026-XGQOYRLVPFF37CGJJD6GEDXBME.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1895,11 +1895,11 @@
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"BFMTV": 18,
+"France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T16:30:31Z"
+"maj": "2026-12-01T16:45:31Z"
 }
