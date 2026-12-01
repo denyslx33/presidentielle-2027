@@ -2,6 +2,16 @@
  "maj": "2026-12-01",
  "items": [
   {
+   "date": "2026-12-01",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen va rencontrer Giorgia Meloni à Rome.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true
+  },
+  {
    "date": "2026-11-30",
    "qui": [
     "lisnard"
