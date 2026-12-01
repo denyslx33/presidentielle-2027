@@ -1,7 +1,8 @@
 """« L'essentiel » écrit sans Claude.
 Regroupe les titres du fil d'actu qui parlent du même fait (au moins 2 médias différents),
-demande à l'IA gratuite de Cloudflare une phrase neutre qui résume le fait, puis vérifie la phrase :
-pas de chiffre de sondage, pas de tiret, aucun nom propre absent des titres, longueur raisonnable.
+et publie le TITRE EXACT du média le plus fiable du groupe, avec son nom. Aucune phrase n'est écrite par une IA :
+rien ne peut être inventé. Garde-fous : au moins 3 médias différents sur le même fait, pas de direct, vidéo,
+tribune ou édito, pas de sondage ni de pourcentage, et le candidat doit être nommé dans le titre retenu.
 
 Mode ESSAI (par défaut) : écrit dans data/actu-essai.json, l'appli ne change pas.
 Mode PUBLIER (ACTU_PUBLIER=1) : ajoute en tête de data/actu.json."""
@@ -90,6 +91,21 @@ def phrase_ok(p, titres):
     return None
 
 
+EXCLU = re.compile(r"\b(direct|en direct|live|vid[eé]o|replay|podcast|tribune|[eé]dito|chronique|opinion|billet|humeur|quiz|sondage|barom[eè]tre)\b", re.I)
+
+
+def titre_ok(it):
+    t, u = it["t"], it["u"].lower()
+    if EXCLU.search(t) or any(x in u for x in ("/direct", "direct-", "/video", "video-", "/live", "/podcast", "/opinion", "/tribune", "/idees/", "/debats/", "/editorial")):
+        return False
+    # format tribune ou interview : « Nom, fonction : « … » »
+    if re.match(r"^[^:«»]{3,80}, [^:«»]{3,60} ?: ?«", t):
+        return False
+    if "%" in t or re.search(r"\bpour ?cent\b", norm(t)):
+        return False
+    return 25 <= len(t) <= 200
+
+
 def noms():
     c = json.load(open("data/candidats.json", encoding="utf-8"))
     out = {}
@@ -104,8 +120,6 @@ NOMS = {}
 
 def main():
     NOMS.update(noms())
-    if not (API and TOK):
-        print("PUSH_API ou SEND_TOKEN manquant"); return
     flux = json.load(open("data/flux.json", encoding="utf-8")).get("items", [])
     actu = json.load(open("data/actu.json", encoding="utf-8"))
     try:
@@ -119,30 +133,26 @@ def main():
     nouveaux = []
     for g in sorted(groupes(recents), key=lambda g: -len({i["s"] for i in g["items"]})):
         sources = {i["s"] for i in g["items"]}
-        if len(sources) < 2:
-            continue
         if not TEST and (any(i["u"] in deja_urls for i in g["items"]) or any(len(g["mots"] & m) >= 4 for m in deja_mots)):
             continue
-        if TEST:
-            print("TITRES :", " / ".join(i["t"][:90] for i in g["items"][:4]))
-        titres = [i["t"] for i in g["items"]][:5]
-        try:
-            p = ia(SYSTEM, "Titres :\n" + "\n".join("- " + t for t in titres)).strip()
-        except Exception as e:
-            print("IA indisponible :", e); break
-        pb = phrase_ok(p, titres)
-        print(("OK  " if not pb else "NON ") + (pb or ""), "|", p, "|", len(sources), "médias")
-        if pb:
+        if len(sources) < 3:
             continue
-        # Candidats réellement cités dans la phrase, et article le plus proche de la phrase
-        qui = [c for c in sorted(g["qui"]) if NOMS.get(c) and NOMS[c] in norm(p)]
-        if not qui:
-            print("NON aucun candidat cité dans la phrase"); continue
-        mp = mots(p)
-        proches = [i for i in g["items"] if len(mots(i["t"]) & mp) >= 2 and set(i.get("qui", [])) & set(qui)] or g["items"]
-        ref = sorted(proches, key=lambda i: (-len(mots(i["t"]) & mp) // 2, PRIO.index(i["s"]) if i["s"] in PRIO else 99, i["d"]))[0]
+        bons = [i for i in g["items"] if titre_ok(i)]
+        # le titre doit nommer un candidat du groupe
+        cands = []
+        for i in bons:
+            q = [c for c in i.get("qui", []) if NOMS.get(c) and NOMS[c] in norm(i["t"])]
+            # confirmé : au moins 2 AUTRES médias racontent le même fait que ce titre précis
+            autres = {j["s"] for j in g["items"] if j["s"] != i["s"] and len(mots(j["t"]) & mots(i["t"])) >= 3}
+            if q and len(autres) >= 2:
+                cands.append((i, q))
+        if not cands:
+            print("NON pas de titre utilisable |", " / ".join(i["t"][:70] for i in g["items"][:3])); continue
+        ref, qui = sorted(cands, key=lambda x: (PRIO.index(x[0]["s"]) if x[0]["s"] in PRIO else 99, x[0]["d"]))[0]
+        p = re.sub(r"\s+", " ", ref["t"]).strip()
+        print("OK  |", p, "|", ref["s"], "|", len(sources), "médias")
         jour = dt.datetime.fromisoformat(ref["d"].replace("Z", "+00:00")).astimezone(PARIS).date().isoformat()
-        nouveaux.append({"date": jour, "qui": qui, "texte": p, "source": ref["s"], "url": ref["u"], "auto": True})
+        nouveaux.append({"date": jour, "qui": qui, "texte": p, "source": ref["s"], "url": ref["u"], "auto": True, "titre": True})
         deja_mots.append(mots(p))
         if len(nouveaux) >= 5:
             break
