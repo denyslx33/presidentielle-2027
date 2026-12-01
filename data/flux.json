@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T06:15:30Z",
+"d": "2026-12-01T06:30:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T06:15:30Z",
+"d": "2026-12-01T06:30:31Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T05:50:11Z",
+"d": "2026-12-01T06:04:36Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -43,6 +43,51 @@
 "d": "2026-12-01T05:39:03Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -124,11 +169,16 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : les « divergences » demeurent entre les candidats du centre et de la droite à l’issue d’une réunion autour de Gérard Larcher",
+"t": "Présidentielle 2027 : les « divergences » demeurent entre Gabriel Attal, Edouard Philippe, Bruno Retailleau et David Lisnard après une réunion au Sénat, constate Gérard Larcher",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-les-divergences-demeurent-entre-les-candidats-du-centre-et-de-la-droite-a-l-issue-d-une-reunion-autour-de-gerard-larcher_6816880_823448.html",
 "d": "2026-12-01T02:31:56Z",
-"qui": []
+"qui": [
+"attal",
+"lisnard",
+"philippe",
+"retailleau"
+]
 },
 {
 "t": "Présidentielle 2027: Marine Tondelier annonce un «accord de coalition» avec LFI",
@@ -154,31 +204,11 @@
 ]
 },
 {
-"t": "Gabriel Attal",
+"t": "Présidentielle 2027: Gérard Larcher acte que les \"divergences\" sur une possible primaire \"demeurent\" entre candidats de la droite et du centre",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/les-divergences-entre-les-participants-demeurent-gerard-larcher-s-exprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre_AN-202611300913.html",
 "d": "2026-11-30T22:52:08Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"philippe"
-]
+"qui": []
 },
 {
 "t": "Banquet du canon français: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\", déclare sur X, Raphaël Glucksmann, candidat PS à la présidentielle",
@@ -274,15 +304,6 @@
 "d": "2026-11-30T20:38:38Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T20:28:15Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -491,16 +512,6 @@
 ]
 },
 {
-"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
-"d": "2026-11-30T16:18:34Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
 "t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
@@ -558,15 +569,6 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-11-30T13:54:07Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1847,7 +1849,7 @@
 "sources": {
 "Le Monde": 10,
 "franceinfo": 6,
-"Libération": 17,
+"Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
@@ -1858,5 +1860,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T06:15:30Z"
+"maj": "2026-12-01T06:30:31Z"
 }
