@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Glucksmann propose des « couscous de la République » pour contrer le Canon français",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267123-20261201-presidentielle-2027-glucksmann-propose-couscous-republique-contrer-canon-francais?at_medium=display&at_campaign=149",
+"d": "2026-12-01T12:58:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Élus locaux, associations, clubs de sport… Candidatez au Prix de la démocratie 2027 et défendez le vivre ensemble",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/democratie/elus-locaux-associations-clubs-de-sport-avec-le-prix-de-la-democratie-2027-defendons-le-vivre-ensemble-435c1ae4-bd6f-11f1-81a4-4fea3020cab7?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T12:56:18Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : l’intégralité du protocole d’accord entre La France insoumise et Les Ecologistes",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
@@ -1859,39 +1875,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: la soirée de lancement du mouvement de jeunesse de Marine Le Pen perturbée par des militants antifascistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-perturbee-par-des-militants-antifascistes_VN-202611290094.html",
-"d": "2026-11-29T05:15:21Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html",
-"d": "2026-11-29T05:00:37Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 53,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 19,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T12:45:31Z"
+"maj": "2026-12-01T13:00:31Z"
 }
