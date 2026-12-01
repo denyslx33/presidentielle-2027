@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-lfi-plaide-pour-un-droit-de-vote-des-16-ans-sebastien-lecornu-remet-le-debat-a-plus-tard-20261201_7TIWE7YKZRGD5B6WOBMNLWBR44/",
+"d": "2026-12-01T20:31:06Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : candidats, déclaration... Notre direct du mardi 1er décembre 2026",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -1880,15 +1890,6 @@
 "u": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
 "d": "2026-11-30T05:25:22Z",
 "qui": []
-},
-{
-"t": "« Si ça n’aboutit pas, j’espère que ça ne sera pas trop dur pour lui » : les sportifs réagissent à la candidature de Teddy Riner",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/sport/judo/teddy-riner/si-ca-naboutit-pas-jespere-que-ca-ne-sera-pas-trop-dur-pour-lui-les-sportifs-reagissent-a-la-candidature-de-teddy-riner-b6cf554e-e9ad-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-30T05:10:07Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1905,5 +1906,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-01T20:30:31Z"
+"maj": "2026-12-01T20:41:30Z"
 }
