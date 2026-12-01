@@ -5,9 +5,25 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T04:00:34Z",
+"d": "2026-12-01T04:15:37Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+"d": "2026-12-01T04:15:03Z",
+"qui": []
+},
+{
+"t": "Marine Tondelier ouvre la voie à son retrait de la présidentielle de 2027",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html",
+"d": "2026-12-01T04:00:13Z",
+"qui": [
+"tondelier"
 ]
 },
 {
@@ -1836,24 +1852,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Convention citoyenne sur les finances publiques : le CESE entend peser sur les débats à l’approche de la présidentielle",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/28/convention-citoyenne-sur-les-finances-publiques-le-cese-entend-peser-sur-les-debats-a-l-approche-de-la-presidentielle_6816088_823448.html",
-"d": "2026-11-28T08:22:26Z",
-"qui": []
-},
-{
-"t": "Les outre-mer, passage obligé à quelques mois du premier tour de la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/le-brief-politique/les-outre-mer-passage-oblige-a-quelques-mois-du-premier-tour-de-la-presidentielle_8281889.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T08:08:07Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 10,
 "franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 5,
@@ -1866,5 +1868,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T04:00:34Z"
+"maj": "2026-12-01T04:15:37Z"
 }
