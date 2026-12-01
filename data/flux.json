@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T08:15:30Z",
+"d": "2026-12-01T08:30:32Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,25 +14,38 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T08:15:30Z",
+"d": "2026-12-01T08:30:32Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T08:15:30Z",
+"d": "2026-12-01T08:30:32Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Éric Ciotti juge \"pathétique\" le dîner des candidats de la droite et du centre autour de Gérard Larcher",
+"t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T08:08:23Z",
-"qui": []
+"d": "2026-12-01T08:28:49Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Les Insoumis n'ont pas demandé aux Ecologistes de se renier\", assure Manuel Bompard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T08:17:50Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "David Lisnard: \"Partout en Europe, il y a cette alliance des droites qui avancent\", assure Éric Ciotti, président de l'UDR et maire de Nice",
@@ -181,7 +194,7 @@
 ]
 },
 {
-"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-01T05:27:15Z",
@@ -1854,30 +1867,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "« Je ne veux pas vous entendre vous plaindre » : Marine Le Pen met en garde la jeunesse RN contre la « victimisation »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-met-en-garde-la-jeunesse-rn-contre-la-victimisation-28-11-2026-I6RWYWGR3VFEZEJTY3VFBWJCPI.php",
-"d": "2026-11-28T12:00:00Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 19,
-"France 24": 7,
+"France 24": "erreur: URLError",
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T08:15:30Z"
+"maj": "2026-12-01T08:30:32Z"
 }
