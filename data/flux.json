@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T10:15:35Z",
+"d": "2026-12-01T10:30:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T10:15:35Z",
+"d": "2026-12-01T10:30:30Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T10:15:35Z",
+"d": "2026-12-01T10:30:30Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,10 +31,69 @@
 "t": "Jean-Noël Barrot étrille Mélenchon et son discours « honteux » sur l’Allemagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/jean-noel-barrot-etrille-melenchon-et-son-discours-honteux-sur-lallemagne-01-12-2026-HX77CMFH5NESZHIOMLYRV45C64.php",
-"d": "2026-12-01T10:15:35Z",
+"d": "2026-12-01T10:30:30Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : nucléaire, ISF, sortie de l’Otan… Que contient le projet d’accord « historique » entre LFI et Les Écologistes ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nucleaire-isf-sortie-de-lotan-que-contient-le-projet-daccord-historique-entre-lfi-et-les-ecologistes-01-12-2026-II6KZ2U2MJDCPGVY7QTNRHQMEY.php",
+"d": "2026-12-01T10:30:30Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T10:26:32Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"La trahison serait d'abandonner toutes celles et ceux qui seraient les premières victimes du RN\": Léa Balage El Mariky, députée Les Écologistes, sur l'accord avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-trahison-serait-d-abandonner-toutes-celles-et-ceux-qui-seraient-les-premieres-victimes-du-rn-lea-balage-el-mariky-deputee-les-ecologistes-sur-l-accord-avec-lfi_VN-202612010412.html",
+"d": "2026-12-01T10:24:40Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T10:16:56Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T10:14:36Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T10:14:19Z",
+"qui": []
 },
 {
 "t": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes",
@@ -47,32 +106,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T10:08:02Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
-},
-{
 "t": "«Ses propos remettant en cause l’aide à l’Ukraine constituent une ligne rouge» : une visite de Teddy Riner annulée par un maire des Yvelines",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/ses-propos-remettant-en-cause-laide-a-lukraine-constituent-une-ligne-rouge-une-visite-de-teddy-riner-annulee-par-un-maire-des-yvelines-20261201_7VOME4NN2NB5JK226ZHRESHTUE/",
 "d": "2026-12-01T10:02:06Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T10:00:53Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -97,7 +136,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : un maire des Yvelines, Eddie Aït, retire son soutien à Teddy Riner, estimant que ses propos sur l’Ukraine constituaient « une ligne rouge »",
+"t": "Présidentielle 2027 : Teddy Riner perd le soutien d’Eddie Aït, un maire des Yvelines, qui considère ses propos sur l’Ukraine comme « une ligne rouge »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-un-maire-des-yvelines-eddie-ait-retire-son-soutien-a-teddy-riner-estimant-que-ses-propos-sur-l-ukraine-constituaient-une-ligne-rouge_6817171_6205049.html",
 "d": "2026-12-01T09:52:27Z",
@@ -111,16 +150,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-01T09:47:40Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T09:45:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : Qui a déjà quitté l’équipe de campagne de Teddy Riner ?",
@@ -186,6 +215,16 @@
 "u": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
 "d": "2026-12-01T09:06:34Z",
 "qui": []
+},
+{
+"t": "\"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-jordan-bardella_8308251.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T09:04:18Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
@@ -426,6 +465,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "DOCUMENT FRANCEINFO. Jordan Bardella continue de contester \"formellement les accusations de Mediapart\" sur des écrits antisémites et assure n'avoir \"jamais douté\" de sa stratégie de défense",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T05:15:11Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1822,68 +1871,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Je comprenais ce qu'il disait\": Mario Barravecchia, soutien de David Lisnard, explique pourquoi il soutient le candidat Nouvelle Énergie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-comprenais-ce-qu-il-disait-mario-barravecchia-soutien-de-david-lisnard-explique-pourquoi-il-soutient-le-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202611280395.html",
-"d": "2026-11-28T18:28:32Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "En cas de second tour Marine Le Pen - Jean-Luc Mélenchon, le péril de l’abstention: l’édito politique de Guillaume Daret",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/en-cas-de-second-tour-marine-le-pen-jean-luc-melenchon-le-peril-de-l-abstention-l-edito-politique-de-guillaume-daret_AD-202611280388.html",
-"d": "2026-11-28T18:10:53Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Pour Nathalie Arthaud, candidate Lutte ouvrière à l'élection présidentielle, Jean-Luc Mélenchon \"propose une politique dans le cadre du système capitaliste, ce en quoi je ne crois absolument pas\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle-jean-luc-melenchon-propose-une-politique-dans-le-cadre-du-systeme-capitaliste-ce-en-quoi-je-ne-crois-absolument-pas_VN-202611280382.html",
-"d": "2026-11-28T17:45:27Z",
-"qui": [
-"arthaud",
-"melenchon"
-]
-},
-{
-"t": "Colère sociale: \"Cette société capitaliste, il faut la changer de fond en comble\", déclare Nathalie Arthaud, candidate Lutte ouvrière à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-cette-societe-capitaliste-il-faut-la-changer-de-fond-en-comble-declare-nathalie-arthaud-candidate-lutte-ouvriere-a-l-election-presidentielle_VN-202611280377.html",
-"d": "2026-11-28T17:40:46Z",
-"qui": [
-"arthaud"
-]
-},
-{
-"t": "Des riches veulent payer plus d'impôts: \"Ce sont surtout des spécimens assez rares\", ironise Nathalie Arthaud, candidate à l'élection présidentielle (Lutte ouvrière)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-des-riches-veulent-payer-plus-d-impots-ce-sont-surtout-des-specimens-assez-rares-ironise-nathalie-arthaud-candidate-a-l-election-presidentielle-lutte-ouvriere_VN-202611280370.html",
-"d": "2026-11-28T17:24:02Z",
-"qui": [
-"arthaud"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 9,
 "Libération": 15,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 15,
-"Ouest-France": "erreur: HTTPError",
-"BFMTV": 20,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 0,
+"BFMTV": 21,
+"France 24": 7,
 "La Croix": 23,
 "LCP": 48,
-"RFI": "erreur: HTTPError"
+"RFI": 6
 },
-"maj": "2026-12-01T10:15:35Z"
+"maj": "2026-12-01T10:30:30Z"
 }
