@@ -2,6 +2,45 @@
 "v": 4,
 "items": [
 {
+"t": "Primaire de la droite et du centre: \"On a besoin de savoir si David Lisnard est d'accord avec les trois principes qu'a rappelé Édouard Philippe\", explique Nathalie Loiseau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-on-a-besoin-de-savoir-si-david-lisnard-est-d-accord-avec-les-trois-principes-qu-a-rappele-edouard-philippe-explique-nathalie-loiseau_VN-202612010763.html",
+"d": "2026-12-01T17:26:42Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Toujours pas de rassemblement dans le bloc central, à qui la faute ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267055-20261201-presidentielle-2027-toujours-rassemblement-bloc-central-faute?at_medium=display&at_campaign=149",
+"d": "2026-12-01T17:25:10Z",
+"qui": []
+},
+{
+"t": "Primaire de la droite et du centre: \"L'enjeu aujourd'hui ce n'est pas de montrer qu'on est des opposants politiques mais que nos opposants politiques premiers sont le RN et LFI\", rappelle Prisca Thevenot, soutien de Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-l-enjeu-aujourd-hui-ce-n-est-pas-de-montrer-qu-on-est-des-opposants-politiques-mais-que-nos-opposants-politiques-premiers-sont-le-rn-et-lfi-rappelle-prisca-thevenot-soutien-de-gabriel-attal_VN-202612010760.html",
+"d": "2026-12-01T17:23:43Z",
+"qui": [
+"attal"
+],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Primaire de la droite et du centre: \"Aujourd'hui quand on regarde comment se passent les débats, il faut peut-être parler un peu plus de fond que de parler comment est-ce qu'on départage\", souligne Christophe Naegelen, soutien de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-aujourd-hui-quand-on-regarde-comment-se-passent-les-debats-il-faut-peut-etre-parler-un-peu-plus-de-fond-que-de-parler-comment-est-ce-qu-on-departage-souligne-christophe-naegelen-soutien-de-david-lisnard_VN-202612010751.html",
+"d": "2026-12-01T17:21:42Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Édouard Philippe: \"Une bonne façon de développer le tourisme en France, c'est de vérifier qu'on ne perd pas trop de temps quand on arrive dans les aéroports français\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-une-bonne-facon-de-developper-le-tourisme-en-france-c-est-de-verifier-qu-on-ne-perd-pas-trop-de-temps-quand-on-arrive-dans-les-aeroports-francais_VN-202612010732.html",
@@ -526,6 +565,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : le droit de vote à 16 ans ? Lecornu loue « un débat noble » mais refuse de mettre en place cette mesure avant le premier tour",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": []
 },
 {
 "t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
@@ -1834,67 +1880,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027. La candidature de Teddy Riner, c’est une réponse à « un monde dangereux », déclare-t-il au 20 h de France 2",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T20:12:16Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "«Il fait le pronostic que Le Pen va gagner» : Nicolas Sarkozy, celui qui veut pousser la droite dans les bras du RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/il-fait-le-pronostic-que-le-pen-va-gagner-nicolas-sarkozy-celui-qui-veut-pousser-la-droite-dans-les-bras-du-rn-20261129_ZCXJPZWWNBAEVPEPW3J35PU43Q/",
-"d": "2026-11-29T19:18:50Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T19:04:52Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l’union des droites\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T18:50:20Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html",
-"d": "2026-11-29T16:45:10Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
 "franceinfo": 10,
-"Libération": 16,
+"Libération": 15,
 "Le Figaro": 6,
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T17:15:40Z"
+"maj": "2026-12-01T17:30:30Z"
 }
