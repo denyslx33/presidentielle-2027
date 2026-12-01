@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
-"d": "2026-12-01T17:45:41Z",
+"d": "2026-12-01T17:45:38Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -1884,18 +1884,18 @@
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 10,
 "Libération": 15,
 "Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": "erreur: HTTPError",
+"BFMTV": 18,
+"France 24": 7,
 "La Croix": 21,
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T18:00:36Z"
+"maj": "2026-12-01T18:15:32Z"
 }
