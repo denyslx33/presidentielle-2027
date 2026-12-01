@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T09:45:31Z",
+"d": "2026-12-01T10:00:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T09:45:31Z",
+"d": "2026-12-01T10:00:31Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T09:45:31Z",
+"d": "2026-12-01T10:00:31Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,10 +31,57 @@
 "t": "Jean-Noël Barrot étrille Mélenchon et son discours « honteux » sur l’Allemagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/jean-noel-barrot-etrille-melenchon-et-son-discours-honteux-sur-lallemagne-01-12-2026-HX77CMFH5NESZHIOMLYRV45C64.php",
-"d": "2026-12-01T09:45:31Z",
+"d": "2026-12-01T10:00:31Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-01T10:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Yannick Jadot dénonce la \"trahison\" de Marine Tondelier et son \"accord d’allégeance\" à LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/yannick-jadot-denonce-la-trahison-de-marine-tondelier-et-son-accord-d-allegeance-a-lfi_AV-202612010388.html",
+"d": "2026-12-01T10:00:00Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T09:59:12Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : un maire des Yvelines, Eddie Aït, retire son soutien à Teddy Riner, estimant que ses propos sur l’Ukraine constituaient « une ligne rouge »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-un-maire-des-yvelines-eddie-ait-retire-son-soutien-a-teddy-riner-estimant-que-ses-propos-sur-l-ukraine-constituaient-une-ligne-rouge_6817171_6205049.html",
+"d": "2026-12-01T09:52:27Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T09:47:40Z",
+"qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
@@ -47,10 +94,41 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:43:33Z",
+"t": "Présidentielle 2027 : Qui a déjà quitté l’équipe de campagne de Teddy Riner ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267053-20261201-presidentielle-2027-deja-quitte-equipe-campagne-teddy-riner?at_medium=display&at_campaign=149",
+"d": "2026-12-01T09:42:29Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130",
+"d": "2026-12-01T09:40:19Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T09:40:18Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Accord de coalition entre les Écologistes et LFI: la réaction de Yannick Jadot",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-de-coalition-entre-les-ecologistes-et-lfi-la-reaction-de-yannick-jadot_VN-202612010371.html",
+"d": "2026-12-01T09:28:11Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -115,6 +193,16 @@
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-01T09:01:13Z",
 "qui": []
+},
+{
+"t": "Coalition gouvernementale, 95 circonscriptions, Ukraine... Que contient l'accord entre LFI et les Écologistes?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/coalition-gouvernementale-95-circonscriptions-ukraine-que-contient-l-accord-entre-lfi-et-les-ecologistes_AN-202612010347.html",
+"d": "2026-12-01T08:56:02Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "François Hollande \"abîme son camp\" et \"doit arrêter de semer la confusion partout\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
@@ -231,16 +319,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T07:35:20Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : chez Gérard Larcher, un dîner presque pour rien entre Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-chez-gerard-larcher-un-diner-presque-pour-rien-entre-les-quatre-candidats-de-la-droite-et-du-centre_6817151_823448.html",
@@ -322,15 +400,6 @@
 "d": "2026-12-01T05:39:03Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -710,18 +779,6 @@
 "u": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-11-30T16:43:07Z",
 "qui": []
-},
-{
-"t": "Législatives en Espagne : le RN salue un « résultat historique », Jean-Luc Mélenchon évoque une « tristesse totale »",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/legislatives-en-espagne-le-rn-salue-un-resultat-historique-jean-luc-melenchon-evoque-une-tristesse-totale-20261130",
-"d": "2026-11-30T16:39:10Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Économie, droits des femmes, alliances… Ce qui sépare le RN de son allié espagnol Vox",
@@ -1813,80 +1870,21 @@
 "qui": [
 "arthaud"
 ]
-},
-{
-"t": "Présidentielle: \"Aujourd'hui le moyen le plus démocratique, ça reste une primaire\" entre les candidats, détaille Nour Durand-Raucher, conseiller EELV de Paris",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-aujourd-hui-le-moyen-le-plus-democratique-ca-reste-une-primaire-entre-les-candidats-detaille-nour-durand-raucher-conseiller-eelv-de-paris_VN-202611280364.html",
-"d": "2026-11-28T17:14:56Z",
-"qui": [],
-"camp": [
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027: \"La question qui se pose pour l'ensemble des candidats de la droite et du centre c'est de savoir s'ils auront un esprit de responsabilité\", pointe Grégoire de Lasteyrie, maire de Palaiseau et porte-parole d’Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-la-question-qui-se-pose-pour-l-ensemble-des-candidats-de-la-droite-et-du-centre-c-est-de-savoir-s-ils-auront-un-esprit-de-responsabilite-pointe-gregoire-de-lasteyrie-maire-de-palaiseau-et-porte-parole-d-edouard-philippe_VN-202611280363.html",
-"d": "2026-11-28T17:13:14Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027: \"Pour éviter un deuxième tour entre LFI et le RN, il faudra construire une coalition des sociaux-démocrates jusqu'à la droite républicaine\", réaffirme Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-pour-eviter-un-deuxieme-tour-entre-lfi-et-le-rn-il-faudra-construire-une-coalition-des-sociaux-democrates-jusqu-a-la-droite-republicaine-reaffirme-gabriel-attal_VN-202611280357.html",
-"d": "2026-11-28T17:07:37Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "\"Il va falloir changer Parcoursup\", soutient Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-va-falloir-changer-parcoursup-soutient-marine-le-pen_VN-202611280352.html",
-"d": "2026-11-28T16:54:03Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Il y a un vrai désespoir chez beaucoup de jeunes\", reconnaît Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-vrai-desespoir-chez-beaucoup-de-jeunes-reconnait-marine-le-pen_VN-202611280350.html",
-"d": "2026-11-28T16:50:33Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "École catholique de Vendée : Bruno Retailleau recrute-t-il ses collaborateurs à l’ICES de Philippe de Villiers ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/vrai-ou-fake/ecole-catholique-de-vendee-bruno-retailleau-recrute-t-il-ses-collaborateurs-a-l-ices-de-philippe-de-villiers_8304780.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T16:44:21Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 11,
 "franceinfo": 9,
-"Libération": 16,
+"Libération": 15,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 15,
-"Ouest-France": 0,
-"BFMTV": 22,
-"France 24": 7,
+"Ouest-France": 1,
+"BFMTV": 20,
+"France 24": "erreur: HTTPError",
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T09:45:31Z"
+"maj": "2026-12-01T10:00:31Z"
 }
