@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T06:45:37Z",
+"d": "2026-12-01T07:00:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,8 +14,46 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T06:45:37Z",
+"d": "2026-12-01T07:00:30Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T06:57:44Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T06:56:33Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-01T06:33:52Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"Couscous de la République\" ou \"pot de la liberté\": Raphaël Glucksmann prône des \"banquets festifs\" en réponse à \"l'entreprise idéologique\" derrière le Canon Français",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/couscous-de-la-republique-ou-pot-de-la-liberte-raphael-glucksmann-prone-des-banquets-festifs-en-reponse-a-l-entreprise-ideologique-derriere-le-canon-francais_AV-202612010191.html",
+"d": "2026-12-01T06:33:51Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Présidentielle 2027 : soutien d’Edouard Philippe, Franck Leroy appelle l’État « à remettre de l’ordre dans ses finances »",
@@ -24,16 +62,6 @@
 "d": "2026-12-01T06:30:22Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T06:04:36Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -52,6 +80,42 @@
 "d": "2026-12-01T05:39:03Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -85,7 +149,7 @@
 "t": "Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html",
-"d": "2026-12-01T05:00:07Z",
+"d": "2026-12-01T05:00:03Z",
 "qui": [],
 "camp": [
 "glucksmann"
@@ -168,33 +232,6 @@
 "attal",
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -301,15 +338,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T20:28:15Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Marine Tondelier annonce un \"accord de coalition\" pour la présidentielle avec La France insoumise qui sera soumis au vote des Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-tondelier-annonce-un-accord-de-coalition-pour-la-presidentielle-avec-la-france-insoumise-qui-sera-soumis-au-vote-des-ecologistes_AP-202611300817.html",
@@ -332,13 +360,6 @@
 "philippe",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : candidats, déclaration… Notre direct du lundi 30 novembre 2026",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-11-30T20:20:54Z",
-"qui": []
 },
 {
 "t": "Présidentielle: Édouard Philippe \"disposé\" à évoquer \"un système de départage\"",
@@ -515,16 +536,6 @@
 ]
 },
 {
-"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
-"d": "2026-11-30T16:18:34Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
 "t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
@@ -582,15 +593,6 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-11-30T13:54:07Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1861,12 +1863,12 @@
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 21,
 "France 24": 8,
-"La Croix": 22,
+"La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T06:45:37Z"
+"maj": "2026-12-01T07:00:30Z"
 }
