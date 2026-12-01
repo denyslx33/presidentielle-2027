@@ -2,6 +2,16 @@
  "maj": "2026-12-01",
  "items": [
   {
+   "date": "2026-11-30",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard est considéré par Patrick Sébastien comme celui qui est le plus en phase avec la réalité.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-est-celui-qui-est-le-plus-en-phase-avec-la-realite-estime-patrick-sebastien_VN-202611300814.html",
+   "auto": true
+  },
+  {
    "date": "2026-12-01",
    "qui": [
     "melenchon"
