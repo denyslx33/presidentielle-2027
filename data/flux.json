@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html",
+"d": "2026-12-01T13:00:29Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : Glucksmann propose des « couscous de la République » pour contrer le Canon français",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267123-20261201-presidentielle-2027-glucksmann-propose-couscous-republique-contrer-canon-francais?at_medium=display&at_campaign=149",
@@ -154,6 +164,16 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
+},
+{
+"t": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique De Villepin critique le projet politique de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/cest-la-tronconneuse-et-la-dechiqueteuse-dominique-de-villepin-critique-le-projet-politique-de-david-lisnard-01-12-2026-CGGH2S4VHFGRHGFHC45VGO6MXU.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": [
+"lisnard",
+"villepin"
+]
 },
 {
 "t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
@@ -1854,27 +1874,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-candidats-a-l-assaut-de-la-jeunesse_VN-202611290131.html",
 "d": "2026-11-29T06:34:41Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : soutien de Raphaël Glucksmann, le socialiste Jérôme Durain appelle à « lever un nouvel espoir »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-de-raphael-glucksmann-le-socialiste-jerome-durain-appelle-a-lever-un-nouvel-espoir-5ad2ec06-e269-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T06:30:03Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"bouamrane"
-]
-},
-{
-"t": "Présidentielle 2027: face aux jeunes du RN, Marine Le Pen, candidate à l'élection présidentielle, lance: \"Je ne veux pas vous entendre vous plaindre\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-face-aux-jeunes-du-rn-marine-le-pen-candidate-a-l-election-presidentielle-lance-je-ne-veux-pas-vous-entendre-vous-plaindre_VN-202611290096.html",
-"d": "2026-11-29T05:20:29Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1882,14 +1881,14 @@
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 5,
-"Le Parisien": 53,
+"Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 19,
+"BFMTV": 18,
 "France 24": 7,
-"La Croix": 23,
+"La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T13:00:31Z"
+"maj": "2026-12-01T13:15:30Z"
 }
