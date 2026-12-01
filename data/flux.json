@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027: \"Le gouvernement fait ce qu'il peut dans une situation abominable et sans majorité\", déclare Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-le-gouvernement-fait-ce-qu-il-peut-dans-une-situation-abominable-et-sans-majorite-declare-edouard-philippe_VN-202612010765.html",
+"d": "2026-12-01T17:28:01Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Primaire de la droite et du centre: \"On a besoin de savoir si David Lisnard est d'accord avec les trois principes qu'a rappelé Édouard Philippe\", explique Nathalie Loiseau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-on-a-besoin-de-savoir-si-david-lisnard-est-d-accord-avec-les-trois-principes-qu-a-rappele-edouard-philippe-explique-nathalie-loiseau_VN-202612010763.html",
@@ -1868,18 +1877,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle 2027 : Teddy Riner affirme avoir une centaine de parrainages, le président du Crif se méfie du RN",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266594-20261129-presidentielle-2027-teddy-riner-affirme-avoir-centaine-parrainages-president-crif-mefie-rn?at_medium=display&at_campaign=149",
-"d": "2026-11-29T20:43:41Z",
-"qui": [
-"riner"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1890,11 +1887,11 @@
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 21,
 "France 24": 7,
-"La Croix": 22,
+"La Croix": 21,
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T17:30:30Z"
+"maj": "2026-12-01T17:45:31Z"
 }
