@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T10:00:31Z",
+"d": "2026-12-01T10:02:45Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T10:00:31Z",
+"d": "2026-12-01T10:02:45Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T10:00:31Z",
+"d": "2026-12-01T10:02:45Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,8 +31,28 @@
 "t": "Jean-Noël Barrot étrille Mélenchon et son discours « honteux » sur l’Allemagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/jean-noel-barrot-etrille-melenchon-et-son-discours-honteux-sur-lallemagne-01-12-2026-HX77CMFH5NESZHIOMLYRV45C64.php",
-"d": "2026-12-01T10:00:31Z",
+"d": "2026-12-01T10:02:45Z",
 "qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T10:01:53Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T10:00:53Z",
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -53,16 +73,6 @@
 "qui": [
 "tondelier"
 ],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Ecologistes et La France insoumise \"respecte tout le monde\", estime l'insoumis Manuel Bompard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:59:12Z",
-"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -112,16 +122,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Yannick Jadot dénonce la \"trahison\" de Marine Tondelier après un \"accord d’allégeance\" à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T09:40:18Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1881,10 +1881,10 @@
 "20 Minutes": 15,
 "Ouest-France": 1,
 "BFMTV": 20,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T10:00:31Z"
+"maj": "2026-12-01T10:02:45Z"
 }
