@@ -2,6 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+"d": "2026-12-01T17:45:41Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Cette note est illégale\" : le député RN Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T17:38:57Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201",
+"d": "2026-12-01T17:35:41Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "Budget 2027: \"Le gouvernement fait ce qu'il peut dans une situation abominable et sans majorité\", déclare Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-le-gouvernement-fait-ce-qu-il-peut-dans-une-situation-abominable-et-sans-majorite-declare-edouard-philippe_VN-202612010765.html",
@@ -56,15 +87,6 @@
 "d": "2026-12-01T17:09:06Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "\"Cette note est illégale\" : le député RN Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T17:05:25Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1859,39 +1881,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "\"Notre pays est devenu dépendant à cause de personnages comme lui\": Fabien Roussel affirme que le patron de TotalEnergies Patrick Pouyanné a \"trahi la nation\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-communiste-francais/notre-pays-est-devenu-dependant-a-cause-de-personnages-comme-lui-fabien-roussel-affirme-que-le-patron-de-total-energies-patrick-pouyanne-a-trahi-la-nation_AV-202611290410.html",
-"d": "2026-11-29T21:01:15Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-"d": "2026-11-29T20:47:17Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
 "franceinfo": 10,
 "Libération": 15,
-"Le Figaro": 6,
+"Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 21,
-"France 24": 7,
+"BFMTV": 19,
+"France 24": "erreur: HTTPError",
 "La Croix": 21,
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T17:45:31Z"
+"maj": "2026-12-01T18:00:36Z"
 }
