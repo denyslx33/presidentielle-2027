@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "IA et numérique: \"Si on veut rivaliser avec les États-Unis et la Chine, il va falloir qu'on fasse disparaître les frontières économiques entre les pays membre de l'UE\", déclare Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-numerique-si-on-veut-rivaliser-avec-les-etats-unis-et-la-chine-il-va-falloir-qu-on-fasse-disparaitre-les-frontieres-economiques-entre-les-pays-membre-de-l-ue-declare-gabriel-attal_VN-202612010645.html",
+"d": "2026-12-01T15:41:48Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T15:31:25Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "La question du jour. Présidentielle 2027 : la politique est-elle un métier à part entière ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/la-question-du-jour-presidentielle-2027-la-politique-est-elle-un-metier-a-part-entiere-3eb7592a-ed91-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -103,18 +124,6 @@
 "d": "2026-12-01T14:46:11Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T14:40:26Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
 ]
 },
 {
@@ -347,6 +356,16 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : en cas d’accord avec LFI, les Écologistes auront 95 circonscriptions lors des élections législatives",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-cas-daccord-avec-lfi-les-ecologistes-auront-95-circonscriptions-lors-des-elections-legislatives-01-12-2026-NHMZJHS4N5H7TD3LMKNMDYXEUM.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -534,16 +553,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Accord de coalition entre les Écologistes et LFI: la réaction de Yannick Jadot",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-de-coalition-entre-les-ecologistes-et-lfi-la-reaction-de-yannick-jadot_VN-202612010371.html",
-"d": "2026-12-01T09:28:11Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1869,16 +1878,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Meeting du RN perturbé: Sébastien Chenu considère que le ministre de l’Intérieur “sous-estime” les menaces contre le Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-sebastien-chenu-considere-que-le-ministre-de-l-interieur-sous-estime-les-menaces-contre-le-rassemblement-national_VN-202611290225.html",
-"d": "2026-11-29T11:21:27Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1886,14 +1885,14 @@
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 6,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 14,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 18,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T15:30:30Z"
+"maj": "2026-12-01T15:45:37Z"
 }
