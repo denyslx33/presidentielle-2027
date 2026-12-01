@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T09:00:31Z",
+"d": "2026-12-01T09:15:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T09:00:31Z",
+"d": "2026-12-01T09:15:30Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T09:00:31Z",
+"d": "2026-12-01T09:15:30Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,11 +31,53 @@
 "t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Écologistes et La France insoumise \"respecte tout le monde\", salue Manuel Bompard",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T08:56:11Z",
+"d": "2026-12-01T09:12:24Z",
 "qui": [],
 "camp": [
 "melenchon"
 ]
+},
+{
+"t": "\"La notoriété ouvre la porte, elle ne remplit pas l'urne\" : on vous raconte les débuts \"laborieux\" de Teddy Riner sur le tatami politique",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/la-notoriete-ouvre-la-porte-elle-ne-remplit-pas-l-urne-on-vous-raconte-les-debuts-laborieux-de-teddy-riner-sur-le-tatami-politique_8306604.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T09:09:00Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "« Le Monde » répond à vos questions, en particulier sur sa couverture de l’élection présidentielle de 2027",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
+"d": "2026-12-01T09:06:34Z",
+"qui": []
+},
+{
+"t": "\"La condamnation de Nicolas Sarkozy est très lourde, mais il faut respecter l'État de droit\" (Jordan Bardella)",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/la-condamnation-de-nicolas-sarkozy-est-tres-lourde-mais-il-faut-respecter-l-etat-de-droit-jordan-bardella_8308251.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T09:04:18Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267048-20261201-presidentielle-2027-maire-annule-visite-teddy-riner-cause-position-ukraine?at_medium=display&at_campaign=149",
+"d": "2026-12-01T09:02:05Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Aucun candidat n'est en capacité de passer au second tour\", estime Agnès Pannier-Runacher à propos du bloc central et de la droite",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T09:01:13Z",
+"qui": []
 },
 {
 "t": "Coalition gouvernementale, 95 circonscriptions, Ukraine... Que contient l'accord entre LFI et les Écologistes?",
@@ -102,7 +144,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
+"t": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
 "d": "2026-12-01T08:45:14Z",
@@ -312,20 +354,13 @@
 ]
 },
 {
-"t": "\"La notoriété ouvre la porte, elle ne remplit pas l'urne\" : on vous raconte les débuts \"laborieux\" de Teddy Riner sur le tatami politique",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/la-notoriete-ouvre-la-porte-elle-ne-remplit-pas-l-urne-on-vous-raconte-les-debuts-laborieux-de-teddy-riner-sur-le-tatami-politique_8306604.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T04:59:49Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "EN DIRECT Présidentielle 2027 : Le dîner avec Larcher n’a pas fait avancer la question du départage à droite…",
+"t": "EN DIRECT Présidentielle 2027 : Un dîner chez Larcher infructueux, encore des défections dans l’équipe Riner…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite?at_medium=display&at_campaign=149",
 "d": "2026-12-01T04:42:13Z",
-"qui": []
+"qui": [
+"riner"
+]
 },
 {
 "t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
@@ -1838,60 +1873,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Mohammed VI, partenaire embarrassant de Teddy Riner",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/mohammed-vi-partenaire-embarrassant-de-teddy-riner_8304792.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T16:30:47Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : un porte-parole du PS affirme que Raphaël Glucksmann « soutiendra » François Hollande s’il se présente en recours",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-28T15:57:30Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"bouamrane"
-]
-},
-{
-"t": "Présidentielle: Marine Le Pen lance le mouvement des jeunes de sa campagne ce samedi 28 novembre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-ce-samedi-28-novembre_VN-202611280334.html",
-"d": "2026-11-28T15:44:19Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
-"d": "2026-11-28T15:21:54Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 11,
+"Le Monde": 10,
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 50,
-"20 Minutes": 14,
+"20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 19,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T09:00:31Z"
+"maj": "2026-12-01T09:15:30Z"
 }
