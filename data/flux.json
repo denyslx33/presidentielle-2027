@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T12:14:05Z",
+"qui": []
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen va rencontrer la Première ministre italienne, Giorgia Meloni, dimanche à Rome",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -191,13 +198,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T10:48:49Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : Fabien Roussel cherche à convaincre les électeurs qui voteraient RN, « sans les juger »",
@@ -1893,5 +1893,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T12:13:55Z"
+"maj": "2026-12-01T12:15:36Z"
 }
