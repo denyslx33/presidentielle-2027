@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/",
+"d": "2026-12-01T19:43:00Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/",
+"d": "2026-12-01T19:35:00Z",
+"qui": []
+},
+{
 "t": "Pour l’emporter au second tour, La France insoumise mise sur une stratégie de «conversion familiale»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/pour-lemporter-au-second-tour-la-france-insoumise-mise-sur-une-strategie-de-conversion-familiale-20261201_4AF7AINBV5DTJMIT7YOBOGADMU/",
@@ -1871,28 +1888,12 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "« Il passe de légende à clown » : pourquoi la candidature de Teddy Riner à la présidentielle divise-t-elle le monde du judo ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/sport/judo/teddy-riner/il-passe-de-legende-a-clown-pourquoi-la-candidature-de-teddy-riner-a-la-presidentielle-divise-t-elle-le-monde-du-judo-d0599714-eb28-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-30T04:15:02Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
-"d": "2026-11-30T04:00:09Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 9,
-"Libération": 15,
+"Le Monde": 5,
+"franceinfo": 8,
+"Libération": 16,
 "Le Figaro": 7,
 "Le Parisien": 56,
 "20 Minutes": 14,
@@ -1903,5 +1904,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T19:30:30Z"
+"maj": "2026-12-01T19:45:31Z"
 }
