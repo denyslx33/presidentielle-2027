@@ -4,7 +4,7 @@ on:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
-    paths: [".github/scripts/flux.py", ".github/scripts/visuels.py", ".github/scripts/agenda_auto.py", ".github/scripts/programmes_veille.py", ".github/workflows/flux.yml"]
+    paths: [".github/scripts/flux.py", ".github/scripts/visuels.py", ".github/scripts/agenda_auto.py", ".github/scripts/programmes_veille.py", ".github/scripts/retraits_veille.py", ".github/workflows/flux.yml"]
 permissions:
   contents: write
 concurrency: flux
@@ -21,8 +21,12 @@ jobs:
         env:
           PUSH_API: ${{ vars.PUSH_API }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
+      - run: python3 .github/scripts/retraits_veille.py || true
+        env:
+          PUSH_API: ${{ vars.PUSH_API }}
+          SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
       - run: |
-          git add data/flux.json data/agenda.json; [ -f data/programmes-veille.json ] && git add data/programmes-veille.json || true
+          git add data/flux.json data/agenda.json; for f in data/programmes-veille.json data/retraits-veille.json; do [ -f $f ] && git add $f; done; true
           git diff --cached --quiet && exit 0
           git -c user.name="denyslx33" -c user.email="denyslx33@users.noreply.github.com" commit -qm "Fil d'actu automatique"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin main && exit 0; sleep $((i*5)); done; exit 1

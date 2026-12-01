@@ -22,7 +22,7 @@ jobs:
         env:
           PUSH_API: ${{ vars.PUSH_API }}
           SEND_TOKEN: ${{ secrets.SEND_TOKEN }}
-          ACTU_PUBLIER: "0"
+          ACTU_PUBLIER: "1"
           ACTU_TEST: ${{ github.event.inputs.test }}
       - name: Enregistrer
         run: |
