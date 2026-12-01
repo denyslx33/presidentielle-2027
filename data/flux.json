@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Pour l’emporter au second tour, La France insoumise mise sur une stratégie de «conversion familiale»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/pour-lemporter-au-second-tour-la-france-insoumise-mise-sur-une-strategie-de-conversion-familiale-20261201_4AF7AINBV5DTJMIT7YOBOGADMU/",
+"d": "2026-12-01T19:19:57Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Pourquoi le déplacement de Marine Le Pen à Rome signe un rapprochement avec Giorgia Meloni",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
@@ -1877,19 +1887,10 @@
 "u": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
 "d": "2026-11-30T04:00:09Z",
 "qui": []
-},
-{
-"t": "France : le judoka Teddy Riner veut aller «au bout» de sa candidature à la présidentielle",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261129-france-le-judoka-teddy-riner-veut-aller-au-bout-de-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle",
-"d": "2026-11-29T21:37:32Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 9,
 "Libération": 15,
 "Le Figaro": 7,
@@ -1902,5 +1903,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T19:15:36Z"
+"maj": "2026-12-01T19:30:30Z"
 }
