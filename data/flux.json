@@ -2,24 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T14:24:21Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
+"t": "Fabien Roussel: \"Il nous faut un véritable ministre de plein droit au tourisme et qui a des moyens\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-fabien-roussel-il-nous-faut-un-veritable-ministre-de-plein-droit-au-tourisme-et-qui-a-des-moyens_VN-202612010590.html",
+"d": "2026-12-01T14:21:23Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "« Ma carrière d’acteur est un fiasco » : Raphaël Glucksmann ironise sur sa figuration dans le film « OSS 177 »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/ma-carriere-dacteur-est-un-fiasco-raphael-glucksmann-ironise-sur-sa-figuration-dans-le-film-oss-177-486c1c4a-ed8b-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T14:15:42Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "David Lisnard: \"L'intérêt de la filière touristique, c'est d'avoir un État réorganisé, baucoup plus performant\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/video-david-lisnard-l-interet-de-la-filiere-touristique-c-est-d-avoir-un-etat-reorganise-baucoup-plus-performant_VN-202612010586.html",
 "d": "2026-12-01T14:06:39Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T14:04:19Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
 ]
 },
 {
@@ -1866,20 +1884,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "ENTRETIEN. Présidentielle 2027. L’historienne Marion Fontaine analyse pourquoi la gauche a perdu le vote des classes populaires",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/entretien-presidentielle-2027-lhistorienne-marion-fontaine-analyse-pourquoi-la-gauche-a-perdu-le-vote-des-classes-populaires-5fbf5c94-e8e6-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T08:30:03Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: malgré ses déboires judiciaires, Nicolas Sarkozy garde un œil attentif sur la campagne et ses enjeux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-malgre-ses-deboires-judiciaires-nicolas-sarkozy-garde-un-il-attentif-sur-la-campagne-et-ses-enjeux_VN-202611290170.html",
-"d": "2026-11-29T08:10:43Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1889,12 +1893,12 @@
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T14:15:29Z"
+"maj": "2026-12-01T14:30:34Z"
 }
