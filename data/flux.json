@@ -5,10 +5,17 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T04:45:31Z",
+"d": "2026-12-01T05:00:30Z",
 "qui": [
 "glucksmann"
 ]
+},
+{
+"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T04:47:02Z",
+"qui": []
 },
 {
 "t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
@@ -1843,20 +1850,11 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Soupçons de fuite vers le RN: le bureau et le domicile de l'ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-soupcons-de-fuite-vers-le-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes_VN-202611280213.html",
-"d": "2026-11-28T08:32:19Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 50,
@@ -1868,5 +1866,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T04:45:31Z"
+"maj": "2026-12-01T05:00:30Z"
 }
