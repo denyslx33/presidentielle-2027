@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T16:14:36Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "Marine Tondelier: \"On a décidé de mettre toutes nos forces dans la bataille pour aider Jean-Luc Mélenchon\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-tondelier-on-a-decide-de-mettre-toutes-nos-forces-dans-la-bataille-pour-aider-jean-luc-melenchon_VN-202612010655.html",
@@ -21,18 +33,6 @@
 ],
 "camp": [
 "roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T15:52:04Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
 ]
 },
 {
@@ -385,6 +385,29 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Une faillite morale », le projet d’accord entre LFI et Les Écologistes critiqué par Yannick Jadot et Raphaël Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027 : « Avec les ex, on ne sait jamais quoi faire »... Mélenchon « préférerait » une meilleure relation avec le PCF de Roussel",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-les-ex-on-ne-sait-jamais-quoi-faire-melenchon-prefererait-une-meilleure-relation-avec-le-pcf-de-roussel-01-12-2026-W45OUIRPJBHSDFHXYCWICQ7OQQ.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": [
+"melenchon",
+"roussel"
 ]
 },
 {
@@ -1864,24 +1887,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : imaginer un rapprochement de David Lisnard et Marine Le Pen est « juste honteux », s’insurge Hervé Morin",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-imaginer-un-rapprochement-de-david-lisnard-et-marine-le-pen-est-juste-honteux-sinsurge-herve-morin-29-11-2026-AEB4GLOBLBBT7IGXZUN6XW3VQA.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "« Apparemment, mon style ne plaît pas à certains » : Teddy Riner, une campagne contre vents et marées",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/apparemment-mon-style-ne-plait-pas-a-certains-teddy-riner-une-campagne-contre-vents-et-marees-29-11-2026-GWCY574LSJA7FDEYH7MRQ53UGE.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1889,14 +1894,14 @@
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 6,
-"Le Parisien": 56,
+"Le Parisien": 57,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 7,
+"BFMTV": 18,
+"France 24": "erreur: HTTPError",
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T16:00:32Z"
+"maj": "2026-12-01T16:15:30Z"
 }
