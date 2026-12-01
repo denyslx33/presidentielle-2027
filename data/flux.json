@@ -2,6 +2,32 @@
 "v": 4,
 "items": [
 {
+"t": "La question du jour. Présidentielle 2027 : la politique est-elle un métier à part entière ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/la-question-du-jour-presidentielle-2027-la-politique-est-elle-un-metier-a-part-entiere-3eb7592a-ed91-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T15:30:04Z",
+"qui": []
+},
+{
+"t": "Fiscalité: \"Je ne veux pas de hausse d'impôts\" réaffirme Gabriel Attal lors de son grand oral sur le tourisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fiscalite-je-ne-veux-pas-de-hausse-d-impots-reaffirme-gabriel-attal-lors-de-son-grand-oral-sur-le-tourisme_VN-202612010634.html",
+"d": "2026-12-01T15:27:16Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027 : «Tonton flingueur» «pseudo-leader», «roi du cimetière»… Quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201",
+"d": "2026-12-01T15:17:13Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "Présidentielle: \"Si on n'est pas capables d'aller au premier tour avec un seul candidat on sera éliminés\", alerte Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-si-on-n-est-pas-capables-d-aller-au-premier-tour-avec-un-seul-candidat-on-sera-elimines-alerte-bruno-retailleau_VN-202612010623.html",
@@ -27,7 +53,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027. Un dîner pour rien, lundi soir, au Sénat : pourquoi la droite et le centre n’arrivent toujours pas à s’entendre ?",
+"t": "Présidentielle 2027. Un dîner pour rien, lundi soir, au Sénat : pourquoi la droite et le centre n’arrivent-ils toujours pas à s’entendre ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/decryptage/presidentielle-2027-un-diner-pour-rien-lundi-soir-au-senat-pourquoi-la-droite-et-le-centre-narrivent-toujours-pas-a-sentendre-5cf5aec2-ed83-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-01T15:06:55Z",
@@ -50,16 +76,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : «tonton flingueur» «pseudo leader», «roi du cimetière»… quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201",
-"d": "2026-12-01T14:53:12Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1863,41 +1879,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Meeting du RN perturbé: \"Nos jeunes militants ont subi la violence de l'extrême gauche mélenchoniste\", affirme Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-du-rn-perturbe-nos-jeunes-militants-ont-subi-la-violence-de-l-extreme-gauche-melenchoniste-affirme-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202611290224.html",
-"d": "2026-11-29T11:20:15Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Douze personnes interpellées et des blessés samedi soir lors de heurts en marge de la Convention des jeunes du RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/societe/faits-divers/presidentielle-2027-douze-personnes-interpellees-et-des-blesses-samedi-soir-lors-de-heurts-en-marge-de-la-convention-des-jeunes-du-rn-71643998-ebe2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T11:19:51Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 11,
+"Le Monde": 10,
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 6,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 18,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T15:15:33Z"
+"maj": "2026-12-01T15:30:30Z"
 }
