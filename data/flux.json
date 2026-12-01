@@ -2,10 +2,38 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : l’intégralité du protocole d’accord entre La France insoumise et Les Ecologistes",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
+"d": "2026-12-01T12:44:26Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen va rencontrer la Première ministre italienne, Giorgia Meloni, dimanche à Rome",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T12:25:54Z",
+"d": "2026-12-01T12:39:12Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+"d": "2026-12-01T12:37:47Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Marine Le Pen participera à un événement organisé par le parti d'extrême droite de Giorgia Meloni",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T12:29:42Z",
 "qui": [
 "lepen"
 ]
@@ -1849,39 +1877,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon et la Chine, un « partenaire magnifique » et un allié potentiel pour LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
-"d": "2026-11-29T04:30:09Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
-"d": "2026-11-29T04:30:09Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
-"d": "2026-11-29T02:45:22Z",
-"qui": [
-"attal",
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
-"franceinfo": 9,
+"Le Monde": 11,
+"franceinfo": 10,
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 53,
@@ -1893,5 +1893,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T12:30:29Z"
+"maj": "2026-12-01T12:45:31Z"
 }
