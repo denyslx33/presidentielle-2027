@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T05:45:29Z",
+"d": "2026-12-01T06:00:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,8 +14,18 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T05:45:29Z",
+"d": "2026-12-01T06:00:30Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T05:50:11Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Gabriel Attal",
@@ -79,13 +89,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027: échec des négociations pour désigner un candidat unique à droite et au centre, Gérard Larcher évoque des \"divergences entre les participants\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T05:37:13Z",
-"qui": []
 },
 {
 "t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
@@ -1851,9 +1854,9 @@
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 8,
-"La Croix": 23,
+"La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T05:45:29Z"
+"maj": "2026-12-01T06:00:30Z"
 }
