@@ -84,6 +84,18 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T18:38:56Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "Présidentielle 2027 : après l’accord entre LFI et Les Écologistes, pas de « ré-union » de la gauche en vue… pour le moment",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-laccord-entre-lfi-et-les-ecologistes-pas-de-re-union-de-la-gauche-en-vue-pour-le-moment-258b3a4e-ed68-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -91,18 +103,6 @@
 "qui": [],
 "camp": [
 "melenchon",
-"tondelier"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T17:56:52Z",
-"qui": [
-"melenchon"
-],
-"camp": [
 "tondelier"
 ]
 },
@@ -1900,11 +1900,11 @@
 "Le Parisien": 56,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 8,
 "La Croix": 21,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-01T20:41:30Z"
+"maj": "2026-12-01T20:45:30Z"
 }
