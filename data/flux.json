@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T07:00:30Z",
+"d": "2026-12-01T07:15:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T07:00:30Z",
+"d": "2026-12-01T07:15:31Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T06:57:44Z",
+"t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
+"d": "2026-12-01T07:15:31Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -31,10 +31,20 @@
 "t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T06:56:33Z",
+"d": "2026-12-01T07:11:55Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jordan Bardella accueilli par des manifestants dès le début de son déplacement aux Antilles",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T07:10:34Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1845,15 +1855,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "À Berlin, Jean-Luc Mélenchon défend sa vision de la relation franco-allemande et répond aux accusations de germanophobie",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/a-berlin-jean-luc-melenchon-defend-sa-vision-de-la-relation-franco-allemande-et-repond-aux-accusations-de-germanophobie_8304450.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-28T10:59:01Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1870,5 +1871,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T07:00:30Z"
+"maj": "2026-12-01T07:15:31Z"
 }
