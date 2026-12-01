@@ -5,9 +5,26 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T05:15:30Z",
+"d": "2026-12-01T05:30:31Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
+"d": "2026-12-01T05:30:31Z",
+"qui": []
+},
+{
+"t": "DOCUMENT FRANCEINFO. Jordan Bardella continue de contester \"formellement les accusations de Mediapart\" sur des écrits antisémites et assure n'avoir \"jamais douté\" de sa stratégie de défense",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T05:15:11Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1829,28 +1846,6 @@
 "camp": [
 "bouamrane"
 ]
-},
-{
-"t": "Pianiste, ex-partisan de Mélenchon… Qui est Ambroise de Rancourt, cadre du RN qui a été perquisitionné ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266458-20261128-pianiste-ex-partisan-melenchon-ambroise-rancourt-cadre-rn-perquisitionne?at_medium=display&at_campaign=149",
-"d": "2026-11-28T09:35:10Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: \"Cette primaire est morte-née\", réagit Julie Boillot, porte-parole d'Édouard Philippe, à la proposition d'élargir la primaire de la droite à Éric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-cette-primaire-est-morte-nee-reagit-julie-boillot-porte-parole-d-edouard-philippe-a-la-proposition-d-elargir-la-primaire-de-la-droite-a-eric-zemmour_VN-202611280230.html",
-"d": "2026-11-28T09:31:43Z",
-"qui": [
-"philippe",
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1867,5 +1862,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T05:15:30Z"
+"maj": "2026-12-01T05:30:31Z"
 }
