@@ -5,8 +5,18 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T05:00:30Z",
+"d": "2026-12-01T05:03:57Z",
 "qui": [
+"glucksmann"
+]
+},
+{
+"t": "Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html",
+"d": "2026-12-01T05:00:07Z",
+"qui": [],
+"camp": [
 "glucksmann"
 ]
 },
@@ -1841,15 +1851,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "L'ÉDITO POLITIQUE - Jean-Luc Mélenchon: l'international, son talon d’Achille?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-l-edito-politique-jean-luc-melenchon-l-international-son-talon-d-achille_VN-202611280221.html",
-"d": "2026-11-28T08:53:51Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1866,5 +1867,5 @@
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T05:00:30Z"
+"maj": "2026-12-01T05:03:57Z"
 }
