@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard: \"L'intérêt de la filière touristique, c'est d'avoir un État réorganisé, baucoup plus performant\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-david-lisnard-l-interet-de-la-filiere-touristique-c-est-d-avoir-un-etat-reorganise-baucoup-plus-performant_VN-202612010586.html",
+"d": "2026-12-01T14:06:39Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T14:04:19Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "Accord entre LFI et Les Écologistes: Jean-Luc Mélenchon salue \"une très bonne nouvelle\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-jean-luc-melenchon-salue-une-tres-bonne-nouvelle_VN-202612010579.html",
@@ -20,15 +41,6 @@
 "d": "2026-12-01T13:51:25Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T13:50:01Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -203,7 +215,7 @@
 "qui": []
 },
 {
-"t": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique De Villepin critique le projet politique de David Lisnard",
+"t": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique de Villepin critique le projet politique de David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/cest-la-tronconneuse-et-la-dechiqueteuse-dominique-de-villepin-critique-le-projet-politique-de-david-lisnard-01-12-2026-CGGH2S4VHFGRHGFHC45VGO6MXU.php",
 "d": "2026-12-01T12:00:00Z",
@@ -1868,15 +1880,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-malgre-ses-deboires-judiciaires-nicolas-sarkozy-garde-un-il-attentif-sur-la-campagne-et-ses-enjeux_VN-202611290170.html",
 "d": "2026-11-29T08:10:43Z",
 "qui": []
-},
-{
-"t": "Soupçons de fuites au ministère de l'Intérieur : un proche de Marine Le Pen perquisitionné",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/soupcons-de-fuites-au-ministere-de-l-interieur-un-proche-de-marine-le-pen-perquisitionne_8305491.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T08:00:42Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1887,11 +1890,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 22,
-"LCP": 48,
+"LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T14:00:31Z"
+"maj": "2026-12-01T14:15:29Z"
 }
