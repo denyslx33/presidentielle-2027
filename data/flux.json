@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Coalition Écologistes-LFI: «Une alliance déshonorante pour les écologistes», fustige Sacha Houlié",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261201-coalition-%C3%A9cologistes-lfi-une-alliance-d%C3%A9shonorante-pour-les-%C3%A9cologistes-fustige-sacha-houli%C3%A9",
+"d": "2026-12-01T14:56:10Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Bruno Retailleau: \"Il ne peut pas y avoir un secteur touristique dans une économie qui s'appauvrit\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-il-ne-peut-pas-y-avoir-un-secteur-touristique-dans-une-economie-qui-s-appauvrit_VN-202612010609.html",
+"d": "2026-12-01T14:48:09Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Grand oral sur le tourisme: Fabien Roussel veut \"nationaliser une grande assurance\" pour avoir des \"tarifs fixés par l'État\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-grand-oral-sur-le-tourisme-fabien-roussel-veut-nationaliser-une-grande-assurance-pour-avoir-des-tarifs-fixes-par-l-etat_VN-202612010607.html",
+"d": "2026-12-01T14:46:49Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Accord entre LFI et les Écologistes: \"Une très bonne nouvelle\" salue Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-une-tres-bonne-nouvelle-salue-jean-luc-melenchon_VN-202612010605.html",
+"d": "2026-12-01T14:46:11Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
@@ -241,6 +278,13 @@
 "lisnard",
 "villepin"
 ]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen, accompagnée de Marion Maréchal, rencontrera Giorgia Meloni dimanche à Rome",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-accompagnee-de-marion-marechal-rencontrera-giorgia-meloni-dimanche-a-rome-01-12-2026-RL6MOVVVXBCBLDTWHSNX5TSQMU.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": []
 },
 {
 "t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
@@ -747,7 +791,7 @@
 ]
 },
 {
-"t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
+"t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
 "d": "2026-12-01T04:15:01Z",
@@ -1842,48 +1886,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Meeting du RN perturbé: \"On voit les prémices de ce conflit entre les deux extrêmes dans notre pays\", analyse Julien Cornillet, porte-parole de la campagne de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-meeting-du-rn-perturbe-on-voit-les-premices-de-ce-conflit-entre-les-deux-extremes-dans-notre-pays-analyse-julien-cornillet-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611290195.html",
-"d": "2026-11-29T09:52:34Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: si un maire est candidat... peut-il se parrainer lui-même?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-si-un-maire-est-candidat-peut-il-se-parrainer-lui-meme_AN-202611290056.html",
-"d": "2026-11-29T09:12:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027. Comment vérifier qu’on est bien inscrit sur les listes électorales et qu’on pourra voter ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-comment-verifier-quon-est-bien-inscrit-sur-les-listes-electorales-et-quon-pourra-voter-298a17ba-e4f7-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T09:09:08Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : les candidats appelés à la rescousse pour réformer le modèle de l’eau",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau-1146e7f6-ebd1-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-29T09:04:37Z",
-"qui": []
-},
-{
-"t": "Soupçons de fuite vers le RN, accusations d'antisémitisme: la candidate à l'élection présidentielle Marine Le Pen fragilisée par ces polémiques?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/sondages/video-soupcons-de-fuite-vers-le-rn-accusations-d-antisemitisme-la-candidate-a-l-election-presidentielle-marine-le-pen-fragilisee-par-ces-polemiques_VN-202611290182.html",
-"d": "2026-11-29T08:56:40Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1891,14 +1893,14 @@
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 5,
-"Le Parisien": 54,
+"Le Parisien": 55,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 17,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T14:45:29Z"
+"maj": "2026-12-01T15:00:30Z"
 }
