@@ -9,7 +9,7 @@
    "lieu": null,
    "chaine": "LCI",
    "qui": [],
-   "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670"
   },
   {
    "date": "2026-11-12",
@@ -313,6 +313,18 @@
    "dep": "75",
    "lat": 48.8589,
    "lon": 2.347
+  },
+  {
+   "date": "2026-12-06",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Marine Le Pen à Rome pour un événement du parti de Giorgia Meloni",
+   "lieu": "Rome (Italie)",
+   "chaine": null,
+   "qui": [
+    "lepen"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html"
   },
   {
    "date": "2026-12-07",
