@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T05:30:31Z",
+"d": "2026-12-01T05:45:29Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,8 +14,95 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T05:30:31Z",
+"d": "2026-12-01T05:45:29Z",
 "qui": []
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-01T05:39:03Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: échec des négociations pour désigner un candidat unique à droite et au centre, Gérard Larcher évoque des \"divergences entre les participants\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T05:37:13Z",
+"qui": []
+},
+{
+"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T05:27:15Z",
+"qui": []
+},
+{
+"t": "À suivre Loïc de la Mornais : l'accord conclu entre les Ecologistes et LFI pour l'élection présidentielle de 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/a-suivre-loic-de-la-mornais-l-accord-conclu-entre-les-ecologistes-et-lfi-pour-l-election-presidentielle-de-2027_8307993.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T05:25:54Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "DOCUMENT FRANCEINFO. Jordan Bardella continue de contester \"formellement les accusations de Mediapart\" sur des écrits antisémites et assure n'avoir \"jamais douté\" de sa stratégie de défense",
@@ -47,10 +134,10 @@
 ]
 },
 {
-"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T04:47:02Z",
+"t": "EN DIRECT Présidentielle 2027 : Le dîner avec Larcher n’a pas fait avancer la question du départage à droite…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite?at_medium=display&at_campaign=149",
+"d": "2026-12-01T04:42:13Z",
 "qui": []
 },
 {
@@ -106,33 +193,6 @@
 "attal",
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-11-30T22:52:08Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -240,15 +300,6 @@
 "tondelier"
 ],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-11-30T20:28:15Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -446,16 +497,6 @@
 ]
 },
 {
-"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
-"d": "2026-11-30T16:18:34Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
 "t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
@@ -513,15 +554,6 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-11-30T13:54:07Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -806,30 +838,12 @@
 ]
 },
 {
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"zemmour"
-]
-},
-{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
 "d": "2026-11-30T06:17:28Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-11-30T06:17:28Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1825,42 +1839,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: \"Ceux qui refusent la primaire aujourd’hui sont irresponsables\", dénonce Jad Zahab, porte-parole de la campagne de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-ceux-qui-refusent-la-primaire-aujourd-hui-sont-irresponsables-denonce-jad-zahab-porte-parole-de-la-campagne-de-gabriel-attal_VN-202611280244.html",
-"d": "2026-11-28T10:23:32Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle 2027: Romain Eskenazi (PS) affirme que Raphaël Glucksmann \"soutiendra\" François Hollande en cas de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/video-presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-en-cas-de-candidature-a-l-election-presidentielle_VN-202611280241.html",
-"d": "2026-11-28T10:12:41Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"bouamrane"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 17,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": 8,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T05:30:31Z"
+"maj": "2026-12-01T05:45:29Z"
 }
