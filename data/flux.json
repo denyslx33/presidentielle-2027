@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. Guerre en Ukraine, Europe, OTAN… L’international au cœur du protocole d’accord entre les Écologistes et LFI",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-guerre-en-ukraine-europe-otan-linternational-au-cur-du-protocole-daccord-entre-les-ecologistes-et-lfi-72b51c3a-ed9b-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T16:27:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Crise climatique: \"On ne peut pas demander les mêmes efforts a des personnes qui n'ont pas les mêmes revenus\", affirme Marine Tondelier",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-climatique-on-ne-peut-pas-demander-les-memes-efforts-a-des-personnes-qui-n-ont-pas-les-memes-revenus-affirme-marine-tondelier_VN-202612010679.html",
+"d": "2026-12-01T16:18:55Z",
+"qui": [
+"tondelier"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
@@ -471,7 +490,7 @@
 "t": "« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/01/david-lisnard-est-il-en-train-de-s-imposer-comme-l-adversaire-du-rn-ou-comme-celui-qui-achevera-de-lui-degager-le-terrain_6817185_3232.html",
-"d": "2026-12-01T10:57:34Z",
+"d": "2026-12-01T10:57:31Z",
 "qui": [
 "lisnard"
 ],
@@ -510,18 +529,6 @@
 "melenchon"
 ],
 "camp": [
-"tondelier"
-]
-},
-{
-"t": "\"La trahison serait d'abandonner toutes celles et ceux qui seraient les premières victimes du RN\": Léa Balage El Mariky, députée Les Écologistes, sur l'accord avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-trahison-serait-d-abandonner-toutes-celles-et-ceux-qui-seraient-les-premieres-victimes-du-rn-lea-balage-el-mariky-deputee-les-ecologistes-sur-l-accord-avec-lfi_VN-202612010412.html",
-"d": "2026-12-01T10:24:40Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon",
 "tondelier"
 ]
 },
@@ -1878,15 +1885,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : l’actrice Bérénice Bejo révèle que Raphaël Glucksmann a joué dans « OSS 117 » et lui apporte son soutien",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php",
-"d": "2026-11-29T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1896,12 +1894,12 @@
 "Le Figaro": 6,
 "Le Parisien": 57,
 "20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 18,
+"Ouest-France": 1,
+"BFMTV": 17,
 "France 24": "erreur: HTTPError",
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T16:15:30Z"
+"maj": "2026-12-01T16:30:31Z"
 }
