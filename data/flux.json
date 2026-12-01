@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T08:30:32Z",
+"d": "2026-12-01T08:45:36Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,17 +14,37 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T08:30:32Z",
+"d": "2026-12-01T08:45:36Z",
 "qui": []
 },
 {
 "t": "« La campagne présidentielle est assez sale » : Jordan Bardella dément les nouvelles révélations d’écrits antisémites",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php",
-"d": "2026-12-01T08:30:32Z",
+"d": "2026-12-01T08:45:36Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Écologistes et La France insoumise \"respecte tout le monde\", salue Manuel Bompard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T08:40:35Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T08:36:03Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -100,16 +120,6 @@
 "lisnard",
 "philippe",
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : accord entre LFI et écologistes ; Philippe refuse toujours la primaire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T07:11:55Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1858,30 +1868,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "« Savoir s’ils allaient lui rentrer dedans » : dans le secret des conversations entre Jean-Luc Mélenchon et les grands patrons",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/savoir-sils-allaient-lui-rentrer-dedans-dans-le-secret-des-conversations-entre-jean-luc-melenchon-et-les-grands-patrons-28-11-2026-HUIOKUKXVZDCRGC5VCKJTNPWWU.php",
-"d": "2026-11-28T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 16,
 "Le Figaro": 5,
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 19,
-"France 24": "erreur: URLError",
+"France 24": 7,
 "La Croix": 23,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T08:30:32Z"
+"maj": "2026-12-01T08:45:36Z"
 }
