@@ -2,6 +2,47 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: \"Si on n'est pas capables d'aller au premier tour avec un seul candidat on sera éliminés\", alerte Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-si-on-n-est-pas-capables-d-aller-au-premier-tour-avec-un-seul-candidat-on-sera-elimines-alerte-bruno-retailleau_VN-202612010623.html",
+"d": "2026-12-01T15:13:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "David Lisnard: \"Il faut que l'État revienne à un rôle, non pas de planification, mais pour créer l'agilité du tourisme, qu'il nous laisse investir\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-il-faut-que-l-etat-revienne-a-un-role-non-pas-de-planification-mais-pour-creer-l-agilite-du-tourisme-qu-il-nous-laisse-investir_VN-202612010621.html",
+"d": "2026-12-01T15:09:55Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : santé et pouvoir d’achat en tête des préoccupations des Français",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T15:07:25Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027. Un dîner pour rien, lundi soir, au Sénat : pourquoi la droite et le centre n’arrivent toujours pas à s’entendre ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/decryptage/presidentielle-2027-un-diner-pour-rien-lundi-soir-au-senat-pourquoi-la-droite-et-le-centre-narrivent-toujours-pas-a-sentendre-5cf5aec2-ed83-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-01T15:06:55Z",
+"qui": []
+},
+{
+"t": "Bruno Retailleau: \"L'échec le plus grave et le plus scandaleux, c'est l'école\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-bruno-retailleau-l-echec-le-plus-grave-et-le-plus-scandaleux-c-est-l-ecole_VN-202612010618.html",
+"d": "2026-12-01T15:00:16Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Coalition Écologistes-LFI: «Une alliance déshonorante pour les écologistes», fustige Sacha Houlié",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261201-coalition-%C3%A9cologistes-lfi-une-alliance-d%C3%A9shonorante-pour-les-%C3%A9cologistes-fustige-sacha-houli%C3%A9",
@@ -9,6 +50,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : «tonton flingueur» «pseudo leader», «roi du cimetière»… quand Marine Tondelier en avait «marre» de Jean-Luc Mélenchon",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tonton-flingueur-pseudo-leader-roi-du-cimetiere-quand-marine-tondelier-en-avait-marre-de-jean-luc-melenchon-20261201",
+"d": "2026-12-01T14:53:12Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -167,13 +218,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : échanges tendus entre écologistes ; Bruno Le Maire pas candidat",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T12:15:29Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
@@ -545,16 +589,6 @@
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-01T09:01:13Z",
 "qui": []
-},
-{
-"t": "Coalition gouvernementale, 95 circonscriptions, Ukraine... Que contient l'accord entre LFI et les Écologistes?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/coalition-gouvernementale-95-circonscriptions-ukraine-que-contient-l-accord-entre-lfi-et-les-ecologistes_AN-202612010347.html",
-"d": "2026-12-01T08:56:02Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "François Hollande \"abîme son camp\" et \"doit arrêter de semer la confusion partout\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
@@ -1849,58 +1883,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T10:53:29Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T10:51:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen appelle les jeunes militants du RN à \"ne jamais se présenter comme des victimes\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/marine-le-pen-appelle-les-jeunes-rn-a-ne-jamais-se-poser-en-victimes_8305524.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-29T10:28:44Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Banquet du Canon français, meeting du RN: \"Ces rassemblements sont tenus par des gens qui autorisent en leur sein des propos racistes, comprenez que ça suscite un émoi\", réagit Pouria Amirshahi, député Écologiste et Social",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-banquet-du-canon-francais-meeting-du-rn-ces-rassemblements-sont-tenus-par-des-gens-qui-autorisent-en-leur-sein-des-propos-racistes-comprenez-que-ca-suscite-un-emoi-reagit-pouria-amirshahi-depute-ecologiste-et-social_VN-202611290204.html",
-"d": "2026-11-29T10:06:40Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
 "franceinfo": 9,
 "Libération": 16,
-"Le Figaro": 5,
+"Le Figaro": 6,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 1,
+"BFMTV": 18,
+"France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T15:00:30Z"
+"maj": "2026-12-01T15:15:33Z"
 }
