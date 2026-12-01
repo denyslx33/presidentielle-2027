@@ -2,18 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T18:44:07Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
-]
-},
-{
 "t": "Pourquoi le déplacement de Marine Le Pen à Rome signe un rapprochement avec Giorgia Meloni",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
@@ -30,6 +18,18 @@
 "qui": [],
 "camp": [
 "melenchon",
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T17:56:52Z",
+"qui": [
+"melenchon"
+],
+"camp": [
 "tondelier"
 ]
 },
@@ -1902,5 +1902,5 @@
 "LCP": 47,
 "RFI": 7
 },
-"maj": "2026-12-01T18:45:30Z"
+"maj": "2026-12-01T19:00:34Z"
 }
