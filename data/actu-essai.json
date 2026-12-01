@@ -1,6 +1,16 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "items": [
+  {
+   "date": "2026-11-30",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Raphaël Glucksmann et Boris Vallaud écartent François Hollande comme recours.",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/francois-hollande-recours-du-ps-pour-la-presidentielle-nous-n-avons-qu-un-candidat-c-est",
+   "auto": true
+  },
   {
    "date": "2026-11-30",
    "qui": [
