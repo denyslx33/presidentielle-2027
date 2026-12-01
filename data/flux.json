@@ -2,10 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Devant les députés du MoDem, François Bayrou imagine une candidature centriste pour la présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-imagine-une-candidature-centriste-pour-la",
+"d": "2026-12-01T13:36:41Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html",
-"d": "2026-12-01T13:20:35Z",
+"d": "2026-12-01T13:20:34Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -1867,13 +1874,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: les candidats à l'assaut de la jeunesse",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-candidats-a-l-assaut-de-la-jeunesse_VN-202611290131.html",
-"d": "2026-11-29T06:34:41Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1885,10 +1885,10 @@
 "20 Minutes": 14,
 "Ouest-France": 1,
 "BFMTV": 18,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 22,
-"LCP": 47,
+"LCP": 48,
 "RFI": 6
 },
-"maj": "2026-12-01T13:30:39Z"
+"maj": "2026-12-01T13:45:30Z"
 }
