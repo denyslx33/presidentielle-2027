@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : candidats, déclaration... Notre direct du mardi 1er décembre 2026",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-01T20:26:39Z",
+"qui": []
+},
+{
 "t": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -343,13 +350,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : tensions entre écologistes ; Philippe refuse toujours la primaire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T15:07:25Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027. Un dîner pour rien, lundi soir, au Sénat : pourquoi la droite et le centre n’arrivent-ils toujours pas à s’entendre ?",
@@ -1905,5 +1905,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-01T20:15:30Z"
+"maj": "2026-12-01T20:30:31Z"
 }
