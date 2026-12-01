@@ -2,24 +2,46 @@
 "v": 4,
 "items": [
 {
-"t": "IA et numérique: \"Si on veut rivaliser avec les États-Unis et la Chine, il va falloir qu'on fasse disparaître les frontières économiques entre les pays membre de l'UE\", déclare Gabriel Attal",
+"t": "Marine Tondelier: \"On a décidé de mettre toutes nos forces dans la bataille pour aider Jean-Luc Mélenchon\"",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-numerique-si-on-veut-rivaliser-avec-les-etats-unis-et-la-chine-il-va-falloir-qu-on-fasse-disparaitre-les-frontieres-economiques-entre-les-pays-membre-de-l-ue-declare-gabriel-attal_VN-202612010645.html",
-"d": "2026-12-01T15:41:48Z",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-tondelier-on-a-decide-de-mettre-toutes-nos-forces-dans-la-bataille-pour-aider-jean-luc-melenchon_VN-202612010655.html",
+"d": "2026-12-01T15:57:59Z",
 "qui": [
-"attal"
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027: Jean-Luc Mélenchon a \"toujours du mal à comprendre pourquoi les communistes ne sont pas\" avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/presidentielle-2027-jean-luc-melenchon-a-toujours-du-mal-a-comprendre-pouquoi-les-communistes-ne-sont-pas-avec-lfi_AV-202612010653.html",
+"d": "2026-12-01T15:53:03Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"roussel"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T15:31:25Z",
+"d": "2026-12-01T15:52:04Z",
 "qui": [
 "melenchon"
 ],
 "camp": [
 "tondelier"
+]
+},
+{
+"t": "IA et numérique: \"Si on veut rivaliser avec les États-Unis et la Chine, il va falloir qu'on fasse disparaître les frontières économiques entre les pays membre de l'UE\", déclare Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-numerique-si-on-veut-rivaliser-avec-les-etats-unis-et-la-chine-il-va-falloir-qu-on-fasse-disparaitre-les-frontieres-economiques-entre-les-pays-membre-de-l-ue-declare-gabriel-attal_VN-202612010645.html",
+"d": "2026-12-01T15:41:48Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -67,7 +89,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : santé et pouvoir d’achat en tête des préoccupations des Français",
+"t": "DIRECT. Présidentielle 2027 : tensions entre écologistes ; Philippe refuse toujours la primaire",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
 "d": "2026-12-01T15:07:25Z",
@@ -1860,39 +1882,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "\"Nous respectons la démocratie, nous serons en opposition républicaine\", répond Sébastien Chenu à l'hypothèse de la victoire de Jean-Luc Mélenchon en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-respectons-la-democratie-nous-serons-en-opposition-republicaine-repond-sebastien-chenu-a-l-hypothese-de-la-victoire-de-jean-luc-melenchon-en-2027_VN-202611290237.html",
-"d": "2026-11-29T11:55:32Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"Quand on veut rompre avec le macronisme, on ne fait pas de primaire avec des macronistes\", réagit Sébastien Chenu à la candidature à la présidentielle de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-veut-rompre-avec-le-macronisme-on-ne-fait-pas-de-primaire-avec-des-macronistes-reagit-sebastien-chenu-a-la-candidature-a-la-presidentielle-de-david-lisnard_VN-202611290232.html",
-"d": "2026-11-29T11:46:40Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 9,
 "Libération": 16,
 "Le Figaro": 6,
 "Le Parisien": 56,
 "20 Minutes": 14,
-"Ouest-France": 1,
-"BFMTV": 18,
+"Ouest-France": 0,
+"BFMTV": 19,
 "France 24": 7,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T15:45:37Z"
+"maj": "2026-12-01T16:00:32Z"
 }
