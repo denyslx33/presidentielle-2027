@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "Accord entre LFI et Les Écologistes: Jean-Luc Mélenchon salue \"une très bonne nouvelle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-jean-luc-melenchon-salue-une-tres-bonne-nouvelle_VN-202612010579.html",
+"d": "2026-12-01T13:54:39Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"tondelier"
+]
+},
+{
+"t": "\"Une catastrophe européenne\": Jean-Luc Mélenchon réagit aux résultats des législatives en Espagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/legislatives/video-une-catastrophe-europeenne-jean-luc-melenchon-reagit-aux-resultats-des-legislatives-en-espagne_VN-202612010575.html",
+"d": "2026-12-01T13:51:25Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
+"d": "2026-12-01T13:50:01Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Devant les députés du MoDem, François Bayrou imagine une candidature centriste pour la présidentielle",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-imagine-une-candidature-centriste-pour-la",
@@ -38,7 +68,7 @@
 "t": "Présidentielle 2027 : l’intégralité du protocole d’accord entre La France insoumise et Les Ecologistes",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
-"d": "2026-12-01T12:44:26Z",
+"d": "2026-12-01T12:44:25Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -190,15 +220,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Marine Le Pen ira à Rome dimanche pour participer à un événement du parti de Giorgia Meloni",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
-"d": "2026-12-01T11:33:00Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1856,24 +1877,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Invité sur France 2, Teddy Riner assure qu'il compte bien aller « au bout » de sa candidature",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266554-20261129-direct-presidentielle-2027-president-crif-tacle-rn-antisemitisme?at_medium=display&at_campaign=149",
-"d": "2026-11-29T07:44:30Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Salles pleines et inflation: les insoumis face aux conséquences financières de la \"dynamique\" de Jean-Luc Mélenchon",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la",
-"d": "2026-11-29T07:05:13Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1883,12 +1886,12 @@
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 22,
 "LCP": 48,
 "RFI": 6
 },
-"maj": "2026-12-01T13:45:30Z"
+"maj": "2026-12-01T14:00:31Z"
 }
