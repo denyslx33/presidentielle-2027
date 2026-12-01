@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-01T20:07:52Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/",
+"d": "2026-12-01T20:03:52Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+"d": "2026-12-01T20:02:58Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/",
@@ -98,15 +127,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "\"Cette note est illégale\" : le député RN Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T17:38:57Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1869,40 +1889,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Le dessin de Chaunu : Jordan Bardella et Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/rassemblement-national/le-dessin-de-chaunu-jordan-bardella-et-marine-le-pen-db8bbd32-ec14-11f1-9aa8-6bb73c1c7bb7?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-30T04:45:20Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
-"d": "2026-11-30T04:30:02Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 8,
-"Libération": 16,
+"Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 56,
-"20 Minutes": 14,
+"20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 21,
-"France 24": 7,
+"BFMTV": 20,
+"France 24": 8,
 "La Croix": 21,
-"LCP": 47,
+"LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-01T20:00:31Z"
+"maj": "2026-12-01T20:15:30Z"
 }
