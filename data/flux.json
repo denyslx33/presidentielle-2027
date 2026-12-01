@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T06:00:30Z",
+"d": "2026-12-01T06:15:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T06:00:30Z",
+"d": "2026-12-01T06:15:30Z",
 "qui": []
 },
 {
@@ -25,51 +25,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -199,6 +154,33 @@
 ]
 },
 {
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-11-30T22:52:08Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Banquet du canon français: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\", déclare sur X, Raphaël Glucksmann, candidat PS à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
@@ -292,6 +274,15 @@
 "d": "2026-11-30T20:38:38Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-11-30T20:28:15Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -500,6 +491,16 @@
 ]
 },
 {
+"t": "Procès libyen de Nicolas Sarkozy: \"Il faut laisser la justice faire son travail\", rappelle Shannon Seban, secrétaire nationale LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-il-faut-laisser-la-justice-faire-son-travail-rappelle-shannon-seban-secretaire-nationale-lr_VN-202611300617.html",
+"d": "2026-11-30T16:18:34Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Procès libyen de Nicolas Sarkozy: l'ancien président de la République est privé de son droit de vote pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-proces-libyen-de-nicolas-sarkozy-l-ancien-president-de-la-republique-est-prive-de-son-droit-de-vote-pour-la-presidentielle-de-2027_VN-202611300608.html",
@@ -557,6 +558,15 @@
 "d": "2026-11-30T14:00:21Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-11-30T13:54:07Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1832,16 +1842,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-au-mois-de-janvier-il-y-aura-une-prise-de-decision-declare-francois-hollande-sur-sa-potentielle-candidature_VN-202611280247.html",
 "d": "2026-11-28T10:42:34Z",
 "qui": []
-},
-{
-"t": "Fuite d’infos du ministère de l’Intérieur vers le RN : Ambroise de Rancourt, responsable du programme du parti, soupçonné d’être le principal destinataire",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/fuite-dinfos-du-ministere-de-linterieur-vers-le-rn-ambroise-de-rancourt-responsable-du-programme-du-parti-soupconne-detre-le-principal-destinataire-20261127_EUCHKEJEYNGQFF4CHZADDU7HCQ/",
-"d": "2026-11-28T10:39:45Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1852,11 +1852,11 @@
 "Le Parisien": 50,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 22,
 "LCP": 47,
 "RFI": 6
 },
-"maj": "2026-12-01T06:00:30Z"
+"maj": "2026-12-01T06:15:30Z"
 }
