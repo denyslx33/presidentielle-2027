@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
+"d": "2026-12-02T16:36:10Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Emmanuel Macron estime qu'il aurait \"probablement\" battu Marine Le Pen s'il avait pu briguer un troisième mandat consécutif",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -81,6 +91,15 @@
 "qui": [
 "attal",
 "philippe"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-02T15:35:25Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -431,15 +450,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-02T11:14:25Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -869,17 +879,6 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"d": "2026-12-01T20:02:58Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1869,10 +1868,10 @@
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 14,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T16:35:00Z"
+"maj": "2026-12-02T16:45:31Z"
 }
