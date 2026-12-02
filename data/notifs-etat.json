@@ -100,8 +100,8 @@
 },
 "melenchon": {
 "d": "2026-12-02",
-"n": 2,
-"t": "2026-12-02T12:30+01:00",
+"n": 3,
+"t": "2026-12-02T15:30+01:00",
 "w": [
 [],
 [
@@ -111,6 +111,9 @@
 "intention",
 "quitter",
 "siege"
+],
+[
+"rallie"
 ]
 ]
 },
@@ -215,6 +218,21 @@
 "ouvre",
 "porte",
 "presidente"
+]
+]
+},
+"attal": {
+"d": "2026-12-02",
+"n": 1,
+"t": "2026-12-02T15:30+01:00",
+"w": [
+[
+"bloquee",
+"deplore",
+"direct",
+"position",
+"primaire",
+"regrette"
 ]
 ]
 }
