@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
+"d": "2026-12-02T16:21:59Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Marine Tondelier se rallie à Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T16:21:56Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "\"En janvier, il faudra soutenir le candidat le mieux placer, c'est-à-dire Marine Le Pen\": Alexandre Avril, vice-président de l’UDR, appelle les candidats de droite à soutenir celle du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-janvier-il-faudra-soutenir-le-candidat-le-mieux-placer-c-est-a-dire-marine-le-pen-alexandre-avril-vice-president-de-l-udr-appelle-les-candidats-de-droite-a-soutenir-celle-du-rn_VN-202612020680.html",
+"d": "2026-12-02T16:21:26Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Attaqué par le RN, Gérard Larcher jure avoir payé de sa poche le dîner avec les candidats de la droite et du centre",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/attaque-par-le-rn-gerard-larcher-jure-avoir-paye-de-sa-poche-le-diner-avec-les-candidats-de-la-droite-et-du-centre-20261202_LJMRV5F4AZH6PLVNR76QJKT2HY/",
@@ -236,16 +264,6 @@
 "d": "2026-12-02T12:24:59Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Marine Tondelier  se rallie à Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T12:17:17Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1843,39 +1861,21 @@
 "philippe",
 "retailleau"
 ]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-01T06:33:52Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"Couscous de la République\" ou \"pot de la liberté\": Raphaël Glucksmann prône des \"banquets festifs\" en réponse à \"l'entreprise idéologique\" derrière le Canon Français",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/couscous-de-la-republique-ou-pot-de-la-liberte-raphael-glucksmann-prone-des-banquets-festifs-en-reponse-a-l-entreprise-ideologique-derriere-le-canon-francais_AV-202612010191.html",
-"d": "2026-12-01T06:33:51Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 11,
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 14,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T16:15:32Z"
+"maj": "2026-12-02T16:30:33Z"
 }
