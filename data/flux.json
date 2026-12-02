@@ -20,7 +20,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027: Emmanuel Macron estime qu’il aurait “probablement” battu Marine Le Pen s’il avait pu briguer un troisième mandat",
+"t": "Présidentielle 2027: Emmanuel Macron estime qu’il aurait \"probablement\" battu Marine Le Pen s’il avait pu briguer un troisième mandat",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat_AV-202612020613.html",
 "d": "2026-12-02T14:46:31Z",
@@ -266,6 +266,26 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-assure-quil-serait-en-mesure-de-battre-marine-le-pen-une-troisieme-fois-sil-pouvait-se-representer-02-12-2026-KCB7LITYQFHXVDG3C4ZRIYZNQQ.php",
 "d": "2026-12-02T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Un coup de poignard », l’accord Mélenchon-Tondelier menace les sièges à l’Assemblée des « purgés » de LFI",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-coup-de-poignard-laccord-melenchon-tondelier-menace-les-sieges-a-lassemblee-des-purges-de-lfi-02-12-2026-CDOUZE7D55BALA2CM2ADT4WNSA.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je ne veux pas gouverner » avec Édouard Philippe, affirme David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-gouverner-avec-edouard-philippe-affirme-david-lisnard-02-12-2026-SVQQQF6IEVBOVHBE3WK7B53INI.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"lisnard",
+"philippe"
+]
 },
 {
 "t": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
@@ -1842,27 +1862,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Législatives, Ukraine… Qu’a concédé LFI pour obtenir le soutien des Écologistes à Mélenchon ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267023-20261201-presidentielle-2027-legislatives-ukraine-concede-lfi-obtenir-soutien-ecologistes-melenchon?at_medium=display&at_campaign=149",
-"d": "2026-12-01T02:48:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : les « divergences » demeurent entre Gabriel Attal, Edouard Philippe, Bruno Retailleau et David Lisnard après une réunion au Sénat, constate Gérard Larcher",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-les-divergences-demeurent-entre-les-candidats-du-centre-et-de-la-droite-a-l-issue-d-une-reunion-autour-de-gerard-larcher_6816880_823448.html",
-"d": "2026-12-01T02:31:56Z",
-"qui": [
-"attal",
-"lisnard",
-"philippe",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1870,7 +1869,7 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 12,
@@ -1879,5 +1878,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T15:00:30Z"
+"maj": "2026-12-02T15:15:30Z"
 }
