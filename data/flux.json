@@ -2,6 +2,41 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T12:28:07Z",
+"qui": []
+},
+{
+"t": "ÉDITO. Jean-Luc Mélenchon est-il vraiment le vote utile à gauche ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/edito-jean-luc-melenchon-est-il-vraiment-le-vote-utile-a-gauche_8311038.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T12:24:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Tondelier  se rallie à Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/marine-tondelier-se-rallie-a-jean-luc-melenchon_8311029.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T12:17:17Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Dépenses publiques: \"L'année blanche, n'importe quel gamin de CM1 est capable de le faire\", estime Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-depenses-publiques-l-annee-blanche-n-importe-quel-gamin-de-cm1-est-capable-de-le-faire-estime-marine-le-pen_VN-202612020494.html",
+"d": "2026-12-02T12:14:48Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Sébastien Chenu annonce avoir saisi la justice à la suite du dîner organisé par Gérard Larcher lundi soir",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -324,13 +359,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T09:06:48Z",
-"qui": []
 },
 {
 "t": "Présidentielle : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032",
@@ -1860,50 +1888,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
-"d": "2026-11-30T19:59:11Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle: Édouard Philippe se dit \"disposé\" sur BFMTV à “un système de départage”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-edouard-philippe-se-dit-dispose-sur-bfmtv-a-un-systeme-de-departage_VN-202611300825.html",
-"d": "2026-11-30T19:51:40Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : l’écologiste Marine Tondelier annonce un accord de coalition avec Jean-Luc Mélenchon",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-30T19:45:54Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 18,
+"BFMTV": 19,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T12:15:31Z"
+"maj": "2026-12-02T12:30:30Z"
 }
