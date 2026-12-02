@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-02T15:35:25Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "\"La primaire est bloquée\": Gabriel Attal appelle Édouard Philippe à \"proposer d'autres modalités\" en vue de 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/la-primaire-est-bloquee-gabriel-attal-appelle-edouard-philippe-a-proposer-d-autres-modalites-en-vue-de-2027_AV-202612020636.html",
+"d": "2026-12-02T15:35:25Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
+"t": "Le député RN Jorys Bovet exclu de son groupe parlementaire à l'Assemblée nationale après une mise en cause pour violences intrafamiliales",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-jorys-bovet-exclu-de-son-groupe-parlementaire-a-l-assemblee-nationale-apres-une-mise-en-cause-pour-violences-intrafamiliales_8311299.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T15:31:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Emmanuel Macron affirme qu’il pourrait « sans aucun doute » battre Marine Le Pen s’il pouvait se présenter",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-affirme-quil-pourrait-sans-aucun-doute-battre-marine-le-pen-sil-pouvait-se-presenter-3502fd72-ee5d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -349,15 +378,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-02T11:14:25Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -787,6 +807,17 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+"d": "2026-12-01T20:02:58Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1830,32 +1861,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html",
-"d": "2026-12-01T05:00:03Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Un dîner chez Larcher infructueux, Riner aurait abusé de l'IA",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite?at_medium=display&at_campaign=149",
-"d": "2026-12-01T04:42:13Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-"d": "2026-12-01T04:15:01Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1863,14 +1868,14 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"BFMTV": 13,
+"France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T15:30:32Z"
+"maj": "2026-12-02T15:45:31Z"
 }
