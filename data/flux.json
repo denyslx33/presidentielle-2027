@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Emmanuel Macron affirme qu’il pourrait « sans aucun doute » battre Marine Le Pen s’il pouvait se présenter",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-affirme-quil-pourrait-sans-aucun-doute-battre-marine-le-pen-sil-pouvait-se-presenter-3502fd72-ee5d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T15:19:23Z",
+"qui": []
+},
+{
 "t": "Campagne d’Édouard Philippe: «Juste un moment de fragilité», relativise Arnaud Péricard, porte-parole d’Horizons",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261202-campagne-d-%C3%A9douard-philippe-juste-un-moment-de-fragilit%C3%A9-relativise-arnaud-p%C3%A9ricard-porte-parole-d-horizons",
@@ -285,6 +292,16 @@
 "qui": [
 "lisnard",
 "philippe"
+]
+},
+{
+"t": "Présidentielle : Emmanuel Macron de retour en 2032 ? « Les Français ne veulent plus le voir », estime Jordan Bardella",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-emmanuel-macron-de-retour-en-2032-les-francais-ne-veulent-plus-le-voir-estime-jordan-bardella-02-12-2026-3FLCQRUMXNHYNDXHYAN7Q5Y7HU.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -770,17 +787,6 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"d": "2026-12-01T20:02:58Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1850,18 +1856,6 @@
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
 "d": "2026-12-01T04:15:01Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Tondelier ouvre la voie au retrait de sa candidature après avoir trouvé un accord de coalition avec LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html",
-"d": "2026-12-01T04:00:05Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1869,14 +1863,14 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 12,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T15:15:30Z"
+"maj": "2026-12-02T15:30:32Z"
 }
