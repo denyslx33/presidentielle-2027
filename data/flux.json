@@ -102,6 +102,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : « Je n’irai plus te voir à Noël », la méthode de Mathilde Panot pour convaincre les grands-parents de voter Jean-Luc Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-nirai-plus-te-voir-a-noel-la-methode-de-mathilde-panot-pour-convaincre-les-grands-parents-de-voter-jean-luc-melenchon-02-12-2026-JHNRWHLWLFFEHJYN4IY7YKHUE4.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-primaire-est-bloquee-regrette-gabriel-attal-qui-invite-edouard-philippe-a-proposer-d-autres-modalites_VN-202612020484.html",
@@ -1876,18 +1885,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: Marine Tondelier annonce un accord avec La France insoumise",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-la-france-insoumise-446134",
-"d": "2026-11-30T19:59:11Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1895,14 +1892,14 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 19,
+"BFMTV": 18,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T12:30:30Z"
+"maj": "2026-12-02T12:45:34Z"
 }
