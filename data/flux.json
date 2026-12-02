@@ -2,21 +2,21 @@
 "v": 4,
 "items": [
 {
+"t": "\"François Hollande, en laissant planer ce doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T20:22:34Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "\"C'est vraiment un logiciel d'idées\": Andréas Honnet, alias Sardoche, explique pourquoi il soutient David Lisnard à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-vraiment-un-logiciel-d-idees-andreas-honnet-alias-sardoche-explique-pourquoi-il-soutient-david-lisnard-a-la-presidentielle_VN-202612020884.html",
 "d": "2026-12-02T20:06:55Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T20:04:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -354,6 +354,16 @@
 ]
 },
 {
+"t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
+"d": "2026-12-02T16:36:10Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
@@ -459,6 +469,15 @@
 "d": "2026-12-02T14:58:55Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T14:46:31Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1830,40 +1849,21 @@
 "u": "https://www.leparisien.fr/culture-loisirs/musique/on-poste-un-message-et-cest-fini-comment-les-jeunes-artistes-sengagent-avant-la-presidentielle-2027-01-12-2026-DNQ7DZZLDRC3LJGJRZHT4HUAQE.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : « Sans les juger », Fabien Roussel cherche à convaincre les électeurs qui voteraient RN",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-les-juger-fabien-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn-01-12-2026-KEXZBCDLCRGUXELSASAE4RQP2I.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : le droit de vote à 16 ans ? Lecornu loue « un débat noble » mais refuse de mettre en place cette mesure avant le premier tour",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 19,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T20:15:32Z"
+"maj": "2026-12-02T20:30:33Z"
 }
