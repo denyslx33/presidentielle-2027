@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T18:05:02Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: \"Je pense que la priorité c'est que Gabriel Attal et Édouard Philippe se parlent\", explique Antoine Armand, soutien de Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-pense-que-la-priorite-c-est-que-gabriel-attal-et-edouard-philippe-se-parlent-explique-antoine-armand-soutien-de-gabriel-attal_VN-202612020783.html",
+"d": "2026-12-02T17:58:02Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html",
@@ -498,6 +517,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « Jamais nous n’avons été aussi faibles »… Le camp d’Édouard Philippe se fissure",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-nous-navons-ete-aussi-faibles-le-camp-dedouard-philippe-se-fissure-02-12-2026-AMZECPS43VGU5OADAW35VLCNBE.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1824,46 +1852,21 @@
 "u": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
 "d": "2026-12-01T09:06:34Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Un maire annule la visite de Teddy Riner à cause de sa position sur l’Ukraine",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267048-20261201-presidentielle-2027-maire-annule-visite-teddy-riner-cause-position-ukraine?at_medium=display&at_campaign=149",
-"d": "2026-12-01T09:02:05Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Aucun candidat n'est en capacité de passer au second tour\", estime Agnès Pannier-Runacher à propos du bloc central et de la droite",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-01-decembre-2026_8291264.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:01:13Z",
-"qui": []
-},
-{
-"t": "François Hollande \"abîme son camp\" et \"doit arrêter de semer la confusion partout\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-francois-hollande-abime-son-camp-et-doit-arreter-de-semer-la-confusion-partout-estime-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612010344.html",
-"d": "2026-12-01T08:51:27Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
-"franceinfo": 8,
-"Libération": 24,
+"franceinfo": 9,
+"Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T18:00:35Z"
+"maj": "2026-12-02T18:15:31Z"
 }
