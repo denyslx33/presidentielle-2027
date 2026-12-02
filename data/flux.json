@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : dans l’ombre du match Philippe-Lisnard, la lente glissade d’Attal et Retailleau",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-dans-lombre-du-match-philippe-lisnard-la-lente-glissade-dattal-et-retailleau-20261202_3ZFBT76ZIRE2LG5YZEOROTDEPE/",
+"d": "2026-12-02T05:41:00Z",
+"qui": [
+"attal",
+"lisnard",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
@@ -1878,31 +1889,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T08:16:39Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 6,
-"Libération": 17,
+"Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 14,
+"BFMTV": 17,
 "France 24": 7,
-"La Croix": 21,
+"La Croix": 20,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T05:30:30Z"
+"maj": "2026-12-02T05:45:32Z"
 }
