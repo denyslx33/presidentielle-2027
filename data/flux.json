@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: \"Édouard Philippe ne propose rien de fondamentalement différent de ce qu'a fait Emmanuel Macron\", assure Arthur Delaporte, porte-parole du groupe Socialistes à l'Assemblée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-ne-propose-rien-de-fondamentalement-different-de-ce-qu-a-fait-emmanuel-macron-assure-arthur-delaporte-porte-parole-du-groupe-socialistes-a-l-assemblee_VN-202612020969.html",
+"d": "2026-12-02T22:41:04Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Ça révèle quelque chose de ce que vous êtes\": échange tendu entre Marc Ferracci (EPR) et Aurélie Trouvé (LFI) sur les propos de Mathilde Panot qui invite les jeunes à convaincre leurs parents de voter LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-ca-revele-quelque-chose-de-ce-que-vous-etes-echange-tendu-entre-marc-ferracci-epr-et-aurelie-trouve-lfi-sur-les-propos-de-mathilde-panot-qui-invite-les-jeunes-a-convaincre-leurs-parents-de-voter-lfi_VN-202612020967.html",
+"d": "2026-12-02T22:40:01Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T22:33:38Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Épisode 3: Teddy Riner",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/vid%C3%A9o/20261202-%C3%A9pisode-3-teddy-riner",
+"d": "2026-12-02T22:30:26Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
@@ -74,15 +111,6 @@
 "d": "2026-12-02T21:17:41Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T20:50:46Z",
-"qui": [
-"riner"
 ]
 },
 {
@@ -1117,15 +1145,6 @@
 ]
 },
 {
-"t": "Épisode 3: Teddy Riner",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261202-episode-3-teddy-riner",
-"d": "2026-12-02T07:15:11Z",
-"qui": [
-"riner"
-]
-},
-{
 "t": "EDITO. Le ralliement des écologistes adoube la méthode Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-des-ecologistes-adoube-la-methode-jean-luc-melenchon_8287394.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1828,23 +1847,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
-},
-{
-"t": "« C’est la tronçonneuse et la déchiqueteuse » : Dominique de Villepin critique le projet politique de David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/cest-la-tronconneuse-et-la-dechiqueteuse-dominique-de-villepin-critique-le-projet-politique-de-david-lisnard-01-12-2026-CGGH2S4VHFGRHGFHC45VGO6MXU.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"lisnard",
-"villepin"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen, accompagnée de Marion Maréchal, rencontrera Giorgia Meloni dimanche à Rome",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-accompagnee-de-marion-marechal-rencontrera-giorgia-meloni-dimanche-a-rome-01-12-2026-RL6MOVVVXBCBLDTWHSNX5TSQMU.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1859,7 +1861,7 @@
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
-"RFI": 7
+"RFI": 8
 },
-"maj": "2026-12-02T22:30:30Z"
+"maj": "2026-12-02T22:45:30Z"
 }
