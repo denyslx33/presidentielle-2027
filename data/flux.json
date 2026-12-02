@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T15:57:31Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
@@ -61,16 +71,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat_AV-202612020613.html",
 "d": "2026-12-02T14:46:31Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T14:36:37Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -1877,5 +1877,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T15:45:31Z"
+"maj": "2026-12-02T16:00:32Z"
 }
