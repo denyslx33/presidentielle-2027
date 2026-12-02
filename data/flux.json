@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T18:29:49Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Bruno Retailleau accuse Jean-Luc Mélenchon de \"brutaliser le débat\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-accuse-jean-luc-melenchon-de-brutaliser-le-debat_VN-202612020812.html",
@@ -125,15 +134,6 @@
 "d": "2026-12-02T17:19:18Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T17:17:27Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -447,13 +447,15 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « La primaire est bloquée », déplore Gabriel Attal, qui regrette la position d’Édouard Philippe",
+"t": "DIRECT. Présidentielle 2027 : « La réforme des retraites du RN, du pipeau », estime Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
 "d": "2026-12-02T12:00:00Z",
 "qui": [
-"attal",
-"philippe"
+"retailleau"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1868,11 +1870,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T18:30:32Z"
+"maj": "2026-12-02T18:45:31Z"
 }
