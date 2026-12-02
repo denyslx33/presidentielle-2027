@@ -2,6 +2,73 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-sur-linternational-edouard-philippe-dans-les-pas-de-macron-sauf-sur-lalgerie-20261202_KVFPWZ7KJNF63PPCPLRJL3Y4QY/",
+"d": "2026-12-02T19:09:14Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"On verra\": Bruno Retailleau n'exclut pas un soutien à Édouard Philippe s'il accède au second tour de l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-verra-bruno-retailleau-n-exclut-pas-un-soutien-a-edouard-philippe-s-il-accede-au-second-tour-de-l-election-presidentielle_VN-202612020852.html",
+"d": "2026-12-02T19:08:52Z",
+"qui": [
+"philippe",
+"retailleau"
+]
+},
+{
+"t": "Max Brisson, sénateur LR soutien de Bruno Retailleau: \"Entre Marine Le Pen et Édouard Philippe, en ce qui me concerne, je voterai Édouard Philippe\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/video-max-brisson-senateur-lr-soutien-de-bruno-retailleau-entre-marine-le-pen-et-edouard-philippe-en-ce-qui-me-concerne-je-voterai-edouard-philippe_VN-202612020850.html",
+"d": "2026-12-02T19:08:18Z",
+"qui": [
+"lepen",
+"philippe",
+"retailleau"
+]
+},
+{
+"t": "Propos d'Emmanuel Macron sur la présidentielle 2032: Thomas Ménagé, député RN, dénonce un \"petit doigt d'honneur, une provocation\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-d-emmanuel-macron-sur-la-presidentielle-2032-thomas-menage-depute-rn-denonce-un-petit-doigt-d-honneur-une-provocation_VN-202612020846.html",
+"d": "2026-12-02T19:06:02Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T19:05:49Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"C'est désolant\": Bruno Retailleau accuse les autres candidats de la droite et du centre de \"tourner en rond\" sur la question d'une primaire",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-desolant-bruno-retailleau-accuse-les-autres-candidats-de-la-droite-et-du-centre-de-tourner-en-rond-sur-la-question-d-une-primaire_VN-202612020844.html",
+"d": "2026-12-02T19:03:41Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"En 2032, le bilan catastrophique n'aura pas été oublié par les Français\": Bruno Retailleau réagit aux propos d'Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-2032-le-bilan-catastrophique-n-aura-pas-ete-oublie-par-les-francais-bruno-retailleau-reagit-aux-propos-d-emmanuel-macron_VN-202612020840.html",
+"d": "2026-12-02T19:00:50Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "\"Je ne tolérerai pas que l'Algérie traite la France comme un paillasson\", déclare Bruno Retailleau, candidat LR à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-tolererai-pas-que-l-algerie-traite-la-france-comme-un-paillasson-declare-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612020837.html",
@@ -58,15 +125,6 @@
 "d": "2026-12-02T18:31:08Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T18:29:49Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -935,16 +993,6 @@
 ]
 },
 {
-"t": "« Dans la politique de la mémoire dessinée par les mairies RN, Marianne reste, mais vidée de la Révolution qu’elle incarne »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/02/dans-la-politique-de-la-memoire-dessinee-par-les-mairies-rn-marianne-reste-mais-videe-de-la-revolution-qu-elle-incarne_6817505_3232.html",
-"d": "2026-12-02T08:00:10Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle: \"Je suis comme François Hollande, je constate qu'il n'y a pas de personnalités qui peuvent battre madame Le Pen\", assure Thierry Breton, ancien commissaire européen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-comme-francois-hollande-je-constate-qu-il-n-y-a-pas-de-personnalites-qui-peuvent-battre-madame-le-pen-assure-thierry-breton-ancien-commissaire-europeen_VN-202612020307.html",
@@ -1809,72 +1857,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Fabien Roussel cherche à convaincre les électeurs qui voteraient RN, « sans les juger »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fabien-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn-sans-les-juger-f26670f2-ed71-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T10:47:56Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Après l’agression d’Éric Zemmour lors de la campagne présidentielle de 2022, un homme condamné à huit mois de prison ferme",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/eric-zemmour/apres-lagression-deric-zemmour-lors-de-la-campagne-presidentielle-de-2022-un-homme-condamne-a-huit-mois-de-prison-ferme-fc0a4f26-ed70-11f1-a537-0ce2713191ee?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T10:38:04Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Les Écologistes font \"allégeance au programme présidentiel de Jean-Luc Mélenchon\", affirme Laurence Rossignol, sénatrice PS et porte-parole de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-ecologistes-font-allegeance-au-programme-presidentiel-de-jean-luc-melenchon-affirme-laurence-rossignol-senatrice-ps-et-porte-parole-de-raphael-glucksmann_VN-202612010421.html",
-"d": "2026-12-01T10:30:17Z",
-"qui": [
-"glucksmann",
-"melenchon"
-],
-"camp": [
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T10:14:19Z",
-"qui": []
-},
-{
-"t": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
-"d": "2026-12-01T10:13:52Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 9,
-"Libération": 23,
+"Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 24,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T19:00:32Z"
+"maj": "2026-12-02T19:15:32Z"
 }
