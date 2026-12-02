@@ -2,12 +2,12 @@
 "v": 4,
 "items": [
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T21:46:13Z",
+"t": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+"d": "2026-12-02T22:15:00Z",
 "qui": [
-"lepen"
+"lisnard"
 ]
 },
 {
@@ -58,15 +58,6 @@
 ]
 },
 {
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T20:50:46Z",
-"qui": [
-"riner"
-]
-},
-{
 "t": "\"François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -82,6 +73,15 @@
 "d": "2026-12-02T20:06:55Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T20:04:17Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -115,6 +115,15 @@
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
+},
+{
+"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T19:39:57Z",
+"qui": [
+"retailleau"
+]
 },
 {
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -1836,19 +1845,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Une faillite morale », le projet d’accord entre LFI et Les Écologistes critiqué par Yannick Jadot et Raphaël Glucksmann",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-faillite-morale-le-projet-daccord-entre-lfi-et-les-ecologistes-critique-par-yannick-jadot-et-raphael-glucksmann-01-12-2026-KC3UWUGI2ZAJHH2OXINZBPZFDE.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1859,11 +1855,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 21,
-"France 24": 6,
+"BFMTV": 24,
+"France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T22:00:32Z"
+"maj": "2026-12-02T22:15:34Z"
 }
