@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller », prévient la vice-présidente d'Horizons Christelle Morançais",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T10:45:33Z",
+"d": "2026-12-02T11:00:31Z",
 "qui": [],
 "camp": [
 "philippe"
@@ -15,7 +15,7 @@
 "t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
-"d": "2026-12-02T10:45:33Z",
+"d": "2026-12-02T11:00:31Z",
 "qui": [
 "melenchon"
 ]
@@ -24,11 +24,29 @@
 "t": "Présidentielle 2027 : qui a payé le dîner avec Philippe, Retailleau, Lisnard et Attal au Sénat ? « C’est moi » assure Gérard Larcher",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-a-paye-le-diner-avec-philippe-retailleau-lisnard-et-attal-au-senat-cest-moi-assure-gerard-larcher-02-12-2026-IA6PHBNJCVBB5NW4GLWHJ7H6Y4.php",
-"d": "2026-12-02T10:45:33Z",
+"d": "2026-12-02T11:00:31Z",
 "qui": [
 "attal",
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle : un week-end en Italie fait plus rêver Le Pen qu’un séjour en Ukraine",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/un-week-end-en-italie-fait-plus-rever-le-pen-quun-sejour-en-ukraine-20261203_B4BYMNJQOFAYPEUBQUOUUCCL7E/",
+"d": "2026-12-02T10:54:35Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T10:51:58Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -95,15 +113,6 @@
 "d": "2026-12-02T10:18:55Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T10:16:57Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1883,34 +1892,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Primaire de la droite et du centre: \"Si on veut refuser le second tour LFI/RN, il faut qu'on mette de côté nos egos\", lance Jad Zahab, porte-parole de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-si-on-veut-refuser-le-second-tour-lfi-rn-il-faut-qu-on-mette-de-cote-nos-egos-lance-jad-zahab-porte-parole-de-gabriel-attal_VN-202611300660.html",
-"d": "2026-11-30T17:01:13Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 20,
+"Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 51,
-"20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 18,
+"20 Minutes": 9,
+"Ouest-France": 0,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T10:45:33Z"
+"maj": "2026-12-02T11:00:31Z"
 }
