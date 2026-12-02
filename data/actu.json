@@ -4,6 +4,17 @@
   {
    "date": "2026-12-02",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-02",
+   "qui": [
     "philippe"
    ],
    "texte": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
@@ -535,15 +546,6 @@
    "texte": "L'actrice Bérénice Bejo annonce qu'elle votera pour Raphaël Glucksmann.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php"
-  },
-  {
-   "date": "2026-11-29",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Douze personnes sont interpellées samedi soir aux abords de la convention des jeunes de la campagne de Marine Le Pen, lors de heurts qui ont fait des blessés.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html"
   }
  ]
 }
