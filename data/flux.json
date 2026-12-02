@@ -5,10 +5,42 @@
 "t": "DIRECT. Présidentielle 2027 : l'ancien ministre Thierry Breton estime qu'«aucun» candidat du bloc central n'est actuellement en mesure de battre Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T09:00:32Z",
+"d": "2026-12-02T09:15:31Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-02T09:13:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Budget: Gaëtan Dussausaye, porte-parole de Marine Le Pen, salue l'évolution de \"la copie du gouvernement\", mais juge que \"ce n'est pas encore suffisant\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-gaetan-dussausaye-porte-parole-de-marine-le-pen-salue-l-evolution-de-la-copie-du-gouvernement-mais-juge-que-ce-n-est-pas-encore-suffisant_VN-202612020377.html",
+"d": "2026-12-02T09:12:55Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à utiliser le 49.3 et risquer une censure avant la présidentielle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T09:06:48Z",
+"qui": []
+},
+{
+"t": "Présidentielle : « La bonne personne, au bon moment »… Macron ne ferme pas la porte pour 2032",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267259-20261202-presidentielle-bonne-personne-bon-moment-macron-ferme-porte-2032?at_medium=display&at_campaign=149",
+"d": "2026-12-02T08:59:01Z",
+"qui": []
 },
 {
 "t": "\"Nous sommes devenus trop peu influents en Europe\", déplore Édouard Philippe",
@@ -17,15 +49,6 @@
 "d": "2026-12-02T08:50:50Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-02T08:44:02Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1863,47 +1886,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-des-centaines-de-scientifiques-et-dassociations-appellent-a-une-alimentation-saine-et-durable-30-11-2026-7IJDIOXCEJGWXGMGIHE7JMYJAQ.php",
 "d": "2026-11-30T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : « un traître à la nation », le tacle du communiste Fabien Roussel au patron de TotalEnergies Patrick Pouyanné",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-traitre-a-la-nation-le-tacle-du-communiste-fabien-roussel-au-patron-de-totalenergies-patrick-pouyanne-30-11-2026-BHRSEYAUQJCE5OUWEMU7OFMX5Y.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Présidentielle 2027 : « François, reviens ! La France a besoin de toi ! », 30 soutiens de François Hollande l’appellent à être candidat",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/francois-reviens-la-france-a-besoin-de-toi-30-soutiens-de-francois-hollande-lappellent-a-etre-candidat-en-2027-30-11-2026-SALVF6OG2ZHSPH3CCSQYVYVAUY.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Farandou fustige la réforme des retraites du RN, Tanguy dénonce une analyse « hostile et fausse »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-farandou-fustige-la-reforme-des-retraites-du-rn-tanguy-denonce-une-analyse-hostile-et-fausse-30-11-2026-PG2ZIMP3ENGHPBCDCIV63FZZ6M.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 6,
+"franceinfo": 5,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 51,
-"20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 11,
+"20 Minutes": 12,
+"Ouest-France": 1,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 46,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-02T09:00:32Z"
+"maj": "2026-12-02T09:15:31Z"
 }
