@@ -45,15 +45,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T13:18:55Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html",
@@ -212,6 +203,15 @@
 "qui": [
 "attal",
 "philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T11:42:39Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -1874,11 +1874,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 6
 },
-"maj": "2026-12-02T14:08:46Z"
+"maj": "2026-12-02T14:15:31Z"
 }
