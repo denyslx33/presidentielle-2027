@@ -2,6 +2,44 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T21:46:13Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-02T21:46:13Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-02T21:46:13Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"On verra\": Bruno Retailleau n’assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-verra-bruno-retailleau-n-assure-pas-edouard-philippe-de-son-soutien-en-cas-de-second-tour-face-a-marine-le-pen_AV-202612020935.html",
+"d": "2026-12-02T21:46:13Z",
+"qui": [
+"lepen",
+"philippe",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
@@ -29,7 +67,7 @@
 ]
 },
 {
-"t": "\"François Hollande, en laissant planer ce doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
+"t": "\"François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T20:22:34Z",
@@ -44,15 +82,6 @@
 "d": "2026-12-02T20:06:55Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T20:04:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -77,17 +106,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/on-tourne-en-rond-bruno-retailleau-juge-desolante-l-absence-de-departage-entre-les-candidats-de-la-droite-et-du-centre_AV-202612020876.html",
 "d": "2026-12-02T19:51:50Z",
 "qui": [
-"retailleau"
-]
-},
-{
-"t": "\"On verra\": Bruno Retailleau n’assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-verra-bruno-retailleau-n-assure-pas-edouard-philippe-de-son-soutien-en-cas-de-second-tour-face-a-marine-le-pen_VN-202612020877.html",
-"d": "2026-12-02T19:50:18Z",
-"qui": [
-"lepen",
-"philippe",
 "retailleau"
 ]
 },
@@ -313,15 +331,6 @@
 "d": "2026-12-02T17:39:07Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T17:28:57Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1840,16 +1849,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Avec les ex, on ne sait jamais quoi faire »... Mélenchon « préférerait » une meilleure relation avec le PCF de Roussel",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-les-ex-on-ne-sait-jamais-quoi-faire-melenchon-prefererait-une-meilleure-relation-avec-le-pcf-de-roussel-01-12-2026-W45OUIRPJBHSDFHXYCWICQ7OQQ.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"melenchon",
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1860,11 +1859,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 21,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T21:45:30Z"
+"maj": "2026-12-02T22:00:32Z"
 }
