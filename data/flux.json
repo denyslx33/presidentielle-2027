@@ -2,6 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "\"C'est vraiment un logiciel d'idées\": Andréas Honnet, alias Sardoche, explique pourquoi il soutient David Lisnard à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-vraiment-un-logiciel-d-idees-andreas-honnet-alias-sardoche-explique-pourquoi-il-soutient-david-lisnard-a-la-presidentielle_VN-202612020884.html",
+"d": "2026-12-02T20:06:55Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T20:04:17Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Une \"drôle d'arrogance\": Marine Le Pen réagit aux propos d'Emmanuel Macron, certain de pouvoir la battre s'il était candidat à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/une-drole-d-arrogance-marine-le-pen-reagit-aux-propos-d-emmanuel-macron-certain-de-pouvoir-la-battre-s-il-etait-candidat-a-la-presidentielle_AD-202612020882.html",
+"d": "2026-12-02T20:04:16Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Robert Ménard estime que les candidats de la droite et du centre, qui n'arrivent pas à parvenir à un accord sur un mode de départage, \"sont suicidaires\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-robert-menard-estime-que-les-candidats-de-la-droite-et-du-centre-qui-n-arrivent-pas-a-parvenir-a-un-accord-sur-un-mode-de-departage-sont-suicidaires_VN-202612020879.html",
+"d": "2026-12-02T19:58:55Z",
+"qui": []
+},
+{
 "t": "\"On tourne en rond\": Bruno Retailleau juge \"désolante\" l'absence de départage entre les candidats de la droite et du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/on-tourne-en-rond-bruno-retailleau-juge-desolante-l-absence-de-departage-entre-les-candidats-de-la-droite-et-du-centre_AV-202612020876.html",
@@ -425,15 +459,6 @@
 "d": "2026-12-02T14:58:55Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T14:46:31Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1824,35 +1849,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
-},
-{
-"t": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/un-plan-de-bataille-pour-la-campagne-des-mesures-sociales-et-environnementales-que-contient-l-accord-entre-la-france-insoumise-et-les-ecologistes_8308185.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T11:58:07Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: les défections se poursuivent dans le camp de Teddy Riner",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-defections-se-poursuivent-dans-le-camp-de-teddy-riner_VN-202612010461.html",
-"d": "2026-12-01T11:31:49Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Mélenchon - Tondelier : le calice de la paix",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/melenchon-tondelier-le-calice-de-la-paix-20261201_XXZQRH6LNREDLIVX4RYSIMMWBU/",
-"d": "2026-12-01T11:31:33Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1869,5 +1865,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T20:00:32Z"
+"maj": "2026-12-02T20:15:32Z"
 }
