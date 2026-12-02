@@ -5,14 +5,14 @@
 "t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T08:00:31Z",
+"d": "2026-12-02T08:15:31Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Écologistes et de LFI",
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T07:58:12Z",
+"d": "2026-12-02T08:13:22Z",
 "qui": [
 "tondelier"
 ],
@@ -21,11 +21,39 @@
 ]
 },
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-02T08:05:20Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Début janvier, c’est à celui qui sera le mieux placé d’y aller\": le coup de pression de la vice-présidente d'Horizons Christelle Morançais à Édouard Philippe pour 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-le-coup-de-pression-de-la-vice-presidente-d-horizons-christelle-morancais-a-edouard-philippe-pour-2027_AV-202612020323.html",
+"d": "2026-12-02T08:05:20Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "DIRECT. “Il va falloir rassembler”: pour Thierry Breton, “aucun” candidat du bloc central n’est “aujourd’hui” en mesure de “battre” Marine Le Pen en 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T07:53:33Z",
+"d": "2026-12-02T08:01:35Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "« Dans la politique de la mémoire dessinée par les mairies RN, Marianne reste, mais vidée de la Révolution qu’elle incarne »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/02/dans-la-politique-de-la-memoire-dessinee-par-les-mairies-rn-marianne-reste-mais-videe-de-la-revolution-qu-elle-incarne_6817505_3232.html",
+"d": "2026-12-02T08:00:10Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -97,15 +125,6 @@
 "d": "2026-12-02T06:01:46Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1869,29 +1888,10 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html",
-"d": "2026-11-30T11:00:06Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
-"d": "2026-11-30T10:46:24Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 7,
@@ -1902,7 +1902,7 @@
 "France 24": 7,
 "La Croix": 20,
 "LCP": 46,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-02T08:00:31Z"
+"maj": "2026-12-02T08:15:31Z"
 }
