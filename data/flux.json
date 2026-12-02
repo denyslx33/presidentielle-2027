@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html",
+"d": "2026-12-02T13:09:12Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/absence-de-jean-luc-melenchon-presentatrice-de-cnn-quel-est-ce-debat-des-candidats-a-la-presidentielle-2027-diffuse-sur-bfmtv-ce-vendredi-47775a94-ee34-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1865,19 +1875,10 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle: toujours opposé à une primaire, Édouard Philippe se dit \"disposé\" à discuter d'\"un système de départage\" à certaines conditions",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-toujours-oppose-a-une-primaire-edouard-philippe-se-dit-dispose-a-discuter-d-un-systeme-de-departage-a-certaines-conditions_AN-202611300822.html",
-"d": "2026-11-30T20:38:38Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1890,5 +1891,5 @@
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T13:00:34Z"
+"maj": "2026-12-02T13:15:31Z"
 }
