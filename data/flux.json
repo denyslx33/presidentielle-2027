@@ -2,6 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "Bruno Retailleau accuse Jean-Luc Mélenchon de \"brutaliser le débat\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-accuse-jean-luc-melenchon-de-brutaliser-le-debat_VN-202612020812.html",
+"d": "2026-12-02T18:26:44Z",
+"qui": [
+"melenchon",
+"retailleau"
+]
+},
+{
+"t": "Banquet du Canon français: Bruno Retailleau, candidat LR à la présidentielle, est \"absolument contre\" leur interdiction",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-bruno-retailleau-candidat-lr-a-la-presidentielle-est-absolument-contre-leur-interdiction_VN-202612020811.html",
+"d": "2026-12-02T18:25:15Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Bruno Retailleau, candidat LR à la présidentielle, estime que le \"projet de LFI\" est \"totalitaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-la-presidentielle-estime-que-le-projet-de-lfi-est-totalitaire_VN-202612020803.html",
+"d": "2026-12-02T18:20:56Z",
+"qui": [
+"retailleau"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1827,31 +1858,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon \"a tout faux\" en matière de politique internationale, tacle Jean-Noël Barrot",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:23:13Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"La notoriété ouvre la porte, elle ne remplit pas l'urne\" : on vous raconte les débuts \"laborieux\" de Teddy Riner sur le tatami politique",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/la-notoriete-ouvre-la-porte-elle-ne-remplit-pas-l-urne-on-vous-raconte-les-debuts-laborieux-de-teddy-riner-sur-le-tatami-politique_8306604.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T09:09:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "« Le Monde » répond à vos questions, en particulier sur sa couverture de l’élection présidentielle de 2027",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/le-monde-et-vous/live/2026/12/01/le-monde-repond-a-vos-questions-en-particulier-sur-sa-couverture-de-la-prochaine-election-en-france_6817167_6065879.html",
-"d": "2026-12-01T09:06:34Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1862,11 +1868,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 19,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T18:15:31Z"
+"maj": "2026-12-02T18:30:32Z"
 }
