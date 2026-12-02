@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
+"d": "2026-12-02T05:00:24Z",
+"qui": []
+},
+{
 "t": "Le dessin de Chaunu : un accord historique entre La France insoumise et les Écologistes qui a de quoi faire grincer quelques dents",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-un-accord-historique-entre-la-france-insoumise-et-les-ecologistes-qui-a-de-quoi-faire-grincer-quelques-dents-2df07fa2-edc0-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1881,31 +1888,21 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
-"d": "2026-11-30T07:47:41Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 17,
+"BFMTV": 15,
 "France 24": 7,
 "La Croix": 21,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T04:45:31Z"
+"maj": "2026-12-02T05:15:29Z"
 }
