@@ -2,12 +2,21 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T20:50:46Z",
+"t": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
+"d": "2026-12-02T21:25:50Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
+"d": "2026-12-02T21:17:41Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -79,6 +88,15 @@
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
+},
+{
+"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T19:39:57Z",
+"qui": [
+"retailleau"
+]
 },
 {
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -1062,7 +1080,7 @@
 ]
 },
 {
-"t": "Episode 3: Teddy Riner",
+"t": "Épisode 3: Teddy Riner",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261202-episode-3-teddy-riner",
 "d": "2026-12-02T07:15:11Z",
@@ -1832,35 +1850,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "« On poste un message et c’est fini » : comment les jeunes artistes s’engagent avant la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/culture-loisirs/musique/on-poste-un-message-et-cest-fini-comment-les-jeunes-artistes-sengagent-avant-la-presidentielle-2027-01-12-2026-DNQ7DZZLDRC3LJGJRZHT4HUAQE.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : le droit de vote à 16 ans ? Lecornu loue « un débat noble » mais refuse de mettre en place cette mesure avant le premier tour",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 9,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 22,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T21:00:30Z"
+"maj": "2026-12-02T21:30:38Z"
 }
