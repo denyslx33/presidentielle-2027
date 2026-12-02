@@ -20,6 +20,25 @@
 ]
 },
 {
+"t": "\"Ça révèle quelque chose de ce que vous êtes\": échange tendu entre Marc Ferracci (EPR) et Aurélie Trouvé (LFI) sur les propos de Mathilde Panot qui invite les jeunes à convaincre leurs parents de voter LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-ca-revele-quelque-chose-de-ce-que-vous-etes-echange-tendu-entre-marc-ferracci-epr-et-aurelie-trouve-lfi-sur-les-propos-de-mathilde-panot-qui-invite-les-jeunes-a-convaincre-leurs-parents-de-voter-lfi_VN-202612020967.html",
+"d": "2026-12-02T22:40:01Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T22:33:38Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Épisode 3: Teddy Riner",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/vid%C3%A9o/20261202-%C3%A9pisode-3-teddy-riner",
@@ -35,6 +54,16 @@
 "d": "2026-12-02T22:15:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "\"Je ne répondrai pas\": interrogé sur les propos de Mathilde Panot qui invite les jeunes à convaincre leurs parents de voter LFI, Éric Coquerel (LFI) préfère \"parler de choses plus fondamentales\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-je-ne-repondrai-pas-interroge-sur-les-propos-de-mathilde-panot-qui-invite-les-jeunes-a-convaincre-leurs-parents-de-voter-lfi-eric-coquerel-lfi-prefere-parler-de-choses-plus-fondamentales_VN-202612020952.html",
+"d": "2026-12-02T22:09:43Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -91,15 +120,6 @@
 "d": "2026-12-02T21:17:41Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T20:50:46Z",
-"qui": [
-"riner"
 ]
 },
 {
@@ -1829,20 +1849,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : le droit de vote à 16 ans ? Lecornu loue « un débat noble » mais refuse de mettre en place cette mesure avant le premier tour",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
-},
-{
-"t": "« On poste un message et c’est fini » : comment les jeunes artistes s’engagent avant la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/culture-loisirs/musique/on-poste-un-message-et-cest-fini-comment-les-jeunes-artistes-sengagent-avant-la-presidentielle-2027-01-12-2026-DNQ7DZZLDRC3LJGJRZHT4HUAQE.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1853,11 +1859,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 22,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-02T23:15:31Z"
+"maj": "2026-12-02T23:30:32Z"
 }
