@@ -2,6 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "Environnement : Marine Le Pen veut un référendum pour retirer le \"principe de précaution\" de la Constitution",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-de-la-constitution_VN-202612020553.html",
+"d": "2026-12-02T13:41:07Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Primaire de la droite et du centre: \"On a jusqu'à Noël pour décider d'un mode de départage\", estime Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-on-a-jusqu-a-noel-pour-decider-d-un-mode-de-departage-estime-gabriel-attal_VN-202612020552.html",
+"d": "2026-12-02T13:41:04Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027 : « Les agences de l’Etat sont accusés de tous les maux par des candidats de droite et d’extrême droite, taxées d’être coûteuses et inefficaces »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/02/presidentielle-2027-les-agences-de-l-etat-sont-accuses-de-tous-les-maux-par-des-candidats-de-droite-et-d-extreme-droite-taxees-d-etre-couteuses-et-inefficaces_6817552_3232.html",
+"d": "2026-12-02T13:30:07Z",
+"qui": []
+},
+{
+"t": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T13:28:29Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
@@ -339,15 +373,6 @@
 ]
 },
 {
-"t": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T09:56:19Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html",
@@ -655,6 +680,17 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+"d": "2026-12-01T20:02:58Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1833,62 +1869,21 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Marine Tondelier : ‘’Nous sommes tombés d’accord sur une coalition\" avec LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/marine-tondelier-nous-sommes-tombes-d-accord-sur-une-coalition-avec-lfi_8307582.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T20:59:38Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Mario Barravecchia, finaliste de la première Star Academy, s’engage pour soutenir David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266999-20261130-presidentielle-2027-mario-barravecchia-finaliste-premiere-star-academy-engage-soutenir-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-11-30T20:56:37Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle : écologistes et insoumis tombent d’accord sur une coalition",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
-"d": "2026-11-30T20:39:19Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
-"d": "2026-11-30T19:59:11Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 9,
-"Ouest-France": 2,
-"BFMTV": 19,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 1,
+"BFMTV": 17,
+"France 24": 7,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 6
 },
-"maj": "2026-12-02T13:30:31Z"
+"maj": "2026-12-02T13:45:30Z"
 }
