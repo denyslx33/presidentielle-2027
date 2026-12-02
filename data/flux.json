@@ -5,14 +5,46 @@
 "t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T07:00:30Z",
+"d": "2026-12-02T07:15:30Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Gérard Larcher ouvre la voie à un débat et assure qu'il y aura \"un seul candidat de la droite et du centre\" en janvier",
+"t": "Episode 3: Teddy Riner",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261202-episode-3-teddy-riner",
+"d": "2026-12-02T07:15:11Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Gérard Larcher juge possible un débat de la droite et du centre et se dit \"certain\" qu'il y aura \"un seul candidat\" en janvier",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T06:56:03Z",
+"d": "2026-12-02T07:11:21Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Gérard Larcher espère des débats entre les candidats de la droite et du centre d’ici janvier",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T07:06:04Z",
+"qui": []
+},
+{
+"t": "EDITO. Le ralliement des écologistes adoube la méthode Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-des-ecologistes-adoube-la-methode-jean-luc-melenchon_8287394.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T07:05:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T06:57:10Z",
 "qui": []
 },
 {
@@ -1850,56 +1882,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Pourquoi et comment Raphaël Glucksmann s’est retrouvé à faire de la figuration sur OSS 117",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/",
-"d": "2026-11-30T10:08:54Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Jordan Bardella attendu aux Antilles pour défendre le programme présidentiel du RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/jordan-bardella-attendu-aux-antilles-pour-defendre-le-programme-presidentiel-du-rn_8306631.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T09:38:09Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : le défilé des candidats dans les outre-mer, terres de suffrages convoités",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-chasse-croise-des-candidats-dans-les-outre-mer-terres-de-suffrages-convoites_6816608_823448.html",
-"d": "2026-11-30T08:30:09Z",
-"qui": []
-},
-{
-"t": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, estime la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T08:24:36Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 3,
+"franceinfo": 5,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 46,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-02T07:00:30Z"
+"maj": "2026-12-02T07:15:30Z"
 }
