@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-02T22:52:05Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Je pense qu'il sera le plus raté de la Ve République\": Edouard Philippe tacle le second quinquennat d'Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-pense-qu-il-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-tacle-le-second-quinquennat-d-emmanuel-macron_AN-202612020973.html",
+"d": "2026-12-02T22:52:04Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle: \"Édouard Philippe ne propose rien de fondamentalement différent de ce qu'a fait Emmanuel Macron\", assure Arthur Delaporte, porte-parole du groupe Socialistes à l'Assemblée",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-ne-propose-rien-de-fondamentalement-different-de-ce-qu-a-fait-emmanuel-macron-assure-arthur-delaporte-porte-parole-du-groupe-socialistes-a-l-assemblee_VN-202612020969.html",
@@ -55,15 +73,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T21:46:13Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1840,13 +1849,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Le Maire n’est « pas candidat » à l’élection... mais continue de défendre son projet",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-nest-pas-candidat-a-lelection-mais-continue-de-defendre-son-projet-01-12-2026-66MFN5XCDFAWHEXPT3FIXVNOA4.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1863,5 +1865,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-02T22:45:30Z"
+"maj": "2026-12-02T23:00:30Z"
 }
