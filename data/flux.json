@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller », prévient la vice-présidente d'Horizons Christelle Morançais",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T10:00:32Z",
+"d": "2026-12-02T10:15:30Z",
 "qui": [],
 "camp": [
 "philippe"
@@ -15,21 +15,66 @@
 "t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
-"d": "2026-12-02T10:00:32Z",
+"d": "2026-12-02T10:15:30Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. \"Une impatience qui lui ressemble\": le camp d'Édouard Philippe réagit au coup de pression de la vice-présidente d'Horizons",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T10:11:56Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau promet d'\"arracher à l'Éducation nationale toute la filière professionnelle\", en la faisant \"converger sur l'apprentissage\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-promet-d-arracher-a-l-education-nationale-toute-la-filiere-professionnelle-en-la-faisant-converger-sur-l-apprentissage_VN-202612020406.html",
+"d": "2026-12-02T10:09:04Z",
+"qui": [
+"retailleau"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T09:57:13Z",
+"d": "2026-12-02T10:08:30Z",
 "qui": [
 "tondelier"
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T10:01:24Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « C’est à celui qui sera le mieux placé d’y aller » … Christelle Morançais va-t-elle lâcher Edouard Philippe ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/christelle-morancais/cest-a-celui-qui-sera-le-mieux-place-dy-aller-christelle-morancais-peut-elle-lacher-edouard-philippe-pour-lelection-presidentielle-e13cadde-ee2d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T10:01:21Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Teddy Riner dans « Le Monde », de grand espoir du judo français à candidat surprise à la présidentielle",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/teddy-riner-dans-le-monde-de-grand-espoir-du-judo-francais-a-candidat-surprise-a-la-presidentielle_6817524_4500055.html",
+"d": "2026-12-02T10:00:23Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -64,15 +109,6 @@
 ]
 },
 {
-"t": "DIRECT. \"Une impatience qui lui ressemble\": le camp d'Édouard Philippe réagit au coup de pression de la vice-présidente d'Horizons",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T09:29:16Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
@@ -89,7 +125,7 @@
 ]
 },
 {
-"t": "Mélenchon sèche le premier débat sur l’intelligence artificielle",
+"t": "Présidentielle : Mélenchon sèche le premier débat sur l’intelligence artificielle",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/melenchon-seche-le-premier-debat-sur-lintelligence-artificielle-20261202_Q6MCWUKCVFCKJLMS5IRLTNIOAE/",
 "d": "2026-12-02T09:13:15Z",
@@ -296,15 +332,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : dans l’ombre du match Philippe-Lisnard, la lente glissade d’Attal et Retailleau",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-dans-lombre-du-match-philippe-lisnard-la-lente-glissade-dattal-et-retailleau-20261202_3ZFBT76ZIRE2LG5YZEOROTDEPE/",
@@ -383,6 +410,17 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+"d": "2026-12-01T20:02:58Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1847,41 +1885,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-11-30T12:52:25Z",
-"qui": []
-},
-{
-"t": "Othman Nasrou, porte-parole de Bruno Retailleau: \"Je ne suis absolument pas favorable à ce qu'il puisse y avoir une alliance entre la droite et l'extrême droite dans notre pays\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html",
-"d": "2026-11-30T12:18:10Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Glucksmann, Philippe, Lisnard : la bataille de la troisième place aura bien lieu",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/lisnard-philippe-glucksmann-la-bataille-de-la-troisieme-place-aura-bien-lieu-30-11-2026-ZKKMGC6ETBHRNHYB7NGILVTIUA.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"glucksmann",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : traité de « sale gauchiste », un militant de la campagne de Raphaël Glucksmann agressé à la sortie d’un marché",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-traite-de-sale-gauchiste-un-militant-de-la-campagne-de-raphael-glucksmann-agresse-a-la-sortie-dun-marche-30-11-2026-SMJRXHI2BREOVNQODIXOD6RPPU.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1890,13 +1893,13 @@
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 51,
-"20 Minutes": 11,
-"Ouest-France": 1,
-"BFMTV": 12,
-"France 24": "erreur: HTTPError",
-"La Croix": 19,
+"20 Minutes": 10,
+"Ouest-France": 2,
+"BFMTV": 13,
+"France 24": 7,
+"La Croix": 18,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T10:00:32Z"
+"maj": "2026-12-02T10:15:30Z"
 }
