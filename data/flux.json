@@ -2,6 +2,52 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-02T17:28:57Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle: Édouard Philippe veut \"changer d'approche\" avec Alger, notamment en dénonçant le traité de 1968",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-veut-changer-d-approche-avec-alger-notamment-en-denoncant-le-traite-de-1968_AD-202612020751.html",
+"d": "2026-12-02T17:28:57Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Cyrielle Chatelain, cheffe des députés écolos : «L’idée de cet accord n’est pas de se fondre dans les insoumis»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/cyrielle-chatelain-cheffe-des-deputes-ecolos-lidee-de-cet-accord-nest-pas-de-se-fondre-dans-les-insoumis-20261202_GFH3I5FV3RFIDCG2BATM3CVKGQ/",
+"d": "2026-12-02T17:22:12Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau",
+"d": "2026-12-02T17:19:18Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T17:17:27Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "L'EFFET GRABLY - Qui se cache derrière l'armée numérique de David Lisnard?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-qui-se-cache-derriere-l-armee-numerique-de-david-lisnard_VN-202612020717.html",
@@ -17,25 +63,6 @@
 "d": "2026-12-02T16:57:00Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T16:55:34Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Accusée d’avoir cautionné des écrits antisémites, Laure Lavalette présente ses excuses : on résume la polémique autour de la députée RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/rassemblement-national/accusee-davoir-cautionne-des-ecrits-antisemites-laure-lavalette-presente-ses-excuses-on-resume-la-polemique-autour-de-la-deputee-rn-a7ebdd9c-ee51-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T16:55:08Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -230,7 +257,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter",
+"t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html",
 "d": "2026-12-02T14:01:20Z",
@@ -750,15 +777,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T08:05:20Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "\"Début janvier, c’est à celui qui sera le mieux placé d’y aller\": le coup de pression de la vice-présidente d'Horizons Christelle Morançais à Édouard Philippe pour 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-le-coup-de-pression-de-la-vice-presidente-d-horizons-christelle-morancais-a-edouard-philippe-pour-2027_AV-202612020323.html",
@@ -841,12 +859,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le doute s’insinue chez les soutiens de Philippe, Attal ne compte pas s'arrêter maintenant…",
+"t": "EN DIRECT Présidentielle 2027 : Macron est certain qu'il battrait Le Pen s'il pouvait se représenter, le camp de Philippe en plein doute…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique?at_medium=display&at_campaign=149",
 "d": "2026-12-02T05:33:30Z",
 "qui": [
-"attal"
+"lepen"
 ]
 },
 {
@@ -1837,37 +1855,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "La droite au pouvoir en Espagne, Nicolas Sarkozy re condamné, Jean-Luc Mélenchon et l'étranger... Le \"8h30 franceinfo\" de Jean-Noël Barrot",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-droite-au-pouvoir-en-espagne-nicolas-sarkozy-re-condamne-jean-luc-melenchon-et-l-etranger-le-8h30-franceinfo-de-jean-noel-barrot_8285651.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T08:45:23Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
-"d": "2026-12-01T08:45:14Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 11,
 "franceinfo": 8,
-"Libération": 24,
+"Libération": 25,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 15,
-"France 24": 7,
+"Ouest-France": 0,
+"BFMTV": 14,
+"France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T17:15:32Z"
+"maj": "2026-12-02T17:30:31Z"
 }
