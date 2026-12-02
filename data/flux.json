@@ -2,11 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "\"On tourne en rond\": Bruno Retailleau juge \"désolante\" l'absence de départage entre les candidats de la droite et du centre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-tourne-en-rond-bruno-retailleau-juge-desolante-l-absence-de-departage-entre-les-candidats-de-la-droite-et-du-centre_AV-202612020876.html",
+"d": "2026-12-02T19:51:50Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"On verra\": Bruno Retailleau n’assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-verra-bruno-retailleau-n-assure-pas-edouard-philippe-de-son-soutien-en-cas-de-second-tour-face-a-marine-le-pen_VN-202612020877.html",
+"d": "2026-12-02T19:50:18Z",
+"qui": [
+"lepen",
+"philippe",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : la droite peut-elle arriver à s'unir ? Les Informés de franceinfo du mercredi 2 décembre 2026",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
+},
+{
+"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T19:39:57Z",
+"qui": [
+"retailleau"
+]
 },
 {
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -15,16 +44,6 @@
 "d": "2026-12-02T19:09:14Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "\"On verra\": Bruno Retailleau n'exclut pas un soutien à Édouard Philippe s'il accède au second tour de l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-verra-bruno-retailleau-n-exclut-pas-un-soutien-a-edouard-philippe-s-il-accede-au-second-tour-de-l-election-presidentielle_VN-202612020852.html",
-"d": "2026-12-02T19:08:52Z",
-"qui": [
-"philippe",
-"retailleau"
 ]
 },
 {
@@ -135,15 +154,6 @@
 "camp": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T18:31:08Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -307,16 +317,6 @@
 "qui": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
-"d": "2026-12-02T16:36:10Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1858,16 +1858,16 @@
 "sources": {
 "Le Monde": 8,
 "franceinfo": 8,
-"Libération": 24,
+"Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 24,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T19:45:31Z"
+"maj": "2026-12-02T20:00:32Z"
 }
