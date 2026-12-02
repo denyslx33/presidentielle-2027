@@ -2,6 +2,45 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter, la radio dénonce une réaction « démesurée »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-du-chef-du-service-politique-de-france-inter-la-radio-denonce-une-reaction-demesuree_6817557_6205050.html",
+"d": "2026-12-02T17:47:37Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"LE 20.27\" - Primaire de la droite et du centre: Gabriel Attal appelle à \"décider d'un mode de départage\" d'ici Noël",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-20-27-primaire-de-la-droite-et-du-centre-gabriel-attal-appelle-a-decider-d-un-mode-de-departage-d-ici-noel_VN-202612020768.html",
+"d": "2026-12-02T17:42:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "\"Incontestablement, il a réussi sa percée\": Brice Hortefeux, député européen LR, réagit à la candidature de David Lisnard à l'élection présidentielle.",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-incontestablement-il-a-reussi-sa-percee-brice-hortefeux-depute-europeen-lr-reagit-a-la-candidature-de-david-lisnard-a-l-election-presidentielle_VN-202612020763.html",
+"d": "2026-12-02T17:41:29Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"retailleau"
+]
+},
+{
+"t": "\"Le choix de ma famille a été un très bon choix\": Brice Hortefeux, eurodéputé LR, soutient la candidature de Bruno Retailleau à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-choix-de-ma-famille-a-ete-un-tres-bon-choix-brice-hortefeux-eurodepute-lr-soutient-la-candidature-de-bruno-retailleau-a-l-election-presidentielle_VN-202612020761.html",
+"d": "2026-12-02T17:39:07Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -254,15 +293,6 @@
 "d": "2026-12-02T14:17:26Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos du chef du service politique de France Inter",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html",
-"d": "2026-12-02T14:01:20Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1819,57 +1849,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Le Rassemblement national n'a absolument pas rompu avec l'antisémitisme\", estime Yannick Jadot, soutien de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-le-rassemblement-national-n-a-absolument-pas-rompu-avec-l-antisemitisme-estime-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612010342.html",
-"d": "2026-12-01T08:50:36Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Yannick Jadot, soutien de Raphaël Glucksmann dénonce \"la dérive de Marine Tondelier et de la direction des Écologistes\" après l'accord avec Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-yannick-jadot-soutien-de-raphael-glucksmann-denonce-la-derive-de-marine-tondelier-et-de-la-direction-des-ecologistes-apres-l-accord-avec-jean-luc-melenchon_VN-202612010339.html",
-"d": "2026-12-01T08:48:37Z",
-"qui": [
-"glucksmann",
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "\"Un sentiment de trahison\": Yannick Jadot, soutien de Raphaël Glucksmann, réagit à l'\"accord de coalition gouvernementale\" avec LFI annoncé par Marine Tondelier",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-un-sentiment-de-trahison-yannick-jadot-soutien-de-raphael-glucksmann-reagit-a-l-accord-de-coalition-gouvernementale-avec-lfi-annonce-par-marine-tondelier_VN-202612010337.html",
-"d": "2026-12-01T08:47:47Z",
-"qui": [
-"glucksmann",
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
 "franceinfo": 8,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T17:30:31Z"
+"maj": "2026-12-02T18:00:35Z"
 }
