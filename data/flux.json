@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller », prévient la vice-présidente d'Horizons Christelle Morançais",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T11:45:32Z",
+"d": "2026-12-02T11:53:29Z",
 "qui": [],
 "camp": [
 "philippe"
@@ -15,7 +15,7 @@
 "t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
-"d": "2026-12-02T11:45:32Z",
+"d": "2026-12-02T11:53:29Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "Présidentielle 2027 : qui a payé le dîner avec Philippe, Retailleau, Lisnard et Attal au Sénat ? « C’est moi » assure Gérard Larcher",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-a-paye-le-diner-avec-philippe-retailleau-lisnard-et-attal-au-senat-cest-moi-assure-gerard-larcher-02-12-2026-IA6PHBNJCVBB5NW4GLWHJ7H6Y4.php",
-"d": "2026-12-02T11:45:32Z",
+"d": "2026-12-02T11:53:29Z",
 "qui": [
 "attal",
 "lisnard",
@@ -35,9 +35,21 @@
 "t": "Présidentielle 2027 : le président argentin Javier Milei salue le « phénomène » David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-president-argentin-javier-milei-salue-le-phenomene-david-lisnard-02-12-2026-DZTMLHX5SZALNNPNCAT7ZC2TBQ.php",
-"d": "2026-12-02T11:45:32Z",
+"d": "2026-12-02T11:53:29Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T11:50:23Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -55,18 +67,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nouveaux-reacteurs-sortie-quelles-sont-les-positions-des-candidats-sur-le-nucleaire-0218b7f0-ee2e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-02T11:41:06Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T11:40:04Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Otan: Jean-Noël Barrot \"consterné\" par les positions \"anachroniques, inconséquentes et dangereuses\" de Jean-Luc Mélenchon et Marine Le Pen",
@@ -1908,5 +1908,5 @@
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T11:45:32Z"
+"maj": "2026-12-02T11:53:29Z"
 }
