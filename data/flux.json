@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "L'EFFET GRABLY - Qui se cache derrière l'armée numérique de David Lisnard?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-qui-se-cache-derriere-l-armee-numerique-de-david-lisnard_VN-202612020717.html",
+"d": "2026-12-02T16:58:20Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
@@ -1844,16 +1853,6 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
 "d": "2026-12-01T08:45:14Z",
 "qui": []
-},
-{
-"t": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T08:41:11Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1864,11 +1863,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 14,
+"BFMTV": 15,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T17:00:34Z"
+"maj": "2026-12-02T17:15:32Z"
 }
