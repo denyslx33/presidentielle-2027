@@ -5,19 +5,70 @@
 "t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T08:15:31Z",
+"d": "2026-12-02T08:30:30Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"t": "Édouard Philippe: \"Nous n'avons pas servi, au sein de cette politique de l'offre, suffisamment l'industrie\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-nous-n-avons-pas-servi-au-sein-de-cette-politique-de-l-offre-suffisamment-l-industrie_VN-202612020334.html",
+"d": "2026-12-02T08:26:27Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jordan Bardella, en déplacement aux Antilles, a visité la prison de la Martinique",
 "s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:13:22Z",
+"u": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:25:02Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Dans les coulisses de l’accord écolos-LFI pour la présidentielle : pas de portes qui claquent, mais des doutes qui restent",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/dans-les-coulisses-de-laccord-ecolos-lfi-pour-la-presidentielle-pas-de-portes-qui-claquent-mais-des-doutes-qui-restent-20261202_5SISGQVTNZB6XPG7RY3GA7BFNQ/",
+"d": "2026-12-02T08:20:55Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Accord LFI-Les Écologistes: Marine Tondelier dit avoir fait \"le choix de la responsabilité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T08:20:46Z",
 "qui": [
 "tondelier"
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:17:48Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Ralliement à Mélenchon, Europe, Ukraine, antisémitisme, congé climatique... Le \"8h30 franceinfo\" de Marine Tondelier",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/ralliement-a-melenchon-europe-ukraine-antisemitisme-conge-climatique-le-8h30-franceinfo-de-marine-tondelier_8287391.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:15:06Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -36,15 +87,6 @@
 "d": "2026-12-02T08:05:20Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. “Il va falloir rassembler”: pour Thierry Breton, “aucun” candidat du bloc central n’est “aujourd’hui” en mesure de “battre” Marine Le Pen en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T08:01:35Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -285,16 +327,6 @@
 "camp": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "Accord entre les Écologistes et LFI: \"Nous sommes cohérents\" sur le nucléaire\", souligne Cyrielle Chatelain, députée Écologiste et Social",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-nous-sommes-coherents-sur-le-nucleaire-souligne-cyrielle-chatelain-deputee-ecologiste-et-social_VN-202612010802.html",
-"d": "2026-12-01T17:54:45Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1859,41 +1891,12 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Le prime de ma carrière dans le cinéma », Raphaël Glucksmann ironise sur son apparition dans « OSS 117 »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-prime-de-ma-carriere-dans-le-cinema-raphael-glucksmann-ironise-sur-son-apparition-dans-oss-117-30-11-2026-PMD5Q3YFFNC3XCB6W2N5ZGELIU.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: de quoi vont parler Attal, Philippe, Retailleau et Lisnard autour de Larcher ce lundi soir?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de",
-"d": "2026-11-30T11:44:24Z",
-"qui": [
-"attal",
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "Fête du Bruit 2027 à Saint-Nolff : Gaëtan Roussel, Ninho, Jean-Louis Aubert, Suzane et Tiakola en têtes d’affiche",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/festivals/fete-du-bruit/fete-du-bruit-2027-a-saint-nolff-gaetan-roussel-ninho-jean-louis-aubert-suzane-et-tiakola-en-tetes-daffiche-6d7ac10c-ec97-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-11-30T11:29:25Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 4,
-"Libération": 18,
+"franceinfo": 5,
+"Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
@@ -1904,5 +1907,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T08:15:31Z"
+"maj": "2026-12-02T08:30:30Z"
 }
