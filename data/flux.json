@@ -2,6 +2,44 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
+"d": "2026-12-02T16:57:00Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T16:55:34Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Accusée d’avoir cautionné des écrits antisémites, Laure Lavalette présente ses excuses : on résume la polémique autour de la députée RN",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/rassemblement-national/accusee-davoir-cautionne-des-ecrits-antisemites-laure-lavalette-presente-ses-excuses-on-resume-la-polemique-autour-de-la-deputee-rn-a7ebdd9c-ee51-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T16:55:08Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202",
+"d": "2026-12-02T16:46:40Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
@@ -9,15 +47,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Emmanuel Macron estime qu'il aurait \"probablement\" battu Marine Le Pen s'il avait pu briguer un troisième mandat consécutif",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T16:28:37Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -879,6 +908,17 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+"d": "2026-12-01T20:02:58Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1814,49 +1854,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027 : \"Les Insoumis n'ont pas demandé aux Ecologistes de se renier\", assure Manuel Bompard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T08:17:50Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "David Lisnard: \"Partout en Europe, il y a cette alliance des droites qui avancent\", assure Éric Ciotti, président de l'UDR et maire de Nice",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-partout-en-europe-il-y-a-cette-alliance-des-droites-qui-avancent-assure-eric-ciotti-president-de-l-udr-et-maire-de-nice_VN-202612010288.html",
-"d": "2026-12-01T07:48:06Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: Éric Ciotti (UDR) qualifie de \"dîner pathétique\" le repas entre Gérard Larcher, Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-eric-ciotti-udr-qualifie-de-diner-pathetique-le-repas-entre-gerard-larcher-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard_VN-202612010287.html",
-"d": "2026-12-01T07:45:33Z",
-"qui": [
-"attal",
-"lisnard",
-"philippe",
-"retailleau"
-]
-},
-{
-"t": "Marine Tondelier annonce un \"accord de coalition gouvernementale\" avec LFI, qui sera soumis au vote des Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-tondelier-annonce-un-accord-de-coalition-gouvernementale-avec-lfi-qui-sera-soumis-au-vote-des-ecologistes_VN-202612010278.html",
-"d": "2026-12-01T07:38:05Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1866,12 +1863,12 @@
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T16:45:31Z"
+"maj": "2026-12-02T17:00:34Z"
 }
