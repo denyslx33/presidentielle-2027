@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Emmanuel Macron estime qu'il aurait \"probablement\" battu Marine Le Pen s'il avait pu briguer un troisième mandat consécutif",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T16:28:37Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
@@ -65,25 +74,6 @@
 "qui": []
 },
 {
-"t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T15:57:31Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-02T15:35:25Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "\"La primaire est bloquée\": Gabriel Attal appelle Édouard Philippe à \"proposer d'autres modalités\" en vue de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/la-primaire-est-bloquee-gabriel-attal-appelle-edouard-philippe-a-proposer-d-autres-modalites-en-vue-de-2027_AV-202612020636.html",
@@ -134,6 +124,16 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat_AV-202612020613.html",
 "d": "2026-12-02T14:46:31Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T14:36:37Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -431,6 +431,15 @@
 "qui": [
 "lepen",
 "melenchon"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-02T11:14:25Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -1849,18 +1858,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : chez Gérard Larcher, un dîner presque pour rien entre Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-chez-gerard-larcher-un-diner-presque-pour-rien-entre-les-quatre-candidats-de-la-droite-et-du-centre_6817151_823448.html",
-"d": "2026-12-01T07:24:00Z",
-"qui": [
-"attal",
-"lisnard",
-"philippe",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1877,5 +1874,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T16:30:33Z"
+"maj": "2026-12-02T16:35:00Z"
 }
