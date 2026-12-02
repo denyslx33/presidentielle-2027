@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Campagne d’Édouard Philippe: «Juste un moment de fragilité», relativise Arnaud Péricard, porte-parole d’Horizons",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261202-campagne-d-%C3%A9douard-philippe-juste-un-moment-de-fragilit%C3%A9-relativise-arnaud-p%C3%A9ricard-porte-parole-d-horizons",
+"d": "2026-12-02T14:58:55Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T14:46:31Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Emmanuel Macron estime qu’il aurait “probablement” battu Marine Le Pen s’il avait pu briguer un troisième mandat",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat_AV-202612020613.html",
+"d": "2026-12-02T14:46:31Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
@@ -386,15 +413,6 @@
 "d": "2026-12-02T10:09:04Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T10:01:24Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1845,29 +1863,6 @@
 "philippe",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027: Marine Tondelier annonce un «accord de coalition» avec LFI",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi",
-"d": "2026-12-01T00:15:37Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Dîner entre Lisnard, Philippe, Retailleau et Attal: \"À ce stade, les divergences demeurent\", explique Gérard Larcher",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-diner-entre-lisnard-philippe-retailleau-et-attal-a-ce-stade-les-divergences-demeurent-explique-gerard-larcher_VN-202611300916.html",
-"d": "2026-11-30T22:59:54Z",
-"qui": [
-"attal",
-"lisnard",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1877,12 +1872,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 14,
+"Ouest-France": 0,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-02T14:45:36Z"
+"maj": "2026-12-02T15:00:30Z"
 }
