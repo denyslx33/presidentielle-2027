@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "items": [
+  {
+   "date": "2026-12-02",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-01",
    "qui": [
@@ -533,15 +544,6 @@
    "texte": "Douze personnes sont interpellées samedi soir aux abords de la convention des jeunes de la campagne de Marine Le Pen, lors de heurts qui ont fait des blessés.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html"
-  },
-  {
-   "date": "2026-11-29",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen est en déplacement à la foire des Hérolles, dans la Vienne.",
-   "source": "France 3 Nouvelle-Aquitaine",
-   "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/poitiers/marine-marine-marine-le-pen-acclamee-par-ses-supporters-a-la-foire-des-herolles-3457940.html"
   }
  ]
 }
