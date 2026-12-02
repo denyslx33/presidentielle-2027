@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T13:18:55Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html",
@@ -77,15 +86,6 @@
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T12:10:36Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T12:00:41Z",
-"qui": [
-"attal"
-]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : « La primaire est bloquée », déplore Gabriel Attal, qui regrette la position d’Édouard Philippe",
@@ -655,17 +655,6 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"d": "2026-12-01T20:02:58Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1875,6 +1864,16 @@
 "camp": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
+"d": "2026-11-30T19:59:11Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
 }
 ],
 "sources": {
@@ -1886,10 +1885,10 @@
 "20 Minutes": 9,
 "Ouest-France": 2,
 "BFMTV": 19,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
-"LCP": 46,
+"LCP": 45,
 "RFI": 6
 },
-"maj": "2026-12-02T13:15:31Z"
+"maj": "2026-12-02T13:30:31Z"
 }
