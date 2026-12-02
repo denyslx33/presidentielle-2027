@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la droite peut-elle arriver à s'unir ? Les Informés de franceinfo du mercredi 2 décembre 2026",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T19:40:02Z",
+"qui": []
+},
+{
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-sur-linternational-edouard-philippe-dans-les-pas-de-macron-sauf-sur-lalgerie-20261202_KVFPWZ7KJNF63PPCPLRJL3Y4QY/",
@@ -300,6 +307,16 @@
 "qui": [
 "melenchon",
 "tondelier"
+]
+},
+{
+"t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
+"d": "2026-12-02T16:36:10Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -678,6 +695,13 @@
 "qui": [
 "philippe"
 ]
+},
+{
+"t": "Présidentielle 2027 : six candidats face au défi de la réindustrialisation",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-six-candidats-face-au-defi-de-la-reindustrialisation-02-12-2026-F44USALVRVDRDJLMSBCOIBFPJI.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": []
 },
 {
 "t": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
@@ -1829,51 +1853,21 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "«Ses propos remettant en cause l’aide à l’Ukraine constituent une ligne rouge» : une visite de Teddy Riner annulée par un maire des Yvelines",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/ses-propos-remettant-en-cause-laide-a-lukraine-constituent-une-ligne-rouge-une-visite-de-teddy-riner-annulee-par-un-maire-des-yvelines-20261201_7VOME4NN2NB5JK226ZHRESHTUE/",
-"d": "2026-12-01T11:20:46Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Contre le Canon français, Glucksmann propose «les couscous de la République, les pots de la liberté, l’apéro de la solidarité»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/contre-le-canon-francais-glucksmann-propose-les-couscous-de-la-republique-les-pots-de-la-liberte-lapero-de-la-solidarite-20261201_SWCGA2J43FDBBGYFVJYPVGSUGE/",
-"d": "2026-12-01T11:14:16Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/01/david-lisnard-est-il-en-train-de-s-imposer-comme-l-adversaire-du-rn-ou-comme-celui-qui-achevera-de-lui-degager-le-terrain_6817185_3232.html",
-"d": "2026-12-01T10:57:31Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
-"franceinfo": 9,
+"Le Monde": 8,
+"franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 16,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T19:30:30Z"
+"maj": "2026-12-02T19:45:31Z"
 }
