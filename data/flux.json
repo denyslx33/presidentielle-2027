@@ -5,22 +5,38 @@
 "t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T07:45:36Z",
+"d": "2026-12-02T08:00:31Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Gérard Larcher juge possible un débat de la droite et du centre et se dit \"certain\" qu'il y aura \"un seul candidat\" en janvier",
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Écologistes et de LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T07:37:25Z",
-"qui": []
+"d": "2026-12-02T07:58:12Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Gérard Larcher espère des débats entre les candidats de la droite et du centre d’ici janvier",
+"t": "DIRECT. “Il va falloir rassembler”: pour Thierry Breton, “aucun” candidat du bloc central n’est “aujourd’hui” en mesure de “battre” Marine Le Pen en 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T07:16:54Z",
-"qui": []
+"d": "2026-12-02T07:53:33Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: \"Je suis comme François Hollande, je constate qu'il n'y a pas de personnalités qui peuvent battre madame Le Pen\", assure Thierry Breton, ancien commissaire européen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-comme-francois-hollande-je-constate-qu-il-n-y-a-pas-de-personnalites-qui-peuvent-battre-madame-le-pen-assure-thierry-breton-ancien-commissaire-europeen_VN-202612020307.html",
+"d": "2026-12-02T07:47:16Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Episode 3: Teddy Riner",
@@ -1872,31 +1888,21 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle : pourquoi LFI veut augmenter le plafond des dépenses des candidats",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
-"d": "2026-11-30T10:20:17Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 5,
+"franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 10,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 46,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-02T07:45:36Z"
+"maj": "2026-12-02T08:00:31Z"
 }
