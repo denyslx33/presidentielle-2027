@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : Emmanuel Macron ne dit pas non à un troisième mandat dans le futur s’il est « la bonne personne au bon moment »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/emmanuel-macron/presidentielle-emmanuel-macron-ne-dit-pas-non-a-un-troisieme-mandat-dans-le-futur-sil-est-la-bonne-personne-au-bon-moment-fe1db7dc-ede6-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-02T00:36:46Z",
+"qui": []
+},
+{
 "t": "Présidentielle: \"L'idée d'un second tour entre David Lisnard et Marine Le Pen est un vrai cauchemar\", assure Hendrik Davi, député \"L'Après\" des Bouches-du-Rhône",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-l-idee-d-un-second-tour-entre-david-lisnard-et-marine-le-pen-est-un-vrai-cauchemar-assure-hendrik-davi-depute-l-apres-des-bouches-du-rhone_VN-202612010972.html",
@@ -1883,13 +1890,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Larcher réclame des débats publics entre les quatre candidats de la droite et du centre",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
-"d": "2026-11-30T05:25:22Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1899,12 +1899,12 @@
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
 "France 24": 7,
 "La Croix": 21,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T00:30:37Z"
+"maj": "2026-12-02T00:45:30Z"
 }
