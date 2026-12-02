@@ -5,15 +5,24 @@
 "t": "DIRECT. Présidentielle 2027 : les principaux candidats attendus par l'organisation professionnelle France Industrie",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T06:45:31Z",
+"d": "2026-12-02T06:56:26Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+"t": "DIRECT. Présidentielle 2027 : Gérard Larcher ouvre la voie à un débat et assure qu'il y aura \"un seul candidat de la droite et du centre\" en janvier",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T06:40:48Z",
+"d": "2026-12-02T06:56:03Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-02T06:48:06Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -122,13 +131,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : candidats, déclaration... Notre direct du mardi 1er décembre 2026",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-01T20:26:39Z",
-"qui": []
 },
 {
 "t": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
@@ -1887,7 +1889,7 @@
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 4,
+"franceinfo": 3,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 52,
@@ -1895,9 +1897,9 @@
 "Ouest-France": 0,
 "BFMTV": 11,
 "France 24": 7,
-"La Croix": 19,
+"La Croix": 20,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T06:45:31Z"
+"maj": "2026-12-02T06:56:26Z"
 }
