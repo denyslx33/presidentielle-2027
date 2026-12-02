@@ -11,6 +11,16 @@
 ]
 },
 {
+"t": "\"Je ne répondrai pas\": interrogé sur les propos de Mathilde Panot qui invite les jeunes à convaincre leurs parents de voter LFI, Éric Coquerel (LFI) préfère \"parler de choses plus fondamentales\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-je-ne-repondrai-pas-interroge-sur-les-propos-de-mathilde-panot-qui-invite-les-jeunes-a-convaincre-leurs-parents-de-voter-lfi-eric-coquerel-lfi-prefere-parler-de-choses-plus-fondamentales_VN-202612020952.html",
+"d": "2026-12-02T22:09:43Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -37,6 +47,15 @@
 "lepen",
 "philippe",
 "retailleau"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T21:46:13Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -82,15 +101,6 @@
 "d": "2026-12-02T20:06:55Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T20:04:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1835,16 +1845,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-accompagnee-de-marion-marechal-rencontrera-giorgia-meloni-dimanche-a-rome-01-12-2026-RL6MOVVVXBCBLDTWHSNX5TSQMU.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : en cas d’accord avec LFI, les Écologistes auront 95 circonscriptions lors des élections législatives",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-cas-daccord-avec-lfi-les-ecologistes-auront-95-circonscriptions-lors-des-elections-legislatives-01-12-2026-NHMZJHS4N5H7TD3LMKNMDYXEUM.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1855,11 +1855,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 22,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T22:29:56Z"
+"maj": "2026-12-02T22:30:30Z"
 }
