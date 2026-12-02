@@ -5,8 +5,60 @@
 "t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T08:30:30Z",
+"d": "2026-12-02T08:45:29Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-02T08:44:02Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:42:38Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Accord LFI-Les Écologistes: Marine Tondelier dit avoir fait \"le choix de la responsabilité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T08:40:57Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
+"d": "2026-12-02T08:30:10Z",
+"qui": []
+},
+{
+"t": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:27:29Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "Édouard Philippe: \"Nous n'avons pas servi, au sein de cette politique de l'offre, suffisamment l'industrie\"",
@@ -38,27 +90,13 @@
 ]
 },
 {
-"t": "DIRECT. Accord LFI-Les Écologistes: Marine Tondelier dit avoir fait \"le choix de la responsabilité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T08:20:46Z",
+"t": "«Elle a mangé son chapeau» : Tondelier enterre ses ambitions et offre une victoire symbolique à Mélenchon",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202",
+"d": "2026-12-02T08:19:33Z",
 "qui": [
+"melenchon",
 "tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:17:48Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -132,15 +170,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T06:57:10Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-02T06:48:06Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -1861,41 +1890,11 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "« L’Ukraine a été une position très surprenante » : dans la difficulté, Teddy Riner perd plusieurs de ses soutiens",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/lukraine-a-ete-une-position-tres-surprenante-dans-la-difficulte-teddy-riner-perd-plusieurs-de-ses-soutiens-30-11-2026-35UEYUK5SVDEXEV2VSODNGBDFY.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "« Il a cru qu’il allait y passer » : l’agresseur d’Éric Zemmour au meeting de Villepinte en 2021 condamné à huit mois ferme",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/seine-saint-denis-93/il-a-cru-quil-allait-y-passer-lagresseur-deric-zemmour-au-meeting-de-villepinte-en-2021-condamne-a-huit-mois-ferme-30-11-2026-3NIQYFEZEJDHRL37SCTW6GT7KE.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "« Je soutiens cet accord et j’appelle les écologistes à le voter » : Marine Tondelier a topé avec LFI pour 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/je-soutiens-cet-accord-et-jappelle-les-ecologistes-a-le-voter-marine-tondelier-a-tope-avec-lfi-pour-2027-30-11-2026-PKIKGTA7VVHRDAGJNEDYQSW4C4.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 51,
@@ -1907,5 +1906,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T08:30:30Z"
+"maj": "2026-12-02T08:45:29Z"
 }
