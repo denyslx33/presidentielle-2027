@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller », prévient la vice-présidente d'Horizons Christelle Morançais",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T11:00:31Z",
+"d": "2026-12-02T11:15:35Z",
 "qui": [],
 "camp": [
 "philippe"
@@ -15,7 +15,7 @@
 "t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
-"d": "2026-12-02T11:00:31Z",
+"d": "2026-12-02T11:15:35Z",
 "qui": [
 "melenchon"
 ]
@@ -24,11 +24,20 @@
 "t": "Présidentielle 2027 : qui a payé le dîner avec Philippe, Retailleau, Lisnard et Attal au Sénat ? « C’est moi » assure Gérard Larcher",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-a-paye-le-diner-avec-philippe-retailleau-lisnard-et-attal-au-senat-cest-moi-assure-gerard-larcher-02-12-2026-IA6PHBNJCVBB5NW4GLWHJ7H6Y4.php",
-"d": "2026-12-02T11:00:31Z",
+"d": "2026-12-02T11:15:35Z",
 "qui": [
 "attal",
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-02T11:14:25Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -424,15 +433,6 @@
 "d": "2026-12-02T06:01:46Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1896,7 +1896,7 @@
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": "erreur: HTTPError",
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 51,
@@ -1908,5 +1908,5 @@
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T11:00:31Z"
+"maj": "2026-12-02T11:15:35Z"
 }
