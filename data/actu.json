@@ -4,6 +4,17 @@
   {
    "date": "2026-12-02",
    "qui": [
+    "riner"
+   ],
+   "texte": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-02",
+   "qui": [
     "lepen"
    ],
    "texte": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
@@ -537,15 +548,6 @@
    "texte": "Hervé Morin juge « juste honteux » d'imaginer un rapprochement entre David Lisnard et Marine Le Pen.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-imaginer-un-rapprochement-de-david-lisnard-et-marine-le-pen-est-juste-honteux-sinsurge-herve-morin-29-11-2026-AEB4GLOBLBBT7IGXZUN6XW3VQA.php"
-  },
-  {
-   "date": "2026-11-29",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "L'actrice Bérénice Bejo annonce qu'elle votera pour Raphaël Glucksmann.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-a-fait-de-la-figuration-sur-le-tournage-doss-117-en-2005-raconte-berenice-bejo-29-11-2026-T5WE6YAOI5C53JYUEUCXG5ZWKU.php"
   }
  ]
 }
