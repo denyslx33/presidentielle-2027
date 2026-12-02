@@ -20,6 +20,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-02T20:04:17Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Une \"drôle d'arrogance\": Marine Le Pen réagit aux propos d'Emmanuel Macron, certain de pouvoir la battre s'il était candidat à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/une-drole-d-arrogance-marine-le-pen-reagit-aux-propos-d-emmanuel-macron-certain-de-pouvoir-la-battre-s-il-etait-candidat-a-la-presidentielle_AD-202612020882.html",
@@ -63,11 +72,13 @@
 "qui": []
 },
 {
-"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
+"t": "DIRECT. \"On verra\": Bruno Retailleau n’assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
 "d": "2026-12-02T19:39:57Z",
 "qui": [
+"lepen",
+"philippe",
 "retailleau"
 ]
 },
@@ -354,16 +365,6 @@
 ]
 },
 {
-"t": "Mathilde Panot appelle les militants à convaincre leurs proches de voter LFI: \"Il y a une vraie incompréhension entre les générations\", explique Alma Dufour, députée LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mathilde-panot-appelle-les-militants-a-convaincre-leurs-proches-de-voter-lfi-il-y-a-une-vraie-incomprehension-entre-les-generations-explique-alma-dufour-deputee-lfi_VN-202612020696.html",
-"d": "2026-12-02T16:36:10Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : Edouard Philippe veut « changer d’approche » avec l’Algérie et souhaite mettre fin aux dispositions du traité de 1968",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-edouard-philippe-veut-changer-d-approche-avec-l-algerie-et-souhaite-mettre-fin-aux-dispositions-du-traite-de-1968_6817579_6205049.html",
@@ -469,15 +470,6 @@
 "d": "2026-12-02T14:58:55Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T14:46:31Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1849,6 +1841,13 @@
 "u": "https://www.leparisien.fr/culture-loisirs/musique/on-poste-un-message-et-cest-fini-comment-les-jeunes-artistes-sengagent-avant-la-presidentielle-2027-01-12-2026-DNQ7DZZLDRC3LJGJRZHT4HUAQE.php",
 "d": "2026-12-01T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : le droit de vote à 16 ans ? Lecornu loue « un débat noble » mais refuse de mettre en place cette mesure avant le premier tour",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-droit-de-vote-a-16-ans-lecornu-loue-un-debat-noble-mais-refuse-de-mettre-en-place-cette-mesure-avant-le-premier-tour-01-12-2026-Z7FHGKVKYNCAFMLUB77HJ7PXA4.php",
+"d": "2026-12-01T12:00:00Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1859,11 +1858,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 24,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T20:30:33Z"
+"maj": "2026-12-02T20:38:12Z"
 }
