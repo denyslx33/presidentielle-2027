@@ -2,13 +2,11 @@
 "v": 4,
 "items": [
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"lepen"
-]
+"t": "DIRECT. Présidentielle 2027 : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T06:17:43Z",
+"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -82,6 +80,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-01T21:30:49Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267227-20261201-presidentielle-2027-lettre-ouverte-teddy-riner-francais-redigee-ia?at_medium=display&at_campaign=149",
@@ -132,17 +139,6 @@
 "d": "2026-12-01T20:03:52Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"d": "2026-12-01T20:02:58Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1889,17 +1885,17 @@
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 11,
-"France 24": 7,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T06:15:37Z"
+"maj": "2026-12-02T06:30:31Z"
 }
