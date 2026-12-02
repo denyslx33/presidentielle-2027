@@ -2,11 +2,22 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Gérard Larcher assure que l'organisation de débats entre les candidats de droite et du centre «avance»",
+"t": "DIRECT. Présidentielle 2027 : l'ancien ministre Thierry Breton estime qu'«aucun» candidat du bloc central n'est actuellement en mesure de battre Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T08:45:29Z",
-"qui": []
+"d": "2026-12-02T09:00:32Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Nous sommes devenus trop peu influents en Europe\", déplore Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-sommes-devenus-trop-peu-influents-en-europe-deplore-edouard-philippe_VN-202612020353.html",
+"d": "2026-12-02T08:50:50Z",
+"qui": [
+"philippe"
+]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
@@ -15,18 +26,6 @@
 "d": "2026-12-02T08:44:02Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:42:38Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -42,10 +41,31 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T08:40:21Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "«Vous reprendrez bien une petite part de Mélenchon ?» : l’argumentaire électoral de la Gen Z dans les repas de famille",
+"s": "Libération",
+"u": "https://www.liberation.fr/lifestyle/parentalites/vous-reprendrez-bien-une-petite-part-de-melenchon-largumentaire-electoral-de-la-gen-z-dans-les-repas-de-famille-20261202_3CKKEHVUR5BEDPECEHUBG6D3Y4/",
+"d": "2026-12-02T08:39:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
-"d": "2026-12-02T08:30:10Z",
+"d": "2026-12-02T08:30:09Z",
 "qui": []
 },
 {
@@ -70,7 +90,7 @@
 ]
 },
 {
-"t": "Jordan Bardella, en déplacement aux Antilles, a visité la prison de la Martinique",
+"t": "En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T08:25:02Z",
@@ -1869,42 +1889,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : le RN accuse David Lisnard « de propos misogynes et orduriers » après des anciens tweets visant Marine Le Pen",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-accuse-david-lisnard-de-propos-misogynes-et-orduriers-apres-des-anciens-tweets-visant-marine-le-pen-30-11-2026-53PBXNNMRRCFVILHBHI426MX5Q.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : François Hollande représentant du PS ? Raphaël Glucksmann est « notre candidat », répond Olivier Faure",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-francois-hollande-representant-du-ps-raphael-glucksmann-est-notre-candidat-repond-olivier-faure-30-11-2026-62YWW7J26VEWROQ3F44GMWVZHE.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
 "franceinfo": 6,
-"Libération": 17,
+"Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T08:45:29Z"
+"maj": "2026-12-02T09:00:32Z"
 }
