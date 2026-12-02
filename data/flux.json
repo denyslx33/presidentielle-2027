@@ -58,6 +58,15 @@
 ]
 },
 {
+"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T20:50:46Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "\"François Hollande, en laissant planer le doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -115,15 +124,6 @@
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T19:39:57Z",
-"qui": [
-"retailleau"
-]
 },
 {
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -1861,5 +1861,5 @@
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T22:15:34Z"
+"maj": "2026-12-02T22:29:56Z"
 }
