@@ -20,6 +20,15 @@
 ]
 },
 {
+"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T20:50:46Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "\"François Hollande, en laissant planer ce doute, empêche l'avion de décoller aussi bien qu'il le devrait\", estime Laurence Rossignol, porte-parole de Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-hollande-en-laissant-planer-ce-doute-empeche-l-avion-de-decoller-aussi-bien-qu-il-le-devrait-estime-laurence-rossignol-porte-parole-de-raphael-glucksmann_8311626.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -88,15 +97,6 @@
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"On tourne en rond\": pour Bruno Retailleau, l'absence de départage entre les candidats de la droite et du centre est \"désolant\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T19:39:57Z",
-"qui": [
-"retailleau"
-]
 },
 {
 "t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -754,6 +754,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-six-candidats-face-au-defi-de-la-reindustrialisation-02-12-2026-F44USALVRVDRDJLMSBCOIBFPJI.php",
 "d": "2026-12-02T12:00:00Z",
 "qui": []
+},
+{
+"t": "« J’irai au bout » : Teddy Riner balaie les rumeurs qui évoquent l’abandon de sa candidature à la présidentielle 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/jirai-au-bout-teddy-riner-balaie-les-rumeurs-qui-evoquent-labandon-de-sa-candidature-a-la-presidentielle-2027-02-12-2026-NQ7ELMJNDJDKHKHJBNY4HVAPHQ.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"riner"
+]
 },
 {
 "t": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
@@ -1841,15 +1850,6 @@
 "melenchon",
 "roussel"
 ]
-},
-{
-"t": "Qui est David Lisnard, le candidat de droite qui chamboule la campagne ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/podcasts/code-source/qui-est-david-lisnard-le-candidat-de-droite-qui-chamboule-la-campagne-01-12-2026-5CKO6H66D5CJHBSLGWOBMB3V64.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1857,14 +1857,14 @@
 "franceinfo": 9,
 "Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T21:30:38Z"
+"maj": "2026-12-02T21:45:30Z"
 }
