@@ -2,6 +2,41 @@
 "v": 4,
 "items": [
 {
+"t": "Attaqué par le RN, Gérard Larcher jure avoir payé de sa poche le dîner avec les candidats de la droite et du centre",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/attaque-par-le-rn-gerard-larcher-jure-avoir-paye-de-sa-poche-le-diner-avec-les-candidats-de-la-droite-et-du-centre-20261202_LJMRV5F4AZH6PLVNR76QJKT2HY/",
+"d": "2026-12-02T16:13:16Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Mise en garde de Christelle Morançais à Édouard Philippe: \"Elle a raison, on doit se rassembler\", souligne Arnaud Péricard, soutien du candidat Horizons à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mise-en-garde-de-christelle-morancais-a-edouard-philippe-elle-a-raison-on-doit-se-rassembler-souligne-arnaud-pericard-soutien-du-candidat-horizons-a-la-presidentielle_VN-202612020663.html",
+"d": "2026-12-02T16:03:05Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Dominique de Villepin: \"Ce qui s’exprime aujourd’hui c’est tout, sauf si tu ressembles au macronisme\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-ce-qui-s-exprime-aujourd-hui-c-est-tout-sauf-si-tu-ressembles-au-macronisme_VN-202612020664.html",
+"d": "2026-12-02T16:02:58Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "Présidentielle : l’Arcom entend faire «respecter le silence électoral» pendant les mobilisations du 1er Mai à la veille du second tour",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-larcom-entend-faire-respecter-le-silence-electoral-pendant-les-mobilisations-du-1er-mai-a-la-veille-du-second-tour-20261202_DBFRFHYBXRAR7OMZ6WZY6VRPHQ/",
+"d": "2026-12-02T15:59:55Z",
+"qui": []
+},
+{
 "t": "DIRECT. Écrits antisémites: Jordan Bardella \"conteste\" les accusations et assure que le RN va \"continuer à faire campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
@@ -1826,56 +1861,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : soutien d’Edouard Philippe, Franck Leroy appelle l’État « à remettre de l’ordre dans ses finances »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-dedouard-philippe-franck-leroy-appelle-letat-a-remettre-de-lordre-dans-ses-finances-ae83dbf8-ec9b-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T06:30:22Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-01T05:39:03Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T05:27:15Z",
-"qui": []
-},
-{
-"t": "À suivre Loïc de la Mornais : l'accord conclu entre les Ecologistes et LFI pour l'élection présidentielle de 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/a-suivre-loic-de-la-mornais-l-accord-conclu-entre-les-ecologistes-et-lfi-pour-l-election-presidentielle-de-2027_8307993.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T05:25:54Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
 "franceinfo": 8,
-"Libération": 22,
+"Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 13,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-02T16:00:32Z"
+"maj": "2026-12-02T16:15:32Z"
 }
