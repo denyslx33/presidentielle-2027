@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard annonce avoir saisi l’Arcom après des propos tenus par le chef du service politique de France Inter",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-david-lisnard-annonce-avoir-saisi-l-arcom-apres-des-propos-tenus-par-le-chef-du-service-politique-de-france-inter_6817557_6205049.html",
+"d": "2026-12-02T14:01:20Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Environnement : Marine Le Pen veut un référendum pour retirer le \"principe de précaution\" de la Constitution",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-de-la-constitution_VN-202612020553.html",
@@ -48,7 +57,7 @@
 "t": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html",
-"d": "2026-12-02T13:09:12Z",
+"d": "2026-12-02T13:09:09Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1855,30 +1864,21 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
 "d": "2026-11-30T22:47:22Z",
 "qui": []
-},
-{
-"t": "Présidentielle: \"Ce sera le relèvement, le sursaut ou le chaos\", estime Bruno Retailleau, candidat \"Les Républicains\" à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-bruno-retailleau-candidat-les-republicains-a-l-election-presidentielle_VN-202611300862.html",
-"d": "2026-11-30T21:52:51Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 6
 },
-"maj": "2026-12-02T14:00:34Z"
+"maj": "2026-12-02T14:08:46Z"
 }
