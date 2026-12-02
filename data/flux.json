@@ -2,12 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller », prévient la vice-présidente d'Horizons Christelle Morançais",
+"t": "DIRECT. Présidentielle 2027 : Sébastien Chenu annonce avoir saisi la justice à la suite du dîner organisé par Gérard Larcher lundi soir",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T12:10:36Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T12:00:41Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : « La primaire est bloquée », déplore Gabriel Attal, qui regrette la position d’Édouard Philippe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
 "d": "2026-12-02T12:00:00Z",
-"qui": [],
-"camp": [
+"qui": [
+"attal",
 "philippe"
 ]
 },
@@ -58,27 +74,6 @@
 "qui": [
 "attal",
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T11:54:27Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal estime qu’un \"mode de départage\" des candidats de la droite et du centre doit être proposé avant Noël",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T11:42:39Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1910,5 +1905,5 @@
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T12:00:33Z"
+"maj": "2026-12-02T12:15:31Z"
 }
