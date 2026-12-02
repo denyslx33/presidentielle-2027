@@ -5,10 +5,50 @@
 "t": "DIRECT. Présidentielle 2027 : l'ancien ministre Thierry Breton estime qu'«aucun» candidat du bloc central n'est actuellement en mesure de battre Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T09:15:31Z",
+"d": "2026-12-02T09:30:30Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
+"d": "2026-12-02T09:30:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Accord LFI-Les Écologistes: Marine Tondelier dit avoir fait \"le choix de la responsabilité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T09:29:16Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-02T09:25:00Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
+"d": "2026-12-02T09:21:06Z",
+"qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
@@ -20,12 +60,31 @@
 ]
 },
 {
+"t": "Mélenchon sèche le premier débat sur l’intelligence artificielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/melenchon-seche-le-premier-debat-sur-lintelligence-artificielle-20261202_Q6MCWUKCVFCKJLMS5IRLTNIOAE/",
+"d": "2026-12-02T09:13:15Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Budget: Gaëtan Dussausaye, porte-parole de Marine Le Pen, salue l'évolution de \"la copie du gouvernement\", mais juge que \"ce n'est pas encore suffisant\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-budget-gaetan-dussausaye-porte-parole-de-marine-le-pen-salue-l-evolution-de-la-copie-du-gouvernement-mais-juge-que-ce-n-est-pas-encore-suffisant_VN-202612020377.html",
 "d": "2026-12-02T09:12:55Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "«Elle a mangé son chapeau» : Marine Tondelier enterre ses ambitions et offre une victoire symbolique à Jean-Luc Mélenchon",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202",
+"d": "2026-12-02T09:12:26Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -49,30 +108,6 @@
 "d": "2026-12-02T08:50:50Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Accord LFI-Les Écologistes: Marine Tondelier dit avoir fait \"le choix de la responsabilité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T08:40:57Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:40:21Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -130,16 +165,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "«Elle a mangé son chapeau» : Tondelier enterre ses ambitions et offre une victoire symbolique à Mélenchon",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/elle-a-mange-son-chapeau-tondelier-enterre-ses-ambitions-et-offre-une-victoire-symbolique-a-melenchon-20261202",
-"d": "2026-12-02T08:19:33Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1859,39 +1884,12 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : « on va y arriver », Manon Aubry estime qu’un accord LFI-Les Écologistes est « en bonne voie »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-va-y-arriver-manon-aubry-estime-quun-accord-lfi-les-ecologistes-est-en-bonne-voie-30-11-2026-6UGWMV5335C5RNL442PJX5HIEM.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027 : « Ça avance bien », Teddy Riner assure avoir déjà « à peu près » cent parrainages",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-avance-bien-teddy-riner-assure-avoir-deja-a-peu-pres-cent-parrainages-30-11-2026-LWCASZQ7JRBI5GKQYXKXLFPEMU.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : des centaines de scientifiques et d’associations appellent à une alimentation « saine et durable »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-des-centaines-de-scientifiques-et-dassociations-appellent-a-une-alimentation-saine-et-durable-30-11-2026-7IJDIOXCEJGWXGMGIHE7JMYJAQ.php",
-"d": "2026-11-30T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
-"Libération": 18,
+"Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 12,
@@ -1902,5 +1900,5 @@
 "LCP": 46,
 "RFI": 6
 },
-"maj": "2026-12-02T09:15:31Z"
+"maj": "2026-12-02T09:30:30Z"
 }
