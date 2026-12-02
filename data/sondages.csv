@@ -2897,3 +2897,144 @@ poll_id,hypothese,nom_institut,commanditaire,debut_enquete,fin_enquete,echantill
 20261125_1126_ow_2C,H2_10,OpinionWay,CNews,2026-11-25,2026-11-26,1020,2nd Tour,Marine Le Pen,Rassemblement National,58,3.85
 20261125_1126_ow_2D,H2_13,OpinionWay,CNews,2026-11-25,2026-11-26,1020,2nd Tour,David Lisnard,Nouvelle Énergie,45,3.88
 20261125_1126_ow_2D,H2_13,OpinionWay,CNews,2026-11-25,2026-11-26,1020,2nd Tour,Marine Le Pen,Rassemblement National,55,3.88
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.36
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Jean-Luc Mélenchon,La France Insoumise,20,2.07
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Fabien Roussel,Parti Communiste Français,2,0.72
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2,0.72
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Raphaël Glucksmann,Place Publique,9,1.48
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Dominique de Villepin,,3,0.88
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Édouard Philippe,Horizon,8,1.4
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Gabriel Attal,Renaissance,2.5,0.81
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Natacha Polony,,2,0.72
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Teddy Riner,,2,0.72
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,David Lisnard,Nouvelle Énergie,10,1.55
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Bruno Retailleau,Les Républicains,5,1.13
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,François Asselineau,,1.5,0.63
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nicolas Dupont-Aignan,Debout la France,2,0.72
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Le Pen,Rassemblement National,28.5,2.33
+20261124_1126_cl_A,H143,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Éric Zemmour,Reconquête,2,0.72
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.37
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Jean-Luc Mélenchon,La France Insoumise,21,2.12
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Fabien Roussel,Parti Communiste Français,2,0.73
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2,0.73
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Raphaël Glucksmann,Place Publique,10,1.56
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Dominique de Villepin,,3,0.89
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Édouard Philippe,Horizon,8.5,1.45
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Gabriel Attal,Renaissance,2.5,0.81
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,David Lisnard,Nouvelle Énergie,11,1.63
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Bruno Retailleau,Les Républicains,5.5,1.19
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nicolas Dupont-Aignan,Debout la France,2.5,0.81
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Le Pen,Rassemblement National,29,2.36
+20261124_1126_cl_B,H144,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Éric Zemmour,Reconquête,2.5,0.81
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.37
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Jean-Luc Mélenchon,La France Insoumise,21,2.14
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Fabien Roussel,Parti Communiste Français,2,0.73
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2.5,0.82
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Raphaël Glucksmann,Place Publique,11,1.64
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Édouard Philippe,Horizon,12,1.71
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,David Lisnard,Nouvelle Énergie,14,1.82
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nicolas Dupont-Aignan,Debout la France,3,0.9
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Le Pen,Rassemblement National,31,2.43
+20261124_1126_cl_C,H118,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Éric Zemmour,Reconquête,3,0.9
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.38
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Jean-Luc Mélenchon,La France Insoumise,22,2.2
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Fabien Roussel,Parti Communiste Français,2.5,0.83
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2.5,0.83
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Raphaël Glucksmann,Place Publique,13,1.79
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Édouard Philippe,Horizon,15.5,1.93
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nicolas Dupont-Aignan,Debout la France,3.5,0.98
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Le Pen,Rassemblement National,35,2.54
+20261124_1126_cl_D,H121,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Éric Zemmour,Reconquête,5.5,1.21
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nathalie Arthaud,Lutte Ouvrière,1,0.53
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Jean-Luc Mélenchon,La France Insoumise,22,2.19
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Fabien Roussel,Parti Communiste Français,2.5,0.83
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2.5,0.83
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Raphaël Glucksmann,Place Publique,15,1.89
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,David Lisnard,Nouvelle Énergie,18,2.04
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Nicolas Dupont-Aignan,Debout la France,3,0.9
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Marine Le Pen,Rassemblement National,33,2.49
+20261124_1126_cl_E,H123,Cluster17,Politico,2026-11-24,2026-11-26,1640,1er Tour,Éric Zemmour,Reconquête,3,0.9
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.42
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,17,2.23
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,1.5,0.72
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2,0.83
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,8,1.61
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Karim Bouamrane,Parti Socialiste,0,0.0
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Gabriel Attal,Renaissance,3,1.01
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Édouard Philippe,Horizon,8,1.61
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Dominique de Villepin,,2,0.83
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Bruno Retailleau,Les Républicains,3,1.01
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,David Lisnard,Nouvelle Énergie,15,2.12
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,1.5,0.72
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,34,2.81
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,2,0.83
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Natacha Polony,,1,0.59
+20261127_1130_if_A,H145,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Teddy Riner,,1.5,0.72
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.42
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,17.5,2.25
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,2,0.83
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2,0.83
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,8,1.61
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Gabriel Attal,Renaissance,3.5,1.09
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Édouard Philippe,Horizon,8,1.61
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Dominique de Villepin,,2,0.83
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Bruno Retailleau,Les Républicains,3,1.01
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,David Lisnard,Nouvelle Énergie,15,2.11
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,1.5,0.72
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,35,2.82
+20261127_1130_if_B,H144,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,2,0.83
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,0.5,0.42
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,17.5,2.26
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,2,0.83
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Tondelier,Europe Écologie Les Verts,2.5,0.93
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,9.5,1.74
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Édouard Philippe,Horizon,10,1.78
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Dominique de Villepin,,2,0.83
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,David Lisnard,Nouvelle Énergie,16.5,2.21
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,1.5,0.72
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,36,2.85
+20261127_1130_if_C,H146,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,2,0.83
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,1.5,0.75
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,20,2.46
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,3.5,1.13
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,16,2.26
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Gabriel Attal,Renaissance,13,2.07
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,3,1.05
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,39,3.0
+20261127_1130_if_D,H147,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,4,1.21
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,1,0.61
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,20,2.44
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,3,1.04
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,13,2.05
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Édouard Philippe,Horizon,19,2.39
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,3.5,1.12
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,36,2.92
+20261127_1130_if_E,H137,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,4.5,1.26
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,1,0.61
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,21,2.51
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,3.5,1.13
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,17,2.32
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Bruno Retailleau,Les Républicains,13,2.07
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,3.5,1.13
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,37,2.98
+20261127_1130_if_F,H148,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,4,1.21
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nathalie Arthaud,Lutte Ouvrière,1,0.61
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Jean-Luc Mélenchon,La France Insoumise,20,2.44
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Fabien Roussel,Parti Communiste Français,3,1.04
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Raphaël Glucksmann,Place Publique,14,2.12
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,David Lisnard,Nouvelle Énergie,22,2.53
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Nicolas Dupont-Aignan,Debout la France,2.5,0.95
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Marine Le Pen,Rassemblement National,34,2.89
+20261127_1130_if_G,H149,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,1er Tour,Éric Zemmour,Reconquête,3.5,1.12
+20261127_1130_if_2A,H2_9,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Jean-Luc Mélenchon,La France Insoumise,32,3.03
+20261127_1130_if_2A,H2_9,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,68,3.03
+20261127_1130_if_2B,H2_10,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Raphaël Glucksmann,Place Publique,41,3.03
+20261127_1130_if_2B,H2_10,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,59,3.03
+20261127_1130_if_2C,H2_8,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Gabriel Attal,Renaissance,40,3.1
+20261127_1130_if_2C,H2_8,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,60,3.1
+20261127_1130_if_2D,H2_2,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Édouard Philippe,Horizon,43,3.1
+20261127_1130_if_2D,H2_2,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,57,3.1
+20261127_1130_if_2E,H2_11,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Bruno Retailleau,Les Républicains,39,3.24
+20261127_1130_if_2E,H2_11,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,61,3.24
+20261127_1130_if_2F,H2_13,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,David Lisnard,Nouvelle Énergie,47,3.24
+20261127_1130_if_2F,H2_13,IFOP,"LCI, Le Figaro, Sud Radio",2026-11-27,2026-11-30,1820,2nd Tour,Marine Le Pen,Rassemblement National,53,3.24
