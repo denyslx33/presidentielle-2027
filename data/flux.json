@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Des tags à connotation fasciste découverts à l’extérieur de la salle qui accueillait un meeting de la France insoumise à Saint-Brieuc",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/la-france-insoumise/des-tags-a-connotation-fasciste-decouverts-a-lexterieur-de-la-salle-qui-accueillait-un-meeting-de-la-france-insoumise-a-saint-brieuc-420a8972-ef07-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T12:45:04Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "ÉDITO. Emmanuel Macron battrait-il Marine Le Pen une troisième fois ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-battrait-il-marine-le-pen-une-troisieme-fois_8312679.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T12:37:36Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-03T12:33:27Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
+"d": "2026-12-03T12:33:27Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Teddy Riner aux prises avec les exigences d’une campagne électorale",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-aux-prises-avec-les-exigences-d-une-campagne-electorale-20261203",
@@ -20,12 +57,12 @@
 ]
 },
 {
-"t": "DIRECT. Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue présidente",
+"t": "DIRECT. \"Une honte\": Éric Dupond-Moretti appelle les ministres à ne pas soutenir Édouard Philippe après sa critique du second quinquennat d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
 "d": "2026-12-03T12:00:24Z",
 "qui": [
-"lepen"
+"philippe"
 ]
 },
 {
@@ -158,15 +195,6 @@
 "t": "\"Un État terroriste\": Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue présidente en 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/un-etat-terroriste-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-en-2027_AD-202612030421.html",
-"d": "2026-12-03T10:39:57Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-12-03T10:39:57Z",
 "qui": [
 "lepen"
@@ -1793,50 +1821,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T20:07:52Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : entre les générations, la discorde Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/editorial/presidentielle-2027-entre-les-generations-la-discorde-melenchon-20261201_OSINQ7OVRVBGZINB7E45V6QYNU/",
-"d": "2026-12-01T20:03:52Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
-"d": "2026-12-01T20:02:58Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 53,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 16,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T12:30:33Z"
+"maj": "2026-12-03T12:45:30Z"
 }
