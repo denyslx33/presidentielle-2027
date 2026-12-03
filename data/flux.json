@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T07:56:46Z",
+"d": "2026-12-03T08:00:33Z",
 "qui": [
 "philippe"
 ]
@@ -14,16 +14,34 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T07:56:46Z",
+"d": "2026-12-03T08:00:33Z",
 "qui": [
 "glucksmann"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
+"t": "Edouard Philippe",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T07:52:39Z",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-03T07:57:17Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Un homme au bout du rouleau\", \"la trahison trahit le traître\": la colère des proches du président après le tacle d'Édouard Philippe contre Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-homme-au-bout-du-rouleau-la-trahison-trahit-le-traitre-la-colere-des-proches-du-president-apres-le-tacle-d-edouard-philippe-contre-emmanuel-macron_AN-202612030296.html",
+"d": "2026-12-03T07:57:17Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle: Karim Bouamrane, maire PS de Saint-Ouen, annonce soutenir Raphaël Glucksmann et appelle François Hollande à les rejoindre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-karim-bouamrane-maire-ps-de-saint-ouen-annonce-soutenir-raphael-glucksmann-et-appelle-francois-hollande-a-les-rejoindre_VN-202612030299.html",
+"d": "2026-12-03T07:57:15Z",
 "qui": [
 "glucksmann"
 ]
@@ -32,7 +50,27 @@
 "t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T07:51:00Z",
+"d": "2026-12-03T07:56:10Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"Il y a une instrumentalisation\" de la colère des Français par LFI, qui \"n'en a rien à strictement rien à faire d'améliorer\" leurs vies, estime Karim Bouamrane, maire PS de Saint-Ouen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-instrumentalisation-de-la-colere-des-francais-par-lfi-qui-n-en-a-rien-a-strictement-rien-a-faire-d-ameliorer-leurs-vies-estime-karim-bouamrane-maire-ps-de-saint-ouen_VN-202612030300.html",
+"d": "2026-12-03T07:55:16Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T07:52:39Z",
 "qui": [
 "glucksmann"
 ]
@@ -181,15 +219,6 @@
 "d": "2026-12-02T23:20:15Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T22:52:05Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1806,36 +1835,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "« Ma carrière d’acteur est un fiasco » : Raphaël Glucksmann ironise sur sa figuration dans le film « OSS 177 »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/ma-carriere-dacteur-est-un-fiasco-raphael-glucksmann-ironise-sur-sa-figuration-dans-le-film-oss-177-486c1c4a-ed8b-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T14:15:42Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "David Lisnard: \"L'intérêt de la filière touristique, c'est d'avoir un État réorganisé, baucoup plus performant\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/video-david-lisnard-l-interet-de-la-filiere-touristique-c-est-d-avoir-un-etat-reorganise-baucoup-plus-performant_VN-202612010586.html",
-"d": "2026-12-01T14:06:39Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Accord entre LFI et Les Écologistes: Jean-Luc Mélenchon salue \"une très bonne nouvelle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-jean-luc-melenchon-salue-une-tres-bonne-nouvelle_VN-202612010579.html",
-"d": "2026-12-01T13:54:39Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1846,11 +1845,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 21,
+"BFMTV": 22,
 "France 24": 6,
 "La Croix": 18,
-"LCP": 46,
+"LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T07:56:46Z"
+"maj": "2026-12-03T08:00:33Z"
 }
