@@ -2,13 +2,11 @@
 "v": 4,
 "items": [
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-03T16:21:42Z",
-"qui": [
-"lepen"
-]
+"t": "Présidentielle 2027 : Revirement, blagues douteuses… Faut-il faire le ménage dans ses tweets quand on est candidat ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267593-20261203-presidentielle-2027-revirement-blagues-douteuses-faut-faire-menage-tweets-quand-candidat?at_medium=display&at_campaign=149",
+"d": "2026-12-03T16:33:00Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : « Grotesque »… Les régions très remontées contre les nouveaux projets de redécoupage",
@@ -71,6 +69,15 @@
 ]
 },
 {
+"t": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T14:35:49Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "\"Il perd ses moyens et son honneur\" : des macronistes réagissent aux propos d'Edouard Philippe qui qualifie le second quinquennat d'Emmanuel Macron du \"plus raté de la cinquième République\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/il-perd-ses-moyens-et-son-honneur-des-macronistes-reagissent-aux-propos-d-edouard-philippe-qui-qualifie-le-second-quinquennat-d-emmanuel-macron-du-plus-rate-de-la-cinquieme-republique_8312754.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -84,15 +91,6 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
 "d": "2026-12-03T14:00:09Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T13:53:18Z",
 "qui": [
 "lisnard"
 ]
@@ -184,6 +182,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-03T12:33:27Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
@@ -270,6 +277,15 @@
 "d": "2026-12-03T12:00:00Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "« Je n’irai plus te voir à Noël » : critiquée, Mathilde Panot défend son idée pour « convaincre » parents et grands-parents de voter Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-nirai-plus-te-voir-a-noel-critiquee-mathilde-panot-defend-son-idee-pour-convaincre-parents-et-grands-parents-de-voter-melenchon-03-12-2026-4EZLXPAZV5D5ZH7S4HRRBH2OYU.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -1804,25 +1820,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Édouard Philippe: \"Nous n'avons pas servi, au sein de cette politique de l'offre, suffisamment l'industrie\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-nous-n-avons-pas-servi-au-sein-de-cette-politique-de-l-offre-suffisamment-l-industrie_VN-202612020334.html",
-"d": "2026-12-02T08:26:27Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:25:02Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1831,13 +1828,13 @@
 "Libération": 22,
 "Le Figaro": 8,
 "Le Parisien": 51,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 13,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T16:30:31Z"
+"maj": "2026-12-03T16:45:32Z"
 }
