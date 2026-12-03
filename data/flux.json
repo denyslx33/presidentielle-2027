@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T10:15:30Z",
+"d": "2026-12-03T10:30:31Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,26 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T10:15:30Z",
+"d": "2026-12-03T10:30:31Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" en vue de la présidentielle, insiste la députée LFI Mathilde Panot après des critiques",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T10:21:46Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue présidente",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T10:21:26Z",
 "qui": [
 "lepen"
 ]
@@ -69,17 +88,8 @@
 "t": "Présidentielle 2027 : « Ce serait un recul démocratique que certains vidéastes, par crainte des sanctions de l’autorité de régulation des médias, renoncent à parler de politique »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html",
-"d": "2026-12-03T10:00:11Z",
+"d": "2026-12-03T10:00:07Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"Nous allons la gagner ensemble\": Raphaël Glucksmann remercie Karim Bouamrane pour son soutien à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T09:58:32Z",
-"qui": [
-"glucksmann"
-]
 },
 {
 "t": "VRAI OU FAUX. Est-il vrai que Yannick Jadot n'avait pas d'accord avec Benoît Hamon en 2017, comme le dit Marine Tondelier ?",
@@ -164,16 +174,6 @@
 "d": "2026-12-03T08:52:36Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" en vue de la présidentielle, insiste la députée LFI Mathilde Panot après des critiques",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T08:50:53Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1839,17 +1839,17 @@
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 8,
+"franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 3,
+"Ouest-France": 2,
 "BFMTV": 17,
 "France 24": 6,
 "La Croix": 19,
-"LCP": 45,
+"LCP": 44,
 "RFI": 8
 },
-"maj": "2026-12-03T10:15:30Z"
+"maj": "2026-12-03T10:30:31Z"
 }
