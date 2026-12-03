@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T07:45:30Z",
+"d": "2026-12-03T07:56:46Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T07:45:30Z",
+"d": "2026-12-03T07:56:46Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,34 @@
 "t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T07:44:53Z",
+"d": "2026-12-03T07:52:39Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T07:51:00Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027. Pour émerger, Dominique de Villepin vise la jeunesse",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-emerger-dominique-de-villepin-vise-la-jeunesse-4c5970a8-eeeb-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T07:48:07Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "Présidentielle 2027: Karim Bouamrane, maire PS de Saint-Ouen, annonce retirer sa candidature et soutenir Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-karim-bouamrane-maire-ps-de-saint-ouen-annonce-retirer-sa-candidature-et-soutenir-raphael-glucksmann_VN-202612030281.html",
+"d": "2026-12-03T07:43:02Z",
 "qui": [
 "glucksmann"
 ]
@@ -44,15 +71,6 @@
 "d": "2026-12-03T07:42:45Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T07:40:55Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1818,22 +1836,6 @@
 "camp": [
 "tondelier"
 ]
-},
-{
-"t": "\"Une catastrophe européenne\": Jean-Luc Mélenchon réagit aux résultats des législatives en Espagne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/legislatives/video-une-catastrophe-europeenne-jean-luc-melenchon-reagit-aux-resultats-des-legislatives-en-espagne_VN-202612010575.html",
-"d": "2026-12-01T13:51:25Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Devant les députés du MoDem, François Bayrou imagine une candidature centriste pour la présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-imagine-une-candidature-centriste-pour-la",
-"d": "2026-12-01T13:36:41Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1850,5 +1852,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T07:45:30Z"
+"maj": "2026-12-03T07:56:46Z"
 }
