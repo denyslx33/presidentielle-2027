@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T13:17:54Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : l’appel de LFI aux jeunes ; Lisnard apprécié par le Medef",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -1813,31 +1822,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027 : LFI plaide pour un droit de vote dès 16 ans, Sébastien Lecornu remet le débat à plus tard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-lfi-plaide-pour-un-droit-de-vote-des-16-ans-sebastien-lecornu-remet-le-debat-a-plus-tard-20261201_7TIWE7YKZRGD5B6WOBMNLWBR44/",
-"d": "2026-12-01T20:31:06Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 53,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 16,
+"BFMTV": 14,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T13:04:45Z"
+"maj": "2026-12-03T13:30:31Z"
 }
