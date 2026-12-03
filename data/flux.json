@@ -5,7 +5,28 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T07:15:29Z",
+"d": "2026-12-03T07:30:29Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le RN en campagne dans les Antilles, Édouard Philippe étrille le second quinquennat d'Emmanuel Macron",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
+"d": "2026-12-03T07:30:29Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Édouard Philippe étrille le second quinquennat \"raté\" d'Emmanuel Macron et provoque la colère de l'entourage du président",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T07:29:36Z",
 "qui": [
 "philippe"
 ]
@@ -14,31 +35,22 @@
 "t": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T07:11:49Z",
+"d": "2026-12-03T07:21:16Z",
 "qui": [
 "philippe"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Édouard Philippe étrille le second quinquennat \"raté\" d'Emmanuel Macron et provoque la colère de l'entourage du président",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T07:10:13Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Le deuxième quinquennat d’Emmanuel Macron « sera le plus raté de la Vᵉ République », juge Edouard Philippe",
+"t": "Le deuxième quinquennat d’Emmanuel Macron « sera le plus raté de la Vᵉ République », juge Edouard Philippe",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/le-deuxieme-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-v-republique-juge-edouard-philippe_6817835_823448.html",
-"d": "2026-12-03T07:03:41Z",
+"d": "2026-12-03T07:03:40Z",
 "qui": [
 "philippe"
 ]
 },
 {
-"t": "Présidentielle 2027 : La Bretagne coupée en deux ? La France des provinces selon David Lisnard pourrait fâcher les Bretons",
+"t": "Présidentielle 2027 : la Bretagne coupée en deux ? La France des provinces selon David Lisnard pourrait fâcher les Bretons",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-bretagne-coupee-en-deux-la-france-des-provinces-selon-david-lisnard-pourrait-facher-les-bretons-f6a004de-ecd2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-03T06:48:12Z",
@@ -739,16 +751,6 @@
 "d": "2026-12-02T13:28:29Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Ecrits antisémites de Jordan Bardella : une enquête pour « faux et usage de faux » a été ouverte à la suite d’une plainte du président du RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/02/ecrits-antisemites-de-jordan-bardella-une-enquete-pour-faux-et-usage-de-faux-a-ete-ouverte-a-la-suite-d-une-plainte-du-president-du-rn_6817547_823448.html",
-"d": "2026-12-02T13:09:09Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1838,7 +1840,7 @@
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 7,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1851,5 +1853,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T07:15:29Z"
+"maj": "2026-12-03T07:30:29Z"
 }
