@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T22:50:28Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T22:47:25Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -44,15 +63,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T21:08:04Z",
-"qui": [
-"roussel"
-]
-},
-{
 "t": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
@@ -68,16 +78,6 @@
 "d": "2026-12-03T21:02:59Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T20:26:56Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1829,5 +1829,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T22:45:30Z"
+"maj": "2026-12-03T23:00:30Z"
 }
