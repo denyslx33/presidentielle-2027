@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-03T16:21:42Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : « Grotesque »… Les régions très remontées contre les nouveaux projets de redécoupage",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267656-20261203-presidentielle-2027-grotesque-depasse-regions-tres-remontees-contre-nouveaux-projets-redecoupage?at_medium=display&at_campaign=149",
@@ -170,15 +179,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-battrait-il-marine-le-pen-une-troisieme-fois_8312679.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-03T12:37:36Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-03T12:33:27Z",
 "qui": [
 "lepen"
 ]
@@ -1828,16 +1828,16 @@
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 23,
+"Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 53,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 9,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T16:15:30Z"
+"maj": "2026-12-03T16:30:31Z"
 }
