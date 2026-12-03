@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T10:44:06Z",
+"d": "2026-12-03T10:45:30Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T10:44:06Z",
+"d": "2026-12-03T10:45:30Z",
 "qui": [
 "lepen"
 ]
@@ -27,6 +27,15 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T10:40:20Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1828,20 +1837,11 @@
 "camp": [
 "tondelier"
 ]
-},
-{
-"t": "Budget 2027: \"Le gouvernement fait ce qu'il peut dans une situation abominable et sans majorité\", déclare Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-le-gouvernement-fait-ce-qu-il-peut-dans-une-situation-abominable-et-sans-majorite-declare-edouard-philippe_VN-202612010765.html",
-"d": "2026-12-01T17:28:01Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 52,
@@ -1853,5 +1853,5 @@
 "LCP": 44,
 "RFI": 8
 },
-"maj": "2026-12-03T10:44:06Z"
+"maj": "2026-12-03T10:45:30Z"
 }
