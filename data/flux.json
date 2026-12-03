@@ -2,6 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "Des élus RN relaient en masse d'anciens tweets controversés de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/des-elus-rn-relaient-en-masse-d-anciens-tweets-controverses-de-david-lisnard_8313369.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T22:22:26Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Édouard Philippe et Teddy Riner dans les cordes, Fabien Roussel face à Jean-Luc Mélenchon… Retour sur cette nouvelle semaine de campagne présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/edouard-philippe-et-teddy-riner-dans-les-cordes-fabien-roussel-face-a-jean-luc-melenchon-retour-sur-cette-nouvelle-semaine-de-campagne-presidentielle_8313354.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T22:20:16Z",
+"qui": [
+"melenchon",
+"philippe",
+"riner",
+"roussel"
+]
+},
+{
 "t": "\"Un candidat unique de la gauche, ça ne permet pas de gagner\", assure Fabien Roussel pour la présidentielle 2027",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1789,27 +1813,11 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : six candidats face au défi de la réindustrialisation",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-six-candidats-face-au-defi-de-la-reindustrialisation-02-12-2026-F44USALVRVDRDJLMSBCOIBFPJI.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": []
-},
-{
-"t": "« J’irai au bout » : Teddy Riner balaie les rumeurs qui évoquent l’abandon de sa candidature à la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/jirai-au-bout-teddy-riner-balaie-les-rumeurs-qui-evoquent-labandon-de-sa-candidature-a-la-presidentielle-2027-02-12-2026-NQ7ELMJNDJDKHKHJBNY4HVAPHQ.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 19,
 "Le Figaro": 8,
 "Le Parisien": 49,
@@ -1821,5 +1829,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T22:15:30Z"
+"maj": "2026-12-03T22:30:29Z"
 }
