@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T10:45:30Z",
+"d": "2026-12-03T11:00:32Z",
 "qui": [
 "philippe"
 ]
@@ -14,9 +14,27 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T10:45:30Z",
+"d": "2026-12-03T11:00:32Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php",
+"d": "2026-12-03T11:00:32Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T10:43:56Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -27,15 +45,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T10:40:20Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1825,18 +1834,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Les Écologistes, Génération.s, le NPA…Jean-Luc Mélenchon engrange les ralliements à gauche",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/les-ecologistes-generation-s-le-npa-jean-luc-melenchon-engrange-les-ralliements-a-gauche-20261201",
-"d": "2026-12-01T17:35:41Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1847,11 +1844,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 2,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 8
 },
-"maj": "2026-12-03T10:45:30Z"
+"maj": "2026-12-03T11:00:32Z"
 }
