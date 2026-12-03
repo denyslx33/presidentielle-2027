@@ -498,7 +498,9 @@
    "lieu": "Paris, Porte de Versailles",
    "chaine": null,
    "qui": [],
-   "url": null
+   "url": null,
+   "commune": "Paris",
+   "dep": "75"
   },
   {
    "date": "2027-03-12",
