@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T01:00:30Z",
+"d": "2026-12-03T01:15:29Z",
 "qui": [
 "philippe"
 ]
@@ -17,6 +17,15 @@
 "d": "2026-12-02T23:33:51Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "\"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T23:20:15Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -54,15 +63,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T22:33:38Z",
-"qui": [
-"riner"
 ]
 },
 {
@@ -1861,5 +1861,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T01:00:30Z"
+"maj": "2026-12-03T01:15:29Z"
 }
