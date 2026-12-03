@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Frais de campagnes du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
+"d": "2026-12-03T18:57:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T18:46:52Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027. Annoncé à Vannes samedi, le meeting de Francis Lalanne et Dieudonné est annulé « suite à une erreur administrative »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/bretagne/morbihan/presidentielle-2027-annonce-a-vannes-samedi-le-meeting-de-francis-lalanne-et-dieudonne-est-annule-suite-a-une-erreur-administrative-0e035d16-ef2f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -222,15 +242,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-faire-du-en-meme-temps-david-lisnard-refuse-tout-accord-d-appareil-et-assure-que-sa-porte-est-ouverte-a-tout-le-monde_AV-202612030594.html",
 "d": "2026-12-03T14:49:23Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T14:35:49Z",
 "qui": [
 "lisnard"
 ]
@@ -1805,15 +1816,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Fiscalité: \"La France est en train de devenir un pays d'héritiers et non plus un pays de travailleurs\", dénonce Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fiscalite-la-france-est-en-train-de-devenir-un-pays-d-heritiers-et-non-plus-un-pays-de-travailleurs-denonce-raphael-glucksmann_VN-202612020411.html",
-"d": "2026-12-02T10:15:56Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1825,10 +1827,10 @@
 "20 Minutes": 10,
 "Ouest-France": 2,
 "BFMTV": 13,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T18:45:31Z"
+"maj": "2026-12-03T19:00:41Z"
 }
