@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-03T17:36:50Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-03T17:36:50Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-03T17:36:50Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle: Gérard Larcher a réuni les cadres des Républicains alors que la campagne de Bruno Retailleau a \"du mal à décoller\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-a-reuni-les-cadres-des-republicains-alors-que-la-campagne-de-bruno-retailleau-a-du-mal-a-decoller_AN-202612030737.html",
+"d": "2026-12-03T17:36:49Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Lisnard lance sa « nouvelle étape » ; l’appel de LFI aux jeunes",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -60,7 +96,7 @@
 "t": "Quand Sarah Knafo, numéro deux de Reconquête !, éclipse Eric Zemmour, son compagnon et candidat à la présidentielle",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/quand-sarah-knafo-numero-deux-de-reconquete-eclipse-eric-zemmour-son-compagnon-et-candidat-a-la-presidentielle_6817919_823448.html",
-"d": "2026-12-03T16:45:04Z",
+"d": "2026-12-03T16:45:00Z",
 "qui": [
 "zemmour"
 ]
@@ -725,15 +761,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-03T07:57:17Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle: Karim Bouamrane, maire PS de Saint-Ouen, annonce soutenir Raphaël Glucksmann et appelle François Hollande à les rejoindre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-karim-bouamrane-maire-ps-de-saint-ouen-annonce-soutenir-raphael-glucksmann-et-appelle-francois-hollande-a-les-rejoindre_VN-202612030299.html",
@@ -909,15 +936,6 @@
 "d": "2026-12-02T22:15:00Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-02T21:46:13Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1343,15 +1361,6 @@
 "qui": [
 "attal",
 "philippe"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-02T15:35:25Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1814,28 +1823,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « La primaire, j’ai compris que ce n’était pas la volonté », reconnaît Gérard Larcher, qui évoque l’organisation de débats pour désigner le candidat de la droite et du centre",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
-"d": "2026-12-02T09:21:04Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 9,
+"franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 2,
-"BFMTV": 11,
+"BFMTV": 14,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T17:36:46Z"
+"maj": "2026-12-03T17:45:31Z"
 }
