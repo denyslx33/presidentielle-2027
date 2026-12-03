@@ -283,6 +283,20 @@
    "dep": "21"
   },
   {
+   "date": "2026-12-03",
+   "heure": null,
+   "type": "emission",
+   "titre": "David Lisnard sera le prochain invité de « L’Heure de vérité », jeudi 10 décembre, sur France 2",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "source": "Ouest-France",
+   "auto": true
+  },
+  {
    "date": "2026-12-04",
    "heure": null,
    "type": "debat",
