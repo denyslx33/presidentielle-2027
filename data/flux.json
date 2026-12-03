@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T09:00:30Z",
+"d": "2026-12-03T09:15:30Z",
 "qui": [
 "philippe"
 ]
@@ -14,9 +14,18 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T09:00:30Z",
+"d": "2026-12-03T09:15:30Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Patrick Martin, président du Medef, salue la « philosophie » libérale de David Lisnard",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html",
+"d": "2026-12-03T09:06:46Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -54,6 +63,15 @@
 "d": "2026-12-03T08:49:29Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203",
+"d": "2026-12-03T08:44:11Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1826,40 +1844,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Crise climatique: \"On ne peut pas demander les mêmes efforts a des personnes qui n'ont pas les mêmes revenus\", affirme Marine Tondelier",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-climatique-on-ne-peut-pas-demander-les-memes-efforts-a-des-personnes-qui-n-ont-pas-les-memes-revenus-affirme-marine-tondelier_VN-202612010679.html",
-"d": "2026-12-01T16:18:55Z",
-"qui": [
-"tondelier"
-]
-},
-{
-"t": "Marine Tondelier: \"On a décidé de mettre toutes nos forces dans la bataille pour aider Jean-Luc Mélenchon\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-tondelier-on-a-decide-de-mettre-toutes-nos-forces-dans-la-bataille-pour-aider-jean-luc-melenchon_VN-202612010655.html",
-"d": "2026-12-01T15:57:59Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 9,
 "Libération": 23,
-"Le Figaro": 7,
+"Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 2,
-"BFMTV": 21,
+"BFMTV": 18,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T09:00:30Z"
+"maj": "2026-12-03T09:15:30Z"
 }
