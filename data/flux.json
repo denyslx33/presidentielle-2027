@@ -5,10 +5,29 @@
 "t": "DIRECT. Présidentielle: David Lisnard affirme que “sa porte est ouverte à tout le monde”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T13:42:55Z",
+"d": "2026-12-03T13:53:18Z",
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "\"Des propos misogynes et orduriers\" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T13:52:12Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « Que l’État cesse de nous embêter et laisse aux régions la gestion du quotidien des Français »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-que-letat-cesse-de-nous-embeter-il-doit-laisser-aux-regions-la-gestion-du-quotidien-des-francais-b0f75da8-eefb-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T13:51:34Z",
+"qui": []
 },
 {
 "t": "Banquet du Canon français: \"C'est aussi un art de vivre à la française\", défend David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
@@ -157,13 +176,12 @@
 ]
 },
 {
-"t": "\"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Mélenchon\", assure le porte-parole du gouvernement",
+"t": "\"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Philippe\", assure le porte-parole du gouvernement",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/mathieu-lefevre-porte-parole-du-gouvernement-et-soutien-d-edouard-philippe_8312610.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-03T11:44:51Z",
 "qui": [
-"lepen",
-"melenchon"
+"lepen"
 ]
 },
 {
@@ -1802,25 +1820,6 @@
 "u": "https://www.ouest-france.fr/politique/emmanuel-macron/presidentielle-emmanuel-macron-ne-dit-pas-non-a-un-troisieme-mandat-dans-le-futur-sil-est-la-bonne-personne-au-bon-moment-fe1db7dc-ede6-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-02T00:36:46Z",
 "qui": []
-},
-{
-"t": "Au Time, Emmanuel Macron se dit certain de battre Marine Le Pen s'il pouvait se représenter",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261202-emmanuel-macron-certain-de-battre-marine-le-pen-s-il-pouvait-se-repr%C3%A9senter",
-"d": "2026-12-02T00:13:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle: \"L'idée d'un second tour entre David Lisnard et Marine Le Pen est un vrai cauchemar\", assure Hendrik Davi, député \"L'Après\" des Bouches-du-Rhône",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-l-idee-d-un-second-tour-entre-david-lisnard-et-marine-le-pen-est-un-vrai-cauchemar-assure-hendrik-davi-depute-l-apres-des-bouches-du-rhone_VN-202612010972.html",
-"d": "2026-12-01T22:29:57Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1828,14 +1827,14 @@
 "franceinfo": 10,
 "Libération": 25,
 "Le Figaro": 8,
-"Le Parisien": 53,
+"Le Parisien": 52,
 "20 Minutes": 8,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T13:45:31Z"
+"maj": "2026-12-03T14:00:35Z"
 }
