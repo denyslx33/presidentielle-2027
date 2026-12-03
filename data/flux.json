@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T06:30:31Z",
+"d": "2026-12-03T06:45:30Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T06:28:45Z",
+"d": "2026-12-03T06:33:27Z",
 "qui": [
 "philippe"
 ]
@@ -46,6 +46,13 @@
 "melenchon",
 "tondelier"
 ]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Distancé, Philippe s’en prend à Macron… Un remaniement du gouvernement en vue…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267364-20261203-direct-presidentielle-2027-distance-philippe-prend-macron-remaniement-gouvernement-vue?at_medium=display&at_campaign=149",
+"d": "2026-12-03T05:29:47Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
@@ -1277,7 +1284,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Macron est certain qu'il battrait Le Pen s'il pouvait se représenter, le camp de Philippe en plein doute…",
+"t": "Présidentielle 2027 : Macron est certain qu'il battrait Le Pen s'il pouvait se représenter, le camp de Philippe en plein doute",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique?at_medium=display&at_campaign=149",
 "d": "2026-12-02T05:33:30Z",
@@ -1831,15 +1838,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Marine Le Pen participera à un événement organisé par le parti d'extrême droite de Giorgia Meloni",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen-participera-a-un-evenement-organise-par-le-parti-d-extreme-droite-de-giorgia-meloni_8309481.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T12:29:42Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1856,5 +1854,5 @@
 "LCP": "erreur: TimeoutError",
 "RFI": 8
 },
-"maj": "2026-12-03T06:30:31Z"
+"maj": "2026-12-03T06:45:30Z"
 }
