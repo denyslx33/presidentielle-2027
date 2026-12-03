@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Je ne veux pas faire du 'en même temps'\": David Lisnard refuse tout \"accord d'appareil\" et assure que \"sa porte est ouverte à tout le monde\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-faire-du-en-meme-temps-david-lisnard-refuse-tout-accord-d-appareil-et-assure-que-sa-porte-est-ouverte-a-tout-le-monde_AV-202612030594.html",
+"d": "2026-12-03T14:49:23Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "\"Il perd ses moyens et son honneur\" : des macronistes réagissent aux propos d'Edouard Philippe qui qualifie le second quinquennat d'Emmanuel Macron du \"plus raté de la cinquième République\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/il-perd-ses-moyens-et-son-honneur-des-macronistes-reagissent-aux-propos-d-edouard-philippe-qui-qualifie-le-second-quinquennat-d-emmanuel-macron-du-plus-rate-de-la-cinquieme-republique_8312754.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1817,15 +1826,6 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Macron est certain qu'il battrait Le Pen s'il pouvait se représenter, le camp de Philippe en plein doute",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique?at_medium=display&at_campaign=149",
-"d": "2026-12-02T05:33:30Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1837,10 +1837,10 @@
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 12,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T14:45:30Z"
+"maj": "2026-12-03T15:00:35Z"
 }
