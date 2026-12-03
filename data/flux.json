@@ -2,6 +2,39 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
+"d": "2026-12-03T18:09:27Z",
+"qui": []
+},
+{
+"t": "Ne plus voir ses grands-parents s'ils ne votent pas LFI ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ne-plus-voir-ses-grands-parents-s-ils-ne-votent-pas-lfi_8313210.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T18:06:37Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli, ces soutiens fidèles mais sceptiques",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
+"d": "2026-12-03T18:05:45Z",
+"qui": []
+},
+{
+"t": "Deuxième mandat d'Emmanuel Macron \"le plus raté\" de la Ve République selon Édouard Philippe: \"Il y a trois ans d'impuissance\", observe Sylvain Berrios, député Horizons",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-deuxieme-mandat-d-emmanuel-macron-le-plus-rate-de-la-ve-republique-selon-edouard-philippe-il-y-a-trois-ans-d-impuissance-observe-sylvain-berrios-depute-horizons_VN-202612030768.html",
+"d": "2026-12-03T18:03:49Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -150,13 +183,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli ces soutiens fidèles mais sceptiques",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
-"d": "2026-12-03T15:09:59Z",
-"qui": []
 },
 {
 "t": "Mathilde Panot appelle les jeunes à convaincre \"leurs parents et grands-parents\" de voter LFI",
@@ -1792,52 +1818,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Teddy Riner dans « Le Monde », de grand espoir du judo français à candidat surprise à la présidentielle",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/teddy-riner-dans-le-monde-de-grand-espoir-du-judo-francais-a-candidat-surprise-a-la-presidentielle_6817524_4500055.html",
-"d": "2026-12-02T10:00:23Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html",
-"d": "2026-12-02T09:55:12Z",
-"qui": [],
-"camp": [
-"philippe"
-]
-},
-{
-"t": "Marine Tondelier défend \"le choix de la responsabilité\" après l'accord entre les Écologistes et La France insoumise",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/marine-tondelier-defend-le-choix-de-la-responsabilite-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_AV-202612020385.html",
-"d": "2026-12-02T09:47:28Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 21,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 13,
 "France 24": "erreur: HTTPError",
-"La Croix": 20,
+"La Croix": 19,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T18:00:30Z"
+"maj": "2026-12-03T18:15:30Z"
 }
