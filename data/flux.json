@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T22:38:51Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "Des élus RN relaient en masse d'anciens tweets controversés de David Lisnard",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/david-lisnard/des-elus-rn-relaient-en-masse-d-anciens-tweets-controverses-de-david-lisnard_8313369.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -22,15 +31,6 @@
 "melenchon",
 "philippe",
 "riner",
-"roussel"
-]
-},
-{
-"t": "\"Un candidat unique de la gauche, ça ne permet pas de gagner\", assure Fabien Roussel pour la présidentielle 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T22:05:16Z",
-"qui": [
 "roussel"
 ]
 },
@@ -1829,5 +1829,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T22:30:29Z"
+"maj": "2026-12-03T22:45:30Z"
 }
