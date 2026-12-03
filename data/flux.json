@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Le quinquennat le plus raté de la Ve République\" : Édouard Philippe, sous pression, charge Emmanuel Macron",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-sous-pression-charge-emmanuel-macron_8312835.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T15:11:35Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli ces soutiens fidèles mais sceptiques",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
@@ -209,6 +218,25 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php",
 "d": "2026-12-03T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Une honte » : Édouard Philippe ulcère chez Macron avec sa sortie sur le « quinquennat le plus raté de la Ve République »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/une-honte-edouard-philippe-ulcere-chez-macron-avec-sa-sortie-sur-le-quinquennat-le-plus-rate-de-la-ve-republique-03-12-2026-DAF5FD7IDVDRJGP2ALRYVB25ZA.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "« Il s’était engagé de toutes ses forces dans la dernière campagne municipale » : décès de l’ancien sénateur LR du Var Michel Bonnus",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/il-setait-engage-de-toutes-ses-forces-dans-la-derniere-campagne-municipale-deces-de-lancien-senateur-lr-du-var-michel-bonnus-03-12-2026-PLGH6UXVUNFUNOOGLLINFQHQZU.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
 },
 {
 "t": "\"Le plus raté de la Ve République\": le jugement sévère d’Edouard Philippe sur le second quinquennat d’Emmanuel Macron",
@@ -1798,31 +1826,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "EDITO. Le ralliement des écologistes adoube la méthode Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-des-ecologistes-adoube-la-methode-jean-luc-melenchon_8287394.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T07:05:02Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron ne ferme pas la porte à une nouvelle candidature en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T06:57:10Z",
-"qui": []
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1830,14 +1833,14 @@
 "franceinfo": 9,
 "Libération": 23,
 "Le Figaro": 8,
-"Le Parisien": 51,
+"Le Parisien": 53,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 12,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T15:15:31Z"
+"maj": "2026-12-03T15:30:32Z"
 }
