@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
+"d": "2026-12-03T20:04:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T19:59:20Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Refus de mariage : fronde à l’Association des maires de France après le soutien de son président, David Lisnard, à Robert Ménard",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
@@ -19,16 +38,6 @@
 "camp": [
 "lepen",
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T19:18:08Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1806,20 +1815,11 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "La vice-présidente d’Horizons Christelle Morançais ouvre la porte à un lâchage d’Edouard Philippe",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/la-vice-presidente-dhorizons-christelle-morancais-ouvre-la-porte-a-un-lachage-dedouard-philippe-20261202_CZU7ODJBTVF53MJJTKSGW2TMZE/",
-"d": "2026-12-02T10:32:02Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 8,
 "Le Parisien": 51,
@@ -1831,5 +1831,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T20:00:30Z"
+"maj": "2026-12-03T20:15:31Z"
 }
