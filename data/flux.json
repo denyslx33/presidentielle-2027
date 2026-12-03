@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
+"d": "2026-12-03T19:00:19Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Frais de campagnes du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
@@ -1807,15 +1816,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Raphaël Glucksmann: \"L'Europe toute entière est menacée de devenir une colonie\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-l-europe-toute-entiere-est-menacee-de-devenir-une-colonie_VN-202612020414.html",
-"d": "2026-12-02T10:18:55Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1825,12 +1825,12 @@
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 2,
+"Ouest-France": 0,
 "BFMTV": 13,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 19,
-"LCP": 47,
+"LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T19:00:41Z"
+"maj": "2026-12-03T19:15:30Z"
 }
