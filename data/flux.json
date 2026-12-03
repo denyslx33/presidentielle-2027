@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T11:00:32Z",
+"d": "2026-12-03T11:15:31Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T11:00:32Z",
+"d": "2026-12-03T11:15:31Z",
 "qui": [
 "lepen"
 ]
@@ -23,9 +23,44 @@
 "t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php",
-"d": "2026-12-03T11:00:32Z",
+"d": "2026-12-03T11:15:31Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php",
+"d": "2026-12-03T11:15:31Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l’appel de LFI aux jeunes… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-03T11:07:40Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen affirme qu’elle dénoncera la reconnaissance d’un Etat de Palestine si elle est élue",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-marine-le-pen-affirme-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue_6817865_6205049.html",
+"d": "2026-12-03T11:03:46Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+"d": "2026-12-03T11:03:27Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -35,16 +70,6 @@
 "d": "2026-12-03T10:43:56Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l’appel de LFI aux jeunes… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-03T10:41:26Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1804,36 +1829,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "L'EFFET GRABLY - Accord entre les Écologistes et LFI: quand Marine Tondelier étrillait les propos de Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-accord-entre-les-ecologistes-et-lfi-quand-marine-tondelier-etrillait-les-propos-de-jean-luc-melenchon_VN-202612010792.html",
-"d": "2026-12-01T17:47:26Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
-"d": "2026-12-01T17:45:38Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"LE 20.27\" - Présidentielle: Yannick Jadot déplore l'accord de coalition entre les Écologistes et LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-20-27-presidentielle-yannick-jadot-deplore-l-accord-de-coalition-entre-les-ecologistes-et-lfi_VN-202612010788.html",
-"d": "2026-12-01T17:44:46Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1841,14 +1836,14 @@
 "franceinfo": 7,
 "Libération": 24,
 "Le Figaro": 8,
-"Le Parisien": 52,
+"Le Parisien": 53,
 "20 Minutes": 9,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 16,
 "France 24": 6,
 "La Croix": 19,
-"LCP": 44,
+"LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T11:00:32Z"
+"maj": "2026-12-03T11:15:31Z"
 }
