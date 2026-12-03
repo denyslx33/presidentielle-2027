@@ -90,8 +90,8 @@
 },
 "lisnard": {
 "d": "2026-12-03",
-"n": 2,
-"t": "2026-12-03T15:00+01:00",
+"n": 3,
+"t": "2026-12-03T18:30+01:00",
 "w": [
 [
 "besoin",
@@ -117,6 +117,15 @@
 "relayes",
 "tweets",
 "vieux"
+],
+[
+"decembre",
+"france",
+"heure",
+"invite",
+"jeudi",
+"prochain",
+"verite"
 ]
 ]
 },
