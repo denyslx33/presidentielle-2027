@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T06:45:30Z",
+"d": "2026-12-03T07:00:34Z",
 "qui": [
 "philippe"
 ]
@@ -14,16 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T06:33:27Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - \"Le quinquennat le plus raté\":  Édouard Philippe désigne Emmanuel Macron comme le pire président de la Ve République",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-le-quinquennat-le-plus-rate-edouard-philippe-designe-emmanuel-macron-comme-le-pire-president-de-la-ve-republique_VN-202612030176.html",
-"d": "2026-12-03T06:15:41Z",
+"d": "2026-12-03T06:54:26Z",
 "qui": [
 "philippe"
 ]
@@ -32,7 +23,32 @@
 "t": "DIRECT. Présidentielle 2027: Édouard Philippe étrille le second quinquennat \"raté\" d'Emmanuel Macron et provoque la colère de l'entourage du président",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T06:13:38Z",
+"d": "2026-12-03T06:52:48Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : La Bretagne coupée en deux ? La France des provinces selon David Lisnard pourrait fâcher les Bretons",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-bretagne-coupee-en-deux-la-france-des-provinces-selon-david-lisnard-pourrait-facher-les-bretons-f6a004de-ecd2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T06:48:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Le mandat « le plus raté de la Ve République », Philippe étrille Macron",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267491-20261203-presidentielle-2027-mandat-plus-rate-ve-republique-philippe-etrille-macron?at_medium=display&at_campaign=149",
+"d": "2026-12-03T06:45:36Z",
+"qui": []
+},
+{
+"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - \"Le quinquennat le plus raté\":  Édouard Philippe désigne Emmanuel Macron comme le pire président de la Ve République",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-le-quinquennat-le-plus-rate-edouard-philippe-designe-emmanuel-macron-comme-le-pire-president-de-la-ve-republique_VN-202612030176.html",
+"d": "2026-12-03T06:15:41Z",
 "qui": [
 "philippe"
 ]
@@ -1820,24 +1836,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen va rencontrer la Première ministre italienne, Giorgia Meloni, dimanche à Rome",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T12:39:12Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
-"d": "2026-12-01T12:37:47Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1847,12 +1845,12 @@
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": 6,
 "La Croix": 18,
-"LCP": "erreur: TimeoutError",
+"LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T06:45:30Z"
+"maj": "2026-12-03T07:00:34Z"
 }
