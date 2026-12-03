@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-12-03",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2166,6 +2166,25 @@
    "axe": [
     "eco",
     -1
+   ]
+  },
+  {
+   "theme": "Écologie et énergie",
+   "q": "Il faut retirer le principe de précaution de la Constitution.",
+   "pos": {
+    "lepen": 1
+   },
+   "src": {
+    "lepen": "Référendum pour retirer le principe de précaution de la Constitution"
+   },
+   "srcu": {
+    "lepen": "https://www.bfmtv.com/politique/elections/presidentielle/video-environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-de-la-constitution_VN-202612020553.html"
+   },
+   "id": "q126",
+   "exp": "Le principe de précaution figure dans la Charte de l'environnement, intégrée à la Constitution en 2005. Il impose aux autorités de prendre des mesures pour éviter un dommage grave à l'environnement, même quand le risque n'est pas encore scientifiquement certain.",
+   "axe": [
+    "eco2",
+    1
    ]
   }
  ],
