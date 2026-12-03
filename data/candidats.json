@@ -1537,6 +1537,12 @@
  ],
  "retraits": [
   {
+   "nom": "Karim Bouamrane (Parti socialiste)",
+   "texte": "A retiré sa candidature le 3 décembre 2026 et soutient désormais Raphaël Glucksmann.",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-karim-bouamrane-le-maire-de-saint-ouen-se-retire-et-annonce-son-soutien-a-raphael-glucksmann_6817842_6205049.html",
+   "id": "bouamrane"
+  },
+  {
    "nom": "François Ruffin (Debout !)",
    "texte": "A retiré sa candidature le 21 novembre 2026, faute de primaire de toute la gauche.",
    "url": "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature",
@@ -1873,58 +1879,6 @@
    "bloc": null,
    "a_verifier": "Pas encore de mesures sourcées par un média fiable.",
    "officiel": true
-  },
-  {
-   "id": "bouamrane",
-   "nom": "Karim Bouamrane",
-   "parti": "Parti socialiste",
-   "role": "Maire de Saint-Ouen-sur-Seine depuis 2020, conseiller départemental de Seine-Saint-Denis.",
-   "annonce": "Candidat déclaré depuis le 9 juin 2026, sans passer par la primaire de la gauche.",
-   "mesures": [
-    "Au moins 150 € de plus par mois sur les salaires",
-    "Augmenter la prime d'activité",
-    "Baisser la CSG pour augmenter les salaires jusqu'au salaire médian",
-    "Le chèque énergie pour faire face à la hausse des prix de l'énergie"
-   ],
-   "source_mesures": {
-    "nom": "Sud Radio, 9 nov. 2026",
-    "url": "https://www.sudradio.fr/linvite-politique/karim-bouamrane-il-faut-arreter-de-regarder-melenchon-comme-le-superman-de-la-gauche"
-   },
-   "parrainages": {
-    "texte": "Aucun chiffre revendiqué. Première candidature à la présidentielle.",
-    "source": null,
-    "url": null
-   },
-   "finances": null,
-   "programme": {
-    "url": null,
-    "note": "Programme 2027 pas encore publié : ces mesures viennent de ses déclarations publiques.",
-    "recap": null,
-    "themes": [
-     {
-      "theme": "Économie",
-      "mesures": [
-       "Au moins 150 € de plus par mois sur les salaires",
-       "Baisser la CSG pour augmenter les salaires jusqu'au salaire médian"
-      ]
-     },
-     {
-      "theme": "Social et santé",
-      "mesures": [
-       "Augmenter la prime d'activité",
-       "Le chèque énergie pour faire face à la hausse des prix de l'énergie"
-      ]
-     }
-    ]
-   },
-   "bloc": "g",
-   "liens": {
-    "site": "https://karimbouamrane2027.org/",
-    "x": "https://x.com/karim_bouamrane",
-    "instagram": "https://www.instagram.com/karimbouamrane/"
-   },
-   "officiel": true,
-   "retour_reserve": "2026-11-29"
   }
  ]
 }
