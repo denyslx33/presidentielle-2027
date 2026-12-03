@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: David Lisnard affirme que “sa porte est ouverte à tout le monde”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T13:42:55Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Banquet du Canon français: \"C'est aussi un art de vivre à la française\", défend David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-c-est-aussi-un-art-de-vivre-a-la-francaise-defend-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030540.html",
+"d": "2026-12-03T13:42:45Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Je ne veux pas faire du 'en même temps'\", assure  David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, qui refuse les \"accords d'appareil\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-veux-pas-faire-du-en-meme-temps-assure-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-qui-refuse-les-accords-d-appareil_VN-202612030537.html",
+"d": "2026-12-03T13:39:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Les 10 dernières années sont un échec\", juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-les-10-dernieres-annees-sont-un-echec-juge-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030529.html",
+"d": "2026-12-03T13:32:39Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -78,15 +114,6 @@
 ]
 },
 {
-"t": "DIRECT. \"Une honte\": Éric Dupond-Moretti appelle les ministres à ne pas soutenir Édouard Philippe après sa critique du second quinquennat d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T12:00:24Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
@@ -130,12 +157,13 @@
 ]
 },
 {
-"t": "Mathieu Lefèvre, porte-parole du gouvernement, et soutien d'Édouard Philippe",
+"t": "\"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Mélenchon\", assure le porte-parole du gouvernement",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/mathieu-lefevre-porte-parole-du-gouvernement-et-soutien-d-edouard-philippe_8312610.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-03T11:44:51Z",
 "qui": [
-"philippe"
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -497,17 +525,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-karim-bouamrane-maire-ps-de-saint-ouen-annonce-soutenir-raphael-glucksmann-et-appelle-francois-hollande-a-les-rejoindre_VN-202612030299.html",
 "d": "2026-12-03T07:57:15Z",
 "qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"Il y a une instrumentalisation\" de la colère des Français par LFI, qui \"n'en a rien à strictement rien à faire d'améliorer\" leurs vies, estime Karim Bouamrane, maire PS de Saint-Ouen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-instrumentalisation-de-la-colere-des-francais-par-lfi-qui-n-en-a-rien-a-strictement-rien-a-faire-d-ameliorer-leurs-vies-estime-karim-bouamrane-maire-ps-de-saint-ouen_VN-202612030300.html",
-"d": "2026-12-03T07:55:16Z",
-"qui": [],
-"camp": [
-"melenchon",
 "glucksmann"
 ]
 },
@@ -1804,24 +1821,6 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : La lettre ouverte de Teddy Riner aux Français serait rédigée avec l’IA",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267227-20261201-presidentielle-2027-lettre-ouverte-teddy-riner-francais-redigee-ia?at_medium=display&at_campaign=149",
-"d": "2026-12-01T21:11:43Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "\"Ceux qui refusent la primaire de la droite et du centre sont irresponsables\", estime Jad Zahab, le porte-parole de Gabriel Attal",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-01T21:10:23Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1831,12 +1830,12 @@
 "Le Figaro": 8,
 "Le Parisien": 53,
 "20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 14,
+"Ouest-France": 0,
+"BFMTV": 16,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T13:30:31Z"
+"maj": "2026-12-03T13:45:31Z"
 }
