@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T21:08:04Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-est",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
+"d": "2026-12-03T21:04:56Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T21:02:59Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
@@ -1781,40 +1808,11 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et Marine Le Pen de \"faire sortir\" la France de l'Otan",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T11:24:27Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : un week-end en Italie fait plus rêver Le Pen qu’un séjour en Ukraine",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/un-week-end-en-italie-fait-plus-rever-le-pen-quun-sejour-en-ukraine-20261203_B4BYMNJQOFAYPEUBQUOUUCCL7E/",
-"d": "2026-12-02T10:54:35Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "“Des propositions dangereuses”: Jean-Noël Barrot dénonce, à l’Otan, la volonté de Jean-Luc Mélenchon et de Marine Le Pen de “faire sortir” la France de l’Alliance",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/des-propositions-dangereuses-jean-noel-barrot-denonce-a-l-otan-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-alliance_AD-202612020423.html",
-"d": "2026-12-02T10:36:05Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
-"franceinfo": 9,
+"Le Monde": 8,
+"franceinfo": 11,
 "Libération": 19,
 "Le Figaro": 8,
 "Le Parisien": 49,
@@ -1826,5 +1824,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T21:00:31Z"
+"maj": "2026-12-03T21:15:30Z"
 }
