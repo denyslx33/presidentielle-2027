@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli ces soutiens fidèles mais sceptiques",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
+"d": "2026-12-03T15:09:59Z",
+"qui": []
+},
+{
+"t": "Mathilde Panot appelle les jeunes à convaincre \"leurs parents et grands-parents\" de voter LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-appelle-les-jeunes-a-convaincre-leurs-parents-et-grands-parents-de-voter-lfi_8312880.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T15:01:21Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "\"Je ne veux pas faire du 'en même temps'\": David Lisnard refuse tout \"accord d'appareil\" et assure que \"sa porte est ouverte à tout le monde\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-faire-du-en-meme-temps-david-lisnard-refuse-tout-accord-d-appareil-et-assure-que-sa-porte-est-ouverte-a-tout-le-monde_AV-202612030594.html",
@@ -1806,41 +1823,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-02T06:01:46Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Présidentielle 2027 : dans l’ombre du match Philippe-Lisnard, la lente glissade d’Attal et Retailleau",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-dans-lombre-du-match-philippe-lisnard-la-lente-glissade-dattal-et-retailleau-20261202_3ZFBT76ZIRE2LG5YZEOROTDEPE/",
-"d": "2026-12-02T05:41:00Z",
-"qui": [
-"attal",
-"lisnard",
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 7,
 "franceinfo": 9,
-"Libération": 24,
+"Libération": 23,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T15:00:35Z"
+"maj": "2026-12-03T15:15:31Z"
 }
