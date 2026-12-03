@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T06:15:31Z",
+"d": "2026-12-03T06:30:31Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,25 @@
 "t": "DIRECT. Présidentielle 2027 : le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T06:13:21Z",
+"d": "2026-12-03T06:28:45Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - \"Le quinquennat le plus raté\":  Édouard Philippe désigne Emmanuel Macron comme le pire président de la Ve République",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-le-quinquennat-le-plus-rate-edouard-philippe-designe-emmanuel-macron-comme-le-pire-president-de-la-ve-republique_VN-202612030176.html",
+"d": "2026-12-03T06:15:41Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Édouard Philippe étrille le second quinquennat \"raté\" d'Emmanuel Macron et provoque la colère de l'entourage du président",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T06:13:38Z",
 "qui": [
 "philippe"
 ]
@@ -33,7 +51,7 @@
 "t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-attaquees-par-les-candidats-les-regions-repliquent_6817808_823448.html",
-"d": "2026-12-03T04:00:26Z",
+"d": "2026-12-03T04:00:16Z",
 "qui": []
 },
 {
@@ -1822,22 +1840,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il fera campagne avec nous », Raphaël Glucksmann balaie l’hypothèse de François Hollande comme recours",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : pourquoi Nicolas Sarkozy n’aura pas le droit de voter",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/faits-divers/presidentielle-2027-pourquoi-nicolas-sarkozy-naura-pas-le-droit-de-voter-01-12-2026-BFQF3CSHZNAADN7WY3IGVW7BCI.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1851,8 +1853,8 @@
 "BFMTV": 21,
 "France 24": 6,
 "La Croix": 18,
-"LCP": 46,
+"LCP": "erreur: TimeoutError",
 "RFI": 8
 },
-"maj": "2026-12-03T06:15:31Z"
+"maj": "2026-12-03T06:30:31Z"
 }
