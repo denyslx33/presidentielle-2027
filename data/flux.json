@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Grotesque »… Les régions très remontées contre les nouveaux projets de redécoupage",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267656-20261203-presidentielle-2027-grotesque-depasse-regions-tres-remontees-contre-nouveaux-projets-redecoupage?at_medium=display&at_campaign=149",
+"d": "2026-12-03T16:03:57Z",
+"qui": []
+},
+{
+"t": "Le quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", tacle Édouard Philippe",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-quinquennat-d-emmanuel-macron-sera-le-plus-rat%C3%A9-de-la-ve-r%C3%A9publique-tacle-%C3%A9douard-philippe",
+"d": "2026-12-03T16:00:58Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "TÉMOIGNAGES. « C’est du sérieux, la politique… » : que pensent les sportifs de la candidature de Teddy Riner à l’élection présidentielle ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/judo/teddy-riner/si-ca-naboutit-pas-jespere-que-ca-ne-sera-pas-trop-dur-pour-lui-les-sportifs-reagissent-a-la-candidature-de-teddy-riner-b6cf554e-e9ad-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1807,26 +1823,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Dans les coulisses de l’accord écolos-LFI pour la présidentielle : pas de portes qui claquent, mais des doutes qui restent",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/dans-les-coulisses-de-laccord-ecolos-lfi-pour-la-presidentielle-pas-de-portes-qui-claquent-mais-des-doutes-qui-restent-20261202_5SISGQVTNZB6XPG7RY3GA7BFNQ/",
-"d": "2026-12-02T08:20:55Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Ralliement à Mélenchon, Europe, Ukraine, antisémitisme, congé climatique... Le \"8h30 franceinfo\" de Marine Tondelier",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/ralliement-a-melenchon-europe-ukraine-antisemitisme-conge-climatique-le-8h30-franceinfo-de-marine-tondelier_8287391.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T08:15:06Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1834,14 +1830,14 @@
 "franceinfo": 9,
 "Libération": 23,
 "Le Figaro": 8,
-"Le Parisien": 54,
-"20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 14,
+"Le Parisien": 53,
+"20 Minutes": 9,
+"Ouest-France": 0,
+"BFMTV": 10,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T16:00:42Z"
+"maj": "2026-12-03T16:15:30Z"
 }
