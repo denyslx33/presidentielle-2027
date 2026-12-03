@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Il perd ses moyens et son honneur\" : des macronistes réagissent aux propos d'Edouard Philippe qui qualifie le second quinquennat d'Emmanuel Macron du \"plus raté de la cinquième République\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-perd-ses-moyens-et-son-honneur-des-macronistes-reagissent-aux-propos-d-edouard-philippe-qui-qualifie-le-second-quinquennat-d-emmanuel-macron-du-plus-rate-de-la-cinquieme-republique_8312754.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T14:35:15Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
@@ -1817,28 +1826,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
-"d": "2026-12-02T05:00:12Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 8,
-"Libération": 25,
+"franceinfo": 9,
+"Libération": 24,
 "Le Figaro": 8,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"BFMTV": 12,
+"France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T14:30:31Z"
+"maj": "2026-12-03T14:45:30Z"
 }
