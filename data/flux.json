@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Teddy Riner aux prises avec les exigences d’une campagne électorale",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-aux-prises-avec-les-exigences-d-une-campagne-electorale-20261203",
+"d": "2026-12-03T12:23:19Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Malgré la polémique, Mathilde Panot \"appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" de voter Mélenchon",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs",
@@ -1813,16 +1822,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle : à droite, Edouard Philippe bousculé par la surprise David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-a-droite-edouard-philippe-bouscule-par-la-surprise-david-lisnard-20261201_NO74X4FGIRDIHNV522RVGOBCCQ/",
-"d": "2026-12-01T19:43:00Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1835,9 +1834,9 @@
 "Ouest-France": 0,
 "BFMTV": 16,
 "France 24": 6,
-"La Croix": 19,
+"La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T12:15:35Z"
+"maj": "2026-12-03T12:30:33Z"
 }
