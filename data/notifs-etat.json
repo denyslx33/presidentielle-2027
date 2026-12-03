@@ -67,8 +67,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-03",
-"n": 1,
-"t": "2026-12-03T09:30+01:00",
+"n": 2,
+"t": "2026-12-03T12:30+01:00",
 "w": [
 [
 "avocat",
@@ -79,6 +79,12 @@
 "mysterieux",
 "procureur",
 "rocquigny"
+],
+[
+"affirme",
+"denoncera",
+"palestine",
+"reconnaissance"
 ]
 ]
 },
