@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Si le RN gagne, je ne suis pas certain qu'il restera grand-chose de la droite traditionnelle\", admet Julien Aubert, vice-président de LR",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-si-le-rn-gagne-je-ne-suis-pas-certain-qu-il-restera-grand-chose-de-la-droite-traditionnelle-admet-julien-aubert-vice-president-de-lr_8313237.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T19:21:54Z",
+"qui": [],
+"camp": [
+"lepen",
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
@@ -1806,31 +1817,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html",
-"d": "2026-12-02T10:26:18Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 13,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T19:25:41Z"
+"maj": "2026-12-03T19:30:31Z"
 }
