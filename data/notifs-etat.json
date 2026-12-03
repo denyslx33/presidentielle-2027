@@ -210,8 +210,8 @@
 },
 "philippe": {
 "d": "2026-12-03",
-"n": 2,
-"t": "2026-12-03T11:01+01:00",
+"n": 3,
+"t": "2026-12-03T14:05+01:00",
 "w": [
 [
 "direct",
@@ -221,7 +221,15 @@
 "republique",
 "second"
 ],
-[]
+[],
+[
+"gouvernement",
+"lefevre",
+"mathieu",
+"parole",
+"porte",
+"soutien"
+]
 ]
 },
 "attal": {
