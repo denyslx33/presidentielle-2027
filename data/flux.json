@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "LE FORUM BFMTV - Banquet du Canon français: \"Ça prouve le manque de réflexion et la détresse du garçon\", réagit Rémi, agent immobilier, à la proposition de Raphaël Glucksmann de créer ses propres banquets festifs",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-le-forum-bfmtv-banquet-du-canon-francais-ca-prouve-le-manque-de-reflexion-et-la-detresse-du-garcon-reagit-remi-agent-immobilier-a-la-proposition-de-raphael-glucksmann-de-creer-ses-propres-banquets-festifs_VN-202612030915.html",
+"d": "2026-12-03T21:20:47Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -26,6 +35,16 @@
 "d": "2026-12-03T21:02:59Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T20:26:56Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1788,25 +1807,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Note de l’entourage du ministre du Travail sur la réforme des retraites du RN : Jean-Philippe Tanguy annonce saisir la justice",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/note-de-lentourage-du-ministre-du-travail-sur-la-reforme-des-retraites-du-rn-jean-philippe-tanguy-annonce-saisir-la-justice-20261202_NSS6U3L3OND2PDEMVRQHA2YRZU/",
-"d": "2026-12-02T11:28:38Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle : un week-end en Italie fait plus rêver Le Pen qu’un séjour en Ukraine",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/un-week-end-en-italie-fait-plus-rever-le-pen-quun-sejour-en-ukraine-20261203_B4BYMNJQOFAYPEUBQUOUUCCL7E/",
-"d": "2026-12-02T10:54:35Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1817,11 +1817,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 13,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T21:30:31Z"
+"maj": "2026-12-03T21:31:00Z"
 }
