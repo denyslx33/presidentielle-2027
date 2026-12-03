@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Malgré la polémique, Mathilde Panot \"appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" de voter Mélenchon",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs",
+"d": "2026-12-03T12:07:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue présidente",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
@@ -1814,13 +1823,6 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : une campagne marquée par une fracture générationnelle renforcée",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-2027-une-campagne-marquee-par-une-fracture-generationnelle-renforcee-20261201_QF5TKWR2KBD77IIWHQHHTSUJEY/",
-"d": "2026-12-01T19:35:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1834,8 +1836,8 @@
 "BFMTV": 16,
 "France 24": 6,
 "La Croix": 19,
-"LCP": 46,
+"LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T12:02:28Z"
+"maj": "2026-12-03T12:15:35Z"
 }
