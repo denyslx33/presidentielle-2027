@@ -850,7 +850,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le Medef est séduit par le programme de David Lisnard, Karim Bouamrane jette l'éponge...",
+"t": "EN DIRECT Présidentielle 2027 :  Philippe critiqué pour son attaque envers Macron, le Medef séduit par le programme de Lisnard...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267364-20261203-direct-presidentielle-2027-distance-philippe-prend-macron-remaniement-gouvernement-vue?at_medium=display&at_campaign=149",
 "d": "2026-12-03T05:29:47Z",
@@ -1828,16 +1828,16 @@
 "sources": {
 "Le Monde": 6,
 "franceinfo": 8,
-"Libération": 22,
+"Libération": 21,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 2,
-"BFMTV": 14,
-"France 24": 6,
+"Ouest-France": 0,
+"BFMTV": 11,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T17:45:31Z"
+"maj": "2026-12-03T18:00:30Z"
 }
