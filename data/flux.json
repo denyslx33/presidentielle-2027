@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-02T23:45:30Z",
+"d": "2026-12-03T00:00:33Z",
 "qui": [
 "philippe"
 ]
@@ -15,6 +15,24 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-02T23:33:51Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
+"d": "2026-12-02T23:20:15Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-02T22:52:05Z",
 "qui": [
 "philippe"
 ]
@@ -35,6 +53,16 @@
 "d": "2026-12-02T22:41:04Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "\"Ça révèle quelque chose de ce que vous êtes\": échange tendu entre Marc Ferracci (EPR) et Aurélie Trouvé (LFI) sur les propos de Mathilde Panot qui invite les jeunes à convaincre leurs parents de voter LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-ca-revele-quelque-chose-de-ce-que-vous-etes-echange-tendu-entre-marc-ferracci-epr-et-aurelie-trouve-lfi-sur-les-propos-de-mathilde-panot-qui-invite-les-jeunes-a-convaincre-leurs-parents-de-voter-lfi_VN-202612020967.html",
+"d": "2026-12-02T22:40:01Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -63,15 +91,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-02T21:46:13Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -119,15 +138,6 @@
 "d": "2026-12-02T21:17:41Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "DIRECT. \"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T20:50:46Z",
-"qui": [
-"riner"
 ]
 },
 {
@@ -1835,15 +1845,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027 : Teddy Riner n’est plus le bienvenu dans cette commune des Yvelines à cause de ses positions sur l’Ukraine",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/yvelines-78/presidentielle-2027-teddy-riner-nest-plus-le-bienvenu-dans-cette-commune-des-yvelines-a-cause-de-ses-positions-sur-lukraine-01-12-2026-HKGOTX7STBFAJHR2IKQ4A4HP6Y.php",
-"d": "2026-12-01T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1860,5 +1861,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-02T23:45:30Z"
+"maj": "2026-12-03T00:00:33Z"
 }
