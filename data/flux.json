@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Lisnard lance sa « nouvelle étape » ; l’appel de LFI aux jeunes",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-03T17:15:22Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "ENQUÊTE. « Vieil ami de l’Azerbaïdjan »... puis allié de l’Arménie : ces missions que Dominique de Villepin a effectuées dans le Caucase",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/enquete-vieil-ami-de-lazerbaidjan-puis-allie-de-larmenie-ces-missions-que-dominique-de-villepin-a-effectuees-dans-le-caucase-92ff2780-ecae-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -212,18 +224,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Lisnard lance sa « nouvelle étape » ; l’appel de LFI aux jeunes",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-03T12:59:47Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Des tags à connotation fasciste découverts à l’extérieur de la salle qui accueillait un meeting de la France insoumise à Saint-Brieuc",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/la-france-insoumise/des-tags-a-connotation-fasciste-decouverts-a-lexterieur-de-la-salle-qui-accueillait-un-meeting-de-la-france-insoumise-a-saint-brieuc-420a8972-ef07-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -345,6 +345,15 @@
 "t": "Présidentielle 2027 : David Lisnard vise les 200 000 adhérents d’ici la fin d’année",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-vise-les-200-000-adherents-dici-la-fin-dannee-03-12-2026-VYNJ7OJJQFHVNIJGDJARXCG6WU.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : le président du Medef Patrick Martin salue la « philosophie » libérale de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-president-du-medef-patrick-martin-salue-la-philosophie-liberale-de-david-lisnard-03-12-2026-GRYEMOZQHNCSRPLRKGRJC2B2D4.php",
 "d": "2026-12-03T12:00:00Z",
 "qui": [
 "lisnard"
@@ -1809,30 +1818,21 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html",
 "d": "2026-12-02T09:21:04Z",
 "qui": []
-},
-{
-"t": "Présidentielle : Mélenchon sèche le premier débat sur l’intelligence artificielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/melenchon-seche-le-premier-debat-sur-lintelligence-artificielle-20261202_Q6MCWUKCVFCKJLMS5IRLTNIOAE/",
-"d": "2026-12-02T09:13:15Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 9,
 "Libération": 22,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 3,
+"Ouest-France": 2,
 "BFMTV": 11,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T17:15:31Z"
+"maj": "2026-12-03T17:30:33Z"
 }
