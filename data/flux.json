@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T09:30:30Z",
+"d": "2026-12-03T09:45:32Z",
 "qui": [
 "philippe"
 ]
@@ -14,10 +14,35 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T09:30:30Z",
+"d": "2026-12-03T09:45:32Z",
 "qui": [
 "glucksmann"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T09:39:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. \"Nous allons la gagner ensemble\": Raphaël Glucksmann remercie Karim Bouamrane pour son soutien à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T09:33:53Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : la dangereuse trumpisation de la campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-la-dangereuse-trumpisation-de-la-campagne_6817852_3232.html",
+"d": "2026-12-03T09:30:07Z",
+"qui": []
 },
 {
 "t": "2027, une présidentielle sans écolo ? Nos journalistes répondent dans «Chez Pol, l’émission»",
@@ -40,15 +65,6 @@
 "d": "2026-12-03T09:06:44Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T09:04:25Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -102,15 +118,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-soutiens-desormais-raphael-glucksmann-karim-bouamrane-retire-sa-candidature_VN-202612030330.html",
 "d": "2026-12-03T08:37:28Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. \"Nous allons la gagner ensemble\": Raphaël Glucksmann remercie Karim Bouamrane pour son soutien à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T08:34:22Z",
 "qui": [
 "glucksmann"
 ]
@@ -1830,31 +1837,21 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/un-debat-noble-interpelle-sur-le-droit-de-vote-a-16-ans-sebastien-lecornu-exclut-lidee-avant-la-presidentielle-2027-64e9211c-ed93-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-01T16:48:56Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a \"aucune chance d'arriver au pouvoir\"",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
-"d": "2026-12-01T16:41:34Z",
-"qui": [
-"lisnard",
-"villepin"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 18,
-"France 24": 7,
+"France 24": 6,
 "La Croix": 19,
 "LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T09:30:30Z"
+"maj": "2026-12-03T09:45:32Z"
 }
