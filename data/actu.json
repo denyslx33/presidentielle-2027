@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "items": [
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Présidentielle 2027: le maire de Saint-Ouen-sur-Seine Karim Bouamrane retire sa candidature et \"soutient désormais Raphaël Glucksmann\"",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-de-saint-ouen-sur-seine-karim-bouamrane-retire-sa-candidature-et-soutient-desormais-raphael-glucksmann_AN-202612030280.html",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-02",
    "qui": [
@@ -538,16 +549,6 @@
    "texte": "Au Grand Jury, Hervé Morin assure que David Lisnard « a encore envie d'une primaire ».",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/politique/presidentielle-2027-david-lisnard-a-encore-envie-dune-primaire-assure-herve-morin-2fa93dc6-ec07-11f1-bb2d-c71dc7920c2a"
-  },
-  {
-   "date": "2026-11-29",
-   "qui": [
-    "lisnard",
-    "lepen"
-   ],
-   "texte": "Hervé Morin juge « juste honteux » d'imaginer un rapprochement entre David Lisnard et Marine Le Pen.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-imaginer-un-rapprochement-de-david-lisnard-et-marine-le-pen-est-juste-honteux-sinsurge-herve-morin-29-11-2026-AEB4GLOBLBBT7IGXZUN6XW3VQA.php"
   }
  ]
 }
