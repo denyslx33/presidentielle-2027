@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Un candidat unique de la gauche, ça ne permet pas de gagner\", assure Fabien Roussel pour la présidentielle 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T22:05:16Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "LE FORUM BFMTV - Banquet du Canon français: \"Ça prouve le manque de réflexion et la détresse du garçon\", réagit Rémi, agent immobilier, à la proposition de Raphaël Glucksmann de créer ses propres banquets festifs",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-le-forum-bfmtv-banquet-du-canon-francais-ca-prouve-le-manque-de-reflexion-et-la-detresse-du-garcon-reagit-remi-agent-immobilier-a-la-proposition-de-raphael-glucksmann-de-creer-ses-propres-banquets-festifs_VN-202612030915.html",
@@ -540,6 +549,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-macron-critique-une-campagne-focalisee-sur-la-polemique-du-jour-et-ambitionne-dun-plan-france-2050-03-12-2026-4LVU6UI4NZE6RJ76NMYEYAPKBA.php",
 "d": "2026-12-03T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Ya Attal qui donne de l’argent à des bébés » : pour promouvoir la retraite par capitalisation, le candidat se met en scène à l’aide de l’IA",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/ya-attal-qui-donne-de-largent-a-des-bebes-pour-promouvoir-la-retraite-par-capitalisation-le-candidat-se-met-en-scene-a-laide-de-lia-03-12-2026-KL3TFGHCBBDVJEBK5RJ7CTE4ZU.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": [
+"attal"
+]
 },
 {
 "t": "\"Le plus raté de la Ve République\": le jugement sévère d’Edouard Philippe sur le second quinquennat d’Emmanuel Macron",
@@ -1787,23 +1805,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-primaire-est-bloquee-regrette-gabriel-attal-qui-invite-edouard-philippe-a-proposer-d-autres-modalites_VN-202612020484.html",
-"d": "2026-12-02T11:57:31Z",
-"qui": [
-"attal",
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : nouveaux réacteurs, sortie… Quelles sont les positions des candidats sur le nucléaire ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nouveaux-reacteurs-sortie-quelles-sont-les-positions-des-candidats-sur-le-nucleaire-0218b7f0-ee2e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T11:41:06Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1814,11 +1815,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T22:00:32Z"
+"maj": "2026-12-03T22:15:30Z"
 }
