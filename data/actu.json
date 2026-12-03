@@ -4,6 +4,17 @@
   {
    "date": "2026-12-03",
    "qui": [
+    "lepen"
+   ],
+   "texte": "\"Un État terroriste\": Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue présidente en 2027",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-etat-terroriste-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-en-2027_AD-202612030421.html",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
     "philippe"
    ],
    "texte": "Édouard Philippe estime que le second quinquennat d'Emmanuel Macron « sera le plus raté de la Ve République ».",
@@ -544,15 +555,6 @@
    "texte": "Les candidats sont interpellés sur 12 mesures pour une « alimentation saine, durable et choisie ».",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Selon franceinfo, des candidats ou possibles candidats à la présidentielle, dont David Lisnard et Matthieu Pigasse, ont déposé des noms de domaine.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/des-candidats-ou-possibles-candidats-a-l-election-presidentielle-ont-depose-des-noms-de-domaine-plusieurs-annees-avant-le-scrutin_8301561.html"
   }
  ]
 }
