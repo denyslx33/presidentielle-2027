@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Refus de mariage : fronde à l’Association des maires de France après le soutien de son président, David Lisnard, à Robert Ménard",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
+"d": "2026-12-03T19:36:57Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Si le RN gagne, je ne suis pas certain qu'il restera grand-chose de la droite traditionnelle\", admet Julien Aubert, vice-président de LR",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-si-le-rn-gagne-je-ne-suis-pas-certain-qu-il-restera-grand-chose-de-la-droite-traditionnelle-admet-julien-aubert-vice-president-de-lr_8313237.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -32,10 +41,10 @@
 ]
 },
 {
-"t": "Frais de campagnes du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
+"t": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
-"d": "2026-12-03T18:57:46Z",
+"d": "2026-12-03T18:57:42Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -477,6 +486,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : Andréa Kotarac, Ambroise de Rancourt... Marine Le Pen rattrapée par le passé gênant de ses collaborateurs",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-andrea-kotarac-ambroise-de-rancourt-marine-le-pen-rattrapee-par-le-passe-genant-de-ses-collaborateurs-03-12-2026-CHVALJQP4RC7BIWOXTLGBCWNHA.php",
+"d": "2026-12-03T12:00:00Z",
+"qui": []
 },
 {
 "t": "\"Le plus raté de la Ve République\": le jugement sévère d’Edouard Philippe sur le second quinquennat d’Emmanuel Macron",
@@ -1799,28 +1815,10 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"Je la comprends\": Édouard Philippe réagit à la colère de Christelle Morançais, vice-présidente d'Horizons, qui appelle à ce que \"début janvier\" seul le candidat \"le mieux placé\" se maintienne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-la-comprends-edouard-philippe-reagit-a-la-colere-de-christelle-morancais-vice-presidente-d-horizons-qui-appelle-a-ce-que-debut-janvier-seul-le-candidat-le-mieux-place-se-maintienne_VN-202612020420.html",
-"d": "2026-12-02T10:31:44Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : « Question de bon sens »… Christelle Morançais n’écarte plus un retrait d’Édouard Philippe",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267305-20261202-presidentielle-2027-question-bon-sens-christelle-morancais-ecarte-plus-retrait-edouard-philippe?at_medium=display&at_campaign=149",
-"d": "2026-12-02T10:30:12Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 8,
@@ -1828,10 +1826,10 @@
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 13,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T19:30:31Z"
+"maj": "2026-12-03T19:45:30Z"
 }
