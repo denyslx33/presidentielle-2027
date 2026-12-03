@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T19:18:08Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
@@ -18,16 +28,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T18:46:52Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1832,5 +1832,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T19:15:30Z"
+"maj": "2026-12-03T19:25:41Z"
 }
