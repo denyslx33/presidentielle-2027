@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T08:15:31Z",
+"d": "2026-12-03T08:30:31Z",
 "qui": [
 "philippe"
 ]
@@ -14,13 +14,41 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T08:15:31Z",
+"d": "2026-12-03T08:30:31Z",
 "qui": [
 "glucksmann"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
+"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T08:27:36Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Karim Bouamrane, le maire de Saint-Ouen, se retire et annonce son soutien à Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-karim-bouamrane-le-maire-de-saint-ouen-se-retire-et-annonce-son-soutien-a-raphael-glucksmann_6817842_6205049.html",
+"d": "2026-12-03T08:25:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027. Jordan Bardella en Guadeloupe : le RN fait campagne sur l’eau, la vie chère et l’insécurité",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-jordan-bardella-en-guadeloupe-le-rn-fait-campagne-sur-leau-la-vie-chere-et-linsecurite-1abf9c9e-eeef-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T08:18:28Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. \"Je n’ai rien négocié du tout\": les explications de Karim Bouamrane après son ralliement à Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
 "d": "2026-12-03T08:10:02Z",
@@ -35,15 +63,6 @@
 "d": "2026-12-03T08:07:22Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T08:05:47Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -125,7 +144,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027. Pour émerger, Dominique de Villepin vise la jeunesse",
+"t": "Présidentielle 2027. « Il va falloir qu’on arrive à mettre une dynamique politique » : pour émerger, Dominique de Villepin vise la jeunesse",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-emerger-dominique-de-villepin-vise-la-jeunesse-4c5970a8-eeeb-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-03T07:48:07Z",
@@ -223,11 +242,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Distancé, Philippe s’en prend à Macron… Un remaniement du gouvernement en vue…",
+"t": "EN DIRECT Présidentielle 2027 :  Philippe s’en prend à Macron, Bouamrane jette l'éponge et soutient Glucksmann...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267364-20261203-direct-presidentielle-2027-distance-philippe-prend-macron-remaniement-gouvernement-vue?at_medium=display&at_campaign=149",
 "d": "2026-12-03T05:29:47Z",
-"qui": []
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
@@ -1822,37 +1843,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027. Un dîner pour rien, lundi soir, au Sénat : pourquoi la droite et le centre n’arrivent-ils toujours pas à s’entendre ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/decryptage/presidentielle-2027-un-diner-pour-rien-lundi-soir-au-senat-pourquoi-la-droite-et-le-centre-narrivent-toujours-pas-a-sentendre-5cf5aec2-ed83-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T15:06:55Z",
-"qui": []
-},
-{
-"t": "Bruno Retailleau: \"L'échec le plus grave et le plus scandaleux, c'est l'école\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/video-bruno-retailleau-l-echec-le-plus-grave-et-le-plus-scandaleux-c-est-l-ecole_VN-202612010618.html",
-"d": "2026-12-01T15:00:16Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 8,
 "Libération": 23,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 21,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T08:15:31Z"
+"maj": "2026-12-03T08:30:31Z"
 }
