@@ -2,7 +2,16 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: David Lisnard affirme que “sa porte est ouverte à tout le monde”",
+"t": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
+"d": "2026-12-03T14:00:09Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
 "d": "2026-12-03T13:53:18Z",
@@ -627,11 +636,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen reviendra sur la reconnaissance de l’État de Palestine si elle est élue…",
+"t": "EN DIRECT Présidentielle 2027 : Le Medef est séduit par le programme de David Lisnard, Karim Bouamrane jette l'éponge...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267364-20261203-direct-presidentielle-2027-distance-philippe-prend-macron-remaniement-gouvernement-vue?at_medium=display&at_campaign=149",
 "d": "2026-12-03T05:29:47Z",
-"qui": []
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
@@ -1813,28 +1824,21 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
 "d": "2026-12-02T05:00:12Z",
 "qui": []
-},
-{
-"t": "Présidentielle : Emmanuel Macron ne dit pas non à un troisième mandat dans le futur s’il est « la bonne personne au bon moment »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/emmanuel-macron/presidentielle-emmanuel-macron-ne-dit-pas-non-a-un-troisieme-mandat-dans-le-futur-sil-est-la-bonne-personne-au-bon-moment-fe1db7dc-ede6-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T00:36:46Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 10,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T14:00:35Z"
+"maj": "2026-12-03T14:15:36Z"
 }
