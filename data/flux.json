@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T11:15:31Z",
+"d": "2026-12-03T11:30:30Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen dit qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T11:15:31Z",
+"d": "2026-12-03T11:30:30Z",
 "qui": [
 "lepen"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php",
-"d": "2026-12-03T11:15:31Z",
+"d": "2026-12-03T11:30:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -32,8 +32,18 @@
 "t": "Présidentielle 2027 : Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php",
-"d": "2026-12-03T11:15:31Z",
+"d": "2026-12-03T11:30:30Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : La droite s’insurge après l’appel de LFI aux jeunes à faire pression sur leurs grands-parents",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267561-20261203-presidentielle-2027-droite-insurge-apres-appel-lfi-jeunes-faire-pression-grands-parents?at_medium=display&at_campaign=149",
+"d": "2026-12-03T11:14:23Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : l’appel de LFI aux jeunes… Le point à la mi-journée",
@@ -499,13 +509,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 :  Marine Le Pen reviendra sur la reconnaissance de l'Etat de Palestine si elle est élue...",
+"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen reviendra sur la reconnaissance de l’État de Palestine si elle est élue…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267364-20261203-direct-presidentielle-2027-distance-philippe-prend-macron-remaniement-gouvernement-vue?at_medium=display&at_campaign=149",
 "d": "2026-12-03T05:29:47Z",
-"qui": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
@@ -1818,32 +1826,21 @@
 "camp": [
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027 : après l’accord entre LFI et Les Écologistes, pas de « ré-union » de la gauche en vue… pour le moment",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-laccord-entre-lfi-et-les-ecologistes-pas-de-re-union-de-la-gauche-en-vue-pour-le-moment-258b3a4e-ed68-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-01T18:18:57Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 53,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 16,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T11:15:31Z"
+"maj": "2026-12-03T11:30:30Z"
 }
