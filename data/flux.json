@@ -2,21 +2,28 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T20:26:56Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : candidats, déclarations… Notre direct du jeudi 3 décembre 2026",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-03T20:24:41Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
 "d": "2026-12-03T20:04:30Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T19:59:20Z",
-"qui": [],
-"camp": [
 "melenchon"
 ]
 },
@@ -149,18 +156,6 @@
 "d": "2026-12-03T17:36:49Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Lisnard lance sa « nouvelle étape » ; l’appel de LFI aux jeunes",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-03T17:15:22Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1822,7 +1817,7 @@
 "franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 8,
-"Le Parisien": 51,
+"Le Parisien": 50,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 13,
@@ -1831,5 +1826,5 @@
 "LCP": 46,
 "RFI": 8
 },
-"maj": "2026-12-03T20:15:31Z"
+"maj": "2026-12-03T20:30:29Z"
 }
