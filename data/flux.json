@@ -2,6 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. Annoncé à Vannes samedi, le meeting de Francis Lalanne et Dieudonné est annulé « suite à une erreur administrative »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/bretagne/morbihan/presidentielle-2027-annonce-a-vannes-samedi-le-meeting-de-francis-lalanne-et-dieudonne-est-annule-suite-a-une-erreur-administrative-0e035d16-ef2f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T18:32:32Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
+"d": "2026-12-03T18:30:06Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : finalement, pas de meeting dans le secteur de Saint-Nazaire pour le duo Lalanne-Dieudonné",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-finalement-pas-de-meeting-dans-le-secteur-de-saint-nazaire-pour-le-duo-lalanne-dieudonne-fecfc98c-ef3e-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-03T18:15:03Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
@@ -1791,48 +1814,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Bruno Retailleau: \"Je tiens à ce que l'Europe arrête d'être l'idiot utile du village global et se défende dans un monde qui est menaçant\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-bruno-retailleau-je-tiens-a-ce-que-l-europe-arrete-d-etre-l-idiot-utile-du-village-global-et-se-defende-dans-un-monde-qui-est-menacant_VN-202612020409.html",
-"d": "2026-12-02T10:13:22Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Bruno Retailleau promet d'\"arracher à l'Éducation nationale toute la filière professionnelle\", en la faisant \"converger sur l'apprentissage\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-promet-d-arracher-a-l-education-nationale-toute-la-filiere-professionnelle-en-la-faisant-converger-sur-l-apprentissage_VN-202612020406.html",
-"d": "2026-12-02T10:09:04Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027. « C’est à celui qui sera le mieux placé d’y aller » : Christelle Morançais va-t-elle lâcher Edouard Philippe ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/christelle-morancais/cest-a-celui-qui-sera-le-mieux-place-dy-aller-christelle-morancais-peut-elle-lacher-edouard-philippe-pour-lelection-presidentielle-e13cadde-ee2d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T10:01:21Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 9,
-"Libération": 21,
+"Libération": 20,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 2,
 "BFMTV": 13,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 19,
 "LCP": 47,
 "RFI": 8
 },
-"maj": "2026-12-03T18:15:30Z"
+"maj": "2026-12-03T18:45:31Z"
 }
