@@ -5,7 +5,7 @@
 "t": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe acte sa rupture avec le président",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/le-deuxieme-quinquennat-demmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-acte-sa-rupture-avec-le-president-03-12-2026-L5Q6ZIPQ7RHZNPJOGRHZNOT66Y.php",
-"d": "2026-12-03T08:00:33Z",
+"d": "2026-12-03T08:15:31Z",
 "qui": [
 "philippe"
 ]
@@ -14,9 +14,76 @@
 "t": "DIRECT. Présidentielle 2027 : le socialiste Karim Bouamrane renonce à sa candidature et annonce soutenir Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-le-rn-en-campagne-dans-les-antilles-edouard-philippe-etrille-le-second-quinquennat-demmanuel-macron-03-12-2026-RJMZVCPAAFAZZKS3LUHADSSEWM.php",
-"d": "2026-12-03T08:00:33Z",
+"d": "2026-12-03T08:15:31Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+"d": "2026-12-03T08:10:02Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"Je n’ai jamais renoncé à un combat\": Teddy Riner assure maintenir sa candidature pour la présidentielle 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-n-ai-jamais-renonce-a-un-combat-teddy-riner-assure-maintenir-sa-candidature-pour-la-presidentielle-2027_AV-202612030310.html",
+"d": "2026-12-03T08:07:22Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T08:05:47Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-03T08:03:58Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Karim Bouamrane, maire PS de Saint-Ouen, annonce retirer sa candidature à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-karim-bouamrane-maire-ps-de-saint-ouen-annonce-retirer-sa-candidature-a-l-election-presidentielle_VN-202612030314.html",
+"d": "2026-12-03T08:03:08Z",
+"qui": [],
+"camp": [
+"glucksmann"
+]
+},
+{
+"t": "Du procureur Christian de Rocquigny à l’avocat de Marine Le Pen, enquête sur le mystérieux cercle Clovis",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/du-procureur-christian-de-rocquigny-a-lavocat-de-marine-le-pen-enquete-sur-le-mysterieux-cercle-clovis-20261203_OVKDXRMW7NFTLBTN352PYTVENI/",
+"d": "2026-12-03T08:01:19Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Appel au chantage affectif de Mathilde Panot pour pousser au vote LFI à Noël: \"On atteint le paroxysme de l'intolérance\", estime Karim Bouamrane, maire PS de Saint-Ouen et soutien de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-appel-au-chantage-affectif-de-mathilde-panot-pour-pousser-au-vote-lfi-a-noel-on-atteint-le-paroxysme-de-l-intolerance-estime-karim-bouamrane-maire-ps-de-saint-ouen-et-soutien-de-raphael-glucksmann_VN-202612030303.html",
+"d": "2026-12-03T07:59:41Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -47,15 +114,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T07:56:10Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "\"Il y a une instrumentalisation\" de la colère des Français par LFI, qui \"n'en a rien à strictement rien à faire d'améliorer\" leurs vies, estime Karim Bouamrane, maire PS de Saint-Ouen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-instrumentalisation-de-la-colere-des-francais-par-lfi-qui-n-en-a-rien-a-strictement-rien-a-faire-d-ameliorer-leurs-vies-estime-karim-bouamrane-maire-ps-de-saint-ouen_VN-202612030300.html",
@@ -63,15 +121,6 @@
 "qui": [],
 "camp": [
 "melenchon",
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Karim Bouamrane annonce retirer sa candidature et soutenir Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T07:52:39Z",
-"qui": [
 "glucksmann"
 ]
 },
@@ -1789,67 +1838,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Coalition Écologistes-LFI: «Une alliance déshonorante pour les écologistes», fustige Sacha Houlié",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261201-coalition-%C3%A9cologistes-lfi-une-alliance-d%C3%A9shonorante-pour-les-%C3%A9cologistes-fustige-sacha-houli%C3%A9",
-"d": "2026-12-01T14:56:10Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Bruno Retailleau: \"Il ne peut pas y avoir un secteur touristique dans une économie qui s'appauvrit\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-il-ne-peut-pas-y-avoir-un-secteur-touristique-dans-une-economie-qui-s-appauvrit_VN-202612010609.html",
-"d": "2026-12-01T14:48:09Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Grand oral sur le tourisme: Fabien Roussel veut \"nationaliser une grande assurance\" pour avoir des \"tarifs fixés par l'État\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-grand-oral-sur-le-tourisme-fabien-roussel-veut-nationaliser-une-grande-assurance-pour-avoir-des-tarifs-fixes-par-l-etat_VN-202612010607.html",
-"d": "2026-12-01T14:46:49Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Accord entre LFI et les Écologistes: \"Une très bonne nouvelle\" salue Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-lfi-et-les-ecologistes-une-tres-bonne-nouvelle-salue-jean-luc-melenchon_VN-202612010605.html",
-"d": "2026-12-01T14:46:11Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Fabien Roussel: \"Il nous faut un véritable ministre de plein droit au tourisme et qui a des moyens\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/video-fabien-roussel-il-nous-faut-un-veritable-ministre-de-plein-droit-au-tourisme-et-qui-a-des-moyens_VN-202612010590.html",
-"d": "2026-12-01T14:21:23Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 8,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 21,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 45,
 "RFI": 8
 },
-"maj": "2026-12-03T08:00:33Z"
+"maj": "2026-12-03T08:15:31Z"
 }
