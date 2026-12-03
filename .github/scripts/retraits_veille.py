@@ -40,9 +40,13 @@ def main():
         if d and d < lim[:len(d)]: continue
         nt = norm(t)
         if not RX.search(nt) or NON.search(nt): continue
-        cs = [c for c in it.get('qui', []) if c in noms and norm(noms[c].split()[-1]) in nt]
-        if len(cs) != 1: continue  # titre ambigu : plusieurs candidats ou aucun nommé
-        sources.setdefault(cs[0], {}).setdefault(it.get('s', '?'), t)
+        # Le candidat qui se retire est celui nommé JUSTE AVANT la formule de retrait
+        # (« Bouamrane retire sa candidature et soutient Glucksmann » : c'est Bouamrane).
+        pos = RX.search(nt).start()
+        avant = [(nt.rfind(norm(n.split()[-1]), 0, pos), c) for c, n in noms.items() if norm(n.split()[-1]) in nt[:pos]]
+        if not avant: continue
+        c = max(avant)[1]
+        sources.setdefault(c, {}).setdefault(it.get('s', '?'), t)
     change = False
     for c, par in sources.items():
         print(noms[c], ':', len(par), 'médias')
