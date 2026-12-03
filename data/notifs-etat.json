@@ -122,8 +122,8 @@
 },
 "melenchon": {
 "d": "2026-12-03",
-"n": 1,
-"t": "2026-12-03T11:15+01:00",
+"n": 2,
+"t": "2026-12-03T16:16+01:00",
 "w": [
 [
 "convaincre",
@@ -134,6 +134,19 @@
 "parents",
 "polemique",
 "voter"
+],
+[
+"accueillait",
+"brieuc",
+"connotation",
+"decouverts",
+"exterieur",
+"fasciste",
+"france",
+"insoumise",
+"meeting",
+"saint",
+"salle"
 ]
 ]
 },
