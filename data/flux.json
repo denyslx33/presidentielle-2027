@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
+"d": "2026-12-04T10:30:30Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261204-enqu%C3%AAte-100-000-posts-analys%C3%A9s-perc%C3%A9e-david-lisnard-r%C3%A9seaux-est-elle-authentique-presidentielle",
+"d": "2026-12-04T10:27:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Enquête sur les campagnes électorales du RN : les anciens gudards Frédéric Chatillon et Axel Loustau présentés à la justice",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/enquete-sur-les-campagnes-electorales-du-rn-les-anciens-gudards-frederic-chatillon-et-axel-loustau-presentes-a-la-justice-20261204_PHVECSJYQFHEBIHRHAXCGAMZDA/",
+"d": "2026-12-04T10:19:52Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -1803,48 +1832,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
-"d": "2026-12-02T14:25:07Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle 2027 : programme qui fait défaut, défections, propos sur l’Ukraine… Pourquoi la campagne de Teddy Riner prend l’eau",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/decryptage/presidentielle-programme-qui-fait-defaut-defections-propos-sur-lukraine-pourquoi-la-campagne-de-teddy-riner-prend-leau-3f772ac4-ee28-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T14:17:26Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Environnement : Marine Le Pen veut un référendum pour retirer le \"principe de précaution\" de la Constitution",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-environnement-marine-le-pen-veut-un-referendum-pour-retirer-le-principe-de-precaution-de-la-constitution_VN-202612020553.html",
-"d": "2026-12-02T13:41:07Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 47,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 11,
+"BFMTV": 9,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T10:15:34Z"
+"maj": "2026-12-04T10:30:30Z"
 }
