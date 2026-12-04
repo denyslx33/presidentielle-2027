@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
+"d": "2026-12-04T19:06:31Z",
+"qui": [
+"attal",
+"glucksmann",
+"lepen",
+"retailleau"
+]
+},
+{
+"t": "Meeting de La Villette : Raphaël Glucksmann joue déjà gros",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/editorial/meeting-de-la-villette-raphael-glucksmann-joue-deja-gros-20261204_DPMTBJP6CFBGHIFDN5BTG2MGTU/",
+"d": "2026-12-04T19:05:04Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -566,16 +587,6 @@
 "u": "https://www.liberation.fr/politique/elections/presidentielle-le-pen-se-distancie-de-la-russie-et-desavoue-macron-sur-la-palestine-20261204_7HWJMMTBVZGQLEINOS7IKXFI5U/",
 "d": "2026-12-04T09:55:01Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Présence du RN à l'hommage aux victimes de l'attentat raciste de Trappes : \"La décence aurait été de ne pas les inviter\", estime Grégory Abelli, directeur général de SOS Racisme",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T09:51:23Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -1815,30 +1826,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle: \"Édouard Philippe ne propose rien de fondamentalement différent de ce qu'a fait Emmanuel Macron\", assure Arthur Delaporte, porte-parole du groupe Socialistes à l'Assemblée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-ne-propose-rien-de-fondamentalement-different-de-ce-qu-a-fait-emmanuel-macron-assure-arthur-delaporte-porte-parole-du-groupe-socialistes-a-l-assemblee_VN-202612020969.html",
-"d": "2026-12-02T22:41:04Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
-"franceinfo": 8,
-"Libération": 18,
+"Le Monde": 4,
+"franceinfo": 6,
+"Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 12,
 "France 24": 4,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T19:00:30Z"
+"maj": "2026-12-04T19:15:29Z"
 }
