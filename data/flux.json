@@ -12,6 +12,16 @@
 ]
 },
 {
+"t": "Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T20:17:23Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
@@ -80,16 +90,6 @@
 "d": "2026-12-04T18:31:04Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T18:30:22Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -835,7 +835,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Philippe doit « sortir ses tripes », Glucksmann ne veut pas être « le parti de l'interdiction »...",
+"t": "Présidentielle 2027 : Philippe doit « sortir ses tripes », Glucksmann ne veut pas être « le parti de l'interdiction »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
 "d": "2026-12-04T05:49:24Z",
@@ -1823,17 +1823,17 @@
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 6,
+"franceinfo": 5,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-04T20:34:34Z"
+"maj": "2026-12-04T20:45:30Z"
 }
