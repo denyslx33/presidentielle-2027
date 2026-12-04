@@ -42,6 +42,75 @@
    "parti": true
   },
   {
+   "date": "2026-12-04",
+   "qui": [],
+   "texte": "Cinq candidats à la présidentielle participent sur BFMTV à un débat consacré aux usages de l'intelligence artificielle. Jean-Luc Mélenchon n'y participe pas.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen dénonce une « stratégie de la tension » de LFI après le chahut visant Jordan Bardella en Guadeloupe.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-denonce-une-strategie-de-la-tension-de-lfi-apres-le-chahutage-de-jordan-bardella-en-guadeloupe-22964246-efc7-11f1-92a4-d1a3d49e8576"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Enquête sur les frais de campagne du RN : Frédéric Chatillon et Axel Loustau sont présentés à la justice à Paris.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-presentes-a-la-justice-a-paris-dans-le-cadre-de-l-affaire-des-frais-de-campagne-du-rassemblement-national_8314059.html"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Le ministre des Affaires étrangères Jean-Noël Barrot se dit « affligé » par les propos de Teddy Riner sur la guerre en Ukraine.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Jean-Noël Barrot dit ne pas accepter les propos d'Édouard Philippe qualifiant le second quinquennat d'Emmanuel Macron de « plus raté de la Ve République ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/horizons/video-le-quinquennat-le-plus-rate-de-la-cinquieme-republique-le-ministre-des-affaires-etrangeres-n-accepte-pas-les-propos-d-edouard-philippe-candidat-a-l-election-presidentielle_VN-202612040282.html"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [],
+   "texte": "Le ministre des Comptes publics David Amiel plaide pour une « coalition » allant du centre gauche à la droite républicaine pour la présidentielle.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-ministre-charge-des-comptes-publics-david-amiel-plaide-pour-une-coalition-du-centre-gauche-a-la-droite-republicaine-04-12-2026-Z47FT67VKFAYJJXTUAOUDYTCOU.php"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "roussel",
+    "melenchon"
+   ],
+   "texte": "Fabien Roussel affirme que « ceux qui s'apprêtent à voter » pour lui « ne voteront pas Mélenchon ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ceux-qui-sappretent-a-voter-pour-moi-ne-voteront-pas-melenchon-declare-le-candidat-communiste-fabien-roussel-9be7ecd8-efb5-11f1-92a4-d1a3d49e8576"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le président du conseil exécutif de la Martinique déclare qu'il fera « tout pour éviter que le Rassemblement national soit à la tête du pays ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ferai-tout-pour-eviter-que-le-rassemblement-national-soit-a-la-tete-du-pays-dit-le-president-de-la-martinique-65e55f2e-ef1c-11f1-abac-4b71c6510ef6"
+  },
+  {
    "date": "2026-12-03",
    "qui": [
     "roussel"
@@ -227,6 +296,24 @@
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-de-saint-ouen-sur-seine-karim-bouamrane-retire-sa-candidature-et-soutient-desormais-raphael-glucksmann_AN-202612030280.html",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "L'Association des maires de France est divisée après le soutien de son président, David Lisnard, à Robert Ménard, condamné pour un refus de mariage.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard refuse tout « accord d'appareil » et assure que « sa porte est ouverte à tout le monde ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-veux-pas-faire-du-en-meme-temps-david-lisnard-refuse-tout-accord-d-appareil-et-assure-que-sa-porte-est-ouverte-a-tout-le-monde_AV-202612030594.html"
   },
   {
    "date": "2026-12-02",
@@ -468,103 +555,6 @@
    "texte": "Éric Ciotti, président de l'UDR, qualifie de « dîner pathétique » la réunion des candidats de la droite et du centre autour de Gérard Larcher.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-eric-ciotti-udr-qualifie-de-diner-pathetique-le-repas-entre-gerard-larcher-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard_VN-202612010287.html"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [
-    "lepen"
-   ],
-   "parti": true,
-   "texte": "Jordan Bardella, président du RN, conteste de nouvelles accusations de Mediapart sur des écrits antisémites et déclare que « la campagne présidentielle est assez sale ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/la-campagne-presidentielle-est-assez-sale-jordan-bardella-dement-les-nouvelles-revelations-decrits-antisemites-01-12-2026-NJL5X2Q43JAQPHDHCPOSDJ2ICY.php"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Franck Leroy, président de la région Grand Est et soutien d'Édouard Philippe, appelle l'État « à remettre de l'ordre dans ses finances ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-soutien-dedouard-philippe-franck-leroy-appelle-letat-a-remettre-de-lordre-dans-ses-finances-ae83dbf8-ec9b-11f1-8e4e-f44a9b15a834"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "melenchon",
-    "tondelier"
-   ],
-   "parti": true,
-   "texte": "Marine Tondelier annonce un « accord de coalition gouvernementale » entre Les Écologistes et La France insoumise, qui sera soumis au vote des adhérents écologistes.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "glucksmann",
-    "melenchon"
-   ],
-   "texte": "L'accord entre Les Écologistes et LFI est salué par Jean-Luc Mélenchon et critiqué par Yannick Jadot et Raphaël Glucksmann.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "attal",
-    "lisnard",
-    "philippe",
-    "retailleau"
-   ],
-   "texte": "Après le dîner réunissant Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, Gérard Larcher déclare : « À ce stade, les divergences demeurent ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Toujours opposé à une primaire, Édouard Philippe se dit « disposé » à discuter d'« un système de départage » à certaines conditions.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-toujours-oppose-a-une-primaire-edouard-philippe-se-dit-dispose-a-discuter-d-un-systeme-de-departage-a-certaines-conditions_AN-202611300822.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "En réponse au banquet du Canon français, Raphaël Glucksmann appelle à organiser des « banquets festifs », comme des « couscous de la République ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/couscous-de-la-republique-ou-pot-de-la-liberte-raphael-glucksmann-prone-des-banquets-festifs-en-reponse-a-l-entreprise-ideologique-derriere-le-canon-francais_AV-202612010191.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau déclare : « Ce sera le relèvement, le sursaut ou le chaos ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-bruno-retailleau-candidat-les-republicains-a-l-election-presidentielle_VN-202611300862.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Mario Barravecchia, finaliste de la première Star Academy, s'engage pour soutenir David Lisnard.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4266999-20261130-presidentielle-2027-mario-barravecchia-finaliste-premiere-star-academy-engage-soutenir-david-lisnard"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "zemmour"
-   ],
-   "texte": "L'homme qui avait agressé Éric Zemmour lors de son meeting de Villepinte en 2021 est condamné à huit mois de prison ferme.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/seine-saint-denis-93/il-a-cru-quil-allait-y-passer-lagresseur-deric-zemmour-au-meeting-de-villepinte-en-2021-condamne-a-huit-mois-ferme-30-11-2026-3NIQYFEZEJDHRL37SCTW6GT7KE.php"
   }
  ]
 }

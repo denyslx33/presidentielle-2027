@@ -432,6 +432,20 @@
    "url": "https://lejournaldemayotte.yt/articles/marine-le-pen-annoncee-a-mayotte-les-12-et-13-decembre"
   },
   {
+   "date": "2026-12-12",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion publique d'Édouard Philippe",
+   "lieu": "Château-Gontier-sur-Mayenne (Mayenne)",
+   "chaine": null,
+   "qui": [
+    "philippe"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-le-candidat-edouard-philippe-sera-en-reunion-publique-a-chateau-gontier-sur-mayenne-094766d0-ef3b-11f1-abac-4b71c6510ef6",
+   "commune": "Château-Gontier-sur-Mayenne",
+   "dep": "53"
+  },
+  {
    "date": "2026-12-13",
    "heure": "15h",
    "type": "meeting",
