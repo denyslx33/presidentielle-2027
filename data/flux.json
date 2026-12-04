@@ -5,10 +5,28 @@
 "t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
-"d": "2026-12-04T10:45:30Z",
+"d": "2026-12-04T11:00:30Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "« J’étais affligé, parce que tout était faux » : Jean-Noël Barrot torpille Teddy Riner pour ses positions sur la guerre en Ukraine",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php",
+"d": "2026-12-04T11:00:30Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
+"d": "2026-12-04T10:48:34Z",
+"qui": [
+"villepin"
 ]
 },
 {
@@ -1816,26 +1834,10 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027: Emmanuel Macron estime qu’il aurait \"probablement\" battu Marine Le Pen s’il avait pu briguer un troisième mandat",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat_AV-202612020613.html",
-"d": "2026-12-02T14:46:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Sur l’environnement, Marine Le Pen veut un référendum pour supprimer le « principe de précaution »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267357-20261202-presidentielle-2027-environnement-marine-pen-veut-referendum-supprimer-principe-precaution?at_medium=display&at_campaign=149",
-"d": "2026-12-02T14:27:22Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 7,
@@ -1848,5 +1850,5 @@
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T10:45:30Z"
+"maj": "2026-12-04T11:00:30Z"
 }
