@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Deux enquêtes ouvertes dans le Nord contre Sébastien Chenu qui dénonce \"une opération politique\" orchestrée par un militant LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
+"d": "2026-12-04T05:34:34Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1804,30 +1814,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Jamais nous n’avons été aussi faibles »… Le camp d’Édouard Philippe se fissure",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-nous-navons-ete-aussi-faibles-le-camp-dedouard-philippe-se-fissure-02-12-2026-AMZECPS43VGU5OADAW35VLCNBE.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 19,
-"Le Figaro": 8,
+"Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 12,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-04T05:00:28Z"
+"maj": "2026-12-04T05:45:30Z"
 }
