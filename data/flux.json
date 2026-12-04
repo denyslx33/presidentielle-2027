@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T19:24:52Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027: \"Rien n'est écrit, beaucoup de choses vont se passer fin janvier, début février\", estime Thierry Breton",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-beaucoup-de-choses-vont-se-passer-fin-janvier-debut-fevrier-estime-thierry-breton_VN-202612040800.html",
@@ -79,7 +88,7 @@
 "t": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
-"d": "2026-12-04T18:17:59Z",
+"d": "2026-12-04T18:17:54Z",
 "qui": []
 },
 {
@@ -1815,15 +1824,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T23:33:51Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1840,5 +1840,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T19:30:32Z"
+"maj": "2026-12-04T19:42:25Z"
 }
