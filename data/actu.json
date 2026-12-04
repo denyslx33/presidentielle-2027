@@ -4,6 +4,20 @@
   {
    "date": "2026-12-04",
    "qui": [
+    "attal",
+    "glucksmann",
+    "lepen",
+    "retailleau"
+   ],
+   "texte": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
     "villepin"
    ],
    "texte": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
@@ -548,13 +562,6 @@
    "texte": "Marine Tondelier déclare souhaiter « faire campagne pour que Jean-Luc Mélenchon gagne » la présidentielle.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [],
-   "texte": "Éric Ciotti, président de l'UDR, qualifie de « dîner pathétique » la réunion des candidats de la droite et du centre autour de Gérard Larcher.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-eric-ciotti-udr-qualifie-de-diner-pathetique-le-repas-entre-gerard-larcher-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard_VN-202612010287.html"
   }
  ]
 }
