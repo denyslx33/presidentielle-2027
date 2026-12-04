@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : Le Pen se distancie de la Russie et désavoue Macron sur la Palestine",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-le-pen-se-distancie-de-la-russie-et-desavoue-macron-sur-la-palestine-20261204_7HWJMMTBVZGQLEINOS7IKXFI5U/",
+"d": "2026-12-04T09:55:01Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présence du RN à l'hommage aux victimes de l'attentat raciste de Trappes : \"La décence aurait été de ne pas les inviter\", estime Grégory Abelli, directeur général de SOS Racisme",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T09:51:23Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Bilan de Macron : Edouard Philippe contredit par les ministres qui le soutiennent",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/bilan-de-macron-edouard-philippe-contredit-par-les-ministres-qui-le-soutiennent-20261204_5CE7ISLYR5GODP3RQ7MFH36P5Y/",
@@ -254,16 +273,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Deux enquêtes ouvertes dans le Nord contre Sébastien Chenu qui dénonce \"une opération politique\" orchestrée par un militant LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
-"d": "2026-12-04T05:34:34Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1815,30 +1824,21 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/02/presidentielle-2027-les-agences-de-l-etat-sont-accuses-de-tous-les-maux-par-des-candidats-de-droite-et-d-extreme-droite-taxees-d-etre-couteuses-et-inefficaces_6817552_3232.html",
 "d": "2026-12-02T13:30:04Z",
 "qui": []
-},
-{
-"t": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T13:28:29Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 12,
-"France 24": 6,
+"BFMTV": 11,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T09:45:29Z"
+"maj": "2026-12-04T10:00:32Z"
 }
