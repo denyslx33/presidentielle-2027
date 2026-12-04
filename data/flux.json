@@ -227,7 +227,7 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann, candidat à la présidentielle : «Nous attaquerons le cœur du nouveau capitalisme»",
+"t": "Raphaël Glucksmann, candidat à la présidentielle : «Qu’est-ce qui, dans mon projet, n’est pas de gauche ?»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-candidat-a-la-presidentielle-nous-attaquerons-le-coeur-du-nouveau-capitalisme-20261204_CV5EP33RGRFGFCAZ3G4NJOFFFA/",
 "d": "2026-12-04T13:59:07Z",
@@ -413,6 +413,15 @@
 "glucksmann",
 "lepen",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : « Qu’on arrête de me prendre pour un con », Raphaël Glucksmann assure proposer un projet « de gauche » aux Français",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quon-arrete-de-me-prendre-pour-un-con-raphael-glucksmann-assure-proposer-un-projet-de-gauche-aux-francais-04-12-2026-BMY2M76K2ZCR7ODA6KH7CCK3JU.php",
+"d": "2026-12-04T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1820,15 +1829,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
-"d": "2026-12-02T21:17:41Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1839,11 +1839,11 @@
 "Le Parisien": 45,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 21,
 "France 24": 5,
 "La Croix": 18,
 "LCP": 41,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-04T17:31:38Z"
+"maj": "2026-12-04T17:45:30Z"
 }
