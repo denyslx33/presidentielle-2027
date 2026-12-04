@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Glucksmann en meeting, Hollande en embuscade",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/glucksmann-en-meeting-hollande-en-embuscade_8315301.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T21:00:02Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen",
@@ -1811,13 +1820,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : attaquées par les candidats, les régions répliquent",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-attaquees-par-les-candidats-les-regions-repliquent_6817808_823448.html",
-"d": "2026-12-03T04:00:16Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1828,11 +1830,11 @@
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 11,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-04T21:00:30Z"
+"maj": "2026-12-04T21:15:31Z"
 }
