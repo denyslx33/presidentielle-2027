@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Bardella chahuté en Guadeloupe… Le résumé de ce vendredi 4 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T20:28:41Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T20:17:23Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
@@ -70,16 +90,6 @@
 "d": "2026-12-04T18:31:04Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T18:30:22Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -393,18 +403,6 @@
 "d": "2026-12-04T13:39:37Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Bardella chahuté en Guadeloupe ; Le Pen dénonce la « stratégie » de LFI",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T13:34:55Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -837,13 +835,12 @@
 "qui": []
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, des annonces pour les lycéens lundi...",
+"t": "EN DIRECT Présidentielle 2027 : Philippe doit « sortir ses tripes », Glucksmann ne veut pas être « le parti de l'interdiction »...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
 "d": "2026-12-04T05:49:24Z",
-"qui": [],
-"camp": [
-"lepen"
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1833,10 +1830,10 @@
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 11,
-"France 24": "erreur: HTTPError",
+"France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-04T20:15:29Z"
+"maj": "2026-12-04T20:30:31Z"
 }
