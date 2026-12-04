@@ -95,6 +95,18 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027 : Glucksmann, Attal, Philippe, Retailleau, Le Pen... suivez le débat sur l’intelligence artificielle entre ces cinq candidats",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-glucksmann-attal-philippe-retailleau-le-pen-suivez-le-debat-sur-lintelligence-artificielle-entre-ces-cinq-candidats-04-12-2026-DYXQJWRBRBDFFH4MCT635AHH44.php",
+"d": "2026-12-04T12:00:00Z",
+"qui": [
+"attal",
+"glucksmann",
+"lepen",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html",
@@ -1823,30 +1835,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "L'EFFET GRABLY - Qui se cache derrière l'armée numérique de David Lisnard?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-qui-se-cache-derriere-l-armee-numerique-de-david-lisnard_VN-202612020717.html",
-"d": "2026-12-02T16:58:20Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 9,
-"Libération": 18,
+"franceinfo": 8,
+"Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 8,
+"BFMTV": 7,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 42,
 "RFI": 7
 },
-"maj": "2026-12-04T13:15:29Z"
+"maj": "2026-12-04T13:30:30Z"
 }
