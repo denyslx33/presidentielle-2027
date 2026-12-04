@@ -30,6 +30,16 @@
 ]
 },
 {
+"t": "Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T20:17:23Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
@@ -98,16 +108,6 @@
 "d": "2026-12-04T18:31:04Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T18:30:22Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1830,11 +1830,11 @@
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 11,
+"France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-04T21:30:32Z"
+"maj": "2026-12-04T21:45:29Z"
 }
