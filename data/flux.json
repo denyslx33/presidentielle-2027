@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "Attentat de Trappes: Jean-Luc Mélenchon à la marche en hommage à Pengo Bossio Wangi à Paris",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-attentat-de-trappes-jean-luc-melenchon-a-la-marche-en-hommage-a-pengo-bossio-wangi-a-paris_VN-202612040527.html",
+"d": "2026-12-04T13:41:45Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "IA et suppression d'emplois: \"Il y a des conséquences à prévoir\", pointe Marine Le Pen, candidate RN à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-suppression-d-emplois-il-y-a-des-consequences-a-prevoir-pointe-marine-le-pen-candidate-rn-a-l-election-presidentielle_VN-202612040526.html",
+"d": "2026-12-04T13:39:37Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Bardella chahuté en Guadeloupe ; Le Pen dénonce la « stratégie » de LFI",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T13:34:55Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Affaire des statuettes : l’enquête visant Dominique de Villepin lorsqu’il était ministre des Affaires étrangères a été classée sans suite",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/dominique-de-villepin/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-lorsquil-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite-b77e99e0-efda-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -138,16 +168,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-les-coulisses-du-debat-evenement-de-la-presidentielle-sur-l-ia_VN-202612040455.html",
 "d": "2026-12-04T11:16:38Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Bardella chahuté en Guadeloupe… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T11:05:53Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "\"J'ai adhéré tout de suite à ses idées\" : comment David Lisnard séduit des électeurs de droite qui ne se sentaient \"pas vraiment représentés\"",
@@ -1816,25 +1836,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Cyrielle Chatelain, cheffe des députés écolos : «L’idée de cet accord n’est pas de se fondre dans les insoumis»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/cyrielle-chatelain-cheffe-des-deputes-ecolos-lidee-de-cet-accord-nest-pas-de-se-fondre-dans-les-insoumis-20261202_GFH3I5FV3RFIDCG2BATM3CVKGQ/",
-"d": "2026-12-02T17:22:12Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau",
-"d": "2026-12-02T17:19:18Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1844,12 +1845,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 7,
-"France 24": 6,
+"Ouest-France": 0,
+"BFMTV": 8,
+"France 24": 5,
 "La Croix": 19,
 "LCP": 42,
 "RFI": 7
 },
-"maj": "2026-12-04T13:30:30Z"
+"maj": "2026-12-04T13:45:32Z"
 }
