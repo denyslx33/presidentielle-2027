@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: \"Rien n'est écrit, beaucoup de choses vont se passer fin janvier, début février\", estime Thierry Breton",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-beaucoup-de-choses-vont-se-passer-fin-janvier-debut-fevrier-estime-thierry-breton_VN-202612040800.html",
+"d": "2026-12-04T19:14:42Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html",
+"d": "2026-12-04T19:10:24Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
@@ -1808,32 +1824,14 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"J'irai au bout de cette campagne\": Teddy Riner dément tout retrait de candidature à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-un-sondage-place-david-lisnard-au-second-tour-s-il-etait-candidat-unique-de-la-droite-et-du-centre_LN-202612020156.html",
-"d": "2026-12-02T23:20:15Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "\"Je pense qu'il sera le plus raté de la Ve République\": Edouard Philippe tacle le second quinquennat d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-pense-qu-il-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-tacle-le-second-quinquennat-d-emmanuel-macron_AN-202612020973.html",
-"d": "2026-12-02T22:52:04Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 6,
 "Libération": 19,
 "Le Figaro": 7,
-"Le Parisien": 44,
+"Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 12,
@@ -1842,5 +1840,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T19:15:29Z"
+"maj": "2026-12-04T19:30:32Z"
 }
