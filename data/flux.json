@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen",
+"d": "2026-12-04T20:59:32Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Bardella chahuté en Guadeloupe… Le résumé de ce vendredi 4 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -1809,16 +1818,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-attaquees-par-les-candidats-les-regions-repliquent_6817808_823448.html",
 "d": "2026-12-03T04:00:16Z",
 "qui": []
-},
-{
-"t": "Présidentielle : tout comprendre à l’accord de coalition entre Les Ecologistes et LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/podcasts/article/2026/12/03/presidentielle-a-quoi-jouent-les-ecolos_6817807_5463015.html",
-"d": "2026-12-03T04:00:04Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1829,11 +1828,11 @@
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 21,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-04T20:45:30Z"
+"maj": "2026-12-04T21:00:30Z"
 }
