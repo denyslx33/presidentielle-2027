@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/",
+"d": "2026-12-04T18:24:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+"d": "2026-12-04T18:17:59Z",
+"qui": []
+},
+{
 "t": "Enquête sur les campagnes électorales du RN : Frédéric Chatillon et Axel Loustau mis en examen",
 "s": "Libération",
 "u": "https://www.liberation.fr/societe/police-justice/enquete-sur-les-campagnes-electorales-du-rn-les-anciens-gudards-frederic-chatillon-et-axel-loustau-presentes-a-la-justice-20261204_PHVECSJYQFHEBIHRHAXCGAMZDA/",
@@ -422,6 +438,16 @@
 "d": "2026-12-04T12:00:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle : la voiture de Bardella encerclée, heurts lors d’une convention... la campagne du RN de plus en plus sous tension",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-la-voiture-de-bardella-encerclee-heurts-lors-dune-convention-la-campagne-du-rn-de-plus-en-plus-sous-tension-04-12-2026-SRJUZA2C7NF3ZEBOOCQPQLQDXQ.php",
+"d": "2026-12-04T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1800,50 +1826,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
-"d": "2026-12-02T22:15:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"On verra\": Bruno Retailleau n’assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-verra-bruno-retailleau-n-assure-pas-edouard-philippe-de-son-soutien-en-cas-de-second-tour-face-a-marine-le-pen_AV-202612020935.html",
-"d": "2026-12-02T21:46:13Z",
-"qui": [
-"lepen",
-"philippe",
-"retailleau"
-]
-},
-{
-"t": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
-"d": "2026-12-02T21:25:50Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 8,
-"Libération": 17,
+"Libération": 18,
 "Le Figaro": 7,
-"Le Parisien": 45,
+"Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 17,
 "France 24": 5,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T18:15:30Z"
+"maj": "2026-12-04T18:28:20Z"
 }
