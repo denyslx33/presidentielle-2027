@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "ÉDITO. Le vote Jean-Luc Mélenchon va-t-il pourrir le réveillon de Noël ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/edito-le-vote-melenchon-va-t-il-pourrir-le-reveillon-de-noel_8314350.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T12:14:50Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle : pourquoi tant de RN ? par Mathieu Lindon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-pourquoi-tant-de-rn-par-mathieu-lindon-20261204_GOCWOBECAZCCZCNLN3ITIAHD3Y/",
@@ -1823,16 +1832,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Marine Tondelier et Jean-Luc Mélenchon balaient les premiers soupçons sur le non-respect de leur accord de coalition",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/marine-tondelier-et-jean-luc-melenchon-balaient-les-premiers-soupcons-sur-le-non-respect-de-l-accord-de-coalition-20261202",
-"d": "2026-12-02T16:46:40Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1843,11 +1842,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 8,
+"BFMTV": 7,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 43,
 "RFI": 7
 },
-"maj": "2026-12-04T12:15:30Z"
+"maj": "2026-12-04T12:30:30Z"
 }
