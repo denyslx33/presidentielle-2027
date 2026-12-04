@@ -5,7 +5,7 @@
 "t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
-"d": "2026-12-04T11:45:30Z",
+"d": "2026-12-04T12:00:00Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,7 +15,7 @@
 "t": "« J’étais affligé, parce que tout était faux » : Jean-Noël Barrot torpille Teddy Riner pour ses positions sur la guerre en Ukraine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php",
-"d": "2026-12-04T11:45:30Z",
+"d": "2026-12-04T12:00:00Z",
 "qui": [
 "riner"
 ]
@@ -24,11 +24,25 @@
 "t": "Présidentielle 2027 : « L’extrême gauche a choisi de pourrir cette campagne », lance Marine Le Pen après le déplacement de Jordan Bardella en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lextreme-gauche-a-choisi-de-pourrir-cette-campagne-lance-marine-le-pen-apres-le-deplacement-de-jordan-bardella-en-guadeloupe-04-12-2026-LKNWB67E55GBVBMRN3UMMYWGOI.php",
-"d": "2026-12-04T11:45:30Z",
+"d": "2026-12-04T12:00:00Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : le ministre chargé des Comptes publics, David Amiel, plaide pour une « coalition » du centre gauche à la droite républicaine",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-ministre-charge-des-comptes-publics-david-amiel-plaide-pour-une-coalition-du-centre-gauche-a-la-droite-republicaine-04-12-2026-Z47FT67VKFAYJJXTUAOUDYTCOU.php",
+"d": "2026-12-04T12:00:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html",
+"d": "2026-12-04T11:41:13Z",
+"qui": []
 },
 {
 "t": "Affaire des statuettes : l’enquête visant Dominique de Villepin classée sans suite",
@@ -1817,25 +1831,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Attaqué par le RN, Gérard Larcher jure avoir payé de sa poche le dîner avec les candidats de la droite et du centre",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/attaque-par-le-rn-gerard-larcher-jure-avoir-paye-de-sa-poche-le-diner-avec-les-candidats-de-la-droite-et-du-centre-20261202_LJMRV5F4AZH6PLVNR76QJKT2HY/",
-"d": "2026-12-02T16:13:16Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Mise en garde de Christelle Morançais à Édouard Philippe: \"Elle a raison, on doit se rassembler\", souligne Arnaud Péricard, soutien du candidat Horizons à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mise-en-garde-de-christelle-morancais-a-edouard-philippe-elle-a-raison-on-doit-se-rassembler-souligne-arnaud-pericard-soutien-du-candidat-horizons-a-la-presidentielle_VN-202612020663.html",
-"d": "2026-12-02T16:03:05Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1843,14 +1838,14 @@
 "franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 7,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 8,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 19,
 "LCP": 43,
 "RFI": 7
 },
-"maj": "2026-12-04T11:45:30Z"
+"maj": "2026-12-04T12:00:32Z"
 }
