@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T08:40:51Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -188,7 +197,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, des tweets surgis du passé…",
+"t": "EN DIRECT Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, des annonces pour les lycéens lundi...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
 "d": "2026-12-04T05:49:24Z",
@@ -1807,15 +1816,6 @@
 "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-02T12:28:07Z",
 "qui": []
-},
-{
-"t": "ÉDITO. Jean-Luc Mélenchon est-il vraiment le vote utile à gauche ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/edito-jean-luc-melenchon-est-il-vraiment-le-vote-utile-a-gauche_8311038.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T12:24:59Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1826,11 +1826,11 @@
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T08:30:31Z"
+"maj": "2026-12-04T08:45:30Z"
 }
