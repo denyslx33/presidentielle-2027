@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "IA et suppression d'emplois: \"Il faudra un effort massif de formations, notamment de reconversions\", estime Bruno Retailleau, candidat LR à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-suppression-d-emplois-il-faudra-un-effort-massif-de-formations-notamment-de-reconversions-estime-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612040545.html",
+"d": "2026-12-04T13:54:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "IA et suppression d'emplois: \"En 3 ans, on doit former 20 millions d'actifs à l'IA en France\", affirme Gabriel Attal, candidat Renaissance à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-suppression-d-emplois-en-3-ans-on-doit-former-20-millions-d-actifs-a-l-ia-en-france-affirme-gabriel-attal-candidat-renaissance-a-l-election-presidentielle_VN-202612040530.html",
+"d": "2026-12-04T13:46:30Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Débat sur l'IA: \"Il faut développer l'usage\", estime Édouard Philippe, candidat Horizons à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-il-faut-developper-l-usage-estime-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612040529.html",
+"d": "2026-12-04T13:44:21Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Attentat de Trappes: Jean-Luc Mélenchon à la marche en hommage à Pengo Bossio Wangi à Paris",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-attentat-de-trappes-jean-luc-melenchon-a-la-marche-en-hommage-a-pengo-bossio-wangi-a-paris_VN-202612040527.html",
@@ -1806,36 +1833,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "\"Incontestablement, il a réussi sa percée\": Brice Hortefeux, député européen LR, réagit à la candidature de David Lisnard à l'élection présidentielle.",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-incontestablement-il-a-reussi-sa-percee-brice-hortefeux-depute-europeen-lr-reagit-a-la-candidature-de-david-lisnard-a-l-election-presidentielle_VN-202612020763.html",
-"d": "2026-12-02T17:41:29Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "\"Le choix de ma famille a été un très bon choix\": Brice Hortefeux, eurodéputé LR, soutient la candidature de Bruno Retailleau à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-choix-de-ma-famille-a-ete-un-tres-bon-choix-brice-hortefeux-eurodepute-lr-soutient-la-candidature-de-bruno-retailleau-a-l-election-presidentielle_VN-202612020761.html",
-"d": "2026-12-02T17:39:07Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle: Édouard Philippe veut \"changer d'approche\" avec Alger, notamment en dénonçant le traité de 1968",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-veut-changer-d-approche-avec-alger-notamment-en-denoncant-le-traite-de-1968_AD-202612020751.html",
-"d": "2026-12-02T17:28:57Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1846,11 +1843,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 8,
-"France 24": 5,
+"BFMTV": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 42,
 "RFI": 7
 },
-"maj": "2026-12-04T13:45:32Z"
+"maj": "2026-12-04T14:00:31Z"
 }
