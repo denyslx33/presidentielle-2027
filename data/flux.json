@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html",
+"d": "2026-12-04T16:35:57Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T16:33:53Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1805,37 +1823,21 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-robert-menard-estime-que-les-candidats-de-la-droite-et-du-centre-qui-n-arrivent-pas-a-parvenir-a-un-accord-sur-un-mode-de-departage-sont-suicidaires_VN-202612020879.html",
 "d": "2026-12-02T19:58:55Z",
 "qui": []
-},
-{
-"t": "\"On tourne en rond\": Bruno Retailleau juge \"désolante\" l'absence de départage entre les candidats de la droite et du centre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/on-tourne-en-rond-bruno-retailleau-juge-desolante-l-absence-de-departage-entre-les-candidats-de-la-droite-et-du-centre_AV-202612020876.html",
-"d": "2026-12-02T19:51:50Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : la droite peut-elle arriver à s'unir ? Les Informés de franceinfo du mercredi 2 décembre 2026",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T19:40:02Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 5,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T16:33:22Z"
+"maj": "2026-12-04T16:45:30Z"
 }
