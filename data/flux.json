@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/absence-de-jean-luc-melenchon-presentatrice-de-cnn-quel-est-ce-debat-des-candidats-a-la-presidentielle-2027-diffuse-sur-bfmtv-ce-vendredi-47775a94-ee34-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-04T15:32:09Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DÉBAT SUR L'IA - Souveraineté numérique: échange tendu entre Marine Le Pen et Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-souverainete-numerique-echange-tendu-entre-marine-le-pen-et-gabriel-attal_VN-202612040612.html",
@@ -281,12 +290,14 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Retailleau affirme que l’IA peut permettre de supprimer 150 000 postes de fonctionnaires, Glucksmann s’y oppose... suivez le débat en cours",
+"t": "Présidentielle 2027 : économie, souveraineté... revivez le débat entre Retailleau, Le Pen, Philippe, Glucksmann et Attal sur l’intelligence artificielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-glucksmann-attal-philippe-retailleau-le-pen-suivez-le-debat-sur-lintelligence-artificielle-entre-ces-cinq-candidats-04-12-2026-DYXQJWRBRBDFFH4MCT635AHH44.php",
 "d": "2026-12-04T12:00:00Z",
 "qui": [
+"attal",
 "glucksmann",
+"lepen",
 "retailleau"
 ]
 },
@@ -1815,15 +1826,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "\"C'est désolant\": Bruno Retailleau accuse les autres candidats de la droite et du centre de \"tourner en rond\" sur la question d'une primaire",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-desolant-bruno-retailleau-accuse-les-autres-candidats-de-la-droite-et-du-centre-de-tourner-en-rond-sur-la-question-d-une-primaire_VN-202612020844.html",
-"d": "2026-12-02T19:03:41Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1831,14 +1833,14 @@
 "franceinfo": 7,
 "Libération": 17,
 "Le Figaro": 7,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T15:28:43Z"
+"maj": "2026-12-04T15:45:30Z"
 }
