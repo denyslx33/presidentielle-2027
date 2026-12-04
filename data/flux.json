@@ -2,21 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, Marine Le Pen cible LFI qu'elle accuse d'entretenir une \"stratégie de la tension\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T07:29:09Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
 "d": "2026-12-04T07:03:21Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, le ministre des Comptes publics \"condamne\" une vie politique \"de plus en plus violente\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T06:59:53Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
@@ -255,7 +257,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
+"t": "Présidentielle 2027 : le ralliement de Karim Bouamrane à Raphaël Glucksmann, une portée plus symbolique qu’électorale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
 "d": "2026-12-03T19:00:09Z",
@@ -1818,7 +1820,7 @@
 "sources": {
 "Le Monde": 6,
 "franceinfo": 10,
-"Libération": 18,
+"Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 10,
@@ -1826,8 +1828,8 @@
 "BFMTV": 15,
 "France 24": 6,
 "La Croix": 19,
-"LCP": 46,
+"LCP": 45,
 "RFI": 7
 },
-"maj": "2026-12-04T07:15:28Z"
+"maj": "2026-12-04T07:30:30Z"
 }
