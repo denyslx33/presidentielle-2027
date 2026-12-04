@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-04T18:31:04Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Il doit trouver une communion avec le peuple français\": Gérald Darmanin appelle Édouard Philippe à \"sortir ses tripes\" dans sa campagne présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/il-doit-trouver-une-communion-avec-le-peuple-francais-gerald-darmanin-appelle-edouard-philippe-a-sortir-ses-tripes-dans-sa-campagne-presidentielle_AD-202612040775.html",
+"d": "2026-12-04T18:31:04Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Jordan Bardella apporte son soutien aux organisateurs du Canon français",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T18:30:22Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/",
@@ -667,33 +695,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, Marine Le Pen cible LFI qu'elle accuse d'entretenir une \"stratégie de la tension\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T07:29:09Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/fabien-roussel/a-suivre-loic-de-la-mornais-fabien-roussel-candidat-pcf-a-la-presidentielle-promet-d-etre-sur-la-ligne-de-depart-en-avril-2027_8313786.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-04T06:35:22Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-04T06:32:48Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1817,15 +1824,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Épisode 3: Teddy Riner",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/vid%C3%A9o/20261202-%C3%A9pisode-3-teddy-riner",
-"d": "2026-12-02T22:30:26Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1836,11 +1834,11 @@
 "Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 5,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T18:28:20Z"
+"maj": "2026-12-04T18:45:29Z"
 }
