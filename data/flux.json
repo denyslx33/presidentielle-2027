@@ -5,7 +5,17 @@
 "t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
-"d": "2026-12-04T10:36:08Z",
+"d": "2026-12-04T10:45:30Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Frédéric Chatillon et Axel Loustau présentés à la justice à Paris dans le cadre de l'affaire des frais de campagne du Rassemblement national",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-presentes-a-la-justice-a-paris-dans-le-cadre-de-l-affaire-des-frais-de-campagne-du-rassemblement-national_8314059.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T10:38:08Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1822,16 +1832,6 @@
 "u": "https://www.20minutes.fr/politique/4267357-20261202-presidentielle-2027-environnement-marine-pen-veut-referendum-supprimer-principe-precaution?at_medium=display&at_campaign=149",
 "d": "2026-12-02T14:27:22Z",
 "qui": []
-},
-{
-"t": "\"Je pense que les Français ne veulent plus le voir\", déclare Jordan Bardella après qu'Emmanuel Macron n'a pas fermé la porte à une nouvelle candidature à l'Élysée en 2032",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-je-pense-que-les-francais-ne-veulent-plus-le-voir-declare-jordan-bardella-apres-qu-emmanuel-macron-n-a-pas-ferme-la-porte-a-une-nouvelle-candidature-a-l-elysee-en-2032_VN-202612020601.html",
-"d": "2026-12-02T14:25:52Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1842,11 +1842,11 @@
 "Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 9,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T10:36:08Z"
+"maj": "2026-12-04T10:45:30Z"
 }
