@@ -5,7 +5,7 @@
 "t": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html",
-"d": "2026-12-04T17:08:16Z",
+"d": "2026-12-04T17:08:12Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1839,11 +1839,11 @@
 "Le Parisien": 45,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 22,
-"France 24": 5,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T17:15:30Z"
+"maj": "2026-12-04T17:30:30Z"
 }
