@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Fonction publique: l'IA permettrait de supprimer \"150.000 postes\", selon Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fonction-publique-l-ia-permettrait-de-supprimer-150-000-postes-selon-bruno-retailleau_VN-202612040603.html",
+"d": "2026-12-04T15:01:16Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Développement de data centers: \"On a une opportunité pour localiser des infrastructures sur notre territoire\", affirme Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-developpement-de-data-centers-on-a-une-opportunite-pour-localiser-des-infrastructures-sur-notre-territoire-affirme-edouard-philippe_VN-202612040585.html",
@@ -1814,15 +1823,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "\"Je ne tolérerai pas que l'Algérie traite la France comme un paillasson\", déclare Bruno Retailleau, candidat LR à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-tolererai-pas-que-l-algerie-traite-la-france-comme-un-paillasson-declare-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612020837.html",
-"d": "2026-12-02T18:54:28Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1830,14 +1830,14 @@
 "franceinfo": 7,
 "Libération": 17,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 6,
-"La Croix": 19,
-"LCP": 42,
+"La Croix": 18,
+"LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T15:00:32Z"
+"maj": "2026-12-04T15:15:29Z"
 }
