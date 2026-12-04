@@ -5,7 +5,7 @@
 "t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
-"d": "2026-12-04T11:00:30Z",
+"d": "2026-12-04T11:15:31Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,9 +15,38 @@
 "t": "« J’étais affligé, parce que tout était faux » : Jean-Noël Barrot torpille Teddy Riner pour ses positions sur la guerre en Ukraine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php",
-"d": "2026-12-04T11:00:30Z",
+"d": "2026-12-04T11:15:31Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : « L’extrême gauche a choisi de pourrir cette campagne », lance Marine Le Pen après le déplacement de Jordan Bardella en Guadeloupe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lextreme-gauche-a-choisi-de-pourrir-cette-campagne-lance-marine-le-pen-apres-le-deplacement-de-jordan-bardella-en-guadeloupe-04-12-2026-LKNWB67E55GBVBMRN3UMMYWGOI.php",
+"d": "2026-12-04T11:15:31Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Bardella chahuté en Guadeloupe… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T11:05:53Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"J'ai adhéré tout de suite à ses idées\" : comment David Lisnard séduit des électeurs de droite qui ne se sentaient \"pas vraiment représentés\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/j-ai-adhere-tout-de-suite-a-ses-idees-comment-david-lisnard-seduit-des-electeurs-de-droite-qui-ne-se-sentaient-pas-vraiment-representes_8313945.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T10:59:37Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -53,16 +82,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/societe/police-justice/enquete-sur-les-campagnes-electorales-du-rn-les-anciens-gudards-frederic-chatillon-et-axel-loustau-presentes-a-la-justice-20261204_PHVECSJYQFHEBIHRHAXCGAMZDA/",
 "d": "2026-12-04T10:19:52Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T10:08:25Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1818,37 +1837,21 @@
 "attal",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron affirme qu’il pourrait « sans aucun doute » battre Marine Le Pen s’il pouvait se présenter",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-affirme-quil-pourrait-sans-aucun-doute-battre-marine-le-pen-sil-pouvait-se-presenter-3502fd72-ee5d-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-02T15:19:23Z",
-"qui": []
-},
-{
-"t": "Campagne d’Édouard Philippe: «Juste un moment de fragilité», relativise Arnaud Péricard, porte-parole d’Horizons",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261202-campagne-d-%C3%A9douard-philippe-juste-un-moment-de-fragilit%C3%A9-relativise-arnaud-p%C3%A9ricard-porte-parole-d-horizons",
-"d": "2026-12-02T14:58:55Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 7,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 8,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T11:00:30Z"
+"maj": "2026-12-04T11:15:31Z"
 }
