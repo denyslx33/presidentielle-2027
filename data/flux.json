@@ -2,6 +2,38 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T10:08:25Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027. Marine Le Pen dénonce une stratégie de la tension de LFI après le chahutage de Jordan Bardella en Guadeloupe",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-denonce-une-strategie-de-la-tension-de-lfi-apres-le-chahutage-de-jordan-bardella-en-guadeloupe-22964246-efc7-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-04T10:05:51Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : la candidature de David Lisnard sème le trouble dans la campagne d’Edouard Philippe",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html",
+"d": "2026-12-04T10:00:01Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Présidentielle : Le Pen se distancie de la Russie et désavoue Macron sur la Palestine",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-le-pen-se-distancie-de-la-russie-et-desavoue-macron-sur-la-palestine-20261204_7HWJMMTBVZGQLEINOS7IKXFI5U/",
@@ -68,16 +100,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T08:54:26Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1808,37 +1830,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Primaire de la droite et du centre: \"On a jusqu'à Noël pour décider d'un mode de départage\", estime Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-on-a-jusqu-a-noel-pour-decider-d-un-mode-de-departage-estime-gabriel-attal_VN-202612020552.html",
-"d": "2026-12-02T13:41:04Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle 2027 : « Les agences de l’Etat sont accusés de tous les maux par des candidats de droite et d’extrême droite, taxées d’être coûteuses et inefficaces »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/02/presidentielle-2027-les-agences-de-l-etat-sont-accuses-de-tous-les-maux-par-des-candidats-de-droite-et-d-extreme-droite-taxees-d-etre-couteuses-et-inefficaces_6817552_3232.html",
-"d": "2026-12-02T13:30:04Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 10,
-"Libération": 19,
+"Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 47,
-"20 Minutes": 10,
+"20 Minutes": 9,
 "Ouest-France": 1,
 "BFMTV": 11,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T10:00:32Z"
+"maj": "2026-12-04T10:15:34Z"
 }
