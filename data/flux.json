@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: \"Rien n'est écrit\", estime Thierry Breton",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-rien-n-est-ecrit-estime-thierry-breton_VN-202612040813.html",
+"d": "2026-12-04T19:43:27Z",
+"qui": []
+},
+{
 "t": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1815,15 +1822,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "En Une du «Time», Macron assure qu'il pourrait battre Le Pen s'il pouvait se représenter",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261203-en-une-du-time-macron-assure-qu-il-peut-battre-le-pen-s-il-pouvait-se-repr%C3%A9senter",
-"d": "2026-12-03T03:33:36Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1834,11 +1832,11 @@
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 4,
-"La Croix": 18,
+"La Croix": 17,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-04T19:42:25Z"
+"maj": "2026-12-04T20:00:29Z"
 }
