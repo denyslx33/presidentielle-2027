@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T16:22:04Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Taxation de l'IA: vif échange entre Gabriel Attal et Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-taxation-de-l-ia-vif-echange-entre-gabriel-attal-et-raphael-glucksmann_VN-202612040651.html",
@@ -1812,20 +1821,11 @@
 "u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/presidentielle-2027-la-droite-peut-elle-arriver-a-s-unir-les-informes-de-franceinfo-du-mercredi-2-decembre-2026_8287421.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-02T19:40:02Z",
 "qui": []
-},
-{
-"t": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-sur-linternational-edouard-philippe-dans-les-pas-de-macron-sauf-sur-lalgerie-20261202_KVFPWZ7KJNF63PPCPLRJL3Y4QY/",
-"d": "2026-12-02T19:09:14Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 17,
 "Le Figaro": 7,
 "Le Parisien": 45,
@@ -1837,5 +1837,5 @@
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T16:15:30Z"
+"maj": "2026-12-04T16:30:30Z"
 }
