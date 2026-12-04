@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Affaire des statuettes : l’enquête visant Dominique de Villepin lorsqu’il était ministre des Affaires étrangères a été classée sans suite",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/dominique-de-villepin/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-lorsquil-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite-b77e99e0-efda-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-04T12:58:04Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/",
@@ -1823,15 +1832,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-gabriel-attal-entend-mener-sa-campagne-jusqu-a-son-terme-20261202",
-"d": "2026-12-02T16:57:00Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1841,12 +1841,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 7,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 19,
 "LCP": 42,
 "RFI": 7
 },
-"maj": "2026-12-04T12:53:57Z"
+"maj": "2026-12-04T13:00:32Z"
 }
