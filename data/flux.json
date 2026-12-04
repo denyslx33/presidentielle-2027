@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. « Ceux qui s’apprêtent à voter pour moi ne voteront pas Mélenchon », déclare le candidat communiste Fabien Roussel",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ceux-qui-sappretent-a-voter-pour-moi-ne-voteront-pas-melenchon-declare-le-candidat-communiste-fabien-roussel-9be7ecd8-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-04T08:03:40Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
 "t": "Présidentielle 2027: “Une élection [de Marine Le Pen] provoquerait des convulsions du corps social et des réactions insurrectionnelles”, pressent Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-une-election-de-marine-le-pen-provoquerait-des-convulsions-du-corps-social-et-des-reactions-insurrectionnelles-pressent-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres_VN-202612040295.html",
@@ -17,18 +27,6 @@
 "d": "2026-12-04T07:53:31Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, Marine Le Pen cible LFI qu'elle accuse d'entretenir une \"stratégie de la tension\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T07:52:02Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -57,6 +55,18 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, Marine Le Pen cible LFI qu'elle accuse d'entretenir une \"stratégie de la tension\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T07:29:09Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -350,16 +360,6 @@
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
 "d": "2026-12-03T18:09:27Z",
 "qui": []
-},
-{
-"t": "Ne plus voir ses grands-parents s'ils ne votent pas LFI ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ne-plus-voir-ses-grands-parents-s-ils-ne-votent-pas-lfi_8313210.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T18:06:37Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli, ces soutiens fidèles mais sceptiques",
@@ -1817,17 +1817,17 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T08:00:30Z"
+"maj": "2026-12-04T08:15:29Z"
 }
