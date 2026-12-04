@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -285,16 +285,16 @@
   {
    "date": "2026-12-03",
    "heure": null,
-   "type": "emission",
-   "titre": "David Lisnard sera le prochain invité de « L’Heure de vérité », jeudi 10 décembre, sur France 2",
-   "lieu": null,
+   "type": "evenement",
+   "titre": "Déplacement d'Édouard Philippe à Ajaccio dans le cadre de sa tournée des régions",
+   "lieu": "Ajaccio (Corse-du-Sud)",
    "chaine": null,
    "qui": [
-    "lisnard"
+    "philippe"
    ],
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "source": "Ouest-France",
-   "auto": true
+   "url": "https://www.corsenetinfos.corsica/Le-Grand-Tour-d-Edouard-Philippe-passe-par-Ajaccio-ce-jeudi-3-decembre_a93944.html",
+   "commune": "Ajaccio",
+   "dep": "2A"
   },
   {
    "date": "2026-12-04",
@@ -390,6 +390,20 @@
    "url": "https://www.ouest-france.fr/normandie/agneaux-50180/presidentielle-2027-herve-morin-vient-a-agneaux-presenter-le-projet-du-candidat-nouvel-energie-david-lisnard-bc15bec4-e978-11f1-9b33-2f81462d3339",
    "commune": "Agneaux",
    "dep": "50"
+  },
+  {
+   "date": "2026-12-10",
+   "heure": null,
+   "type": "emission",
+   "titre": "David Lisnard invité de « L'Heure de vérité »",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018",
+   "source": "Ouest-France",
+   "auto": true
   },
   {
    "date": "2026-12-10",

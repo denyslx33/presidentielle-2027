@@ -1,6 +1,155 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "items": [
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Jordan Bardella, président du RN, est chahuté en Guadeloupe lors d'un déplacement de campagne dans les Antilles.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4267779-20261204-presidentielle-2027-jordan-bardella-chahute-guadeloupe-route-plateau-tele",
+   "parti": true
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Jean-Noël Barrot, ministre des Affaires étrangères, estime que Marine Le Pen « tourne le dos à la ligne historique de la France » en voulant revenir sur la reconnaissance de l'État de Palestine.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-annulation-de-la-reconnaissance-de-la-palestine-en-cas-d-election-marine-le-pen-tourne-le-dos-a-la-ligne-historique-de-la-france-reagit-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040290.html"
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Deux enquêtes sont ouvertes dans le Nord visant Sébastien Chenu, vice-président du RN, qui dénonce « une opération politique ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel affirme qu'« un candidat unique à gauche ne permet pas de gagner » et promet d'être « sur la ligne de départ » en avril.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe écarte l'hypothèse d'un retrait de sa candidature.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe se rend à Ajaccio dans le cadre de sa tournée des régions.",
+   "source": "Corse Net Infos",
+   "url": "https://www.corsenetinfos.corsica/Le-Grand-Tour-d-Edouard-Philippe-passe-par-Ajaccio-ce-jeudi-3-decembre_a93944.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Des députés saisissent la justice après l'appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter Jean-Luc Mélenchon.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Le député LFI Louis Boyard annonce une proposition de loi pour instaurer le droit de vote à 16 ans.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-question-du-droit-de-vote-a-16-ans-vient-bousculer-la-campagne-lfi-sapprete-a-deposer-une-proposition-de-loi-03-12-2026-W73E4JCIABHCZM4X5VZGYIDCUU.php",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Des tags à connotation fasciste sont découverts à l'extérieur de la salle d'un meeting de La France insoumise à Saint-Brieuc.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/politique/la-france-insoumise/des-tags-a-connotation-fasciste-decouverts-a-lexterieur-de-la-salle-qui-accueillait-un-meeting-de-la-france-insoumise-a-saint-brieuc-420a8972-ef07-11f1-a017-cdc15e202018",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Gérard Larcher réunit les cadres des Républicains au sujet de la campagne de Bruno Retailleau.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-a-reuni-les-cadres-des-republicains-alors-que-la-campagne-de-bruno-retailleau-a-du-mal-a-decoller_AN-202612030737.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard dit viser 200 000 adhérents pour Nouvelle Énergie d'ici la fin de l'année.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-vise-les-200-000-adherents-dici-la-fin-dannee-03-12-2026-VYNJ7OJJQFHVNIJGDJARXCG6WU.php",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Des élus RN relaient en masse d'anciens messages de David Lisnard publiés sur Twitter entre 2010 et 2013.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/des-elus-rn-relaient-en-masse-d-anciens-tweets-controverses-de-david-lisnard_8313369.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard sera l'invité de « L'Heure de vérité » sur France 2 le jeudi 10 décembre.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen affirme que le couple franco-allemand « n'existe pas ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html"
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d'avoir gonflé des factures de leurs prestations, sont placés en garde à vue.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-03",
+   "qui": [],
+   "texte": "Le meeting de Francis Lalanne et Dieudonné annoncé à Vannes le samedi 5 décembre est annulé « suite à une erreur administrative ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/bretagne/morbihan/presidentielle-2027-annonce-a-vannes-samedi-le-meeting-de-francis-lalanne-et-dieudonne-est-annule-suite-a-une-erreur-administrative-0e035d16-ef2f-11f1-abac-4b71c6510ef6"
+  },
   {
    "date": "2026-12-03",
    "qui": [
@@ -67,6 +216,15 @@
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-de-saint-ouen-sur-seine-karim-bouamrane-retire-sa-candidature-et-soutient-desormais-raphael-glucksmann_AN-202612030280.html",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-02",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau souhaite « une révision constitutionnelle » après la condamnation de Robert Ménard pour avoir refusé de marier une personne sous OQTF.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-candidat-lr-a-l-election-presidentielle-souhaite-une-revision-constitutionnelle-apres-la-condamnation-de-robert-menard-pour-avoir-refuse-de-marier-une-personne-sous-oqtf_VN-202612020831.html"
   },
   {
    "date": "2026-12-02",
@@ -405,154 +563,6 @@
    "texte": "Le responsable des parrainages de la campagne de Teddy Riner quitte l'équipe du candidat.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Plusieurs soutiens de Teddy Riner prennent leurs distances après ses déclarations sur l'Ukraine.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/lukraine-a-ete-une-position-tres-surprenante-dans-la-difficulte-teddy-riner-perd-plusieurs-de-ses-soutiens-30-11-2026-35UEYUK5SVDEXEV2VSODNGBDFY.php"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [],
-   "texte": "Privé de droit de vote pour cinq ans après sa condamnation dans le procès libyen, Nicolas Sarkozy ne pourra pas voter à l'élection présidentielle.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [],
-   "texte": "Dans une tribune, le ministre Jean-Noël Barrot demande aux candidats de s'engager à convoquer un référendum sur le scrutin proportionnel et le vote à 16 ans.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/11/30/jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-les-candidats-a-la-presidentielle-doivent-s-engager-a-convoquer-un-referendum-proposant-d-instaurer-un-scrutin-proportionnel-et-le-vote-a-16-ans_6816652_3232.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "Le programme de Dominique de Villepin prévoit notamment des référendums réguliers, le soutien à l'Ukraine et le droit de vote à 16 ans.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/referendums-reguliers-soutien-a-l-ukraine-vote-a-16-ans-les-mesures-phares-du-programme-de-dominique-de-villepin-pour-la-presidentielle_AN-202611300581.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Le volet écologique du programme de Jean-Luc Mélenchon prévoit notamment des éco-régions et une sortie progressive du nucléaire.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/eco-regions-sortie-progressive-du-nucleaire-les-principales-mesures-du-programme-de-jean-luc-melenchon-pour-une-bifurcation-ecologique_AN-202611300525.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "TotalEnergies répond à Fabien Roussel, qui a qualifié son PDG Patrick Pouyanné de « traître à la nation ».",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4266978-20261130-apres-traitre-nation-fabien-roussel-pdg-patrick-pouyanne-totalenergies-defend"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [],
-   "texte": "À l'Assemblée nationale, le groupe Libertés, indépendants, outre-mer et territoires (LIOT) est divisé sur la présidentielle.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-groupe-libertes-independants-outre-mer-et-territoires-rattrape-par-ses-divisions-a-cinq-mois-du-scrutin_6816659_823448.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Othman Nasrou, porte-parole de Bruno Retailleau, se dit « absolument pas favorable » à une alliance entre la droite et l'extrême droite.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-othman-nasrou-porte-parole-de-bruno-retailleau-je-ne-suis-absolument-pas-favorable-a-ce-qu-il-puisse-y-avoir-une-alliance-entre-la-droite-et-l-extreme-droite-dans-notre-pays_VN-202611300450.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [],
-   "texte": "Trente soutiens de François Hollande l'appellent à être candidat à la présidentielle.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/francois-reviens-la-france-a-besoin-de-toi-30-soutiens-de-francois-hollande-lappellent-a-etre-candidat-en-2027-30-11-2026-SALVF6OG2ZHSPH3CCSQYVYVAUY.php"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Olivier Faure, premier secrétaire du PS, affirme que Raphaël Glucksmann est « notre candidat ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-francois-hollande-representant-du-ps-raphael-glucksmann-est-notre-candidat-repond-olivier-faure-30-11-2026-62YWW7J26VEWROQ3F44GMWVZHE.php",
-   "parti": "Parti socialiste"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "lisnard",
-    "lepen"
-   ],
-   "texte": "Le RN accuse David Lisnard de « propos misogynes et orduriers » à propos d'anciens messages visant Marine Le Pen.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-accuse-david-lisnard-de-propos-misogynes-et-orduriers-apres-des-anciens-tweets-visant-marine-le-pen-30-11-2026-53PBXNNMRRCFVILHBHI426MX5Q.php"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "melenchon",
-    "tondelier"
-   ],
-   "texte": "Manon Aubry, eurodéputée LFI, affirme que l'accord entre La France insoumise et Les Écologistes est « en bonne voie ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/on-va-y-arriver-manon-aubry-affirme-que-l-accord-lfi-et-les-ecologistes-est-en-bonne-voie_AN-202611300324.html",
-   "parti": true
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [],
-   "texte": "Olivier Faure, premier secrétaire du PS, appelle François Hollande à dire « s'il est candidat ou non ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Un militant de la campagne de Raphaël Glucksmann est agressé à la sortie d'un marché, après avoir été traité de « sale gauchiste ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-traite-de-sale-gauchiste-un-militant-de-la-campagne-de-raphael-glucksmann-agresse-a-la-sortie-dun-marche-30-11-2026-SMJRXHI2BREOVNQODIXOD6RPPU.php"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Robert Ménard, maire de Béziers, promet de parrainer Teddy Riner s'il se rend en Ukraine.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bien-sur-que-cest-notre-guerre-robert-menard-promet-de-parrainer-teddy-riner-sil-se-rend-en-ukraine-30-11-2026-W45G2YBZ4BDFNEBX5AFRBZ2SGQ.php"
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La France insoumise veut augmenter le plafond des dépenses de campagne des candidats à la présidentielle.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
-   "parti": true
-  },
-  {
-   "date": "2026-11-30",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Dans l'enquête pour détournement de fonds publics présumé au Havre, la lanceuse d'alerte assure que ce n'est pas « une vendetta » contre Édouard Philippe.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html"
   }
  ]
 }
