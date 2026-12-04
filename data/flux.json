@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DÉBAT SUR L'IA - Souveraineté numérique: échange tendu entre Marine Le Pen et Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-souverainete-numerique-echange-tendu-entre-marine-le-pen-et-gabriel-attal_VN-202612040612.html",
+"d": "2026-12-04T15:16:34Z",
+"qui": [
+"attal",
+"lepen"
+]
+},
+{
 "t": "Fonction publique: l'IA permettrait de supprimer \"150.000 postes\", selon Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fonction-publique-l-ia-permettrait-de-supprimer-150-000-postes-selon-bruno-retailleau_VN-202612040603.html",
@@ -1814,15 +1824,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "\"En 2032, le bilan catastrophique n'aura pas été oublié par les Français\": Bruno Retailleau réagit aux propos d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-2032-le-bilan-catastrophique-n-aura-pas-ete-oublie-par-les-francais-bruno-retailleau-reagit-aux-propos-d-emmanuel-macron_VN-202612020840.html",
-"d": "2026-12-02T19:00:50Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1830,14 +1831,14 @@
 "franceinfo": 7,
 "Libération": 17,
 "Le Figaro": 7,
-"Le Parisien": 48,
+"Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 17,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T15:15:29Z"
+"maj": "2026-12-04T15:28:43Z"
 }
