@@ -14,14 +14,14 @@
 "t": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
-"d": "2026-12-04T09:00:08Z",
+"d": "2026-12-04T09:00:05Z",
 "qui": [
 "lepen",
 "melenchon"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
+"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
 "d": "2026-12-04T08:54:26Z",
@@ -1822,7 +1822,7 @@
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 5,
 "franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 7,
@@ -1835,5 +1835,5 @@
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T09:15:29Z"
+"maj": "2026-12-04T09:30:30Z"
 }
