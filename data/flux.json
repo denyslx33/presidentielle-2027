@@ -5,7 +5,7 @@
 "t": "Enquête sur les campagnes électorales du RN : deux anciens proches de Marine Le Pen présentés à la justice",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
-"d": "2026-12-04T11:30:30Z",
+"d": "2026-12-04T11:37:19Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,7 +15,7 @@
 "t": "« J’étais affligé, parce que tout était faux » : Jean-Noël Barrot torpille Teddy Riner pour ses positions sur la guerre en Ukraine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php",
-"d": "2026-12-04T11:30:30Z",
+"d": "2026-12-04T11:37:19Z",
 "qui": [
 "riner"
 ]
@@ -24,10 +24,19 @@
 "t": "Présidentielle 2027 : « L’extrême gauche a choisi de pourrir cette campagne », lance Marine Le Pen après le déplacement de Jordan Bardella en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lextreme-gauche-a-choisi-de-pourrir-cette-campagne-lance-marine-le-pen-apres-le-deplacement-de-jordan-bardella-en-guadeloupe-04-12-2026-LKNWB67E55GBVBMRN3UMMYWGOI.php",
-"d": "2026-12-04T11:30:30Z",
+"d": "2026-12-04T11:37:19Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Affaire des statuettes : l’enquête visant Dominique de Villepin classée sans suite",
+"s": "La Croix",
+"u": "https://www.la-croix.com/affaire-des-statuettes-l-enquete-visant-dominique-de-villepin-classee-sans-suite-20261204",
+"d": "2026-12-04T11:36:05Z",
+"qui": [
+"villepin"
 ]
 },
 {
@@ -383,32 +392,12 @@
 ]
 },
 {
-"t": "Deux enquêtes ouvertes dans le Nord contre Sébastien Chenu qui dénonce \"une opération politique\" orchestrée par un militant LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
-"d": "2026-12-04T05:34:34Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-03T22:50:28Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-"d": "2026-12-03T22:47:25Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1840,6 +1829,13 @@
 "qui": [
 "philippe"
 ]
+},
+{
+"t": "Présidentielle : l’Arcom entend faire «respecter le silence électoral» pendant les mobilisations du 1er Mai à la veille du second tour",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-larcom-entend-faire-respecter-le-silence-electoral-pendant-les-mobilisations-du-1er-mai-a-la-veille-du-second-tour-20261202_DBFRFHYBXRAR7OMZ6WZY6VRPHQ/",
+"d": "2026-12-02T15:59:55Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1850,11 +1846,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 10,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T11:30:30Z"
+"maj": "2026-12-04T11:37:19Z"
 }
