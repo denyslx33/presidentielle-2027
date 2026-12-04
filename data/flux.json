@@ -2,16 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "Deux enquêtes ouvertes dans le Nord contre Sébastien Chenu qui dénonce \"une opération politique\" orchestrée par un militant LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
-"d": "2026-12-04T05:34:34Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1814,6 +1804,15 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "« J’irai au bout » : Teddy Riner balaie les rumeurs qui évoquent l’abandon de sa candidature à la présidentielle 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/jirai-au-bout-teddy-riner-balaie-les-rumeurs-qui-evoquent-labandon-de-sa-candidature-a-la-presidentielle-2027-02-12-2026-NQ7ELMJNDJDKHKHJBNY4HVAPHQ.php",
+"d": "2026-12-02T12:00:00Z",
+"qui": [
+"riner"
+]
 }
 ],
 "sources": {
@@ -1824,11 +1823,11 @@
 "Le Parisien": 47,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-04T05:45:30Z"
+"maj": "2026-12-04T06:00:29Z"
 }
