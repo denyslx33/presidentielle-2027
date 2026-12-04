@@ -5,7 +5,96 @@
 "t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T06:15:56Z",
+"d": "2026-12-04T06:36:52Z",
+"qui": []
+},
+{
+"t": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/fabien-roussel/a-suivre-loic-de-la-mornais-fabien-roussel-candidat-pcf-a-la-presidentielle-promet-d-etre-sur-la-ligne-de-depart-en-avril-2027_8313786.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T06:35:22Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-04T06:32:48Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "EDITO. Jean-Luc Mélenchon veut \"tout conflictualiser\" dans la société : jusqu'au repas de Noël ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-jean-luc-melenchon-veut-tout-conflictualiser-dans-la-societe-jusqu-au-repas-de-noel_8290994.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T06:30:49Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je ferai tout pour éviter que le Rassemblement national soit à la tête du pays », dit le président de la Martinique",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ferai-tout-pour-eviter-que-le-rassemblement-national-soit-a-la-tete-du-pays-dit-le-president-de-la-martinique-65e55f2e-ef1c-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-04T06:30:44Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: la course à l'Élysée continue, un débat sur l'intelligence artificielle autour de cinq candidats organisé sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+"d": "2026-12-04T06:29:43Z",
 "qui": []
 },
 {
@@ -238,33 +327,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-03T17:36:50Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-03T17:36:50Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-03T17:36:50Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Présidentielle: Gérard Larcher a réuni les cadres des Républicains alors que la campagne de Bruno Retailleau a \"du mal à décoller\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-a-reuni-les-cadres-des-republicains-alors-que-la-campagne-de-bruno-retailleau-a-du-mal-a-decoller_AN-202612030737.html",
@@ -333,15 +395,6 @@
 "qui": []
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-03T16:21:42Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : « Grotesque »… Les régions très remontées contre les nouveaux projets de redécoupage",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4267656-20261203-presidentielle-2027-grotesque-depasse-regions-tres-remontees-contre-nouveaux-projets-redecoupage?at_medium=display&at_campaign=149",
@@ -373,16 +426,6 @@
 "d": "2026-12-03T15:11:35Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Mathilde Panot appelle les jeunes à convaincre \"leurs parents et grands-parents\" de voter LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/la-france-insoumise/mathilde-panot-appelle-les-jeunes-a-convaincre-leurs-parents-et-grands-parents-de-voter-lfi_8312880.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T15:01:21Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -654,15 +697,6 @@
 "d": "2026-12-03T11:42:32Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-03T11:42:01Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1776,43 +1810,6 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : le président argentin Javier Milei salue le « phénomène » David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-president-argentin-javier-milei-salue-le-phenomene-david-lisnard-02-12-2026-DZTMLHX5SZALNNPNCAT7ZC2TBQ.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je le soutiens, mais… » Édouard Philippe bientôt lâché par la vice-présidente de son parti Horizons pour David Lisnard ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-le-soutiens-mais-edouard-philippe-bientot-lache-par-la-vice-presidente-de-son-parti-horizons-pour-david-lisnard-02-12-2026-ZQ6LZS2GA5A4TCM3GMN54BEWRI.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je n’irai plus te voir à Noël », la méthode de Mathilde Panot pour convaincre les grands-parents de voter Jean-Luc Mélenchon",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-nirai-plus-te-voir-a-noel-la-methode-de-mathilde-panot-pour-convaincre-les-grands-parents-de-voter-jean-luc-melenchon-02-12-2026-JHNRWHLWLFFEHJYN4IY7YKHUE4.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Bruno Retailleau regrette une soirée « désolante » après le dîner de la droite organisé par Gérard Larcher",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-regrette-une-soiree-desolante-apres-le-diner-de-la-droite-organise-par-gerard-larcher-02-12-2026-E3XJDVECUVF2FFYG72L7UM3UUA.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1822,12 +1819,12 @@
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 12,
+"Ouest-France": 1,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-04T06:30:32Z"
+"maj": "2026-12-04T06:45:30Z"
 }
