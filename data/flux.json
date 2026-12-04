@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Raphaël Glucksmann, candidat PS-Place publique: \"Il ne faut pas s'emparer de l'IA pour supprimer des postes de fonctionnaires, mais pour faire en sorte de recréer du lien entre les Français\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-candidat-ps-place-publique-il-ne-faut-pas-s-emparer-de-l-ia-pour-supprimer-des-postes-de-fonctionnaires-mais-pour-faire-en-sorte-de-recreer-du-lien-entre-les-francais_VN-202612040566.html",
+"d": "2026-12-04T14:13:18Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "L'IA peut permettre de supprimer \"150.000 fonctionnaires\", affirme Bruno Retailleau, candidat LR à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-ia-peut-permettre-de-supprimer-150-000-fonctionnaires-affirme-bruno-retailleau-candidat-lr-a-la-presidentielle_VN-202612040558.html",
@@ -11,21 +20,21 @@
 ]
 },
 {
+"t": "«Deux courants libéraux différents» : pourquoi David Lisnard n’est pas le «Javier Milei français»",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/deux-courants-liberaux-differents-pourquoi-david-lisnard-n-est-pas-le-javier-milei-francais-20261204",
+"d": "2026-12-04T14:04:07Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "IA et travail: \"L'IA va faire monter le salaire des Français\", affirme Gabriel Attal, candidat à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-travail-l-ia-va-faire-monter-le-salaire-des-francais-affirme-gabriel-attal-candidat-a-l-election-presidentielle_VN-202612040555.html",
 "d": "2026-12-04T14:00:51Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "«Deux courants libéraux différents» : pourquoi David Lisnard n’est pas le «Javier Milei français»",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/deux-courants-liberaux-differents-pourquoi-david-lisnard-n-est-pas-le-javier-milei-francais-20261204",
-"d": "2026-12-04T14:00:00Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1819,16 +1828,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Bruno Retailleau accuse Jean-Luc Mélenchon de \"brutaliser le débat\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bruno-retailleau-accuse-jean-luc-melenchon-de-brutaliser-le-debat_VN-202612020812.html",
-"d": "2026-12-02T18:26:44Z",
-"qui": [
-"melenchon",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1839,11 +1838,11 @@
 "Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 13,
 "France 24": 5,
 "La Croix": 19,
 "LCP": 42,
 "RFI": 7
 },
-"maj": "2026-12-04T14:15:32Z"
+"maj": "2026-12-04T14:20:13Z"
 }
