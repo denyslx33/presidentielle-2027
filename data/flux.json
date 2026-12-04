@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Chat GPT: Gabriel Attal raconte le moment où il a envoyé une photo à l'intelligence artificielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-chat-gpt-gabriel-attal-raconte-le-moment-ou-il-a-envoye-une-photo-a-l-intelligence-artificielle_VN-202612040676.html",
+"d": "2026-12-04T16:50:56Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Enquête sur les campagnes électorales du RN : Frédéric Chatillon et Axel Loustau mis en examen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/enquete-sur-les-campagnes-electorales-du-rn-frederic-chatillon-et-axel-loustau-mis-en-examen-20261204",
+"d": "2026-12-04T16:49:21Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T16:48:51Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/",
+"d": "2026-12-04T16:37:17Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html",
@@ -11,21 +48,24 @@
 ]
 },
 {
-"t": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T16:33:53Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-04T16:22:04Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "IA: le débat présidentiel (Le Pen, Retailleau, Attal, Philippe, Glucksmann) en intégralité",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-le-debat-presidentiel-le-pen-retailleau-attal-philippe-glucksmann-en-integralite_VN-202612040674.html",
+"d": "2026-12-04T16:13:06Z",
+"qui": [
+"attal",
+"glucksmann",
+"lepen",
+"retailleau"
 ]
 },
 {
@@ -423,16 +463,6 @@
 "d": "2026-12-04T10:27:30Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Enquête sur les campagnes électorales du RN : Frédéric Chatillon et Axel Loustau présentés à la justice",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/police-justice/enquete-sur-les-campagnes-electorales-du-rn-les-anciens-gudards-frederic-chatillon-et-axel-loustau-presentes-a-la-justice-20261204_PHVECSJYQFHEBIHRHAXCGAMZDA/",
-"d": "2026-12-04T10:19:52Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1798,31 +1828,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"C'est vraiment un logiciel d'idées\": Andréas Honnet, alias Sardoche, explique pourquoi il soutient David Lisnard à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-vraiment-un-logiciel-d-idees-andreas-honnet-alias-sardoche-explique-pourquoi-il-soutient-david-lisnard-a-la-presidentielle_VN-202612020884.html",
-"d": "2026-12-02T20:06:55Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Une \"drôle d'arrogance\": Marine Le Pen réagit aux propos d'Emmanuel Macron, certain de pouvoir la battre s'il était candidat à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/une-drole-d-arrogance-marine-le-pen-reagit-aux-propos-d-emmanuel-macron-certain-de-pouvoir-la-battre-s-il-etait-candidat-a-la-presidentielle_AD-202612020882.html",
-"d": "2026-12-02T20:04:16Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: Robert Ménard estime que les candidats de la droite et du centre, qui n'arrivent pas à parvenir à un accord sur un mode de départage, \"sont suicidaires\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-robert-menard-estime-que-les-candidats-de-la-droite-et-du-centre-qui-n-arrivent-pas-a-parvenir-a-un-accord-sur-un-mode-de-departage-sont-suicidaires_VN-202612020879.html",
-"d": "2026-12-02T19:58:55Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1833,11 +1838,11 @@
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"BFMTV": 22,
+"France 24": 5,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T16:45:30Z"
+"maj": "2026-12-04T17:00:32Z"
 }
