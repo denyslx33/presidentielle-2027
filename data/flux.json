@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Dans le Nord, deux enquêtes ouvertes concernant le président du groupe RN à l’Assemblée nationale Sébastien Chenu",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/dans-le-nord-deux-enquetes-ouvertes-concernant-le-president-du-groupe-rn-a-lassemblee-nationale-sebastien-chenu-20261204_MOC6I37MKNFMTMR2F7I66LHKKM/",
+"d": "2026-12-04T09:30:07Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "«Lui, il ne parle pas comme les autres» : à Salon-de-Provence, le peuple de droite en pleine «Lisnard mania»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/lui-il-ne-parle-pas-comme-les-autres-a-salon-de-provence-le-peuple-de-droite-en-pleine-lisnard-mania-20261204_FEOVWILXGNCZLGD5RRNEFTDAGA/",
@@ -1812,13 +1822,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: Gérard Larcher assure avoir “personnellement” réglé le dîner au Sénat avec les candidats de la droite et du centre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parlement/presidentielle-2027-gerard-larcher-assure-avoir-personnellement-regle-le-diner-au-senat-avec-les-candidats-de-la-droite-et-du-centre_AD-202612020508.html",
-"d": "2026-12-02T12:48:39Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1835,5 +1838,5 @@
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T09:30:30Z"
+"maj": "2026-12-04T09:35:50Z"
 }
