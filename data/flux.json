@@ -2,6 +2,59 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe sur la route d’un plateau télé",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267779-20261204-presidentielle-2027-jordan-bardella-chahute-guadeloupe-route-plateau-tele?at_medium=display&at_campaign=149",
+"d": "2026-12-04T06:14:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"On ne quitte pas le navire sur un coup de tête\" : rester ou partir, le dilemme des préfets en cas d'accession au pouvoir de Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/on-ne-quitte-pas-le-navire-sur-un-coup-de-tete-rester-ou-partir-le-dilemme-des-prefets-en-cas-d-accession-au-pouvoir-de-marine-le-pen_8311050.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-04T06:10:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T06:05:28Z",
+"qui": []
+},
+{
+"t": "L'ÉDITO POLITIQUE - Entrée dans notre quotidien, l'IA est aussi un des sujets de la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-entree-dans-notre-quotidien-l-ia-est-aussi-un-des-sujets-de-la-presidentielle_VN-202612040149.html",
+"d": "2026-12-04T06:00:22Z",
+"qui": []
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Jordan Bardella chahuté en Guadeloupe, des tweets surgis du passé…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
+"d": "2026-12-04T05:49:24Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Deux enquêtes ouvertes dans le Nord contre Sébastien Chenu qui dénonce \"une opération politique\" orchestrée par un militant LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
+"d": "2026-12-04T05:34:34Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -79,13 +132,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : candidats, déclarations… Notre direct du jeudi 3 décembre 2026",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-03T20:24:41Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
@@ -1767,67 +1813,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-assure-quil-serait-en-mesure-de-battre-marine-le-pen-une-troisieme-fois-sil-pouvait-se-representer-02-12-2026-KCB7LITYQFHXVDG3C4ZRIYZNQQ.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « Un coup de poignard », l’accord Mélenchon-Tondelier menace les sièges à l’Assemblée des « purgés » de LFI",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-coup-de-poignard-laccord-melenchon-tondelier-menace-les-sieges-a-lassemblee-des-purges-de-lfi-02-12-2026-CDOUZE7D55BALA2CM2ADT4WNSA.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je ne veux pas gouverner » avec Édouard Philippe, affirme David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-gouverner-avec-edouard-philippe-affirme-david-lisnard-02-12-2026-SVQQQF6IEVBOVHBE3WK7B53INI.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "Présidentielle : Emmanuel Macron de retour en 2032 ? « Les Français ne veulent plus le voir », estime Jordan Bardella",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-emmanuel-macron-de-retour-en-2032-les-francais-ne-veulent-plus-le-voir-estime-jordan-bardella-02-12-2026-3FLCQRUMXNHYNDXHYAN7Q5Y7HU.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "« J’irai au bout » : Teddy Riner balaie les rumeurs qui évoquent l’abandon de sa candidature à la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/jirai-au-bout-teddy-riner-balaie-les-rumeurs-qui-evoquent-labandon-de-sa-candidature-a-la-presidentielle-2027-02-12-2026-NQ7ELMJNDJDKHKHJBNY4HVAPHQ.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 47,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 12,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 46,
 "RFI": 7
 },
-"maj": "2026-12-04T06:00:29Z"
+"maj": "2026-12-04T06:15:34Z"
 }
