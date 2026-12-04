@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-04T08:22:41Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027. « Ceux qui s’apprêtent à voter pour moi ne voteront pas Mélenchon », déclare le candidat communiste Fabien Roussel",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ceux-qui-sappretent-a-voter-pour-moi-ne-voteront-pas-melenchon-declare-le-candidat-communiste-fabien-roussel-9be7ecd8-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -68,13 +78,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : candidats, déclarations… Le programme de cette journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-04T07:03:21Z",
-"qui": []
 },
 {
 "t": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
@@ -1829,5 +1832,5 @@
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T08:15:29Z"
+"maj": "2026-12-04T08:30:31Z"
 }
