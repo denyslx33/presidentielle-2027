@@ -2,15 +2,61 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: “Une élection [de Marine Le Pen] provoquerait des convulsions du corps social et des réactions insurrectionnelles”, pressent Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-une-election-de-marine-le-pen-provoquerait-des-convulsions-du-corps-social-et-des-reactions-insurrectionnelles-pressent-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres_VN-202612040295.html",
+"d": "2026-12-04T07:57:39Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Annulation de la reconnaissance de la Palestine en cas d'élection: \"Marine Le Pen tourne le dos à la ligne historique de la France\", réagit Jean-Noël Barrot, ministre des Affaires étrangères",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-annulation-de-la-reconnaissance-de-la-palestine-en-cas-d-election-marine-le-pen-tourne-le-dos-a-la-ligne-historique-de-la-france-reagit-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040290.html",
+"d": "2026-12-04T07:53:31Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027: Jordan Bardella chahuté en Guadeloupe, Marine Le Pen cible LFI qu'elle accuse d'entretenir une \"stratégie de la tension\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
-"d": "2026-12-04T07:29:09Z",
+"d": "2026-12-04T07:52:02Z",
 "qui": [
 "lepen"
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "\"Le quinquennat le plus raté de la cinquième République\": le ministre des Affaires étrangères \"n'accepte pas\" les propos d'Édouard Philippe, candidat à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/horizons/video-le-quinquennat-le-plus-rate-de-la-cinquieme-republique-le-ministre-des-affaires-etrangeres-n-accepte-pas-les-propos-d-edouard-philippe-candidat-a-l-election-presidentielle_VN-202612040282.html",
+"d": "2026-12-04T07:50:11Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"J'étais affligé\": le ministre des Affaires étrangères répond aux propos sur l'Ukraine tenus par Teddy Riner, candidat à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-etais-afflige-le-ministre-des-affaires-etrangeres-repond-aux-propos-sur-l-ukraine-tenus-par-teddy-riner-candidat-a-l-election-presidentielle_VN-202612040278.html",
+"d": "2026-12-04T07:48:56Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Budget 2027 : la majorité sénatoriale s’entend avec le RN pour restreindre l’aide médicale d’Etat",
+"s": "Libération",
+"u": "https://www.liberation.fr/economie/budget-2027-la-majorite-senatoriale-sentend-avec-le-rn-pour-restreindre-laide-medicale-detat-20261204_ZE2ZATKIZJGYBL2ENNWL6IDGCU/",
+"d": "2026-12-04T07:45:24Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1767,69 +1813,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Dépenses publiques: \"L'année blanche, n'importe quel gamin de CM1 est capable de le faire\", estime Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-depenses-publiques-l-annee-blanche-n-importe-quel-gamin-de-cm1-est-capable-de-le-faire-estime-marine-le-pen_VN-202612020494.html",
-"d": "2026-12-02T12:14:48Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Sébastien Chenu annonce avoir saisi la justice à la suite du dîner organisé par Gérard Larcher lundi soir",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T12:10:36Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « La réforme des retraites du RN, du pipeau », estime Bruno Retailleau",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-attendus-par-lorganisation-professionnelle-france-industrie-02-12-2026-LAXEKEDG6JHR7L4QSCTWHRKPSE.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"retailleau"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "« Propositions dangereuses » : Jean-Noël Barrot accuse Jean-Luc Mélenchon et Marine Le Pen de vouloir « faire sortir » la France de l’Otan",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/propositions-dangereuses-jean-noel-barrot-accuse-jean-luc-melenchon-et-marine-le-pen-de-vouloir-faire-sortir-la-france-de-lotan-02-12-2026-ML4C3V242JFWFOHQVW2BCNUXAE.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : qui a payé le dîner avec Philippe, Retailleau, Lisnard et Attal au Sénat ? « C’est moi » assure Gérard Larcher",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-a-paye-le-diner-avec-philippe-retailleau-lisnard-et-attal-au-senat-cest-moi-assure-gerard-larcher-02-12-2026-IA6PHBNJCVBB5NW4GLWHJ7H6Y4.php",
-"d": "2026-12-02T12:00:00Z",
-"qui": [
-"attal",
-"lisnard",
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 10,
-"Libération": 17,
+"Libération": 18,
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 44,
 "RFI": 7
 },
-"maj": "2026-12-04T07:45:30Z"
+"maj": "2026-12-04T08:00:30Z"
 }
