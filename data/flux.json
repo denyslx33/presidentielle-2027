@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Taxation de l'IA: vif échange entre Gabriel Attal et Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-taxation-de-l-ia-vif-echange-entre-gabriel-attal-et-raphael-glucksmann_VN-202612040651.html",
+"d": "2026-12-04T16:12:51Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
+"t": "Reconnaissance faciale: \"Je n'ai pas envie de vivre dans un pays où tout le monde serait filmé en permanence\", déclare Édouard Philippe mais le candidat Horizons n'est pas contre un usage ponctuel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-je-n-ai-pas-envie-de-vivre-dans-un-pays-ou-tout-le-monde-serait-filme-en-permanence-declare-edouard-philippe-mais-le-candidat-horizons-n-est-pas-contre-un-usage-ponctuel_VN-202612040645.html",
+"d": "2026-12-04T16:08:38Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Marine Le Pen chez Giorgia Meloni dimanche: ce qui les rapproche, ce qui les divise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/extreme-droite/video-marine-le-pen-chez-giorgia-meloni-dimanche-ce-qui-les-rapproche-ce-qui-les-divise_VN-202612040644.html",
+"d": "2026-12-04T16:05:55Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "\"Franc-Jeu\". Avec Édouard Philippe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -243,7 +271,7 @@
 ]
 },
 {
-"t": "Enquête sur les campagnes électorales du RN : Axel Loustau, ancien proche de Marine Le Pen, mis en examen",
+"t": "Enquête sur les campagnes électorales du RN : Axel Loustau et Frédéric Chatillon, anciens proches de Marine Le Pen, mis en examen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/enquete-sur-les-campagnes-electorales-du-rn-deux-anciens-proches-de-marine-le-pen-presentes-a-la-justice-04-12-2026-MDMWYIT535FTHOG2CWBNBJ3KUM.php",
 "d": "2026-12-04T12:00:00Z",
@@ -1793,36 +1821,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Max Brisson, sénateur LR soutien de Bruno Retailleau: \"Entre Marine Le Pen et Édouard Philippe, en ce qui me concerne, je voterai Édouard Philippe\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-max-brisson-senateur-lr-soutien-de-bruno-retailleau-entre-marine-le-pen-et-edouard-philippe-en-ce-qui-me-concerne-je-voterai-edouard-philippe_VN-202612020850.html",
-"d": "2026-12-02T19:08:18Z",
-"qui": [
-"lepen",
-"philippe",
-"retailleau"
-]
-},
-{
-"t": "Propos d'Emmanuel Macron sur la présidentielle 2032: Thomas Ménagé, député RN, dénonce un \"petit doigt d'honneur, une provocation\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-d-emmanuel-macron-sur-la-presidentielle-2032-thomas-menage-depute-rn-denonce-un-petit-doigt-d-honneur-une-provocation_VN-202612020846.html",
-"d": "2026-12-02T19:06:02Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-02T19:05:49Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1832,12 +1830,12 @@
 "Le Figaro": 7,
 "Le Parisien": 45,
 "20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 17,
+"Ouest-France": 0,
+"BFMTV": 20,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-04T16:00:33Z"
+"maj": "2026-12-04T16:15:30Z"
 }
