@@ -55,6 +55,13 @@ def main():
     root = ET.fromstring(data)
     now = dt.datetime.now(PARIS)
     trouves = []
+    if TEST:
+        from collections import Counter
+        ids = Counter(p.get('channel', '') for p in root.iter('programme'))
+        print('CHAINES', {k: (v, chaine(k)) for k, v in ids.items()})
+        for p in root.iter('programme'):
+            if chaine(p.get('channel', '')) in ('BFMTV', 'LCI', 'franceinfo', 'France 2') and p.get('start', '')[:8] == (now + dt.timedelta(days=1)).strftime('%Y%m%d'):
+                print('EX', p.get('channel'), p.get('start', '')[8:12], (p.findtext('title') or '')[:50], '|', (p.findtext('desc') or '')[:120].replace('\n', ' '))
     for p in root.iter('programme'):
         ch = chaine(p.get('channel', ''))
         if not ch:
