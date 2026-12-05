@@ -5,9 +5,19 @@
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T18:57:56Z",
+"d": "2026-12-05T19:13:16Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle: \"Il y a un climat de violence qui est absolument abominable et à condamner\", déclare Florence Portelli, vice-présidente des LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
+"d": "2026-12-05T19:01:16Z",
+"qui": [],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -33,6 +43,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-eric-zemmour-chahute-lors-d-un-deplacement-sur-le-marche-de-noel-d-amiens_AP-202612050384.html",
 "d": "2026-12-05T18:46:03Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Éric Zemmour a été chahuté lors d'un déplacement à Amiens ce samedi",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-eric-zemmour-a-ete-chahute-lors-d-un-deplacement-a-amiens-ce-samedi_VN-202612050388.html",
+"d": "2026-12-05T18:44:20Z",
 "qui": [
 "zemmour"
 ]
@@ -74,15 +93,11 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon critique David Lisnard au Havre, Eric Zemmour chahuté à Amiens : suivez le week-end de campagne",
+"t": "EN DIRECT, présidentielle 2027 | Marine Le Pen dit « avoir besoin et envie de parler avec Giorgia Meloni » pour justifier sa présence à Rome, peu après avoir écarté tout déplacement à l’étranger pendant sa campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
 "d": "2026-12-05T18:16:45Z",
-"qui": [
-"lisnard",
-"melenchon",
-"zemmour"
-]
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : le candidat d’extrême droite Éric Zemmour, chahuté lors d’un déplacement à Amiens, se réfugie dans la cathédrale",
@@ -1826,22 +1841,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle : David Lisnard sera le prochain invité de « L’Heure de vérité », jeudi 10 décembre, sur France 2",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T17:02:26Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027. Certains croient toujours à une primaire, d’autres ont tourné la page : droite et centre dans l’impasse",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-certains-croient-toujours-a-une-primaire-dautres-ont-tourne-la-page-droite-et-centre-dans-limpasse-f43d1834-ef1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T16:50:48Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1850,7 +1849,7 @@
 "Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 46,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 1,
 "BFMTV": 29,
 "France 24": 3,
@@ -1858,5 +1857,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T19:00:29Z"
+"maj": "2026-12-05T19:15:28Z"
 }
