@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T19:45:17Z",
+"d": "2026-12-05T19:54:13Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -58,21 +58,21 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Bruno Retailleau évoque un “risque démocratique” concernant les dates du scrutin",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T18:41:26Z",
-"qui": [
-"retailleau"
-]
-},
-{
 "t": "Présidentielle 2027: Bruno Retailleau, candidat LR à l'élection, saisit le Conseil constitutionnel pour changer les dates du vote",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-bruno-retailleau-candidat-lr-a-l-election-saisit-le-conseil-constitutionnel-pour-changer-les-dates-du-vote_VN-202612050379.html",
 "d": "2026-12-05T18:29:27Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Éric Zemmour chahuté lors d'un déplacement à Amiens",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
+"d": "2026-12-05T18:26:15Z",
+"qui": [
+"zemmour"
 ]
 },
 {
@@ -119,7 +119,7 @@
 ]
 },
 {
-"t": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
+"t": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
 "d": "2026-12-05T18:09:28Z",
@@ -1852,11 +1852,11 @@
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 29,
+"BFMTV": 27,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T19:45:29Z"
+"maj": "2026-12-05T19:56:25Z"
 }
