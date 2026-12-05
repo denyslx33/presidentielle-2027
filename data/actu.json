@@ -4,6 +4,18 @@
   {
    "date": "2026-12-05",
    "qui": [
+    "melenchon",
+    "philippe"
+   ],
+   "texte": "« Édouard Philippe n’a pas encore disparu du tableau ! » : en meeting au Havre, Jean-Luc Mélenchon veut sonner « l’état d’alerte électoral »",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/edouard-philippe-na-pas-encore-disparu-du-tableau-en-meeting-au-havre-jean-luc-melenchon-veut-sonner-letat-dalerte-electoral-05-12-2026-6BBJZHVDEVCATMI6UGL4FZEPKA.php",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
     "retailleau"
    ],
    "texte": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
@@ -557,13 +569,6 @@
    "texte": "Marine Le Pen se rendra dimanche 6 décembre à Rome pour participer à un événement du parti de Giorgia Meloni.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [],
-   "texte": "Bruno Le Maire annonce qu'il ne sera pas candidat à l'élection présidentielle.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6"
   }
  ]
 }
