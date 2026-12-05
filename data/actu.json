@@ -4,6 +4,17 @@
   {
    "date": "2026-12-05",
    "qui": [
+    "retailleau"
+   ],
+   "texte": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
     "retailleau",
     "lisnard"
    ],
@@ -556,16 +567,6 @@
    "texte": "Sébastien Chenu (RN) annonce saisir la justice après le dîner organisé au Sénat avec les candidats de la droite et du centre. Gérard Larcher assure l'avoir réglé personnellement.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/parlement/presidentielle-2027-gerard-larcher-assure-avoir-personnellement-regle-le-diner-au-senat-avec-les-candidats-de-la-droite-et-du-centre_AD-202612020508.html"
-  },
-  {
-   "date": "2026-12-02",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Jean-Philippe Tanguy (RN) annonce saisir la justice après une note de l'entourage du ministre du Travail sur la réforme des retraites du RN.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/note-de-lentourage-du-ministre-du-travail-sur-la-reforme-des-retraites-du-rn-jean-philippe-tanguy-annonce-saisir-la-justice-20261202_NSS6U3L3OND2PDEMVRQHA2YRZU/",
-   "parti": true
   }
  ]
 }
