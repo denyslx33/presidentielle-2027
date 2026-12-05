@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T20:30:10Z",
+"d": "2026-12-05T20:40:54Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -629,6 +629,15 @@
 "qui": [
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Ça manque un peu de finesse »... Marine Le Pen déplore le « côté un peu lourd » d’anciens tweets de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-manque-un-peu-de-finesse-marine-le-pen-deplore-le-cote-un-peu-lourd-danciens-tweets-de-david-lisnard-05-12-2026-R3FENNZTQZHDVBCKXZ6WQAMKH4.php",
+"d": "2026-12-05T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1834,15 +1843,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "ENQUÊTE. « Vieil ami de l’Azerbaïdjan »... puis allié de l’Arménie : ces missions que Dominique de Villepin a effectuées dans le Caucase",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/enquete-vieil-ami-de-lazerbaidjan-puis-allie-de-larmenie-ces-missions-que-dominique-de-villepin-a-effectuees-dans-le-caucase-92ff2780-ecae-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T17:12:43Z",
-"qui": [
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1859,5 +1859,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T20:30:36Z"
+"maj": "2026-12-05T20:45:29Z"
 }
