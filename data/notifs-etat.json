@@ -103,8 +103,8 @@
 },
 "melenchon": {
 "d": "2026-12-05",
-"n": 2,
-"t": "2026-12-05T11:00+01:00",
+"n": 3,
+"t": "2026-12-05T14:15+01:00",
 "w": [
 [
 "distance",
@@ -119,6 +119,14 @@
 "havre",
 "ligne",
 "meeting"
+],
+[
+"campagne",
+"derniers",
+"direct",
+"evenements",
+"meetings",
+"suivez"
 ]
 ]
 },
