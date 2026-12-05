@@ -11,6 +11,15 @@
 ]
 },
 {
+"t": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
+"d": "2026-12-05T17:09:37Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -1824,16 +1833,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Des tags à connotation fasciste découverts à l’extérieur de la salle qui accueillait un meeting de la France insoumise à Saint-Brieuc",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/la-france-insoumise/des-tags-a-connotation-fasciste-decouverts-a-lexterieur-de-la-salle-qui-accueillait-un-meeting-de-la-france-insoumise-a-saint-brieuc-420a8972-ef07-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T12:45:04Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1850,5 +1849,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T17:10:58Z"
+"maj": "2026-12-05T17:15:30Z"
 }
