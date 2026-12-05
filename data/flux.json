@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "BFMTV interrompt le discours de Jean-Luc Mélenchon après ses attaques contre la chaîne",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T21:30:06Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T21:11:09Z",
+"d": "2026-12-05T21:14:13Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -92,21 +101,21 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Bruno Retailleau évoque un \"risque démocratique\" concernant les dates du scrutin",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
+"d": "2026-12-05T18:41:26Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027: Bruno Retailleau, candidat LR à l'élection, saisit le Conseil constitutionnel pour changer les dates du vote",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-bruno-retailleau-candidat-lr-a-l-election-saisit-le-conseil-constitutionnel-pour-changer-les-dates-du-vote_VN-202612050379.html",
 "d": "2026-12-05T18:29:27Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Éric Zemmour chahuté lors d'un déplacement à Amiens",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T18:26:15Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -658,6 +667,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Marine Le Pen annonce qu’elle ne se représentera plus à l’élection présidentielle en cas de défaite en 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php",
+"d": "2026-12-05T12:00:00Z",
+"qui": []
 },
 {
 "t": "Dans l’œil du dessinateur Frap. Christelle Morançais prête à lâcher Édouard Philippe",
@@ -1830,20 +1846,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-finalement-pas-de-meeting-dans-le-secteur-de-saint-nazaire-pour-le-duo-lalanne-dieudonne-fecfc98c-ef3e-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-03T18:15:03Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
-"d": "2026-12-03T18:09:27Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : «Avec des amis comme ça…», Morançais, Bellamy, Portelli, ces soutiens fidèles mais sceptiques",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
-"d": "2026-12-03T18:05:45Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1854,11 +1856,11 @@
 "Le Parisien": 46,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 28,
+"BFMTV": 29,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T21:15:29Z"
+"maj": "2026-12-05T21:30:31Z"
 }
