@@ -4,6 +4,17 @@
   {
    "date": "2026-12-05",
    "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
     "glucksmann",
     "melenchon"
    ],
@@ -553,16 +564,6 @@
    "texte": "Bruno Le Maire annonce qu'il ne sera pas candidat à l'élection présidentielle.",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [
-    "melenchon",
-    "tondelier"
-   ],
-   "texte": "L'accord entre Les Écologistes et La France insoumise, paraphé le 1er décembre, porte notamment sur une coalition gouvernementale, les candidatures aux législatives et l'Ukraine.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/decryptage/il-a-ete-paraphe-mardi-apres-douze-jours-de-travail-ce-que-contient-laccord-des-ecologistes-avec-la-france-insoumise-ecee3a8a-ed65-11f1-abac-4b71c6510ef6"
   }
  ]
 }
