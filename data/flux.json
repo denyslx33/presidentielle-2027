@@ -2,22 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T20:55:41Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Jordan Bardella pris à partie en Guadeloupe: \"Je n'ai fait preuve d'aucune violence\", assure Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-je-n-ai-fait-preuve-d-aucune-violence-assure-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050430.html",
+"d": "2026-12-05T20:48:48Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Jordan Bardella pris à partie en Guadeloupe: \"Oui, il y a eu un guet-apens\", estime Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-jordan-bardella-pris-a-partie-en-guadeloupe-oui-il-y-a-eu-un-guet-apens-estime-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050426.html",
 "d": "2026-12-05T20:46:42Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T20:45:21Z",
-"qui": [
-"lepen",
-"lisnard"
 ]
 },
 {
@@ -1834,15 +1843,6 @@
 "u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-avec-des-amis-comme-ca-morancais-bellamy-portelli-ces-soutiens-fideles-mais-sceptiques-20261203",
 "d": "2026-12-03T18:05:45Z",
 "qui": []
-},
-{
-"t": "Deuxième mandat d'Emmanuel Macron \"le plus raté\" de la Ve République selon Édouard Philippe: \"Il y a trois ans d'impuissance\", observe Sylvain Berrios, député Horizons",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-deuxieme-mandat-d-emmanuel-macron-le-plus-rate-de-la-ve-republique-selon-edouard-philippe-il-y-a-trois-ans-d-impuissance-observe-sylvain-berrios-depute-horizons_VN-202612030768.html",
-"d": "2026-12-03T18:03:49Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1859,5 +1859,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T20:50:42Z"
+"maj": "2026-12-05T21:00:29Z"
 }
