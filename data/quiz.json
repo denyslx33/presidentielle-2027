@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-05",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2184,6 +2184,25 @@
    "exp": "Le principe de précaution figure dans la Charte de l'environnement, intégrée à la Constitution en 2005. Il impose aux autorités de prendre des mesures pour éviter un dommage grave à l'environnement, même quand le risque n'est pas encore scientifiquement certain.",
    "axe": [
     "eco2",
+    1
+   ]
+  },
+  {
+   "theme": "Europe et international",
+   "q": "Il faut mettre en pause les règles européennes sur l'intelligence artificielle et la protection des données (RGPD).",
+   "pos": {
+    "retailleau": 1
+   },
+   "src": {
+    "retailleau": "Mettre en pause le règlement européen sur l'IA et le RGPD pour entraîner les modèles"
+   },
+   "srcu": {
+    "retailleau": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reglementation-etouffe-l-innovation-bruno-retailleau-candidat-lr-veut-mettre-en-pause-l-ia-act-et-le-rgpd-pour-entrainer-les-modeles_VN-202612040575.html"
+   },
+   "id": "q127",
+   "exp": "L'Union européenne encadre l'intelligence artificielle par un règlement adopté en 2024 (AI Act), appliqué par étapes. Le RGPD, en vigueur depuis 2018, fixe les règles d'utilisation des données personnelles, y compris pour entraîner des modèles d'IA.",
+   "axe": [
+    "eco",
     1
    ]
   }
