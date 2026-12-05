@@ -1961,13 +1961,18 @@
    "theme": "Institutions",
    "q": "Le droit de vote doit être ouvert dès 16 ans.",
    "pos": {
-    "villepin": 1
+    "villepin": 1,
+    "melenchon": 1
    },
    "src": {
-    "villepin": "Abaisser l'âge du vote à 16 ans"
+    "villepin": "Abaisser l'âge du vote à 16 ans",
+    "melenchon": "Droit de vote à 16 ans"
    },
    "id": "q113",
-   "exp": "Le droit de vote est fixé à 18 ans depuis 1974. Il s'agirait de l'ouvrir dès 16 ans, comme en Autriche."
+   "exp": "Le droit de vote est fixé à 18 ans depuis 1974. Il s'agirait de l'ouvrir dès 16 ans, comme en Autriche.",
+   "srcu": {
+    "melenchon": "https://www.20minutes.fr/politique/4268010-20261205-direct-presidentielle-2027-philippe-doit-defendre-themes-droite-sociale-selon-darmanin"
+   }
   },
   {
    "theme": "Institutions",
