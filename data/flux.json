@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T18:12:48Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-05T18:11:17Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
+"d": "2026-12-05T18:09:28Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale » afin d’accèder au second tour de l’élection présidentielle",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/video/2026/12/05/video-presidentielle-2027-jean-luc-melenchon-appelle-lfi-a-elargir-sa-base-electorale-afin-d-acceder-au-second-tour-de-l-election-presidentielle_6818586_823448.html",
+"d": "2026-12-05T18:09:25Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -20,15 +57,6 @@
 "lisnard",
 "melenchon",
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T17:49:09Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1463,15 +1491,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-04T06:32:48Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -1816,42 +1835,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
-"d": "2026-12-03T14:00:09Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Des propos misogynes et orduriers\" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T13:52:12Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 13,
-"Libération": 19,
+"Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 2,
-"BFMTV": 26,
+"BFMTV": 27,
 "France 24": 3,
 "La Croix": 17,
-"LCP": 40,
+"LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T18:00:29Z"
+"maj": "2026-12-05T18:15:29Z"
 }
