@@ -5,10 +5,28 @@
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T22:24:36Z",
+"d": "2026-12-05T22:40:04Z",
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "Canon français: \"Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non\", déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-canon-francais-est-ce-qu-on-doit-interdire-ce-type-de-banquet-bien-evidemment-que-non-declare-jean-charles-orsucci-porte-parole-de-gabriel-attal_VN-202612050463.html",
+"d": "2026-12-05T22:34:19Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Éric Zemmour chahuté à Amiens: \"Ces choses-là ont toujours existé\", raconte Benjamin Lucas-Lundy, député Écologiste et Social",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-eric-zemmour-chahute-a-amiens-ces-choses-la-ont-toujours-existe-raconte-benjamin-lucas-lundy-depute-ecologiste-et-social_VN-202612050461.html",
+"d": "2026-12-05T22:32:49Z",
+"qui": [
+"zemmour"
 ]
 },
 {
@@ -1828,26 +1846,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Refus de mariage : l’Association des maires de France divisée après le soutien de son président, David Lisnard, à Robert Ménard",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
-"d": "2026-12-03T19:36:57Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Si le RN gagne, je ne suis pas certain qu'il restera grand-chose de la droite traditionnelle\", admet Julien Aubert, vice-président de LR",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-si-le-rn-gagne-je-ne-suis-pas-certain-qu-il-restera-grand-chose-de-la-droite-traditionnelle-admet-julien-aubert-vice-president-de-lr_8313237.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T19:21:54Z",
-"qui": [],
-"camp": [
-"lepen",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1864,5 +1862,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-05T22:30:28Z"
+"maj": "2026-12-05T22:45:29Z"
 }
