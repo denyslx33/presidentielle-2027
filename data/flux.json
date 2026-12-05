@@ -5,8 +5,25 @@
 "t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T05:03:30Z",
+"d": "2026-12-05T05:15:30Z",
 "qui": []
+},
+{
+"t": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html",
+"d": "2026-12-05T05:08:56Z",
+"qui": []
+},
+{
+"t": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+"d": "2026-12-05T05:00:51Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
 },
 {
 "t": "Glucksmann en meeting, Hollande en embuscade",
@@ -1799,29 +1816,10 @@
 "u": "https://www.20minutes.fr/politique/4267491-20261203-presidentielle-2027-mandat-plus-rate-ve-republique-philippe-etrille-macron?at_medium=display&at_campaign=149",
 "d": "2026-12-03T06:45:36Z",
 "qui": []
-},
-{
-"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - \"Le quinquennat le plus raté\":  Édouard Philippe désigne Emmanuel Macron comme le pire président de la Ve République",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-le-quinquennat-le-plus-rate-edouard-philippe-designe-emmanuel-macron-comme-le-pire-president-de-la-ve-republique_VN-202612030176.html",
-"d": "2026-12-03T06:15:41Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "\"Il y a une forme de pragmatisme\" : comment Marine Tondelier s'est résolue à rallier LFI malgré son passif avec Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T05:31:36Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
 "Libération": 18,
 "Le Figaro": 7,
@@ -1834,5 +1832,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T05:03:30Z"
+"maj": "2026-12-05T05:15:30Z"
 }
