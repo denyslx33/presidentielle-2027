@@ -5,8 +5,39 @@
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T16:59:58Z",
+"d": "2026-12-05T17:10:03Z",
 "qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-05T17:06:47Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: Jean-Luc Mélenchon estime \"qu'il fait bon d'être bousculé par les siens\", après l'appel de Mathilde Panot à convaincre les grands-parents de voter LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/presidentielle-jean-luc-melenchon-estime-qu-il-fait-bon-d-etre-bouscule-par-les-siens-apres-l-appel-de-mathilde-panot-a-convaincre-les-grands-parents-de-voter-lfi_AV-202612050349.html",
+"d": "2026-12-05T17:06:47Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
+"d": "2026-12-05T17:00:37Z",
+"qui": [
+"lisnard",
+"retailleau"
+],
+"camp": [
 "melenchon"
 ]
 },
@@ -125,15 +156,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-la-crise-ecologique-est-premiere-tout-le-reste-en-depend-affirme-jean-luc-melenchon_VN-202612050319.html",
 "d": "2026-12-05T15:36:53Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-05T15:36:31Z",
 "qui": [
 "melenchon"
 ]
@@ -1812,24 +1834,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "ÉDITO. Emmanuel Macron battrait-il Marine Le Pen une troisième fois ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/edito-emmanuel-macron-battrait-il-marine-le-pen-une-troisieme-fois_8312679.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T12:37:36Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
-"d": "2026-12-03T12:33:27Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1840,11 +1844,11 @@
 "Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T17:00:29Z"
+"maj": "2026-12-05T17:10:58Z"
 }
