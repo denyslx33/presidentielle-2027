@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : le candidat LFI Jean-Luc Mélenchon, renforcé par l'accord trouvé avec les Ecologistes, tient un meeting au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T14:06:42Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -11,16 +20,6 @@
 ],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T13:43:31Z",
-"qui": [
-"melenchon",
-"philippe"
 ]
 },
 {
@@ -187,14 +186,13 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : suivez les meetings de Jean-Luc Mélenchon, Raphaël Glucksmann, Fabien Roussel, et les derniers événements de la campagne",
+"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon va débuter son meeting au Havre, terre d’Edouard Philippe",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html",
 "d": "2026-12-05T11:02:49Z",
 "qui": [
-"glucksmann",
 "melenchon",
-"roussel"
+"philippe"
 ]
 },
 {
@@ -1844,5 +1842,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T14:00:29Z"
+"maj": "2026-12-05T14:15:29Z"
 }
