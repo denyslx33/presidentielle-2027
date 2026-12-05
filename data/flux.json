@@ -5,10 +5,21 @@
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T22:40:04Z",
+"d": "2026-12-05T22:55:15Z",
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+"d": "2026-12-05T22:41:52Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -1837,15 +1848,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
-"d": "2026-12-03T20:04:30Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1862,5 +1864,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-05T22:45:29Z"
+"maj": "2026-12-05T23:00:28Z"
 }
