@@ -2,13 +2,39 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
+"d": "2026-12-05T23:15:31Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T23:11:04Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T23:00:26Z",
+"d": "2026-12-05T23:10:58Z",
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
+"d": "2026-12-05T23:00:58Z",
+"qui": [],
+"camp": [
+"glucksmann"
 ]
 },
 {
@@ -38,6 +64,15 @@
 "d": "2026-12-05T22:32:49Z",
 "qui": [
 "zemmour"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-05T22:19:42Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -217,15 +252,6 @@
 "d": "2026-12-05T18:15:40Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-05T18:11:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1821,33 +1847,6 @@
 "riner",
 "roussel"
 ]
-},
-{
-"t": "LE FORUM BFMTV - Banquet du Canon français: \"Ça prouve le manque de réflexion et la détresse du garçon\", réagit Rémi, agent immobilier, à la proposition de Raphaël Glucksmann de créer ses propres banquets festifs",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-le-forum-bfmtv-banquet-du-canon-francais-ca-prouve-le-manque-de-reflexion-et-la-detresse-du-garcon-reagit-remi-agent-immobilier-a-la-proposition-de-raphael-glucksmann-de-creer-ses-propres-banquets-festifs_VN-202612030915.html",
-"d": "2026-12-03T21:20:47Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
-"d": "2026-12-03T21:04:54Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T21:02:59Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1855,14 +1854,14 @@
 "franceinfo": 14,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 2,
-"BFMTV": 26,
+"BFMTV": 25,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-05T23:05:35Z"
+"maj": "2026-12-05T23:15:31Z"
 }
