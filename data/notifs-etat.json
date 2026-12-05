@@ -102,20 +102,15 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-04",
-"n": 2,
-"t": "2026-12-04T14:45+01:00",
+"d": "2026-12-05",
+"n": 1,
+"t": "2026-12-05T08:00+01:00",
 "w": [
-[],
 [
-"attentat",
-"bossio",
-"hommage",
-"marche",
-"paris",
-"pengo",
-"trappes",
-"wangi"
+"distance",
+"gauche",
+"havre",
+"paris"
 ]
 ]
 },
@@ -137,21 +132,15 @@
 ]
 },
 "glucksmann": {
-"d": "2026-12-04",
-"n": 2,
-"t": "2026-12-04T19:28+01:00",
+"d": "2026-12-05",
+"n": 1,
+"t": "2026-12-05T08:00+01:00",
 "w": [
 [
-"attaquerons",
-"capitalisme",
-"nouveau"
-],
-[
-"double",
-"grand",
-"guise",
-"meeting",
-"quitte"
+"distance",
+"gauche",
+"havre",
+"paris"
 ]
 ]
 },
