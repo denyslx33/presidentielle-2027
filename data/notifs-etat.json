@@ -151,8 +151,8 @@
 },
 "retailleau": {
 "d": "2026-12-05",
-"n": 2,
-"t": "2026-12-05T16:00+01:00",
+"n": 3,
+"t": "2026-12-05T19:53+01:00",
 "w": [
 [
 "conseil",
@@ -160,7 +160,15 @@
 "dates",
 "saisit"
 ],
-[]
+[],
+[
+"arnault",
+"demission",
+"depute",
+"deranque",
+"quentin",
+"reclament"
+]
 ]
 },
 "glucksmann": {
