@@ -2,22 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T13:15:33Z",
+"qui": [
+"melenchon",
+"philippe"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
 "d": "2026-12-05T13:10:13Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T13:07:58Z",
-"qui": [
-"melenchon",
-"philippe"
 ]
 },
 {
@@ -165,6 +165,16 @@
 "d": "2026-12-05T12:00:00Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : suivez le meeting de Jean-Luc Mélenchon au Havre sur les terres d'Édouard Philippe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-suivez-le-meeting-de-jean-luc-melenchon-au-havre-sur-les-terres-dedouard-philippe-05-12-2026-LCGSR4EQBNGQ3I4S45GSCX7N7A.php",
+"d": "2026-12-05T12:00:00Z",
+"qui": [
+"melenchon",
+"philippe"
 ]
 },
 {
@@ -1818,16 +1828,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" en vue de la présidentielle, insiste la députée LFI Mathilde Panot après des critiques",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T10:21:46Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1835,7 +1835,7 @@
 "franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 43,
+"Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 1,
 "BFMTV": 11,
@@ -1844,5 +1844,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T13:15:29Z"
+"maj": "2026-12-05T13:30:29Z"
 }
