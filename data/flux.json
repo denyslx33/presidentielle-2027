@@ -2,10 +2,57 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : meeting de Mélenchon au Havre… Le résumé de ce samedi 5 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-05T15:56:20Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon, candidat insoumis à la présidentielle, réitère \"qu'il faut augmenter le Smic et les salaires\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-candidat-insoumis-a-la-presidentielle-reitere-qu-il-faut-augmenter-le-smic-et-les-salaires_VN-202612050327.html",
+"d": "2026-12-05T15:54:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T15:38:45Z",
+"d": "2026-12-05T15:50:21Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-a-elargir-la-base-electorale-de-lfi_VN-202612050326.html",
+"d": "2026-12-05T15:50:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T15:46:42Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "\"Il faut tourner la page\" du nucléaire, pour Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-tourner-la-page-du-nucleaire-pour-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050323.html",
+"d": "2026-12-05T15:44:58Z",
 "qui": [
 "melenchon"
 ]
@@ -58,17 +105,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Mme Le Pen et Monsieur Lisnard\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T15:26:36Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
-},
-{
 "t": "Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, pointe \"un alignement entre madame Le Pen et monsieur Lisnard\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-pointe-un-alignement-entre-madame-le-pen-et-monsieur-lisnard_VN-202612050315.html",
@@ -98,16 +134,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : meeting de Mélenchon au Havre, Villepin tacle Lisnard",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-05T15:04:58Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
 "t": "\"Soyez vigilants face aux ingérences étrangères\": l'appel de Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, à ses militants",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-soyez-vigilants-face-aux-ingerences-etrangeres-l-appel-de-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-a-ses-militants_VN-202612050311.html",
@@ -117,13 +143,11 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon attaque David Lisnard et Marine Le Pen, figures du « fanatisme du marché » et du « négationnisme écologique »",
+"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon au Havre : « L’alerte écologique doit retentir en vous comme une alarme permanente »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
 "d": "2026-12-05T15:00:49Z",
 "qui": [
-"lepen",
-"lisnard",
 "melenchon"
 ]
 },
@@ -195,7 +219,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à Lyon, Mathilde Panot démine la polémique sur le chantage au vote auprès des grands-parents",
+"t": "Présidentielle 2027 : à Lyon, Mathilde Panot cherche à déminer la polémique sur le chantage au vote auprès des grands-parents",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-lyon-mathilde-panot-demine-la-polemique-sur-le-chantage-au-vote-aupres-des-grands-parents-20261205_VPE25XIYFBAWFDKMEUI5TWNK6A/",
 "d": "2026-12-05T13:07:38Z",
@@ -439,7 +463,7 @@
 ]
 },
 {
-"t": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+"t": "Bruno Retailleau saisit le Conseil constitutionnel au sujet des dates de la présidentielle, dont le second tour est fixé au lendemain du 1er-Mai",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-05T08:12:53Z",
@@ -1803,36 +1827,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "« Je n’irai plus te voir à Noël » : Mathilde Panot défend son idée pour « convaincre » de voter Mélenchon, un député RN veut saisir la justice",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/je-nirai-plus-te-voir-a-noel-critiquee-mathilde-panot-defend-son-idee-pour-convaincre-parents-et-grands-parents-de-voter-melenchon-03-12-2026-4EZLXPAZV5D5ZH7S4HRRBH2OYU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard vise les 200 000 adhérents d’ici la fin d’année",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-vise-les-200-000-adherents-dici-la-fin-dannee-03-12-2026-VYNJ7OJJQFHVNIJGDJARXCG6WU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : le président du Medef Patrick Martin salue la « philosophie » libérale de David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-president-du-medef-patrick-martin-salue-la-philosophie-liberale-de-david-lisnard-03-12-2026-GRYEMOZQHNCSRPLRKGRJC2B2D4.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1843,11 +1837,11 @@
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 3,
+"BFMTV": 22,
+"France 24": "erreur: HTTPError",
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T15:45:28Z"
+"maj": "2026-12-05T16:00:29Z"
 }
