@@ -2,22 +2,39 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T21:54:20Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T21:53:14Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
+"d": "2026-12-05T21:49:09Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : BFMTV interrompt le discours de Jean-Luc Mélenchon au Havre après ses attaques contre la chaîne",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-05T21:40:58Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T21:37:35Z",
-"qui": [
-"lepen",
-"lisnard"
 ]
 },
 {
@@ -1831,25 +1848,6 @@
 "lepen",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : le ralliement de Karim Bouamrane à Raphaël Glucksmann, une portée plus symbolique qu’électorale",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
-"d": "2026-12-03T19:00:09Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
-"d": "2026-12-03T18:57:42Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1859,12 +1857,12 @@
 "Le Figaro": 7,
 "Le Parisien": 47,
 "20 Minutes": 8,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 28,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
-"RFI": 5
+"RFI": 6
 },
-"maj": "2026-12-05T21:45:30Z"
+"maj": "2026-12-05T22:00:29Z"
 }
