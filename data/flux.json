@@ -2,13 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
+"d": "2026-12-05T16:11:19Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Face à \"une France en récession\", Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, \"veut relancer une consommation populaire”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-face-a-une-france-en-recession-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-veut-relancer-une-consommation-populaire_VN-202612050331.html",
+"d": "2026-12-05T16:09:21Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T16:02:44Z",
+"d": "2026-12-05T16:08:46Z",
 "qui": [
 "lepen",
 "lisnard",
+"melenchon"
+]
+},
+{
+"t": "\"On est au seuil d’une guerre généralisée\", observe Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-au-seuil-d-une-guerre-generalisee-observe-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050330.html",
+"d": "2026-12-05T16:04:13Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -26,15 +53,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-candidat-insoumis-a-la-presidentielle-reitere-qu-il-faut-augmenter-le-smic-et-les-salaires_VN-202612050327.html",
 "d": "2026-12-05T15:54:17Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T15:50:21Z",
 "qui": [
 "melenchon"
 ]
@@ -1807,26 +1825,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "« Il s’était engagé de toutes ses forces dans la dernière campagne municipale » : décès de l’ancien sénateur LR du Var Michel Bonnus",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/il-setait-engage-de-toutes-ses-forces-dans-la-derniere-campagne-municipale-deces-de-lancien-senateur-lr-du-var-michel-bonnus-03-12-2026-PLGH6UXVUNFUNOOGLLINFQHQZU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : la question du droit de vote à 16 ans vient bousculer la campagne, LFI s’apprête à déposer une proposition de loi",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-question-du-droit-de-vote-a-16-ans-vient-bousculer-la-campagne-lfi-sapprete-a-deposer-une-proposition-de-loi-03-12-2026-W73E4JCIABHCZM4X5VZGYIDCUU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1837,11 +1835,11 @@
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T16:07:36Z"
+"maj": "2026-12-05T16:15:31Z"
 }
