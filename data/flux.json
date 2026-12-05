@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T18:27:15Z",
+"d": "2026-12-05T18:37:22Z",
 "qui": [
 "melenchon"
 ]
@@ -68,6 +68,15 @@
 ]
 },
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-05T17:52:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et dénonce un \"alignement\" entre Marine Le Pen et David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard_AP-202612050365.html",
@@ -106,21 +115,12 @@
 ]
 },
 {
-"t": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
+"t": "Éric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
 "d": "2026-12-05T17:09:37Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-05T17:06:47Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -146,12 +146,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
+"t": "DIRECT. Présidentielle: Éric Zemmour chahuté lors d'un déplacement à Amiens",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
 "d": "2026-12-05T16:54:42Z",
 "qui": [
-"melenchon"
+"zemmour"
 ]
 },
 {
@@ -1847,12 +1847,12 @@
 "Le Figaro": 7,
 "Le Parisien": 46,
 "20 Minutes": 9,
-"Ouest-France": 3,
-"BFMTV": 25,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 2,
+"BFMTV": 26,
+"France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T18:30:29Z"
+"maj": "2026-12-05T18:45:28Z"
 }
