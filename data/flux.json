@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
+"d": "2026-12-05T14:57:49Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI lors de son meeting au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T14:56:01Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: \"Nous devons impérativement élargir la base électorale qui nous permet pour l'instant, si l'on en croit ce que l'on nous dit, d'être au second tour\", affirme Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-nous-devons-imperativement-elargir-la-base-electorale-qui-nous-permet-pour-l-instant-si-l-on-en-croit-ce-que-l-on-nous-dit-d-etre-au-second-tour-affirme-jean-luc-melenchon_VN-202612050308.html",
+"d": "2026-12-05T14:51:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: Jean-Luc Mélenchon appelle ses militants à \"entrer en état d'alerte électorale\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-ses-militants-a-entrer-en-etat-d-alerte-electorale_VN-202612050305.html",
+"d": "2026-12-05T14:42:43Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -11,31 +47,13 @@
 ]
 },
 {
-"t": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'État\" et d'être à la tête d'un \"mouvement ultralibéral\"",
+"t": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-05T14:39:20Z",
 "qui": [
 "lisnard",
 "villepin"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le candidat LFI Jean-Luc Mélenchon, renforcé par l'accord trouvé avec les Ecologistes, tient un meeting au Havre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T14:38:32Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. \"Donner le pouvoir au plus grand nombre\": Jean-Luc Mélenchon plaide pour le droit de vote à 16 ans",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T14:38:05Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -195,13 +213,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : suivez le meeting de Jean-Luc Mélenchon au Havre sur les terres d'Édouard Philippe",
+"t": "DIRECT. Présidentielle 2027 : « Nous avons besoin, impérativement, d'être au deuxième tour », lance Jean-Luc Mélenchon à ses électeurs",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-suivez-le-meeting-de-jean-luc-melenchon-au-havre-sur-les-terres-dedouard-philippe-05-12-2026-LCGSR4EQBNGQ3I4S45GSCX7N7A.php",
 "d": "2026-12-05T12:00:00Z",
 "qui": [
-"melenchon",
-"philippe"
+"melenchon"
 ]
 },
 {
@@ -214,7 +231,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon prend la parole à l’extérieur de la salle de son meeting au Havre, devant plusieurs centaines de personnes",
+"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon prend la parole devant la salle de son meeting au Havre, face aux sympathisants LFI qui n’ont pu entrer",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html",
 "d": "2026-12-05T11:02:49Z",
@@ -1806,24 +1823,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
-"d": "2026-12-03T11:03:27Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T10:43:56Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1834,11 +1833,11 @@
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 14,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T14:45:30Z"
+"maj": "2026-12-05T15:00:30Z"
 }
