@@ -5,10 +5,28 @@
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T12:11:48Z",
+"d": "2026-12-05T12:21:55Z",
 "qui": [
 "melenchon",
 "philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-05T12:19:23Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Mort de Quentin Deranque: Bruno Retailleau juge \"impossible qu'on laisse siéger\" Raphaël Arnault et réclame sa démission",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/mort-de-quentin-deranque-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-raphael-arnault-et-reclame-sa-demission_AD-202612050264.html",
+"d": "2026-12-05T12:19:23Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -191,15 +209,6 @@
 "d": "2026-12-05T08:36:04Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-05T08:30:03Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1812,15 +1821,6 @@
 "qui": [
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Je n’ai jamais renoncé à un combat », malgré les couacs et les défections, Riner ne lâche pas",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267526-20261203-presidentielle-2027-jamais-renonce-combat-malgre-couacs-defections-riner-lache?at_medium=display&at_campaign=149",
-"d": "2026-12-03T09:54:26Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1831,11 +1831,11 @@
 "Le Parisien": 42,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T12:15:28Z"
+"maj": "2026-12-05T12:29:40Z"
 }
