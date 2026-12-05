@@ -11,10 +11,10 @@ from zoneinfo import ZoneInfo
 PARIS = ZoneInfo('Europe/Paris')
 URLS = ['https://xmltvfr.fr/xmltv/xmltv_tnt.xml.gz', 'https://xmltvfr.fr/xmltv/xmltv_tnt.zip']
 CHAINES = {  # morceau de l'identifiant xmltv -> nom affiché
-    'bfmtv': 'BFMTV', 'lci': 'LCI', 'franceinfo': 'franceinfo', 'cnews': 'CNews', 'lcp': 'LCP', 'publicsenat': 'Public Sénat',
+    'bfmtv': 'BFMTV', 'lci': 'LCI', 'franceinfo': 'franceinfo', 'cnews': 'CNews', 'lcp': 'LCP', 'lachaineparlementaire': 'LCP', 'publicsenat': 'Public Sénat',
     'france2': 'France 2', 'france3': 'France 3', 'france5': 'France 5', 'tf1': 'TF1', 'm6': 'M6', 'tmc': 'TMC', 'c8': 'C8', 'arte': 'Arte',
 }
-SUJET = re.compile(r"presidentielle|election presidentielle|debat (des|entre les) candidats|face aux candidats|candidats? a l'elysee|course a l'elysee")
+SUJET = re.compile(r"presidentielle|\b2027\b|election presidentielle|debat (des|entre les) candidats|face aux candidats|candidats? a l'elysee|course a l'elysee")
 POLITIQUE = re.compile(r"debat|entretien|interview|invite|face a|grand oral|questions|politique|emission speciale|edition speciale|soiree electorale")
 TEST = os.environ.get('TV_TEST') == '1'
 
@@ -92,6 +92,11 @@ def main():
         trouves.append({'date': debut.date().isoformat(), 'heure': f"{debut.hour}h{debut.minute:02d}".replace('h00', 'h'),
                         'type': 'debat' if 'debat' in norm(titre + ' ' + sous) else 'emission', 'titre': libelle[:160],
                         'lieu': None, 'chaine': ch, 'qui': qui, 'url': None, 'source': 'Programme TV', 'auto': True})
+    # Une émission spéciale passe une ou deux fois ; un magazine qui revient chaque jour (« Objectif 2027 »)
+    # ne dit rien de qui sera invité, on l'écarte pour ne pas envoyer d'alerte vide tous les jours.
+    from collections import Counter
+    rec = Counter((e['chaine'], norm(e['titre'].split(' : ')[0].split(' (avec')[0])) for e in trouves)
+    trouves = [e for e in trouves if e['qui'] or rec[(e['chaine'], norm(e['titre'].split(' : ')[0].split(' (avec')[0]))] <= 2]
     print(len(trouves), 'émissions repérées')
     for e in trouves:
         print(' ', e['date'], e['heure'], e['chaine'], '|', e['titre'])
