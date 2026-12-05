@@ -2,13 +2,48 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-05T13:10:13Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T12:57:49Z",
+"d": "2026-12-05T13:07:58Z",
 "qui": [
 "melenchon",
 "philippe"
+]
+},
+{
+"t": "Présidentielle 2027: Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat_AD-202612050281.html",
+"d": "2026-12-05T13:07:44Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : à Lyon, Mathilde Panot démine la polémique sur le chantage au vote auprès des grands-parents",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-lyon-mathilde-panot-demine-la-polemique-sur-le-chantage-au-vote-aupres-des-grands-parents-20261205_VPE25XIYFBAWFDKMEUI5TWNK6A/",
+"d": "2026-12-05T13:07:38Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon en meeting au Havre, environ 5.000 sympathisants attendus",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
+"d": "2026-12-05T12:57:00Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1120,15 +1155,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-04T06:32:48Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "EDITO. Jean-Luc Mélenchon veut \"tout conflictualiser\" dans la société : jusqu'au repas de Noël ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-jean-luc-melenchon-veut-tout-conflictualiser-dans-la-societe-jusqu-au-repas-de-noel_8290994.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1802,34 +1828,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature et son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T10:14:49Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : la méthode de Mathilde Panot pour convaincre parents et grands-parents de voter Jean-Luc Mélenchon fait polémique",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-methode-de-mathilde-panot-pour-convaincre-parents-et-grands-parents-de-voter-jean-luc-melenchon-fait-polemique-4fc2b10e-eef6-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T10:11:05Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Voter Philippe face à Le Pen ? Bruno Retailleau attend de voir",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/voter-philippe-face-a-le-pen-bruno-retailleau-attend-de-voir-20261203_5RQR2JZCQVCN7NUKM66LXQFHWM/",
-"d": "2026-12-03T10:09:49Z",
-"qui": [
-"lepen",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1839,12 +1837,12 @@
 "Le Figaro": 7,
 "Le Parisien": 43,
 "20 Minutes": 8,
-"Ouest-France": 2,
-"BFMTV": 10,
+"Ouest-France": 1,
+"BFMTV": 11,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T13:00:29Z"
+"maj": "2026-12-05T13:15:29Z"
 }
