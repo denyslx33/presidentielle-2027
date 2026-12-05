@@ -5,11 +5,18 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T19:59:18Z",
+"d": "2026-12-05T20:12:51Z",
 "qui": [
 "lepen",
 "lisnard"
 ]
+},
+{
+"t": "Miss France 2027 : date, lieu, jury, diffusion télé, candidates… tout savoir sur l’élection de la future reine de beauté",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-date-lieu-diffusion-tele-candidates-tout-savoir-sur-lelection-de-la-future-reine-de-beaute-e39ded72-e298-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T20:07:01Z",
+"qui": []
 },
 {
 "t": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
@@ -588,12 +595,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «Il faut tout changer dans ce pays», lance Jean-Luc Mélenchon au Havre",
+"t": "DIRECT. Présidentielle 2027 : si elle perd, Marine Le Pen annonce que ça sera sa dernière campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-suivez-le-meeting-de-jean-luc-melenchon-au-havre-sur-les-terres-dedouard-philippe-05-12-2026-LCGSR4EQBNGQ3I4S45GSCX7N7A.php",
 "d": "2026-12-05T12:00:00Z",
 "qui": [
-"melenchon"
+"lepen"
 ]
 },
 {
@@ -1836,15 +1843,6 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "David Lisnard: \"Il y a un vrai travail de fond et de terrain\", affirme Quentin Hoster, directeur adjoint de Nouvelle Énergie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-il-y-a-un-vrai-travail-de-fond-et-de-terrain-affirme-quentin-hoster-directeur-adjoint-de-nouvelle-energie_VN-202612030712.html",
-"d": "2026-12-03T17:12:28Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1852,14 +1850,14 @@
 "franceinfo": 14,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 28,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T20:00:28Z"
+"maj": "2026-12-05T20:15:29Z"
 }
