@@ -5,19 +5,67 @@
 "t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T15:27:11Z",
+"d": "2026-12-05T15:38:45Z",
 "qui": [
 "melenchon"
 ]
 },
 {
-"t": "Présidentielle 2027: Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\", il lui répond",
+"t": "\"La crise écologique est première, tout le reste en dépend\", affirme Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-la-crise-ecologique-est-premiere-tout-le-reste-en-depend-affirme-jean-luc-melenchon_VN-202612050319.html",
+"d": "2026-12-05T15:36:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-05T15:36:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: Jean-Luc Mélenchon estime que LFI doit \"impérativement élargir\" sa \"base électorale\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-jean-luc-melenchon-estime-que-lfi-doit-imperativement-elargir-sa-base-electorale_AD-202612050318.html",
+"d": "2026-12-05T15:36:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\", le maire de Cannes lui répond",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat_AD-202612050281.html",
-"d": "2026-12-05T15:21:13Z",
+"d": "2026-12-05T15:36:16Z",
 "qui": [
 "lisnard",
 "villepin"
+]
+},
+{
+"t": "Code du travail: \"Le premier qui a commencé à le détruire, c'est Édouard Philippe\", déclare Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-code-du-travail-le-premier-qui-a-commence-a-le-detruire-c-est-edouard-philippe-declare-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050317.html",
+"d": "2026-12-05T15:28:40Z",
+"qui": [
+"melenchon",
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Mme Le Pen et Monsieur Lisnard\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T15:26:36Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -28,15 +76,6 @@
 "qui": [
 "lepen",
 "lisnard",
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, appelle à \"élargir la base électorale\" de La France insoumise",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T15:16:38Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -78,11 +117,13 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon dit que LFI doit « impérativement élargir sa base électorale » au début de son meeting au Havre",
+"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon attaque David Lisnard et Marine Le Pen, figures du « fanatisme du marché » et du « négationnisme écologique »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
 "d": "2026-12-05T15:00:49Z",
 "qui": [
+"lepen",
+"lisnard",
 "melenchon"
 ]
 },
@@ -150,15 +191,6 @@
 "retailleau"
 ],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-05T13:10:13Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -269,7 +301,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon fustige un «alignement entre la droite et l’extrême droite»",
+"t": "DIRECT. Présidentielle 2027 : «Il faut tout changer dans ce pays», lance Jean-Luc Mélenchon au Havre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-suivez-le-meeting-de-jean-luc-melenchon-au-havre-sur-les-terres-dedouard-philippe-05-12-2026-LCGSR4EQBNGQ3I4S45GSCX7N7A.php",
 "d": "2026-12-05T12:00:00Z",
@@ -1801,29 +1833,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Andréa Kotarac, Ambroise de Rancourt... Marine Le Pen rattrapée par le passé gênant de ses collaborateurs",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-andrea-kotarac-ambroise-de-rancourt-marine-le-pen-rattrapee-par-le-passe-genant-de-ses-collaborateurs-03-12-2026-CHVALJQP4RC7BIWOXTLGBCWNHA.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Macron critique une campagne focalisée sur « la polémique du jour » et ambitionne d’un plan « France 2050 »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-macron-critique-une-campagne-focalisee-sur-la-polemique-du-jour-et-ambitionne-dun-plan-france-2050-03-12-2026-4LVU6UI4NZE6RJ76NMYEYAPKBA.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": []
-},
-{
-"t": "« Ya Attal qui donne de l’argent à des bébés » : pour promouvoir la retraite par capitalisation, le candidat se met en scène à l’aide de l’IA",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/ya-attal-qui-donne-de-largent-a-des-bebes-pour-promouvoir-la-retraite-par-capitalisation-le-candidat-se-met-en-scene-a-laide-de-lia-03-12-2026-KL3TFGHCBBDVJEBK5RJ7CTE4ZU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1834,11 +1843,11 @@
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 19,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T15:30:30Z"
+"maj": "2026-12-05T15:45:28Z"
 }
