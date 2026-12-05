@@ -5,15 +5,43 @@
 "t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T06:01:50Z",
+"d": "2026-12-05T06:15:36Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-lheure-des-grandes-retrouvailles-05-12-2026-HFI33PCI5FDQFIHU4EWPI67PLE.php",
-"d": "2026-12-05T06:01:50Z",
+"d": "2026-12-05T06:15:36Z",
 "qui": []
+},
+{
+"t": "L'ÉDITO POLITIQUE - Présidentielle: Jean-Luc Mélenchon cible le centre pour passer au second tour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-jean-luc-melenchon-cible-le-centre-pour-passer-au-second-tour_VN-202612050136.html",
+"d": "2026-12-05T06:04:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T06:00:53Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Après avoir topé, les Ecologistes attendent que Jean-Luc Mélenchon «se transforme en Mitterrand»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/apres-avoir-tope-les-ecologistes-attendent-que-jean-luc-melenchon-se-transforme-en-mitterrand-20261205_IFGO44WCVBBYTLY5IBBGK7HPEA/",
+"d": "2026-12-05T06:00:00Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
@@ -1789,48 +1817,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "EDITO. Emmanuel Macron assure qu'il pourrait battre Marine Le Pen une troisième fois",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-emmanuel-macron-assure-qu-il-pourrait-battre-marine-le-pen-une-troisieme-fois_8289182.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T07:36:16Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Le deuxième quinquennat d’Emmanuel Macron « sera le plus raté de la Vᵉ République », juge Edouard Philippe",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/03/le-deuxieme-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-v-republique-juge-edouard-philippe_6817835_823448.html",
-"d": "2026-12-03T07:03:40Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : la Bretagne coupée en deux ? La France des provinces selon David Lisnard pourrait fâcher les Bretons",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-bretagne-coupee-en-deux-la-france-des-provinces-selon-david-lisnard-pourrait-facher-les-bretons-f6a004de-ecd2-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T06:48:12Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 5,
-"Libération": 18,
+"franceinfo": 6,
+"Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 41,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T06:01:50Z"
+"maj": "2026-12-05T06:15:36Z"
 }
