@@ -367,6 +367,30 @@
    "lon": 2.347
   },
   {
+   "date": "2026-12-06",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-07",
    "heure": "19h",
    "type": "emission",
@@ -390,6 +414,20 @@
    "url": "https://www.ouest-france.fr/normandie/agneaux-50180/presidentielle-2027-herve-morin-vient-a-agneaux-presenter-le-projet-du-candidat-nouvel-energie-david-lisnard-bc15bec4-e978-11f1-9b33-2f81462d3339",
    "commune": "Agneaux",
    "dep": "50"
+  },
+  {
+   "date": "2026-12-08",
+   "heure": "19h45",
+   "type": "emission",
+   "titre": "La parole est à vous (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "France 3",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-10",
@@ -596,44 +634,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-08",
-   "heure": "19h45",
-   "type": "emission",
-   "titre": "La parole est à vous (avec Raphaël Glucksmann)",
-   "lieu": null,
-   "chaine": "France 3",
-   "qui": [
-    "glucksmann"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

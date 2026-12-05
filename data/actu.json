@@ -4,6 +4,35 @@
   {
    "date": "2026-12-05",
    "qui": [
+    "retailleau",
+    "lisnard"
+   ],
+   "texte": "Bruno Retailleau dit penser être le candidat de la droite à la présidentielle, mais n'exclut pas de se ranger derrière David Lisnard : « Nous verrons, mais les jeux ne sont pas faits ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nous-verrons-mais-les-jeux-ne-sont-pas-faits-bruno-retailleau-nexclut-pas-de-se-ranger-derriere-david-lisnard-05-12-2026-7HYXFIIIWRFKFMY3ZXP27R2C2E.php"
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
+    "philippe",
+    "melenchon"
+   ],
+   "texte": "Avant le meeting de La France insoumise au Havre, Édouard Philippe estime que Jean-Luc Mélenchon « placerait le pays dans une situation extrêmement dangereuse ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html"
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "« La consigne est d'aller convaincre partout, y compris dans les repas de Noël », répond la députée LFI Mathilde Panot après la polémique sur son appel aux jeunes.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-consigne-est-daller-convaincre-partout-y-compris-dans-les-repas-de-noel-replique-mathilde-panot-apres-la-polemique-05-12-2026-3XTHGZVCF5AG7BNZSLF7PWB7S4.php"
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
     "melenchon",
     "philippe"
    ],
@@ -35,6 +64,16 @@
    "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-04",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Jordan Bardella, président du RN, apporte son soutien aux organisateurs des banquets du Canon français.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+   "parti": true
   },
   {
    "date": "2026-12-04",
@@ -527,48 +566,6 @@
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/note-de-lentourage-du-ministre-du-travail-sur-la-reforme-des-retraites-du-rn-jean-philippe-tanguy-annonce-saisir-la-justice-20261202_NSS6U3L3OND2PDEMVRQHA2YRZU/",
    "parti": true
-  },
-  {
-   "date": "2026-12-02",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-02",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Emmanuel Macron estime qu'il battrait \"probablement\" Marine Le Pen s'il pouvait briguer un troisième mandat consécutif",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-estime-qu-il-aurait-probablement-battu-marine-le-pen-s-il-avait-pu-briguer-un-troisieme-mandat-consecutif_8311311.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-02",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "\"C'est à celui qui sera le mieux placé d'y aller\" : la vice-présidente d'Horizons Christelle Morançais met la pression sur Edouard Philippe pour la présidentielle",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-la-vice-presidente-d-horizons-christelle-morancais-met-la-pression-sur-edouard-philippe-pour-la-presidentielle_8310762.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen se rendra dimanche 6 décembre à Rome pour participer à un événement du parti de Giorgia Meloni.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html"
   }
  ]
 }
