@@ -2,10 +2,21 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T16:29:19Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Jean-Luc Mélenchon appelle à \"impérativement élargir la base électorale\" de LFI",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T16:11:19Z",
+"d": "2026-12-05T16:27:07Z",
 "qui": [
 "melenchon"
 ]
@@ -16,17 +27,6 @@
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-face-a-une-france-en-recession-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-veut-relancer-une-consommation-populaire_VN-202612050331.html",
 "d": "2026-12-05T16:09:21Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T16:08:46Z",
-"qui": [
-"lepen",
-"lisnard",
 "melenchon"
 ]
 },
@@ -346,6 +346,15 @@
 "t": "DIRECT. Présidentielle 2027 : «Il faut tout changer dans ce pays», lance Jean-Luc Mélenchon au Havre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-suivez-le-meeting-de-jean-luc-melenchon-au-havre-sur-les-terres-dedouard-philippe-05-12-2026-LCGSR4EQBNGQ3I4S45GSCX7N7A.php",
+"d": "2026-12-05T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "« Tous les droitards ne sont pas des fachos » : Jean-Luc Mélenchon appelle « ceux qui ne sont pas de (son) bord » à ne pas s’allier à Marine Le Pen",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/tous-les-droitards-ne-sont-pas-des-fachos-jean-luc-melenchon-appelle-ceux-qui-ne-sont-pas-de-son-bord-a-ne-pas-sallier-a-marine-le-pen-05-12-2026-2YZ4OG7MEZGE3DKDAT5NBEAACE.php",
 "d": "2026-12-05T12:00:00Z",
 "qui": [
 "melenchon"
@@ -1816,15 +1825,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php",
 "d": "2026-12-03T12:00:00Z",
 "qui": []
-},
-{
-"t": "« Une honte » : Édouard Philippe ulcère chez Macron avec sa sortie sur le « quinquennat le plus raté de la Ve République »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/une-honte-edouard-philippe-ulcere-chez-macron-avec-sa-sortie-sur-le-quinquennat-le-plus-rate-de-la-ve-republique-03-12-2026-DAF5FD7IDVDRJGP2ALRYVB25ZA.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1832,7 +1832,7 @@
 "franceinfo": 11,
 "Libération": 19,
 "Le Figaro": 7,
-"Le Parisien": 44,
+"Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 23,
@@ -1841,5 +1841,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T16:15:31Z"
+"maj": "2026-12-05T16:30:34Z"
 }
