@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-lheure-des-grandes-retrouvailles-05-12-2026-HFI33PCI5FDQFIHU4EWPI67PLE.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Mélenchon au Havre, Le Pen en Italie, Glucksmann à Paris… Les candidats multiplient les déplacements ce week-end",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-au-havre-le-pen-en-italie-glucksmann-a-paris-les-candidats-multiplient-les-deplacements-ce-week-end-05-12-2026-MWP3YEP2GZEBJJGB5WAG6C4TGM.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": [
 "glucksmann",
 "melenchon"
@@ -29,7 +29,7 @@
 "t": "« Édouard Philippe n’a pas encore disparu du tableau ! » : en meeting au Havre, Jean-Luc Mélenchon veut sonner « l’état d’alerte électoral »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/edouard-philippe-na-pas-encore-disparu-du-tableau-en-meeting-au-havre-jean-luc-melenchon-veut-sonner-letat-dalerte-electoral-05-12-2026-6BBJZHVDEVCATMI6UGL4FZEPKA.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": [
 "melenchon",
 "philippe"
@@ -39,7 +39,7 @@
 "t": "Présidentielle 2027 : Bruno Retailleau conteste les dates et saisit le Conseil constitutionnel",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-conteste-les-dates-et-saisit-le-conseil-constitutionnel-05-12-2026-O3YKYGVUNZH3JBUDCT5VAQ7Q3Q.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": [
 "retailleau"
 ]
@@ -48,8 +48,45 @@
 "t": "Présidentielle 2027 : « La consigne est d’aller convaincre partout, y compris dans les repas de Noël », réplique Mathilde Panot après la polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-consigne-est-daller-convaincre-partout-y-compris-dans-les-repas-de-noel-replique-mathilde-panot-apres-la-polemique-05-12-2026-3XTHGZVCF5AG7BNZSLF7PWB7S4.php",
-"d": "2026-12-05T09:00:29Z",
+"d": "2026-12-05T09:15:35Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil constitutionnel sur les dates des premier et second tours qu’il conteste",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-des-premier-et-second-tours-quil-conteste-83685326-f084-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T09:14:02Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T09:02:19Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T09:01:20Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
+"d": "2026-12-05T09:00:12Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire",
@@ -1774,57 +1811,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Édouard Philippe est le mieux placé\" et \"a la plus grande capacité de rassemblement entre la droite et le centre\", défend Mathieu Lefèvre à quatre mois de la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/edouard-philippe-est-le-mieux-place-et-a-la-plus-grande-capacite-de-rassemblement-entre-la-droite-et-le-centre-defend-mathieu-lefevre-a-quatre-mois-de-la-presidentielle_8312358.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T08:49:29Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rejoint-raphael-glucksmann-20261203",
-"d": "2026-12-03T08:44:11Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle: \"Je soutiens désormais Raphaël Glucksmann\", Karim Bouamrane retire sa candidature",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-soutiens-desormais-raphael-glucksmann-karim-bouamrane-retire-sa-candidature_VN-202612030330.html",
-"d": "2026-12-03T08:37:28Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-"d": "2026-12-03T08:34:13Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 8,
+"Le Monde": 7,
+"franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 41,
 "20 Minutes": 8,
-"Ouest-France": 0,
-"BFMTV": 8,
+"Ouest-France": 1,
+"BFMTV": 9,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T09:00:29Z"
+"maj": "2026-12-05T09:15:35Z"
 }
