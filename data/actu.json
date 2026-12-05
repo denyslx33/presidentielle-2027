@@ -4,6 +4,17 @@
   {
    "date": "2026-12-05",
    "qui": [
+    "zemmour"
+   ],
+   "texte": "Présidentielle 2027 : le candidat d’extrême droite Éric Zemmour, chahuté lors d’un déplacement à Amiens, se réfugie dans la cathédrale",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-dextreme-droite-eric-zemmour-chahute-lors-dun-deplacement-a-amiens-se-refugie-dans-la-cathedrale-67d89536-f0c9-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-05",
+   "qui": [
     "retailleau"
    ],
    "texte": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
@@ -560,13 +571,6 @@
    "texte": "Le ministre Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de faire sortir la France de l'Otan.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html#xtor=RSS-3-%5Bpolitique%5D"
-  },
-  {
-   "date": "2026-12-02",
-   "qui": [],
-   "texte": "Sébastien Chenu (RN) annonce saisir la justice après le dîner organisé au Sénat avec les candidats de la droite et du centre. Gérard Larcher assure l'avoir réglé personnellement.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/parlement/presidentielle-2027-gerard-larcher-assure-avoir-personnellement-regle-le-diner-au-senat-avec-les-candidats-de-la-droite-et-du-centre_AD-202612020508.html"
   }
  ]
 }
