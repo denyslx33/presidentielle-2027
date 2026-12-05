@@ -5,23 +5,32 @@
 "t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T06:30:29Z",
+"d": "2026-12-05T06:45:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-lheure-des-grandes-retrouvailles-05-12-2026-HFI33PCI5FDQFIHU4EWPI67PLE.php",
-"d": "2026-12-05T06:30:29Z",
+"d": "2026-12-05T06:45:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Mélenchon au Havre, Le Pen en Italie, Glucksmann à Paris… Les candidats multiplient les déplacements ce week-end",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-au-havre-le-pen-en-italie-glucksmann-a-paris-les-candidats-multiplient-les-deplacements-ce-week-end-05-12-2026-MWP3YEP2GZEBJJGB5WAG6C4TGM.php",
-"d": "2026-12-05T06:30:29Z",
+"d": "2026-12-05T06:45:28Z",
 "qui": [
 "glucksmann",
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T06:35:37Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -1809,23 +1818,14 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "Présidentielle 2027: Karim Bouamrane, maire PS de Saint-Ouen, annonce retirer sa candidature et soutenir Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-karim-bouamrane-maire-ps-de-saint-ouen-annonce-retirer-sa-candidature-et-soutenir-raphael-glucksmann_VN-202612030281.html",
-"d": "2026-12-03T07:43:02Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 19,
 "Le Figaro": 7,
-"Le Parisien": 42,
+"Le Parisien": 41,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 10,
@@ -1834,5 +1834,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T06:30:29Z"
+"maj": "2026-12-05T06:45:28Z"
 }
