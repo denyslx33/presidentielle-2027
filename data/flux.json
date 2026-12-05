@@ -2,10 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"t": "Mort de Quentin Deranque : Pour Bruno Retailleau, il est « impossible qu’on laisse siéger » Raphaël Arnault",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/assemblee_nationale/4268070-20261205-mort-quentin-deranque-bruno-retailleau-impossible-laisse-sieger-raphael-arnault?at_medium=display&at_campaign=149",
+"d": "2026-12-05T16:44:51Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T16:29:19Z",
+"d": "2026-12-05T16:44:45Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-en-meeting-au-havre-estime-qu-il-y-a-un-alignement-entre-marine-le-pen-et-david-lisnard_8316354.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T16:36:18Z",
 "qui": [
 "lepen",
 "lisnard",
@@ -161,11 +179,12 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon au Havre : « L’alerte écologique doit retentir en vous comme une alarme permanente »",
+"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon associe David Lisnard à Marine Le Pen et se pose en rempart contre l’ultralibéralisme sur les retraites, le climat, l’école",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
 "d": "2026-12-05T15:00:49Z",
 "qui": [
+"lisnard",
 "melenchon"
 ]
 },
@@ -253,15 +272,6 @@
 ],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-05T12:19:23Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -481,6 +491,15 @@
 ]
 },
 {
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-05T08:30:03Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "“L’expression de la démocratie mérite du calme”: Bruno Retailleau saisit le Conseil constitutionnel pour avancer les dates de la présidentielle 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/l-expression-de-la-democratie-merite-du-calme-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-avancer-les-dates-de-la-presidentielle-2027_AD-202612050188.html",
@@ -499,11 +518,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Philippe doit défendre les « thèmes de la droite sociale » selon Darmanin…",
+"t": "EN DIRECT Présidentielle 2027 : LFI doit « impérativement élargir » sa base électorale, selon Mélenchon qui plaide pour le vote à 16 ans",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268010-20261205-direct-presidentielle-2027-philippe-doit-defendre-themes-droite-sociale-selon-darmanin?at_medium=display&at_campaign=149",
 "d": "2026-12-05T08:00:13Z",
-"qui": []
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
@@ -1809,37 +1830,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et annonce son ralliement à Raphaël Glucksmann",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-annonce-son-ralliement-a-raphael-glucksmann-03-12-2026-PHKHW2GBQBGJHBAFQHFWMFJ6BA.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-quelle-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-03-12-2026-4YARNAHTXVHWNPJKDLBIK3VJLU.php",
-"d": "2026-12-03T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 11,
+"franceinfo": 12,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 8,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T16:30:34Z"
+"maj": "2026-12-05T16:45:29Z"
 }
