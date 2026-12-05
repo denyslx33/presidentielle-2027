@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Programmes TV : lit le guide des programmes gratuit de xmltvfr.fr (chaînes de la TNT, 5 jours à l'avance)
+et ajoute à l'agenda les émissions politiques liées à la présidentielle, avec leur heure, pour que l'alerte TV
+parte 30 minutes avant. Sans IA : on garde une émission seulement si son titre ou son résumé parle de la
+présidentielle ou d'un débat entre candidats, ou nomme un candidat de l'appli. Les rediffusions de nuit sont écartées.
+TV_TEST=1 : affiche ce qui serait ajouté, sans rien écrire."""
+import datetime as dt, gzip, io, json, os, re, unicodedata, urllib.request
+import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
+
+PARIS = ZoneInfo('Europe/Paris')
+URLS = ['https://xmltvfr.fr/xmltv/xmltv_tnt.xml.gz', 'https://xmltvfr.fr/xmltv/xmltv_tnt.zip']
+CHAINES = {  # morceau de l'identifiant xmltv -> nom affiché
+    'bfmtv': 'BFMTV', 'lci': 'LCI', 'franceinfo': 'franceinfo', 'cnews': 'CNews', 'lcp': 'LCP', 'publicsenat': 'Public Sénat',
+    'france2': 'France 2', 'france3': 'France 3', 'france5': 'France 5', 'tf1': 'TF1', 'm6': 'M6', 'tmc': 'TMC', 'c8': 'C8', 'arte': 'Arte',
+}
+SUJET = re.compile(r"presidentielle|election presidentielle|debat (des|entre les) candidats|face aux candidats|candidats? a l'elysee|course a l'elysee")
+POLITIQUE = re.compile(r"debat|entretien|interview|invite|face a|grand oral|questions|politique|emission speciale|edition speciale|soiree electorale")
+TEST = os.environ.get('TV_TEST') == '1'
+
+
+def norm(x):
+    x = unicodedata.normalize('NFD', (x or '').lower())
+    return ''.join(c for c in x if unicodedata.category(c) != 'Mn').replace('’', "'")
+
+
+def charger():
+    for u in URLS:
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent': 'NousVotons/1.0 (appli gratuite et neutre)'})
+            raw = urllib.request.urlopen(req, timeout=90).read()
+            if u.endswith('.gz'):
+                return gzip.decompress(raw)
+            import zipfile
+            z = zipfile.ZipFile(io.BytesIO(raw)); return z.read(z.namelist()[0])
+        except Exception as e:
+            print('échec', u, e)
+    return None
+
+
+def chaine(cid):
+    c = norm(cid).replace('.fr', '').replace('.', '').replace(' ', '')
+    for k, v in CHAINES.items():
+        if c == k or c.startswith(k + 'hd') or c == k + 'fr':
+            return v
+    return None
+
+
+def main():
+    data = charger()
+    if not data:
+        print('guide indisponible'); return
+    cands = json.load(open('data/candidats.json', encoding='utf-8'))
+    noms = {c['id']: c['nom'] for c in cands['principaux']}
+    root = ET.fromstring(data)
+    now = dt.datetime.now(PARIS)
+    trouves = []
+    for p in root.iter('programme'):
+        ch = chaine(p.get('channel', ''))
+        if not ch:
+            continue
+        try:
+            debut = dt.datetime.strptime(p.get('start', '')[:14], '%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
+            off = p.get('start', '')[15:]
+            if off:
+                sg = 1 if off[0] == '+' else -1
+                debut = debut - sg * dt.timedelta(hours=int(off[1:3]), minutes=int(off[3:5]))
+            debut = debut.astimezone(PARIS)
+        except Exception:
+            continue
+        if debut < now or debut > now + dt.timedelta(days=5) or debut.hour < 7:
+            continue
+        titre = (p.findtext('title') or '').strip()
+        sous = (p.findtext('sub-title') or '').strip()
+        desc = (p.findtext('desc') or '').strip()
+        t = norm(' '.join([titre, sous, desc]))
+        qui = [c for c, n in noms.items() if norm(n) in t]
+        if not (SUJET.search(t) or (qui and POLITIQUE.search(t))):
+            continue
+        if re.search(r"\brediffusion\b|\(r\)", t):
+            continue
+        libelle = titre + (' : ' + sous if sous and norm(sous) not in norm(titre) else '')
+        if qui and not any(norm(noms[c]) in norm(libelle) for c in qui):
+            libelle += ' (avec ' + ', '.join(noms[c] for c in qui) + ')'
+        trouves.append({'date': debut.date().isoformat(), 'heure': f"{debut.hour}h{debut.minute:02d}".replace('h00', 'h'),
+                        'type': 'debat' if 'debat' in norm(titre + ' ' + sous) else 'emission', 'titre': libelle[:160],
+                        'lieu': None, 'chaine': ch, 'qui': qui, 'url': None, 'source': 'Programme TV', 'auto': True})
+    print(len(trouves), 'émissions repérées')
+    for e in trouves:
+        print(' ', e['date'], e['heure'], e['chaine'], '|', e['titre'])
+    if TEST or not trouves:
+        return
+    ag = json.load(open('data/agenda.json', encoding='utf-8'))
+    evs = ag['evenements']
+    ajout = 0
+    for e in trouves:
+        # déjà là : même jour et même chaîne, à la même heure ou sans heure (rendez-vous trouvé dans la presse)
+        meme = [x for x in evs if x.get('date') == e['date'] and (x.get('chaine') or '') == e['chaine'] and x.get('heure') in (None, e['heure'])]
+        if meme:
+            for x in meme:
+                if not x.get('heure'):
+                    x['heure'] = e['heure']; ajout += 1  # on donne l'heure à un rendez-vous déjà connu
+            continue
+        evs.append(e); ajout += 1
+    if ajout:
+        open('data/agenda.json', 'w', encoding='utf-8').write(json.dumps(ag, ensure_ascii=False, indent=1) + '\n')
+    print(ajout, 'ajouts ou heures complétées')
+
+
+if __name__ == '__main__':
+    main()

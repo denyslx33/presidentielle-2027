@@ -1,0 +1,30 @@
+name: Programmes TV
+on:
+  schedule:
+    - cron: "17 5,11,17 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "1 = affiche sans rien écrire"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: tv
+  cancel-in-progress: false
+jobs:
+  tv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/tv_programmes.py
+        env:
+          TV_TEST: ${{ github.event.inputs.test }}
+      - name: Enregistrer
+        run: |
+          git config user.name denyslx33
+          git config user.email denyslx33@users.noreply.github.com
+          git add data/agenda.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Agenda : émissions TV du programme"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin main && break; sleep 5; done
