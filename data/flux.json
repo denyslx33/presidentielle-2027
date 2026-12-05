@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-lheure-des-grandes-retrouvailles-05-12-2026-HFI33PCI5FDQFIHU4EWPI67PLE.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Mélenchon au Havre, Le Pen en Italie, Glucksmann à Paris… Les candidats multiplient les déplacements ce week-end",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-au-havre-le-pen-en-italie-glucksmann-a-paris-les-candidats-multiplient-les-deplacements-ce-week-end-05-12-2026-MWP3YEP2GZEBJJGB5WAG6C4TGM.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": [
 "glucksmann",
 "melenchon"
@@ -29,7 +29,7 @@
 "t": "« Édouard Philippe n’a pas encore disparu du tableau ! » : en meeting au Havre, Jean-Luc Mélenchon veut sonner « l’état d’alerte électoral »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/edouard-philippe-na-pas-encore-disparu-du-tableau-en-meeting-au-havre-jean-luc-melenchon-veut-sonner-letat-dalerte-electoral-05-12-2026-6BBJZHVDEVCATMI6UGL4FZEPKA.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": [
 "melenchon",
 "philippe"
@@ -39,7 +39,7 @@
 "t": "Présidentielle 2027 : Bruno Retailleau conteste les dates et saisit le Conseil constitutionnel",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-conteste-les-dates-et-saisit-le-conseil-constitutionnel-05-12-2026-O3YKYGVUNZH3JBUDCT5VAQ7Q3Q.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": [
 "retailleau"
 ]
@@ -48,16 +48,34 @@
 "t": "Présidentielle 2027 : « La consigne est d’aller convaincre partout, y compris dans les repas de Noël », réplique Mathilde Panot après la polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-consigne-est-daller-convaincre-partout-y-compris-dans-les-repas-de-noel-replique-mathilde-panot-apres-la-polemique-05-12-2026-3XTHGZVCF5AG7BNZSLF7PWB7S4.php",
-"d": "2026-12-05T10:30:29Z",
+"d": "2026-12-05T10:45:29Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T10:28:18Z",
+"d": "2026-12-05T10:41:41Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: \"Dans cette campagne, il y a eu des moments où la violence a pris le pas sur le débat\", déplore Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-dans-cette-campagne-il-y-a-eu-des-moments-ou-la-violence-a-pris-le-pas-sur-le-debat-deplore-edouard-philippe_VN-202612050227.html",
+"d": "2026-12-05T10:34:23Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Retailleau craint «une atteinte grave à la sincérité du scrutin» et demande un changement de date",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-retailleau-craint-une-atteinte-grave-a-la-sincerite-du-scrutin-et-demande-un-changement-de-date-20261205_YNUA5E57F5G2NOTKO2C5SHPDCQ/",
+"d": "2026-12-05T10:33:13Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -1795,37 +1813,21 @@
 "u": "https://www.liberation.fr/politique/elections/2027-une-presidentielle-sans-ecolo-nos-journalistes-repondent-dans-chez-pol-lemission-20261204_HHAW7RMNWVCKTKRBGJ4LHQJ5ZU/",
 "d": "2026-12-03T09:17:03Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : qui pour se hisser au second tour ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-qui-pour-se-hisser-au-second-tour",
-"d": "2026-12-03T09:10:29Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Patrick Martin, président du Medef, salue la « philosophie » libérale de David Lisnard",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html",
-"d": "2026-12-03T09:06:44Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 9,
-"Libération": 19,
+"Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 41,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 8,
+"BFMTV": 9,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T10:30:29Z"
+"maj": "2026-12-05T10:45:29Z"
 }
