@@ -2,10 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "EXCLUSIF. «Les candidats à la présidentielle se trompent d’élection» : Yaël Braun-Pivet fait 25 propositions pour «un Big Bang démocratique»",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/exclusif-les-candidats-a-la-presidentielle-se-trompent-delection-yael-braun-pivet-fait-25-propositions-pour-un-big-bang-democratique-08bc73ea-efc2-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-05T17:30:12Z",
+"qui": []
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T17:10:03Z",
+"d": "2026-12-05T17:25:26Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T17:24:47Z",
 "qui": [
 "melenchon"
 ]
@@ -102,6 +118,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-allons-guerir-le-pays-a-coups-de-democratie-a-la-place-de-l-autorite-absolue-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050338.html",
 "d": "2026-12-05T16:31:46Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Travail, nucléaire, Trappes: la prise de parole de Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-travail-nucleaire-trappes-la-prise-de-parole-de-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050356.html",
+"d": "2026-12-05T16:20:18Z",
 "qui": [
 "melenchon"
 ]
@@ -1806,48 +1831,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Je ne veux pas faire du 'en même temps'\", assure  David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, qui refuse les \"accords d'appareil\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-veux-pas-faire-du-en-meme-temps-assure-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-qui-refuse-les-accords-d-appareil_VN-202612030537.html",
-"d": "2026-12-03T13:39:18Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Les 10 dernières années sont un échec\", juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-les-10-dernieres-annees-sont-un-echec-juge-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030529.html",
-"d": "2026-12-03T13:32:39Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine si elle est élue présidente",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T13:17:54Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
+"franceinfo": 13,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 46,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 24,
+"Ouest-France": 2,
+"BFMTV": 25,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T17:15:30Z"
+"maj": "2026-12-05T17:30:29Z"
 }
