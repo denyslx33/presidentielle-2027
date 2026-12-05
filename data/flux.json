@@ -11,6 +11,15 @@
 ]
 },
 {
+"t": "\"N'écoutez pas ceux qui on dit qu'on allait faire je ne sais quelle menace [à Noël]\": Jean-Luc Mélenchon défend Mathilde Panot",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-n-ecoutez-pas-ceux-qui-on-dit-qu-on-allait-faire-je-ne-sais-quelle-menace-a-noel-jean-luc-melenchon-defend-mathilde-panot_VN-202612050314.html",
+"d": "2026-12-05T15:12:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI lors de son meeting au Havre",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1813,15 +1822,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"Il n'y a pas de difficultés à choisir entre Mme Le Pen et M. Philippe\", assure le porte-parole du gouvernement",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/mathieu-lefevre-porte-parole-du-gouvernement-et-soutien-d-edouard-philippe_8312610.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T11:44:51Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1832,11 +1832,11 @@
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 17,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T15:15:29Z"
+"maj": "2026-12-05T15:18:05Z"
 }
