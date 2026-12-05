@@ -5,10 +5,19 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T19:54:13Z",
+"d": "2026-12-05T19:59:18Z",
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-une-video-generee-par-ia-gabriel-attal-candidat-a-l-election-presidentielle-souhaite-verser-1-000-euros-sur-un-fonds-pour-chaque-enfant-pour-financer-sa-retraite-par-capitalisation_VN-202612050416.html",
+"d": "2026-12-05T19:50:30Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -94,11 +103,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Marine Le Pen dit « avoir besoin et envie de parler avec Giorgia Meloni » pour justifier sa présence à Rome, peu après avoir écarté tout déplacement à l’étranger pendant sa campagne",
+"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
 "d": "2026-12-05T18:16:45Z",
-"qui": []
+"qui": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : le candidat d’extrême droite Éric Zemmour, chahuté lors d’un déplacement à Amiens, se réfugie dans la cathédrale",
@@ -1833,15 +1845,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "LES ÉCLAIREURS - Ce que disait David Lisnard sur Twitter entre 2010 et 2013",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-eclaireurs-ce-que-disait-david-lisnard-sur-twitter-entre-2010-et-2013_VN-202612030709.html",
-"d": "2026-12-03T17:08:45Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1852,11 +1855,11 @@
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 27,
+"BFMTV": 28,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T19:56:25Z"
+"maj": "2026-12-05T20:00:28Z"
 }
