@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-05T16:02:44Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : meeting de Mélenchon au Havre… Le résumé de ce samedi 5 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -34,17 +45,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-a-elargir-la-base-electorale-de-lfi_VN-202612050326.html",
 "d": "2026-12-05T15:50:16Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, estime qu'il y a un \"alignement entre Marine Le Pen et David Lisnard\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T15:46:42Z",
-"qui": [
-"lepen",
-"lisnard",
 "melenchon"
 ]
 },
@@ -1831,17 +1831,17 @@
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
+"franceinfo": 11,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 44,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 22,
-"France 24": "erreur: HTTPError",
+"France 24": 3,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-05T16:00:29Z"
+"maj": "2026-12-05T16:07:36Z"
 }
