@@ -1,6 +1,18 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "items": [
+  {
+   "date": "2026-12-05",
+   "qui": [
+    "glucksmann",
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-04",
    "qui": [
@@ -552,16 +564,6 @@
    "texte": "Raphaël Glucksmann écarte l'hypothèse d'un recours à François Hollande : « Il fera campagne avec nous ».",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-fera-campagne-avec-nous-raphael-glucksmann-balaie-lhypothese-de-francois-hollande-comme-recours-01-12-2026-NY3GNYDPLFDCFMK5TC43JLMNGA.php"
-  },
-  {
-   "date": "2026-12-01",
-   "qui": [
-    "melenchon",
-    "tondelier"
-   ],
-   "texte": "Marine Tondelier déclare souhaiter « faire campagne pour que Jean-Luc Mélenchon gagne » la présidentielle.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
   }
  ]
 }
