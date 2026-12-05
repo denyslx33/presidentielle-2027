@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Jordan Bardella pris à partie en Guadeloupe: \"Oui, il y a eu un guet-apens\", estime Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-jordan-bardella-pris-a-partie-en-guadeloupe-oui-il-y-a-eu-un-guet-apens-estime-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050426.html",
+"d": "2026-12-05T20:46:42Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T20:40:54Z",
+"d": "2026-12-05T20:45:21Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -1834,15 +1843,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle: Gérard Larcher a réuni les cadres des Républicains alors que la campagne de Bruno Retailleau a \"du mal à décoller\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-gerard-larcher-a-reuni-les-cadres-des-republicains-alors-que-la-campagne-de-bruno-retailleau-a-du-mal-a-decoller_AN-202612030737.html",
-"d": "2026-12-03T17:36:49Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1859,5 +1859,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T20:45:29Z"
+"maj": "2026-12-05T20:50:42Z"
 }
