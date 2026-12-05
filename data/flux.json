@@ -11,6 +11,24 @@
 ]
 },
 {
+"t": "Présidentielle: \"Le débat politique, c'est la dispute apaisée\", déclare Jérôme Guedj, député PS et porte-parole de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-le-debat-politique-c-est-la-dispute-apaisee-declare-jerome-guedj-depute-ps-et-porte-parole-de-raphael-glucksmann_VN-202612050435.html",
+"d": "2026-12-05T21:23:07Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"Je ne céderai pas\": Éric Zemmour a pris la parole après avoir été chahuté lors d'un déplacement à Amiens",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-je-ne-cederai-pas-eric-zemmour-a-pris-la-parole-apres-avoir-ete-chahute-lors-d-un-deplacement-a-amiens_VN-202612050434.html",
+"d": "2026-12-05T21:22:18Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -674,6 +692,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/marine-le-pen-annonce-quelle-ne-se-representera-plus-a-lelection-presidentielle-en-cas-de-defaite-en-2027-05-12-2026-7PYCQRUPPVHILMZLZRE7WDXBUY.php",
 "d": "2026-12-05T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Ces gens-là vont nous rendre des comptes » : BFMTV interrompt le discours de Jean-Luc Mélenchon après des critiques envers la chaîne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/ces-gens-la-vont-nous-rendre-des-comptes-bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-des-critiques-envers-la-chaine-05-12-2026-MHZ7HKE2TZAHBMAT4FWTFEUCU4.php",
+"d": "2026-12-05T12:00:00Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Dans l’œil du dessinateur Frap. Christelle Morançais prête à lâcher Édouard Philippe",
@@ -1823,29 +1850,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027. Annoncé à Vannes samedi, le meeting de Francis Lalanne et Dieudonné est annulé « suite à une erreur administrative »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/bretagne/morbihan/presidentielle-2027-annonce-a-vannes-samedi-le-meeting-de-francis-lalanne-et-dieudonne-est-annule-suite-a-une-erreur-administrative-0e035d16-ef2f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T18:32:32Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
-"d": "2026-12-03T18:30:06Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : finalement, pas de meeting dans le secteur de Saint-Nazaire pour le duo Lalanne-Dieudonné",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-finalement-pas-de-meeting-dans-le-secteur-de-saint-nazaire-pour-le-duo-lalanne-dieudonne-fecfc98c-ef3e-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-03T18:15:03Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1853,14 +1857,14 @@
 "franceinfo": 14,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 29,
+"BFMTV": 28,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-05T21:30:31Z"
+"maj": "2026-12-05T21:32:52Z"
 }
