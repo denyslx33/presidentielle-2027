@@ -2,21 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-06T13:20:20Z",
+"qui": [
+"attal",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle: François Bayrou, ancien Premier ministre, estime que David Lisnard veut \"détruire un certain nombre de piliers qui ont fait notre pays\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-francois-bayrou-ancien-premier-ministre-estime-que-david-lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays_VN-202612060240.html",
 "d": "2026-12-06T13:10:15Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-06T12:32:26Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -35,15 +36,6 @@
 "d": "2026-12-06T12:23:16Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T12:03:49Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -127,6 +119,18 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : David Lisnard donné à égalité au second tour face à Marine Le Pen, vers un front républicain contre le RN ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-donne-a-egalite-au-second-tour-face-a-marine-le-pen-vers-un-front-republicain-contre-le-rn-06-12-2026-TZNBBCOHUJARHA44MXU4DYSWJQ.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Kasbarian et du député néo-calédonien Nicolas Metzdorf",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
@@ -156,6 +160,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Guillaume Kasbarian, ancien ministre macroniste, annonce son soutien à la candidature de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T10:41:25Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
@@ -174,12 +187,13 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann",
+"t": "EN DIRECT, présidentielle 2027 : suivez les meetings de Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
 "d": "2026-12-06T10:15:08Z",
 "qui": [
-"glucksmann"
+"glucksmann",
+"roussel"
 ]
 },
 {
@@ -189,16 +203,6 @@
 "d": "2026-12-06T10:13:42Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-06T10:01:41Z",
-"qui": [
-"attal",
-"retailleau"
 ]
 },
 {
@@ -234,6 +238,15 @@
 "d": "2026-12-06T09:26:06Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-06T09:16:03Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1822,15 +1835,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "IA et suppression d'emplois: \"Il faudra un effort massif de formations, notamment de reconversions\", estime Bruno Retailleau, candidat LR à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-suppression-d-emplois-il-faudra-un-effort-massif-de-formations-notamment-de-reconversions-estime-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612040545.html",
-"d": "2026-12-04T13:54:03Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1838,14 +1842,14 @@
 "franceinfo": 12,
 "Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 22,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T13:15:29Z"
+"maj": "2026-12-06T13:30:30Z"
 }
