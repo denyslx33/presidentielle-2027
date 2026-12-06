@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T18:26:05Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T18:12:17Z",
+"d": "2026-12-06T18:20:41Z",
 "qui": [
 "polony"
 ]
@@ -47,15 +56,6 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/06/video-presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale-s-il-est-elu-a-l-elysee_6818850_823448.html",
 "d": "2026-12-06T17:55:59Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "REPORTAGE. \"Ça donne de l'énergie\" : Raphaël Glucksmann, pour son premier grand meeting à Paris, remobilise ses soutiens et espère lancer sa campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T17:52:10Z",
 "qui": [
 "glucksmann"
 ]
@@ -218,7 +218,7 @@
 ]
 },
 {
-"t": "VIDEO. S'il est élu, Raphaël Glucksmann promet l'instauration de la proportionnelle avant de dissoudre l'Assemblée nationale",
+"t": "VIDEO. Raphaël Glucksmann promet, s'il est élu, de voter la proportionnelle aux législatives avant de dissoudre l'Assemblée nationale",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-06T16:56:48Z",
@@ -903,6 +903,15 @@
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : pour Bally Bagayoko, Raphaël Glucksmann est « un candidat de droite » qui sera « terrassé dans les urnes »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pour-bally-bagayoko-raphael-glucksmann-est-un-candidat-de-droite-qui-sera-terrasse-dans-les-urnes-06-12-2026-SYS2RTQV7FE2PMFD3QKGPBQIX4.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1832,15 +1841,6 @@
 "melenchon",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Retailleau conteste les dates et saisit le Conseil constitutionnel",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-conteste-les-dates-et-saisit-le-conseil-constitutionnel-05-12-2026-O3YKYGVUNZH3JBUDCT5VAQ7Q3Q.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1848,7 +1848,7 @@
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 29,
@@ -1857,5 +1857,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T18:18:49Z"
+"maj": "2026-12-06T18:30:32Z"
 }
