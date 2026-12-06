@@ -5,9 +5,27 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T22:03:39Z",
+"d": "2026-12-06T22:13:53Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Marine Le Pen: \"Je ferais tout pour gagner cette élection présidentielle\", déclare la candidate RN qui était à Rome pour rencontrer Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-je-ferais-tout-pour-gagner-cette-election-presidentielle-declare-la-candidate-rn-qui-etait-a-rome-pour-rencontrer-giorgia-meloni_VN-202612060449.html",
+"d": "2026-12-06T22:11:34Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: David Lisnard a \"un programme de destruction\", observe Henri Guaino, ancien conseiller de Nicolas Sarkozy",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-david-lisnard-a-un-programme-de-destruction-observe-henri-guaino-ancien-conseiller-de-nicolas-sarkozy_VN-202612060450.html",
+"d": "2026-12-06T22:10:47Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1832,27 +1850,6 @@
 "lisnard",
 "villepin"
 ]
-},
-{
-"t": "Code du travail: \"Le premier qui a commencé à le détruire, c'est Édouard Philippe\", déclare Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-code-du-travail-le-premier-qui-a-commence-a-le-detruire-c-est-edouard-philippe-declare-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050317.html",
-"d": "2026-12-05T15:28:40Z",
-"qui": [
-"melenchon",
-"philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, pointe \"un alignement entre madame Le Pen et monsieur Lisnard\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-pointe-un-alignement-entre-madame-le-pen-et-monsieur-lisnard_VN-202612050315.html",
-"d": "2026-12-05T15:19:30Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1863,11 +1860,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 27,
+"BFMTV": 25,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-06T22:08:28Z"
+"maj": "2026-12-06T22:15:31Z"
 }
