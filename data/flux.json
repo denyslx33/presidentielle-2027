@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T07:00:29Z",
+"d": "2026-12-06T07:15:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T07:00:29Z",
+"d": "2026-12-06T07:15:28Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T07:00:29Z",
+"d": "2026-12-06T07:15:28Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,7 +31,7 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T07:00:29Z",
+"d": "2026-12-06T07:15:28Z",
 "qui": [
 "melenchon"
 ]
@@ -40,10 +40,30 @@
 "t": "Présidentielle 2027 : « David Lisnard est un concurrent redoutable pour Marine Le Pen »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-concurrent-redoutable-pour-marine-le-pen-06-12-2026-24T56F3KKZEBXFHLD3QVU4LSNY.php",
-"d": "2026-12-06T07:00:29Z",
+"d": "2026-12-06T07:15:28Z",
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Mort de Quentin Deranque : Bruno Retailleau et David Lisnard réclament la démission du député LFI Raphaël Arnault",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html",
+"d": "2026-12-06T07:03:07Z",
+"qui": [
+"lisnard",
+"retailleau"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027. N’importe qui peut-il vraiment être candidat à l’élection suprême ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nimporte-qui-peut-il-vraiment-etre-candidat-a-lelection-supreme-d2fc9884-e9a9-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-06T07:02:05Z",
+"qui": []
 },
 {
 "t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
@@ -1822,25 +1842,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
-"d": "2026-12-04T09:00:05Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T08:40:51Z",
-"qui": [
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1850,12 +1851,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 2,
+"Ouest-France": 3,
 "BFMTV": 23,
 "France 24": 4,
-"La Croix": 17,
+"La Croix": 16,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T07:00:29Z"
+"maj": "2026-12-06T07:15:28Z"
 }
