@@ -322,8 +322,8 @@
 },
 "roussel": {
 "d": "2026-12-06",
-"n": 1,
-"t": "2026-12-06T08:30+01:00",
+"n": 2,
+"t": "2026-12-06T17:15+01:00",
 "w": [
 [
 "avion",
@@ -334,6 +334,17 @@
 "meetings",
 "paris",
 "suivez"
+],
+[
+"campagne",
+"communiste",
+"gauche",
+"grand",
+"meeting",
+"plaide",
+"premier",
+"rassembler",
+"sache"
 ]
 ]
 }
@@ -347,7 +358,8 @@
 "tvh": {
 "d": "2026-12-06",
 "k": [
-"Objectif 2027 dimanche"
+"Objectif 2027 dimanche",
+"Le grand oral 2027"
 ]
 },
 "tvj": "2026-12-04"
