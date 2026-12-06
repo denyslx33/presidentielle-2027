@@ -127,16 +127,6 @@
 ]
 },
 {
-"t": "REPORTAGE. Jordan Bardella en visite en Guadeloupe : récit d’une visite sous contrôle, entre séduction et contestation",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/jordan-bardella/reportage-jordan-bardella-en-guadeloupe-recit-dune-visite-sous-controle-entre-seduction-et-contestation-763ccfe0-f063-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T11:08:14Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Éric Zemmour victime de jets de projectiles à Amiens: le candidat Reconquête dénonce des \"milices d'extrême gauche qui veulent pourrir le débat\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-eric-zemmour-victime-de-jets-de-projectiles-a-amiens-le-candidat-reconquete-denonce-des-milices-d-extreme-gauche-qui-veulent-pourrir-le-debat_VN-202612060189.html",
@@ -1832,6 +1822,15 @@
 "qui": [
 "retailleau"
 ]
+},
+{
+"t": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/",
+"d": "2026-12-04T12:44:34Z",
+"qui": [
+"villepin"
+]
 }
 ],
 "sources": {
@@ -1841,12 +1840,12 @@
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 8,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T12:40:04Z"
+"maj": "2026-12-06T12:45:30Z"
 }
