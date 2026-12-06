@@ -2,12 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-dans-son-premier-grand-meeting-rapha%C3%ABl-glucksmann-appelle-%C3%A0-%C3%A9viter-un-second-tour-suicidaire-rn-lfi",
+"d": "2026-12-06T21:10:44Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
 "d": "2026-12-06T20:57:58Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle: \"Édouard Philippe est au bout de la course\", observe Alain Minc, essayiste et auteur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-est-au-bout-de-la-course-observe-alain-minc-essayiste-et-auteur_VN-202612060425.html",
+"d": "2026-12-06T20:49:37Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"La nouveauté de David Lisnard, contribue à expliquer cette dynamique\", observe Thibault de Montbrial, président du mouvement Concorde",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nouveaute-de-david-lisnard-contribue-a-expliquer-cette-dynamique-observe-thibault-de-montbrial-president-du-mouvement-concorde_VN-202612060427.html",
+"d": "2026-12-06T20:48:43Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1822,34 +1853,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Soyez vigilants face aux ingérences étrangères\": l'appel de Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, à ses militants",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-soyez-vigilants-face-aux-ingerences-etrangeres-l-appel-de-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-a-ses-militants_VN-202612050311.html",
-"d": "2026-12-05T15:02:23Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon associe David Lisnard à Marine Le Pen et se pose en rempart contre l’ultralibéralisme sur les retraites, le climat, l’école",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
-"d": "2026-12-05T15:00:49Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Attentat raciste à Trappes: \"Ça n'est pas le premier crime raciste du pays, mais nous savons tous qu'un seuil a été franchi\", assure Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-attentat-raciste-a-trappes-ca-n-est-pas-le-premier-crime-raciste-du-pays-mais-nous-savons-tous-qu-un-seuil-a-ete-franchi-assure-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050310.html",
-"d": "2026-12-05T14:57:13Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1860,11 +1863,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 29,
+"BFMTV": 27,
 "France 24": 7,
 "La Croix": 17,
 "LCP": 40,
-"RFI": 5
+"RFI": 6
 },
-"maj": "2026-12-06T21:09:36Z"
+"maj": "2026-12-06T21:15:30Z"
 }
