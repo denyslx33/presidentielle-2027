@@ -11,10 +11,28 @@
 ]
 },
 {
+"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
+"d": "2026-12-06T16:21:52Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Discours de Raphaël Glucksmann: \"Nous soutenons cette gauche démocratique\", affirme Yannick Jadot, sénateur de Paris",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-discours-de-raphael-glucksmann-nous-soutenons-cette-gauche-democratique-affirme-yannick-jadot-senateur-de-paris_VN-202612060326.html",
 "d": "2026-12-06T16:20:56Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: Raphaël Glucksmann veut \"un cap clair\" pour la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-veut-un-cap-clair-pour-la-france_VN-202612060329.html",
+"d": "2026-12-06T16:20:44Z",
 "qui": [
 "glucksmann"
 ]
@@ -41,7 +59,7 @@
 "t": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T16:19:26Z",
+"d": "2026-12-06T16:16:07Z",
 "qui": [
 "glucksmann"
 ]
@@ -1813,40 +1831,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T06:00:53Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : après avoir topé, les Ecologistes attendent que Mélenchon «se transforme en Mitterrand»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/apres-avoir-tope-les-ecologistes-attendent-que-jean-luc-melenchon-se-transforme-en-mitterrand-20261205_IFGO44WCVBBYTLY5IBBGK7HPEA/",
-"d": "2026-12-05T06:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 14,
-"Libération": 25,
+"Libération": 26,
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 7,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 29,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T16:24:48Z"
+"maj": "2026-12-06T16:30:29Z"
 }
