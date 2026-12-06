@@ -4,6 +4,17 @@
   {
    "date": "2026-12-06",
    "qui": [
+    "glucksmann"
+   ],
+   "texte": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
     "polony"
    ],
    "texte": "Natacha Polony dit être « en train d'atteindre les 300 parrainages ».",
@@ -555,15 +566,6 @@
    "texte": "Lors du débat sur l'intelligence artificielle, Bruno Retailleau propose de mettre en pause le règlement européen sur l'IA et le RGPD pour « entraîner les modèles ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reglementation-etouffe-l-innovation-bruno-retailleau-candidat-lr-veut-mettre-en-pause-l-ia-act-et-le-rgpd-pour-entrainer-les-modeles_VN-202612040575.html"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau affirme que l'intelligence artificielle peut permettre de supprimer 150 000 postes de fonctionnaires.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-ia-peut-permettre-de-supprimer-150-000-fonctionnaires-affirme-bruno-retailleau-candidat-lr-a-la-presidentielle_VN-202612040558.html"
   }
  ]
 }
