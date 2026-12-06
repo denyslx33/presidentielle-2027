@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T23:00:33Z",
+"d": "2026-12-06T23:14:03Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+"d": "2026-12-06T23:09:23Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1842,15 +1851,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"La crise écologique est première, tout le reste en dépend\", affirme Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-la-crise-ecologique-est-premiere-tout-le-reste-en-depend-affirme-jean-luc-melenchon_VN-202612050319.html",
-"d": "2026-12-05T15:36:53Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1865,7 +1865,7 @@
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-06T23:05:39Z"
+"maj": "2026-12-06T23:15:30Z"
 }
