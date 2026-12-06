@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T05:15:30Z",
+"d": "2026-12-06T05:30:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T05:15:30Z",
+"d": "2026-12-06T05:30:29Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T05:15:30Z",
+"d": "2026-12-06T05:30:29Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,10 +31,28 @@
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T05:13:33Z",
+"d": "2026-12-06T05:24:09Z",
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-06T05:13:18Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_AD-202612060066.html",
+"d": "2026-12-06T05:13:18Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -61,7 +79,7 @@
 "qui": []
 },
 {
-"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
+"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
 "d": "2026-12-05T23:00:58Z",
@@ -97,15 +115,6 @@
 "d": "2026-12-05T22:32:49Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-05T22:19:42Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1829,15 +1838,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-entree-dans-notre-quotidien-l-ia-est-aussi-un-des-sujets-de-la-presidentielle_VN-202612040149.html",
 "d": "2026-12-04T06:00:22Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Philippe doit « sortir ses tripes », Glucksmann ne veut pas être « le parti de l'interdiction »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267613-20261204-direct-presidentielle-2027-jordan-bardella-chahute-guadeloupe-tweets-surgis-passe?at_medium=display&at_campaign=149",
-"d": "2026-12-04T05:49:24Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1847,12 +1847,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 25,
+"Ouest-France": 0,
+"BFMTV": 24,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-06T05:15:30Z"
+"maj": "2026-12-06T05:30:29Z"
 }
