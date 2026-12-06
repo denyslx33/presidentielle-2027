@@ -5,14 +5,24 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T04:15:29Z",
+"d": "2026-12-06T04:30:30Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
+"d": "2026-12-06T04:30:30Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T04:12:37Z",
+"d": "2026-12-06T04:28:01Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -1830,18 +1840,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Des élus RN relaient en masse d'anciens tweets controversés de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/des-elus-rn-relaient-en-masse-d-anciens-tweets-controverses-de-david-lisnard_8313369.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T22:22:26Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1849,7 +1847,7 @@
 "franceinfo": 14,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 2,
 "BFMTV": 25,
@@ -1858,5 +1856,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-06T04:15:29Z"
+"maj": "2026-12-06T04:30:30Z"
 }
