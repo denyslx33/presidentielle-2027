@@ -2,21 +2,49 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: en meeting à Paris, Raphaël Glucksmann prévient que \"si la France tombe aux mains des extrêmes, toute l'Europe tombera\"",
+"t": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T15:40:50Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T15:26:40Z",
+"d": "2026-12-06T15:37:44Z",
 "qui": [
 "glucksmann"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann débute son discours lors de son premier grand meeting de campagne à Paris",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T15:22:22Z",
+"t": "\"Ni Dieu, ni César, ni tribun\": Raphaël Glucksmann, candidat PS-Place publique à la présidentielle assure qu'il sera \"un président démocrate\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ni-dieu-ni-cesar-ni-tribun-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle-assure-qu-il-sera-un-president-democrate_VN-202612060305.html",
+"d": "2026-12-06T15:35:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle : \"Si la France tombe en 2027, alors toute l'Europe tombera\", lance Raphaël Glucksmann lors de son premier meeting de campagne à Paris",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T15:30:07Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Raphaël Glucksmann ne veut \"pas laisser Mme. Le Pen entrer à l'Élysée\" et appelle \"à laisser l'extrême droite sur le paillasson\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-ne-veut-pas-laisser-mme-le-pen-entrer-a-l-elysee-et-appelle-a-laisser-l-extreme-droite-sur-le-paillasson_VN-202612060303.html",
+"d": "2026-12-06T15:27:20Z",
+"qui": [
+"glucksmann",
+"lepen"
 ]
 },
 {
@@ -57,15 +85,6 @@
 "d": "2026-12-06T15:14:13Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "\"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T15:10:07Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -399,7 +418,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 :«Si la France tombe en 2027, toute l’Europe tombera», lance Raphaël Glucksmann en meeting à La Villette",
+"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann promet d’instaurer la proportionnelle à l’Assemblée dès son arrivée au pouvoir",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-a-rome-raphael-glucksmann-en-meeting-a-paris-suivez-ce-dimanche-de-campagne-06-12-2026-PYXLIX6FLNGMVF3SYPM5FP4HAM.php",
 "d": "2026-12-06T12:00:00Z",
@@ -1813,24 +1832,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Désindexation, abattement fiscal : David Lisnard a-t-il discrètement amendé, sur son site, son programme pour les retraités ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/checknews/desindexation-abattement-fiscal-david-lisnard-a-t-il-discretement-amende-son-programme-pour-les-retraites-20261204_V5KEWNKJYBH3NG3HXDL2JTDLXM/",
-"d": "2026-12-04T16:37:17Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Reconnaissance faciale: Édouard Philippe favorable à une \"autorisation particulière\" au cas par cas",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-reconnaissance-faciale-edouard-philippe-favorable-a-une-autorisation-particuliere-au-cas-par-cas_VN-202612040662.html",
-"d": "2026-12-04T16:35:57Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1841,11 +1842,11 @@
 "Le Parisien": 49,
 "20 Minutes": 7,
 "Ouest-France": 1,
-"BFMTV": 26,
+"BFMTV": 27,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T15:30:32Z"
+"maj": "2026-12-06T15:45:35Z"
 }
