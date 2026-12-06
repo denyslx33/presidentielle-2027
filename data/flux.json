@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: en meeting à Paris, Raphaël Glucksmann prévient que \"si la France tombe aux mains des extrêmes, toute l'Europe tombera\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T15:26:40Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann débute son discours lors de son premier grand meeting de campagne à Paris",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T15:22:22Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Hypothèse d'un duel Mélenchon/Le Pen au second tour de la présidentielle: Raphaël Glucksmann, candidat PS-Place publique, évoque un \"second tour suicidaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-hypothese-d-un-duel-melenchon-le-pen-au-second-tour-de-la-presidentielle-raphael-glucksmann-candidat-ps-place-publique-evoque-un-second-tour-suicidaire_VN-202612060302.html",
+"d": "2026-12-06T15:22:19Z",
+"qui": [
+"glucksmann",
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "\"Je ne reconnais plus la France\", lance Raphaël Glucksmann, candidat PS-Place publique à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-reconnais-plus-la-france-lance-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060299.html",
@@ -11,12 +40,14 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: en meeting à Paris, Raphaël Glucksmann prévient que \"si la France tombe aux mains des extrêmes, toute l'Europe tombera\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T15:16:50Z",
+"t": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielles-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-un-debat-devant-des-parlementaires-c1c0412a-f182-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-06T15:15:23Z",
 "qui": [
-"glucksmann"
+"attal",
+"philippe",
+"retailleau"
 ]
 },
 {
@@ -24,15 +55,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-si-la-france-tombe-en-2027-alors-toute-l-europe-tombera-assure-raphael-glucksmann-candidat-ps-place-publique_VN-202612060297.html",
 "d": "2026-12-06T15:14:13Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann débute son discours lors de son premier grand meeting de campagne à Paris",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T15:12:44Z",
 "qui": [
 "glucksmann"
 ]
@@ -188,13 +210,12 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : « Si la France tombe en 2027, alors toute l’Europe tombera »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
 "d": "2026-12-06T14:19:40Z",
 "qui": [
-"glucksmann",
-"roussel"
+"glucksmann"
 ]
 },
 {
@@ -286,17 +307,6 @@
 "d": "2026-12-06T13:48:20Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour débattre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-debattre_AV-202612060247.html",
-"d": "2026-12-06T13:44:54Z",
-"qui": [
-"attal",
-"philippe",
-"retailleau"
 ]
 },
 {
@@ -1821,15 +1831,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Raphaël Glucksmann : un meeting pour convaincre ? \"On/Off\", épisode 12",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/raphael-glucksmann-un-meeting-pour-convaincre-on-off-episode-12_8313918.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T16:22:04Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1839,12 +1840,12 @@
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 7,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 26,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T15:23:02Z"
+"maj": "2026-12-06T15:30:32Z"
 }
