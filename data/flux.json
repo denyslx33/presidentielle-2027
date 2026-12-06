@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Glucksmann en meeting à Paris… Le résumé de ce dimanche 6 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+"d": "2026-12-06T16:55:39Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Marine Le Pen à Rome pour rencontrer Giorgia Meloni: les deux \"sont des patriotes\", déclare Marion Maréchal, présidente d'Identité-Libertés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-rome-pour-rencontrer-giorgia-meloni-les-deux-sont-des-patriotes-declare-marion-marechal-presidente-d-identite-libertes_VN-202612060336.html",
+"d": "2026-12-06T16:50:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"On a le même sentiment dans nos pays, surtout en France, que des lumières s'éteignent peu à peu\": Marine Le Pen, candidate RN à la présidentielle, est à Rome où elle rencontre Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-a-le-meme-sentiment-dans-nos-pays-surtout-en-france-que-des-lumieres-s-eteignent-peu-a-peu-marine-le-pen-candidate-rn-a-la-presidentielle-est-a-rome-ou-elle-rencontre-giorgia-meloni_VN-202612060338.html",
+"d": "2026-12-06T16:49:32Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
@@ -488,16 +515,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-06T13:52:14Z",
-"qui": [
-"attal",
-"retailleau"
-]
-},
-{
 "t": "Présidentielle 2027 : \"Pour la première fois, l’extrême droite nous menace de gagner dans les urnes\", déclare Emmanuel Grégoire en amont du meeting de campagne de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html",
@@ -958,7 +975,7 @@
 ]
 },
 {
-"t": "\"Je serai un président démocrate\", promet Raphaël Glucksmann lors de son premier meeting",
+"t": "\"Toute l'Europe tombera\" : à son meeting, Glucksmann alerte sur une victoire de l'extrême droite",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
 "d": "2026-12-06T04:33:32Z",
@@ -1816,23 +1833,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "EN DIRECT Présidentielle 2027 : Face au risque d'inéligibilité, Marine Le Pen ne prendra « aucun risque » qui mettrait en cause sa candidature",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268010-20261205-direct-presidentielle-2027-philippe-doit-defendre-themes-droite-sociale-selon-darmanin?at_medium=display&at_campaign=149",
-"d": "2026-12-05T08:00:13Z",
-"qui": []
-},
-{
-"t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
-"d": "2026-12-05T07:20:28Z",
-"qui": [
-"melenchon",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1849,5 +1849,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T16:45:34Z"
+"maj": "2026-12-06T17:00:29Z"
 }
