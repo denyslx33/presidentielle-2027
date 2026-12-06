@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-06T19:15:42Z",
+"qui": [
+"glucksmann",
+"lisnard",
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T19:14:06Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Présidentielle 2027 : « Je ne lâcherai rien…» Raphaël Glucksmann tente de se relancer (et de dissiper les doutes au PS)",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268152-20261206-presidentielle-2027-lacherai-rien-raphael-glucksmann-tente-relancer-dissiper-doutes-ps?at_medium=display&at_campaign=149",
@@ -11,11 +31,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T19:08:52Z",
+"t": "Natacha Polony possible ministre de Marine Le Pen? “Je ne suis pas à vendre”, répond la candidate à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-possible-ministre-de-marine-le-pen-je-ne-suis-pas-a-vendre-repond-la-candidate-a-la-presidentielle_VN-202612060391.html",
+"d": "2026-12-06T18:57:19Z",
 "qui": [
+"lepen",
 "polony"
 ]
 },
@@ -1825,27 +1846,6 @@
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-lyon-mathilde-panot-demine-la-polemique-sur-le-chantage-au-vote-aupres-des-grands-parents-20261205_VPE25XIYFBAWFDKMEUI5TWNK6A/",
 "d": "2026-12-05T13:07:38Z",
 "qui": []
-},
-{
-"t": "Mort de Quentin Deranque : « Impossible qu’on laisse siéger » le député Insoumis Raphaël Arnault, estime Bruno Retailleau",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/la-france-insoumise/mort-de-quentin-deranque-impossible-quon-laisse-sieger-le-depute-insoumis-raphael-arnault-estime-bruno-retailleau-6e6f13d0-f0a5-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T12:42:10Z",
-"qui": [
-"retailleau"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Mort de Quentin Deranque: Bruno Retailleau juge \"impossible qu'on laisse siéger\" Raphaël Arnault et réclame sa démission",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/mort-de-quentin-deranque-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-raphael-arnault-et-reclame-sa-demission_AD-202612050264.html",
-"d": "2026-12-05T12:19:23Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1854,7 +1854,7 @@
 "Libération": 26,
 "Le Figaro": 8,
 "Le Parisien": 50,
-"20 Minutes": 7,
+"20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 29,
 "France 24": 7,
@@ -1862,5 +1862,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T19:15:29Z"
+"maj": "2026-12-06T19:20:59Z"
 }
