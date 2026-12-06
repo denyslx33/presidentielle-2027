@@ -2,19 +2,37 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T16:23:06Z",
+"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
+"d": "2026-12-06T16:42:03Z",
 "qui": [
 "glucksmann"
 ]
 },
 {
-"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
-"d": "2026-12-06T16:21:52Z",
+"t": "Marine Le Pen veut réaliser \"une grande réforme politique\" de l'Union européenne et appelle, depuis Rome, à une \"alliance\" entre la France, l'Italie et Espagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T16:39:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann proclamera \"l'état d'urgence industrielle\" et assumera \"le bras de fer avec Pékin\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T16:37:14Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T16:30:19Z",
 "qui": [
 "glucksmann"
 ]
@@ -51,15 +69,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pendant-les-fetes-de-noel-annoncez-la-bonne-nouvelle-il-y-aura-une-belle-surprise-en-avril-et-en-mai-et-cette-surprise-ce-sera-nous-lance-raphael-glucksmann-candidat-ps-place-publique_VN-202612060327.html",
 "d": "2026-12-06T16:20:01Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T16:16:07Z",
 "qui": [
 "glucksmann"
 ]
@@ -624,6 +633,15 @@
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: s’il est élu, Raphaël Glucksmann veut instaurer la proportionnelle avant de dissoudre l’Assemblée",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sil-est-elu-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-lassemblee-06-12-2026-GRITPXP5H5HA5HS7X6IQIJ4ZAM.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1815,22 +1833,6 @@
 "melenchon",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : Nominations, règle d’or… Emmanuel Macron essaie-t-il de pourrir le prochain quinquennat ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4267710-20261205-presidentielle-2027-nominations-regle-or-emmanuel-macron-essaie-pourrir-prochain-quinquennat?at_medium=display&at_campaign=149",
-"d": "2026-12-05T07:17:36Z",
-"qui": []
-},
-{
-"t": "L'ÉDITO POLITIQUE - Présidentielle: Jean-Luc Mélenchon cible le centre pour passer au second tour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-jean-luc-melenchon-cible-le-centre-pour-passer-au-second-tour_VN-202612050136.html",
-"d": "2026-12-05T06:04:02Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1838,7 +1840,7 @@
 "franceinfo": 14,
 "Libération": 26,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 7,
 "Ouest-France": 1,
 "BFMTV": 29,
@@ -1847,5 +1849,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T16:30:29Z"
+"maj": "2026-12-06T16:45:34Z"
 }
