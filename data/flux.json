@@ -2,10 +2,46 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: en meeting à Avion, dans le Pas-de-Calais, Fabien Roussel dit vouloir combattre \"la vie chère\"",
+"t": "Présidentielle: \"Nous proposons de produire en France un million de petits véhicules électriques accessibles à tous à moins de 10.000 euros à l’achat\", annonce Fabien Roussel, candidat PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-de-produire-en-france-un-million-de-petits-vehicules-electriques-accessibles-a-tous-a-moins-de-10-000-euros-a-l-achat-annonce-fabien-roussel-candidat-pcf_VN-202612060294.html",
+"d": "2026-12-06T15:09:32Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle: \"Une certitude, j'y serai\", lance Fabien Roussel, candidat PCF, pendant son meeting",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-une-certitude-j-y-serai-lance-fabien-roussel-candidat-pcf-pendant-son-meeting_VN-202612060292.html",
+"d": "2026-12-06T15:08:23Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann commence son meeting à Paris",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T14:59:12Z",
+"d": "2026-12-06T15:05:22Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle: \"Nous proposons qu’un individu condamné par la justice pour fraude fiscale soit automatiquement privé de ses droits civiques\", déclare Fabien Roussel, candidat PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-qu-un-individu-condamne-par-la-justice-pour-fraude-fiscale-soit-automatiquement-prive-de-ses-droits-civiques-declare-fabien-roussel-candidat-pcf_VN-202612060290.html",
+"d": "2026-12-06T15:04:21Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T14:58:36Z",
 "qui": [
 "roussel"
 ]
@@ -15,15 +51,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ces-grandes-fortunes-a-millions-paient-moins-d-impots-qu-une-infirmiere-c-est-un-scandale-d-etat-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612060286.html",
 "d": "2026-12-06T14:50:23Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T14:47:14Z",
 "qui": [
 "roussel"
 ]
@@ -678,7 +705,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+"t": "Suivez en direct le discours de Raphaël Glucksmann lors de son premier meeting",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
 "d": "2026-12-06T04:33:32Z",
@@ -703,7 +730,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+"t": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
 "d": "2026-12-05T22:41:52Z",
@@ -1807,33 +1834,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Marine Le Pen chez Giorgia Meloni dimanche: ce qui les rapproche, ce qui les divise",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/extreme-droite/video-marine-le-pen-chez-giorgia-meloni-dimanche-ce-qui-les-rapproche-ce-qui-les-divise_VN-202612040644.html",
-"d": "2026-12-04T16:05:55Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Franc-Jeu\". Avec Édouard Philippe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/france-2/franc-jeu/franc-jeu-avec-edouard-philippe_8287325.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T15:49:11Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/absence-de-jean-luc-melenchon-presentatrice-de-cnn-quel-est-ce-debat-des-candidats-a-la-presidentielle-2027-diffuse-sur-bfmtv-ce-vendredi-47775a94-ee34-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-04T15:32:09Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1844,11 +1844,11 @@
 "Le Parisien": 49,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 25,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T15:00:29Z"
+"maj": "2026-12-06T15:15:29Z"
 }
