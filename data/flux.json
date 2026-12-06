@@ -2,10 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: en meeting à Avion, dans le Pas-de-Calais, Fabien Roussel dit vouloir combattre \"la vie chère\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T14:59:12Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "\"Ces grandes fortunes à millions paient moins d'impôts qu'une infirmière, c'est un scandale d'État\", lance Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ces-grandes-fortunes-a-millions-paient-moins-d-impots-qu-une-infirmiere-c-est-un-scandale-d-etat-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612060286.html",
+"d": "2026-12-06T14:50:23Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T14:41:26Z",
+"d": "2026-12-06T14:47:14Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Fabien Roussel, candidat PCF à la présidentielle: \"La France n'est pas pauvre; elle est très, très, très, très riche\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-la-france-n-est-pas-pauvre-elle-est-tres-tres-tres-tres-riche_VN-202612060284.html",
+"d": "2026-12-06T14:42:33Z",
 "qui": [
 "roussel"
 ]
@@ -15,15 +42,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-un-choc-d-investissement-dans-le-logement-pour-faire-baisser-le-prix-des-loyers_VN-202612060282.html",
 "d": "2026-12-06T14:39:12Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle: en meeting à Avion, dans le Pas-de-Calais, Fabien Roussel dit vouloir combattre \"la vie chère\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T14:38:56Z",
 "qui": [
 "roussel"
 ]
@@ -317,7 +335,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «A Noël, pas de violence», lance Fabien Roussel en meeting dans le Pas-de-Calais",
+"t": "DIRECT. Présidentielle 2027 : «Je ne me retirerai pas», lance Fabien Roussel en meeting dans le Pas-de-Calais",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-a-rome-raphael-glucksmann-en-meeting-a-paris-suivez-ce-dimanche-de-campagne-06-12-2026-PYXLIX6FLNGMVF3SYPM5FP4HAM.php",
 "d": "2026-12-06T12:00:00Z",
@@ -1816,25 +1834,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "DÉBAT SUR L'IA - Souveraineté numérique: échange tendu entre Marine Le Pen et Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-souverainete-numerique-echange-tendu-entre-marine-le-pen-et-gabriel-attal_VN-202612040612.html",
-"d": "2026-12-04T15:16:34Z",
-"qui": [
-"attal",
-"lepen"
-]
-},
-{
-"t": "Fonction publique: l'IA permettrait de supprimer \"150.000 postes\", selon Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fonction-publique-l-ia-permettrait-de-supprimer-150-000-postes-selon-bruno-retailleau_VN-202612040603.html",
-"d": "2026-12-04T15:01:16Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1845,11 +1844,11 @@
 "Le Parisien": 49,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 23,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T14:45:29Z"
+"maj": "2026-12-06T15:00:29Z"
 }
