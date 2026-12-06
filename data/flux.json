@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: François Bayrou, ancien Premier ministre, estime que David Lisnard veut \"détruire un certain nombre de piliers qui ont fait notre pays\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-francois-bayrou-ancien-premier-ministre-estime-que-david-lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays_VN-202612060240.html",
+"d": "2026-12-06T13:10:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -1822,15 +1831,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/",
-"d": "2026-12-04T12:44:34Z",
-"qui": [
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1847,5 +1847,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T13:00:29Z"
+"maj": "2026-12-06T13:15:29Z"
 }
