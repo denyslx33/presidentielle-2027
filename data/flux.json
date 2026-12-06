@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,7 +31,7 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": [
 "melenchon"
 ]
@@ -40,7 +40,7 @@
 "t": "Présidentielle 2027 : « David Lisnard est un concurrent redoutable pour Marine Le Pen »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-concurrent-redoutable-pour-marine-le-pen-06-12-2026-24T56F3KKZEBXFHLD3QVU4LSNY.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": [
 "lisnard"
 ]
@@ -49,9 +49,19 @@
 "t": "Présidentielle 2027 : « Ça va être très difficile »… En eaux troubles, Teddy Riner face au défi « d’aller jusqu’au bout »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-va-etre-tres-difficile-en-eaux-troubles-teddy-riner-face-au-defi-daller-jusquau-bout-06-12-2026-FDVW2YNEP5BWNIRQWVJITMO75E.php",
-"d": "2026-12-06T08:00:22Z",
+"d": "2026-12-06T08:15:28Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : suivez la journée du dimanche 6 décembre marquée par les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T08:08:34Z",
+"qui": [
+"glucksmann",
+"roussel"
 ]
 },
 {
@@ -80,16 +90,6 @@
 "lisnard",
 "melenchon",
 "philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : suivez la journée du dimanche 6 décembre marquée par les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T07:14:31Z",
-"qui": [
-"glucksmann",
-"roussel"
 ]
 },
 {
@@ -269,7 +269,7 @@
 "qui": []
 },
 {
-"t": "À Rome, Marine Le Pen cherche de nouvelles alliances européennes",
+"t": "À Rome, Marine Le Pen mise sur Giorgia Meloni pour nouer des alliances européennes",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
 "d": "2026-12-06T04:35:39Z",
@@ -1849,11 +1849,11 @@
 "Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 4,
 "La Croix": 16,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T08:00:22Z"
+"maj": "2026-12-06T08:15:28Z"
 }
