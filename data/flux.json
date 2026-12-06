@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T06:44:25Z",
+"d": "2026-12-06T06:45:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T06:44:25Z",
+"d": "2026-12-06T06:45:28Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T06:44:25Z",
+"d": "2026-12-06T06:45:28Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,9 +31,18 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T06:44:25Z",
+"d": "2026-12-06T06:45:28Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen à Rome pour un pacte avec Giorgia Meloni et pour un axe des droites européennes Paris, Rome, Madrid",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-rome-pour-un-pacte-avec-giorgia-meloni-et-pour-un-axe-des-droites-europeennes-paris-rome-madrid-de5cbfea-f0b8-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-06T06:45:03Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1833,15 +1842,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Annulation de la reconnaissance de la Palestine en cas d'élection: \"Marine Le Pen tourne le dos à la ligne historique de la France\", réagit Jean-Noël Barrot, ministre des Affaires étrangères",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-annulation-de-la-reconnaissance-de-la-palestine-en-cas-d-election-marine-le-pen-tourne-le-dos-a-la-ligne-historique-de-la-france-reagit-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040290.html",
-"d": "2026-12-04T07:53:31Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1851,12 +1851,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 23,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T06:44:25Z"
+"maj": "2026-12-06T06:45:28Z"
 }
