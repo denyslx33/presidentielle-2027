@@ -5,24 +5,33 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T05:00:29Z",
+"d": "2026-12-06T05:15:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T05:00:29Z",
+"d": "2026-12-06T05:15:30Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
+"t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
+"d": "2026-12-06T05:15:30Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T04:53:50Z",
+"d": "2026-12-06T05:13:33Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -52,7 +61,7 @@
 "qui": []
 },
 {
-"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\"",
+"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, réagit sur BFMTV",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
 "d": "2026-12-05T23:00:58Z",
@@ -1829,15 +1838,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-03T22:50:28Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1845,7 +1845,7 @@
 "franceinfo": 14,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 1,
 "BFMTV": 25,
@@ -1854,5 +1854,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-06T05:00:29Z"
+"maj": "2026-12-06T05:15:30Z"
 }
