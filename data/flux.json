@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T06:00:29Z",
+"d": "2026-12-06T06:15:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T06:00:29Z",
+"d": "2026-12-06T06:15:28Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,9 +22,94 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T06:00:29Z",
+"d": "2026-12-06T06:15:28Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "« Ce ralliement à LFI est la dernière étape d’une dérive politique » : Alexis Braud quitte les Écologistes et fait campagne pour Glucksmann",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/eelv/ce-ralliement-a-lfi-est-la-derniere-etape-dune-derive-politique-alexis-braud-quitte-les-ecologistes-et-fait-campagne-pour-glucksmann-2751d9d0-eda6-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-06T06:14:05Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-06T06:02:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-06T06:02:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-06T06:02:14Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-06T06:02:14Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-06T06:02:14Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T06:01:18Z",
+"qui": [
+"glucksmann",
+"lepen"
+]
+},
+{
+"t": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T05:58:26Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE - Marine Le Pen et Giorgia Meloni affichent leur rapprochement lors d'une rencontre à Rome",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-marine-le-pen-et-giorgia-meloni-affichent-leur-rapprochement-lors-d-une-rencontre-a-rome_VN-202612060082.html",
+"d": "2026-12-06T05:58:26Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -55,15 +140,6 @@
 "d": "2026-12-06T05:37:00Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-06T05:35:21Z",
-"qui": [
 "lepen"
 ]
 },
@@ -107,7 +183,7 @@
 "qui": []
 },
 {
-"t": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\"",
+"t": "\"Elle vit un cauchemar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
 "d": "2026-12-05T23:00:58Z",
@@ -339,15 +415,6 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/05/video-presidentielle-2027-jean-luc-melenchon-appelle-lfi-a-elargir-sa-base-electorale-afin-d-acceder-au-second-tour-de-l-election-presidentielle_6818586_823448.html",
 "d": "2026-12-05T18:09:25Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-05T17:52:36Z",
 "qui": [
 "melenchon"
 ]
@@ -1135,15 +1202,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-04T18:31:04Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "\"Il doit trouver une communion avec le peuple français\": Gérald Darmanin appelle Édouard Philippe à \"sortir ses tripes\" dans sa campagne présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/il-doit-trouver-une-communion-avec-le-peuple-francais-gerald-darmanin-appelle-edouard-philippe-a-sortir-ses-tripes-dans-sa-campagne-presidentielle_AD-202612040775.html",
@@ -1784,77 +1842,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Budget 2027 : la majorité sénatoriale s’entend avec le RN pour restreindre l’aide médicale d’Etat",
-"s": "Libération",
-"u": "https://www.liberation.fr/economie/budget-2027-la-majorite-senatoriale-sentend-avec-le-rn-pour-restreindre-laide-medicale-detat-20261204_ZE2ZATKIZJGYBL2ENNWL6IDGCU/",
-"d": "2026-12-04T07:45:24Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/fabien-roussel/a-suivre-loic-de-la-mornais-fabien-roussel-candidat-pcf-a-la-presidentielle-promet-d-etre-sur-la-ligne-de-depart-en-avril-2027_8313786.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T06:35:22Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-04T06:32:48Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-04T06:32:48Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "EDITO. Jean-Luc Mélenchon veut \"tout conflictualiser\" dans la société : jusqu'au repas de Noël ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-jean-luc-melenchon-veut-tout-conflictualiser-dans-la-societe-jusqu-au-repas-de-noel_8290994.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-04T06:30:49Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je ferai tout pour éviter que le Rassemblement national soit à la tête du pays », dit le président de la Martinique",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ferai-tout-pour-eviter-que-le-rassemblement-national-soit-a-la-tete-du-pays-dit-le-president-de-la-martinique-65e55f2e-ef1c-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-04T06:30:44Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 14,
+"franceinfo": 13,
 "Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
-"Ouest-France": 0,
-"BFMTV": 24,
+"Ouest-France": 1,
+"BFMTV": 23,
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-06T06:00:29Z"
+"maj": "2026-12-06T06:15:28Z"
 }
