@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T19:29:37Z",
+"d": "2026-12-06T19:39:50Z",
 "qui": [
 "polony"
 ]
@@ -30,7 +30,7 @@
 ]
 },
 {
-"t": "Meeting de Raphaël Glucksmann : un premier grand oral pour retrouver le moral",
+"t": "Raphaël Glucksmann à la Villette : un premier grand oral pour retrouver le moral",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
 "d": "2026-12-06T19:19:11Z",
@@ -96,7 +96,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
+"t": "Présidentielle : Fabien Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-roussel-maintient-sa-candidature-et-attaque-le-rn-qui-vote-comme-le-medef-20261206_ZSSWU3IFSFBPNJ7ZCVITYJGO2M/",
 "d": "2026-12-06T18:11:57Z",
@@ -137,12 +137,15 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Enquête électorale : « La possibilité d’un vote en faveur de Marine Le Pen devient quelque chose de plus en plus concret pour certains électeurs »",
+"t": "EN DIRECT, présidentielle 2027 | Enquête électorale : « David Lisnard mord un peu sur l’électorat de Marine Le Pen mais surtout sur celui d’Edouard Philippe et encore plus de Bruno Retailleau »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-posez-vos-questions-sur-notre-enquete-electorale-a-adelaide-zulfikarpasic-directrice-generale-du-pole-societe-d-ipsos-bva_6818550_823448.html",
 "d": "2026-12-06T17:43:19Z",
 "qui": [
-"lepen"
+"lepen",
+"lisnard",
+"philippe",
+"retailleau"
 ]
 },
 {
@@ -1864,5 +1867,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T19:30:28Z"
+"maj": "2026-12-06T19:45:30Z"
 }
