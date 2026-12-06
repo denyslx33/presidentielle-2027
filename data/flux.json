@@ -2,7 +2,16 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
+"t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T23:00:33Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
 "d": "2026-12-06T22:59:04Z",
@@ -11,12 +20,13 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T22:55:12Z",
+"t": "Fin du 49.3 avec Raphaël Glucksmann : \"C'est une erreur, il doit exister\", estime Patrick Vignal, conseiller politique de Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html",
+"d": "2026-12-06T22:57:22Z",
 "qui": [
-"polony"
+"attal",
+"glucksmann"
 ]
 },
 {
@@ -1841,15 +1851,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle: Jean-Luc Mélenchon estime que LFI doit \"impérativement élargir\" sa \"base électorale\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-jean-luc-melenchon-estime-que-lfi-doit-imperativement-elargir-sa-base-electorale_AD-202612050318.html",
-"d": "2026-12-05T15:36:30Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1866,5 +1867,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-06T23:00:29Z"
+"maj": "2026-12-06T23:05:39Z"
 }
