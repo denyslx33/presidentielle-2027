@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T22:03:39Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-06T22:01:26Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen estime que la France, l'Italie et l'Espagne pourraient réformer ensemble l'UE \"technocratique\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/marine-le-pen-estime-que-la-france-l-italie-et-l-espagne-pourraient-reformer-ensemble-l-ue-technocratique_AD-202612060446.html",
+"d": "2026-12-06T22:01:26Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
@@ -75,15 +102,6 @@
 "d": "2026-12-06T20:13:25Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T20:13:08Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -876,15 +894,6 @@
 "d": "2026-12-06T13:57:17Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-06T13:57:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1844,15 +1853,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "\"N'écoutez pas ceux qui on dit qu'on allait faire je ne sais quelle menace [à Noël]\": Jean-Luc Mélenchon défend Mathilde Panot",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-n-ecoutez-pas-ceux-qui-on-dit-qu-on-allait-faire-je-ne-sais-quelle-menace-a-noel-jean-luc-melenchon-defend-mathilde-panot_VN-202612050314.html",
-"d": "2026-12-05T15:12:59Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1869,5 +1869,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-06T21:45:36Z"
+"maj": "2026-12-06T22:08:28Z"
 }
