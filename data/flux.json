@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Fabien Roussel, candidat PCF à la présidentielle, souhaite un SMIC à \"2.200 euros brut\" et \"indexer tous les salaires sur l'inflation\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-souhaite-un-smic-a-2-200-euros-brut-et-indexer-tous-les-salaires-sur-l-inflation_VN-202612060274.html",
+"d": "2026-12-06T14:29:25Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T14:26:21Z",
+"d": "2026-12-06T14:27:03Z",
 "qui": [
 "roussel"
 ]
@@ -20,7 +29,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: le communiste Fabien Roussel commence son meeting à Avion, dans le Pas-de-Calais",
+"t": "DIRECT. Présidentielle: en meeting à Avion, dans le Pas-de-Calais, Fabien Roussel dit vouloir combattre \"la vie chère\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
 "d": "2026-12-06T14:25:04Z",
@@ -1827,15 +1836,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "L'IA peut permettre de supprimer \"150.000 fonctionnaires\", affirme Bruno Retailleau, candidat LR à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-ia-peut-permettre-de-supprimer-150-000-fonctionnaires-affirme-bruno-retailleau-candidat-lr-a-la-presidentielle_VN-202612040558.html",
-"d": "2026-12-04T14:05:00Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1846,11 +1846,11 @@
 "Le Parisien": 49,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T14:30:30Z"
+"maj": "2026-12-06T14:34:10Z"
 }
