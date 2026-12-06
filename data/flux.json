@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T13:40:29Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T13:38:57Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
@@ -24,6 +42,15 @@
 "t": "François Bayrou assure que la stratégie d'Édouard Philippe consistant à se démarquer d'Emmanuel Macron \"est vouée à l'échec\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-assure-que-la-strategie-d-edourd-philippe-consistant-a-se-demarquer-d-emmanuel-macron-est-vouee-a-l-echec_AV-202612060222.html",
+"d": "2026-12-06T12:32:26Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
 "d": "2026-12-06T12:32:26Z",
 "qui": [
 "philippe"
@@ -160,15 +187,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Guillaume Kasbarian, ancien ministre macroniste, annonce son soutien à la candidature de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T10:41:25Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
@@ -238,15 +256,6 @@
 "d": "2026-12-06T09:26:06Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-06T09:16:03Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1826,30 +1835,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Débat sur l'IA: \"Le premier effort à faire est un effort de souveraineté\", assure Raphaël Glucksmann, candidat PS-Place Publique à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-debat-sur-l-ia-le-premier-effort-a-faire-est-un-effort-de-souverainete-assure-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612040549.html",
-"d": "2026-12-04T13:54:33Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 12,
+"franceinfo": 13,
 "Libération": 23,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 19,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T13:30:30Z"
+"maj": "2026-12-06T13:45:29Z"
 }
