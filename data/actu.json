@@ -4,6 +4,80 @@
   {
    "date": "2026-12-06",
    "qui": [
+    "philippe",
+    "attal",
+    "retailleau"
+   ],
+   "texte": "Édouard Philippe, Gabriel Attal et Bruno Retailleau se disent d'accord pour débattre entre candidats de la droite et du centre, comme le demande une tribune de 187 parlementaires.",
+   "source": "La Croix",
+   "url": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "lisnard",
+    "attal"
+   ],
+   "texte": "L'ancien ministre Guillaume Kasbarian et le député Nicolas Metzdorf, membres du groupe présidé par Gabriel Attal à l'Assemblée, annoncent soutenir David Lisnard.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "lisnard",
+    "philippe"
+   ],
+   "texte": "François Bayrou estime que la candidature de David Lisnard « conduirait la France sur des chemins de désordre » et juge la « stratégie » d'Édouard Philippe « vouée à l'échec ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Selon Libération, Marine Le Pen envisage de renoncer à son pourvoi en cassation dans l'affaire des assistants parlementaires.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann, alors que se pose la question d'une candidature de François Hollande.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [],
+   "texte": "Marlène Schiappa se dit favorable à une primaire de la droite et du centre.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Raphaël Glucksmann tient à Paris son premier grand meeting de campagne.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel tient son premier grand meeting de campagne à Avion, dans le Pas-de-Calais.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
     "lepen"
    ],
    "texte": "Marine Le Pen se rend à Rome pour rencontrer Giorgia Meloni et défend un axe des droites européennes entre Paris, Rome et Madrid.",
@@ -494,77 +568,6 @@
    "texte": "Des élus RN relaient en masse d'anciens messages de David Lisnard publiés sur Twitter entre 2010 et 2013.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/politique/david-lisnard/des-elus-rn-relaient-en-masse-d-anciens-tweets-controverses-de-david-lisnard_8313369.html"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "David Lisnard sera l'invité de « L'Heure de vérité » sur France 2 le jeudi 10 décembre.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen affirme que le couple franco-allemand « n'existe pas ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d'avoir gonflé des factures de leurs prestations, sont placés en garde à vue.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [],
-   "texte": "Le meeting de Francis Lalanne et Dieudonné annoncé à Vannes le samedi 5 décembre est annulé « suite à une erreur administrative ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/bretagne/morbihan/presidentielle-2027-annonce-a-vannes-samedi-le-meeting-de-francis-lalanne-et-dieudonne-est-annule-suite-a-une-erreur-administrative-0e035d16-ef2f-11f1-abac-4b71c6510ef6"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Les sociétés de Teddy Riner sont condamnées pour impayés, à hauteur de 100 000 euros, selon Libération.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-societes-de-teddy-riner-condamnees-pour-impayes-a-hauteur-de-100-000-euros-20261203_PAAEEI2RFBGAJHHFTRDIC6OQ4M/"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Patrick Martin, président du Medef, salue la « philosophie » libérale du programme de David Lisnard.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La députée LFI Mathilde Panot appelle les jeunes à convaincre leurs parents et grands-parents de voter Jean-Luc Mélenchon. Des responsables de droite critiquent cet appel.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielles-2027-lfi-appelle-les-jeunes-a-convaincre-leurs-grands-parents-de-voter-melenchon-les-reactions-sont-outrees-a-droite-2e64e762-eeff-11f1-abac-4b71c6510ef6"
-  },
-  {
-   "date": "2026-12-03",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Mathieu Lefèvre, porte-parole du gouvernement, soutient Édouard Philippe, qu'il juge « le mieux placé » pour rassembler la droite et le centre.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/edouard-philippe-est-le-mieux-place-et-a-la-plus-grande-capacite-de-rassemblement-entre-la-droite-et-le-centre-defend-mathieu-lefevre-a-quatre-mois-de-la-presidentielle_8312358.html"
   }
  ]
 }
