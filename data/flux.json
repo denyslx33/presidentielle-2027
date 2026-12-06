@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T06:30:28Z",
+"d": "2026-12-06T06:44:25Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T06:30:28Z",
+"d": "2026-12-06T06:44:25Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T06:30:28Z",
+"d": "2026-12-06T06:44:25Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,9 +31,19 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T06:30:28Z",
+"d": "2026-12-06T06:44:25Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T06:37:17Z",
+"qui": [
+"glucksmann",
+"lepen"
 ]
 },
 {
@@ -103,16 +113,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T06:01:18Z",
-"qui": [
-"glucksmann",
-"lepen"
-]
-},
-{
 "t": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -165,7 +165,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
-"d": "2026-12-06T05:30:09Z",
+"d": "2026-12-06T05:30:05Z",
 "qui": []
 },
 {
@@ -1858,5 +1858,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T06:30:28Z"
+"maj": "2026-12-06T06:44:25Z"
 }
