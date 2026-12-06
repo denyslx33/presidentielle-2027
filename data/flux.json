@@ -2,10 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Natacha Polony est l'invitée du Grand Oral sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T17:20:00Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "\"J'y serai\" : Fabien Roussel confirme qu'il maintient sa candidature",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/j-y-serai-fabien-roussel-confirme-qu-il-maintient-sa-candidature_8317389.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T17:14:29Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Raphaël Glucksmann : \"Notre ennemi, c'est le capitalisme algorithmique\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T17:12:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann proclamera \"l'état d'urgence industrielle\" et assumera \"le bras de fer avec Pékin\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T17:10:38Z",
+"d": "2026-12-06T17:06:53Z",
 "qui": [
 "glucksmann"
 ]
@@ -26,6 +53,15 @@
 "d": "2026-12-06T16:56:48Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Marion Maréchal, présidente d'Identité-Libertés, assure \"que les points de convergences sont extrêmement nombreux\" entre Marine Le Pen et Giorgia Meloni",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marion-marechal-presidente-d-identite-libertes-assure-que-les-points-de-convergences-sont-extremement-nombreux-entre-marine-le-pen-et-giorgia-meloni_VN-202612060345.html",
+"d": "2026-12-06T16:56:22Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -65,12 +101,21 @@
 ]
 },
 {
-"t": "Marine Le Pen veut réaliser \"une grande réforme politique\" de l'Union européenne et appelle, depuis Rome, à une \"alliance\" entre la France, l'Italie et Espagne",
+"t": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-06T16:39:53Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027: le premier meeting de campagne de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-premier-meeting-de-campagne-de-raphael-glucksmann_VN-202612060352.html",
+"d": "2026-12-06T16:28:26Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -107,6 +152,15 @@
 "d": "2026-12-06T16:20:01Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle: le meeting de Fabien Roussel, candidat PCF, dans le Pas-de-Calais en intégralité",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-le-meeting-de-fabien-roussel-candidat-pcf-dans-le-pas-de-calais-en-integralite_VN-202612060350.html",
+"d": "2026-12-06T16:18:07Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -240,15 +294,6 @@
 "d": "2026-12-06T15:40:50Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T15:37:44Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -677,6 +722,15 @@
 "d": "2026-12-06T12:00:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je fais le pari de la vérité » affirme Édouard Philippe qui a qualifié le second mandat d’Emmanuel Macron de « plus raté de la Ve République »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-fais-le-pari-de-la-verite-affirme-edouard-philippe-qui-a-qualifie-le-second-mandat-demmanuel-macron-de-plus-rate-de-la-ve-republique-06-12-2026-MADFLPQHONFTNOCILTBTBULFHA.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1777,77 +1831,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil constitutionnel sur les dates des premier et second tours qu’il conteste",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-des-premier-et-second-tours-quil-conteste-83685326-f084-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T09:14:02Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "\"Je pense que ce sera moi \" : Bruno Retailleau se voit comme l'unique candidat de la droite à la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/je-pense-que-ce-sera-moi-bruno-retailleau-se-voit-comme-l-unique-candidat-de-la-droite-a-la-presidentielle_8315943.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T09:02:19Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T09:01:20Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Budget 2027 : le RN prêt à laisser passer le projet de Sébastien Lecornu",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html",
-"d": "2026-12-05T09:00:12Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html",
-"d": "2026-12-05T08:43:51Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "François Hollande \"sème un peu de confusion à gauche\" dans la campagne présidentielle, déplore Yannick Jadot, soutien de Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T08:36:04Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 14,
+"franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 7,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 7,
 "Ouest-France": 2,
-"BFMTV": 27,
+"BFMTV": 29,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T17:15:29Z"
+"maj": "2026-12-06T17:22:49Z"
 }
