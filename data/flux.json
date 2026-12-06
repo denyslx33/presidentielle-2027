@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T19:29:37Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "\"Je ne suis pas à vendre\": évoquée comme ministre, Natacha Polony écarte toute entrée dans un gouvernement de Marine Le Pen en cas de victoire du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-suis-pas-a-vendre-evoquee-comme-ministre-natacha-polony-ecarte-toute-entree-dans-un-gouvernement-de-marine-le-pen-en-cas-de-victoire-du-rn_AV-202612060399.html",
+"d": "2026-12-06T19:25:14Z",
+"qui": [
+"lepen",
+"polony"
+]
+},
+{
+"t": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+"d": "2026-12-06T19:24:36Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Meeting de Raphaël Glucksmann : un premier grand oral pour retrouver le moral",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
+"d": "2026-12-06T19:19:11Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
@@ -10,15 +47,6 @@
 "glucksmann",
 "lisnard",
 "roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T19:14:06Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -109,11 +137,13 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Enquête électorale : « Nous interrogeons les mêmes personnes d’une vague à l’autre, ce qui nous permet de voir comment ils évoluent au fur et à mesure de la campagne »",
+"t": "EN DIRECT, présidentielle 2027 | Enquête électorale : « La possibilité d’un vote en faveur de Marine Le Pen devient quelque chose de plus en plus concret pour certains électeurs »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-posez-vos-questions-sur-notre-enquete-electorale-a-adelaide-zulfikarpasic-directrice-generale-du-pole-societe-d-ipsos-bva_6818550_823448.html",
 "d": "2026-12-06T17:43:19Z",
-"qui": []
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Natacha Polony, possible ministre de Marine Le Pen en cas de victoire de la candidate RN à la présidentielle? \"Je ne suis pas à vendre\", répond la candidate",
@@ -387,15 +417,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle-je-vous-propose-de-construire-avec-moi-une-autre-gauche-une-autre-france-une-autre-europe-un-autre-monde_VN-202612060321.html",
 "d": "2026-12-06T16:05:31Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Raphaël Glucksmann en meeting : «J’instaurerai la proportionnelle avant toute élection législative»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
-"d": "2026-12-06T16:00:06Z",
 "qui": [
 "glucksmann"
 ]
@@ -1827,29 +1848,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T13:48:53Z",
-"qui": [
-"retailleau"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : à Lyon, Mathilde Panot cherche à déminer la polémique sur le chantage au vote auprès des grands-parents",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-lyon-mathilde-panot-demine-la-polemique-sur-le-chantage-au-vote-aupres-des-grands-parents-20261205_VPE25XIYFBAWFDKMEUI5TWNK6A/",
-"d": "2026-12-05T13:07:38Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
@@ -1862,5 +1864,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T19:20:59Z"
+"maj": "2026-12-06T19:30:28Z"
 }
