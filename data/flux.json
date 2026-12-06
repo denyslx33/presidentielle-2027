@@ -2,12 +2,12 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Natacha Polony est l'invitée du Grand Oral sur BFMTV",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T17:20:00Z",
+"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
+"d": "2026-12-06T17:21:13Z",
 "qui": [
-"polony"
+"glucksmann"
 ]
 },
 {
@@ -92,15 +92,6 @@
 ]
 },
 {
-"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
-"d": "2026-12-06T16:42:03Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -114,6 +105,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-premier-meeting-de-campagne-de-raphael-glucksmann_VN-202612060352.html",
 "d": "2026-12-06T16:28:26Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T16:23:06Z",
 "qui": [
 "glucksmann"
 ]
@@ -731,6 +731,16 @@
 "d": "2026-12-06T12:00:00Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "« Capitalisme algorithmique », attaques contre Mélenchon, proportionnelle… Ce qu’il faut retenir du premier grand meeting de Raphaël Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/capitalisme-algorithmique-attaques-contre-melenchon-proportionnelle-ce-quil-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-06-12-2026-HCNICXIUERESTI2SLLJWJ7FA4U.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"glucksmann",
+"melenchon"
 ]
 },
 {
@@ -1822,15 +1832,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html",
-"d": "2026-12-05T09:19:52Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1838,14 +1839,14 @@
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 7,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 29,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T17:22:49Z"
+"maj": "2026-12-06T17:30:30Z"
 }
