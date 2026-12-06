@@ -438,7 +438,8 @@
    ],
    "url": "https://www.francetvpro.fr/grille/france-3/08-12-2026/08-12-2026",
    "source": "Programme TV",
-   "auto": true
+   "auto": true,
+   "image": "https://www.francetvpro.fr/sites/default/files/default_images/FTV_IMAGE_BANDEAU_DEFAUT.png"
   },
   {
    "date": "2026-12-09",

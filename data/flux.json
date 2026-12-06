@@ -2,12 +2,24 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : s'il est élu, Raphaël Glucksmann proclamera \"l'état d'urgence industrielle\" et assumera \"le bras de fer avec Pékin\"",
+"t": "Présidentielle 2027 : Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-roussel-maintient-sa-candidature-et-attaque-le-rn-qui-vote-comme-le-medef-20261206_ZSSWU3IFSFBPNJ7ZCVITYJGO2M/",
+"d": "2026-12-06T18:11:57Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T17:56:53Z",
+"d": "2026-12-06T18:07:14Z",
 "qui": [
-"glucksmann"
+"polony"
 ]
 },
 {
@@ -28,15 +40,6 @@
 "d": "2026-12-06T17:55:59Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T17:53:58Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -257,6 +260,15 @@
 "d": "2026-12-06T16:39:53Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann promet d’être un “président démocrate”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T16:30:19Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1041,7 +1053,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : « C’est parti ! », lance Raphaël Glucksmann à l’ouverture de son meeting parisien…",
+"t": "EN DIRECT Présidentielle 2027 : A son meeting, Raphaël Glucksmann affirme qu'il proclamera « l'état d'urgence industrielle »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268091-20261206-direct-presidentielle-2027-marine-pen-prend-lfi-jean-luc-melenchon-droite?at_medium=display&at_campaign=149",
 "d": "2026-12-06T08:15:35Z",
@@ -1829,13 +1841,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : « La consigne est d’aller convaincre partout, y compris dans les repas de Noël », réplique Mathilde Panot après la polémique",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-consigne-est-daller-convaincre-partout-y-compris-dans-les-repas-de-noel-replique-mathilde-panot-apres-la-polemique-05-12-2026-3XTHGZVCF5AG7BNZSLF7PWB7S4.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1843,14 +1848,14 @@
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 7,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 29,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T18:00:28Z"
+"maj": "2026-12-06T18:15:29Z"
 }
