@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Je ne lâcherai rien…» Raphaël Glucksmann tente de se relancer (et de dissiper les doutes au PS)",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268152-20261206-presidentielle-2027-lacherai-rien-raphael-glucksmann-tente-relancer-dissiper-doutes-ps?at_medium=display&at_campaign=149",
+"d": "2026-12-06T19:09:58Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T18:53:26Z",
+"d": "2026-12-06T19:08:52Z",
 "qui": [
 "polony"
 ]
@@ -79,7 +88,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | « La taille d’échantillon permet une analyse extrêmement fine des résultats »",
+"t": "EN DIRECT, présidentielle 2027 | Enquête électorale : « Nous interrogeons les mêmes personnes d’une vague à l’autre, ce qui nous permet de voir comment ils évoluent au fur et à mesure de la campagne »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-posez-vos-questions-sur-notre-enquete-electorale-a-adelaide-zulfikarpasic-directrice-generale-du-pole-societe-d-ipsos-bva_6818550_823448.html",
 "d": "2026-12-06T17:43:19Z",
@@ -1089,12 +1098,15 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : A son meeting, Raphaël Glucksmann affirme qu'il proclamera « l'état d'urgence industrielle »",
+"t": "EN DIRECT Présidentielle 2027 : Le communiste Fabien Roussel rejette toute idée d'alliance avec LFI",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268091-20261206-direct-presidentielle-2027-marine-pen-prend-lfi-jean-luc-melenchon-droite?at_medium=display&at_campaign=149",
 "d": "2026-12-06T08:15:35Z",
 "qui": [
-"glucksmann"
+"roussel"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1834,13 +1846,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Darmanin exhorte son « ami » Philippe à « sortir ses tripes » dans sa campagne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1857,5 +1862,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T19:00:34Z"
+"maj": "2026-12-06T19:15:29Z"
 }
