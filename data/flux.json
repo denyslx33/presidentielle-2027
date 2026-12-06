@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T06:15:28Z",
+"d": "2026-12-06T06:30:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T06:15:28Z",
+"d": "2026-12-06T06:30:28Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,9 +22,27 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T06:15:28Z",
+"d": "2026-12-06T06:30:28Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
+"d": "2026-12-06T06:30:28Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T06:19:40Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1824,24 +1842,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Le quinquennat le plus raté de la cinquième République\": le ministre des Affaires étrangères \"n'accepte pas\" les propos d'Édouard Philippe, candidat à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/horizons/video-le-quinquennat-le-plus-rate-de-la-cinquieme-republique-le-ministre-des-affaires-etrangeres-n-accepte-pas-les-propos-d-edouard-philippe-candidat-a-l-election-presidentielle_VN-202612040282.html",
-"d": "2026-12-04T07:50:11Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "\"J'étais affligé\": le ministre des Affaires étrangères répond aux propos sur l'Ukraine tenus par Teddy Riner, candidat à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-etais-afflige-le-ministre-des-affaires-etrangeres-repond-aux-propos-sur-l-ukraine-tenus-par-teddy-riner-candidat-a-l-election-presidentielle_VN-202612040278.html",
-"d": "2026-12-04T07:48:56Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1856,7 +1856,7 @@
 "France 24": 3,
 "La Croix": 17,
 "LCP": 39,
-"RFI": 6
+"RFI": 5
 },
-"maj": "2026-12-06T06:15:28Z"
+"maj": "2026-12-06T06:30:28Z"
 }
