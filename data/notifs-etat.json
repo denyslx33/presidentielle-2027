@@ -162,8 +162,8 @@
 },
 "glucksmann": {
 "d": "2026-12-06",
-"n": 1,
-"t": "2026-12-06T08:00+01:00",
+"n": 2,
+"t": "2026-12-06T12:30+01:00",
 "w": [
 [
 "attendue",
@@ -179,6 +179,14 @@
 "nouvelle",
 "paris",
 "suivez"
+],
+[
+"appelle",
+"chance",
+"direct",
+"laisser",
+"moscovici",
+"pierre"
 ]
 ]
 },
