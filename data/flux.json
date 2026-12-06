@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T07:30:31Z",
+"d": "2026-12-06T07:45:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T07:30:31Z",
+"d": "2026-12-06T07:45:29Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T07:30:31Z",
+"d": "2026-12-06T07:45:29Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,7 +31,7 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T07:30:31Z",
+"d": "2026-12-06T07:45:29Z",
 "qui": [
 "melenchon"
 ]
@@ -40,9 +40,20 @@
 "t": "Présidentielle 2027 : « David Lisnard est un concurrent redoutable pour Marine Le Pen »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-concurrent-redoutable-pour-marine-le-pen-06-12-2026-24T56F3KKZEBXFHLD3QVU4LSNY.php",
-"d": "2026-12-06T07:30:31Z",
+"d": "2026-12-06T07:45:29Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T07:30:35Z",
+"qui": [
+"lisnard",
+"melenchon",
+"philippe"
 ]
 },
 {
@@ -53,17 +64,6 @@
 "qui": [
 "glucksmann",
 "roussel"
-]
-},
-{
-"t": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-david-lisnard_8316840.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T07:10:03Z",
-"qui": [
-"lisnard",
-"melenchon",
-"philippe"
 ]
 },
 {
@@ -1306,7 +1306,7 @@
 ]
 },
 {
-"t": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+"t": "Présidentielle : pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/",
 "d": "2026-12-04T18:24:03Z",
@@ -1850,12 +1850,12 @@
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 8,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 23,
 "France 24": 4,
 "La Croix": 16,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T07:30:31Z"
+"maj": "2026-12-06T07:45:29Z"
 }
