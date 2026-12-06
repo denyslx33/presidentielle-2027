@@ -100,8 +100,8 @@
 },
 "lisnard": {
 "d": "2026-12-06",
-"n": 2,
-"t": "2026-12-06T11:15+01:00",
+"n": 3,
+"t": "2026-12-06T14:15+01:00",
 "w": [
 [
 "arnault",
@@ -122,6 +122,15 @@
 "plutot",
 "president",
 "soutenir"
+],
+[
+"caledonien",
+"depute",
+"kasbarian",
+"metzdorf",
+"ministre",
+"recoit",
+"soutien"
 ]
 ]
 },
