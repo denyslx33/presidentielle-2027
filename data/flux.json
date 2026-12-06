@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T22:13:53Z",
+"d": "2026-12-06T22:24:26Z",
 "qui": [
 "polony"
 ]
@@ -1108,6 +1108,16 @@
 ]
 },
 {
+"t": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/meute-contre-meute-poutine-contre-poutine-les-propos-de-glucksmann-sur-melenchon-provoquent-lindignation-de-lfi-06-12-2026-2DRC2VCKVVBVFBHDPKO23XNYJE.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Guillaume Kasbarian et du député néo-calédonien Nicolas Metzdorf",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
@@ -1840,16 +1850,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\", le maire de Cannes lui répond",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat_AD-202612050281.html",
-"d": "2026-12-05T15:36:16Z",
-"qui": [
-"lisnard",
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1857,7 +1857,7 @@
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 25,
@@ -1866,5 +1866,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-06T22:15:31Z"
+"maj": "2026-12-06T22:30:29Z"
 }
