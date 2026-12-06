@@ -436,7 +436,7 @@
    "qui": [
     "glucksmann"
    ],
-   "url": null,
+   "url": "https://www.francetvpro.fr/grille/france-3/08-12-2026/08-12-2026",
    "source": "Programme TV",
    "auto": true
   },
@@ -482,6 +482,18 @@
    "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon"
   },
   {
+   "date": "2026-12-10",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Gabriel Attal dans le sud de la Manche, avec un apéritif de campagne",
+   "lieu": "Manche",
+   "chaine": null,
+   "qui": [
+    "attal"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-avec-deux-visites-et-un-aperitif-de-campagne-le-candidat-gabriel-attal-sera-dans-la-manche-jeudi-10-decembre-2bf0cc7c-f0ac-11f1-92a4-d1a3d49e8576"
+  },
+  {
    "date": "2026-12-12",
    "fin": "2026-12-13",
    "heure": null,
@@ -507,6 +519,20 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-le-candidat-edouard-philippe-sera-en-reunion-publique-a-chateau-gontier-sur-mayenne-094766d0-ef3b-11f1-abac-4b71c6510ef6",
    "commune": "Château-Gontier-sur-Mayenne",
    "dep": "53"
+  },
+  {
+   "date": "2026-12-12",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Premier meeting de campagne de Natacha Polony",
+   "lieu": "Paris",
+   "chaine": null,
+   "qui": [
+    "polony"
+   ],
+   "url": "https://www.npolony.fr/espace/evenements/premier-meeting",
+   "commune": "Paris",
+   "dep": "75"
   },
   {
    "date": "2026-12-13",
@@ -589,7 +615,7 @@
    "qui": [
     "arthaud"
    ],
-   "url": null,
+   "url": "https://www.lutte-ouvriere.org/portail/agenda/?region=&type=4465",
    "commune": "Rouen",
    "dep": "76",
    "lat": 49.4412,
@@ -603,7 +629,7 @@
    "lieu": "Paris, Porte de Versailles",
    "chaine": null,
    "qui": [],
-   "url": null,
+   "url": "https://parisjetaime.com/evenement/salon-international-de-l-agriculture-e077",
    "commune": "Paris",
    "dep": "75"
   },
