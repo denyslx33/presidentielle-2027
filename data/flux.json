@@ -2,10 +2,65 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Il nous faut une gauche qui sache rassembler\" plaide le communiste Fabien Roussel pour son premier grand meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T14:26:21Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "\"Qu'ils rendent l'argent !\": Fabien Roussel, candidat PCF à la présidentielle, veut être \"intraitable avec les patrons voyous\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-qu-ils-rendent-l-argent-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-etre-intraitable-avec-les-patrons-voyous_VN-202612060272.html",
+"d": "2026-12-06T14:25:20Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "DIRECT. Présidentielle: le communiste Fabien Roussel commence son meeting à Avion, dans le Pas-de-Calais",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T14:13:45Z",
+"d": "2026-12-06T14:25:04Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "François Bayrou accuse David Lisnard de vouloir \"la destruction de tous les piliers sur lesquels nous avons construit la société\".",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-accuse-david-lisnard-de-vouloir-la-destruction-de-tous-les-piliers-sur-lesquels-nous-avons-construit-la-societe_AD-202612060270.html",
+"d": "2026-12-06T14:22:04Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
+"d": "2026-12-06T14:19:40Z",
+"qui": [
+"glucksmann",
+"roussel"
+]
+},
+{
+"t": "Fabien Roussel, candidat PCF à la présidentielle: \"N'empêchez personne de rentrer chez vous parce qu'ils ne votent pas comme vous\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-n-empechez-personne-de-rentrer-chez-vous-parce-qu-ils-ne-votent-pas-comme-vous_VN-202612060269.html",
+"d": "2026-12-06T14:17:09Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle: \"Il y a une chose que je peux vous dire avec certitude, c'est que j'y serai\", lance Fabien Roussel, candidat PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-une-chose-que-je-peux-vous-dire-avec-certitude-c-est-que-j-y-serai-lance-fabien-roussel-candidat-pcf_VN-202612060268.html",
+"d": "2026-12-06T14:15:22Z",
 "qui": [
 "roussel"
 ]
@@ -110,15 +165,6 @@
 "d": "2026-12-06T12:32:26Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : François Bayrou assure que la candidature de David Lisnard \"conduirait la France sur des chemins de désordre\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T12:23:16Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -259,16 +305,6 @@
 "d": "2026-12-06T10:31:51Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
-"d": "2026-12-06T10:15:08Z",
-"qui": [
-"glucksmann",
-"roussel"
 ]
 },
 {
@@ -512,16 +548,6 @@
 "glucksmann",
 "lepen",
 "roussel"
-]
-},
-{
-"t": "Viktor Orbán, Santiago Abascal, Matteo Salvini et, bientôt, Giorgia Meloni: qui sont les alliés du Rassemblement national en Europe?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/viktor-orban-santiago-abascal-matteo-salvini-et-bientot-giorgia-meloni-qui-sont-les-allies-du-rassemblement-national-en-europe_AN-202612060054.html",
-"d": "2026-12-06T05:37:00Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1810,48 +1836,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "«Deux courants libéraux différents» : pourquoi David Lisnard n’est pas le «Javier Milei français»",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/deux-courants-liberaux-differents-pourquoi-david-lisnard-n-est-pas-le-javier-milei-francais-20261204",
-"d": "2026-12-04T14:04:07Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "IA et travail: \"L'IA va faire monter le salaire des Français\", affirme Gabriel Attal, candidat à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ia-et-travail-l-ia-va-faire-monter-le-salaire-des-francais-affirme-gabriel-attal-candidat-a-l-election-presidentielle_VN-202612040555.html",
-"d": "2026-12-04T14:00:51Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Raphaël Glucksmann, candidat à la présidentielle : «Qu’est-ce qui, dans mon projet, n’est pas de gauche ?»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-candidat-a-la-presidentielle-nous-attaquerons-le-coeur-du-nouveau-capitalisme-20261204_CV5EP33RGRFGFCAZ3G4NJOFFFA/",
-"d": "2026-12-04T13:59:07Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 13,
+"franceinfo": 14,
 "Libération": 23,
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 19,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T14:15:29Z"
+"maj": "2026-12-06T14:30:30Z"
 }
