@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-06",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -430,6 +430,20 @@
    "auto": true
   },
   {
+   "date": "2026-12-09",
+   "heure": "19h30",
+   "type": "emission",
+   "titre": "Le dessous des images : Faut-il faire des frites pour être élu ? (avec Édouard Philippe)",
+   "lieu": null,
+   "chaine": "Arte",
+   "qui": [
+    "philippe"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-10",
    "heure": null,
    "type": "emission",
@@ -634,20 +648,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-09",
-   "heure": "19h30",
-   "type": "emission",
-   "titre": "Le dessous des images : Faut-il faire des frites pour être élu ? (avec Édouard Philippe)",
-   "lieu": null,
-   "chaine": "Arte",
-   "qui": [
-    "philippe"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
