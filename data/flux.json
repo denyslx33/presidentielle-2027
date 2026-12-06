@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
+"d": "2026-12-06T20:57:58Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
@@ -1841,15 +1850,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle: \"Nous devons impérativement élargir la base électorale qui nous permet pour l'instant, si l'on en croit ce que l'on nous dit, d'être au second tour\", affirme Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-nous-devons-imperativement-elargir-la-base-electorale-qui-nous-permet-pour-l-instant-si-l-on-en-croit-ce-que-l-on-nous-dit-d-etre-au-second-tour-affirme-jean-luc-melenchon_VN-202612050308.html",
-"d": "2026-12-05T14:51:31Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1866,5 +1866,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T21:00:30Z"
+"maj": "2026-12-06T21:09:36Z"
 }
