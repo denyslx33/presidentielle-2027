@@ -2,12 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T20:00:19Z",
+"d": "2026-12-06T20:09:06Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T20:04:17Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T20:04:08Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1832,30 +1850,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Dominique de Villepin accuse David Lisnard de vouloir \"démanteler l'Etat\" et d'être à la tête d'un \"mouvement ultralibéral\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T14:39:20Z",
-"qui": [
-"lisnard",
-"villepin"
-]
-},
-{
-"t": "\"Je vais démarrer avec vous\": Jean-Luc Mélenchon commence son meeting en saluant la foule restée à l'extérieur de la salle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-vais-demarrer-avec-vous-jean-luc-melenchon-commence-son-meeting-en-saluant-la-foule-restee-a-l-exterieur-de-la-salle_VN-202612050300.html",
-"d": "2026-12-05T14:32:42Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 15,
+"franceinfo": 16,
 "Libération": 26,
 "Le Figaro": 8,
 "Le Parisien": 50,
@@ -1867,5 +1866,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T20:00:29Z"
+"maj": "2026-12-06T20:14:01Z"
 }
