@@ -66,29 +66,23 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-05",
-"n": 2,
-"t": "2026-12-05T21:00+01:00",
+"d": "2026-12-06",
+"n": 1,
+"t": "2026-12-06T08:00+01:00",
 "w": [
 [
-"apres",
-"campagne",
-"enquete",
-"examen",
-"frais",
-"proches"
-],
-[
-"campagne",
-"contre",
-"direct",
-"erige",
+"divergences",
+"droites",
 "giorgia",
-"havre",
+"leurs",
 "meloni",
-"rempart",
-"suivez",
-"ultraliberalisme"
+"migratoire",
+"minimiser",
+"politique",
+"soutien",
+"tenter",
+"ukraine",
+"union"
 ]
 ]
 },
@@ -123,32 +117,11 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-05",
-"n": 3,
-"t": "2026-12-05T14:15+01:00",
+"d": "2026-12-06",
+"n": 1,
+"t": "2026-12-06T08:00+01:00",
 "w": [
-[
-"distance",
-"gauche",
-"havre",
-"paris"
-],
-[
-"adversaire",
-"autre",
-"defie",
-"havre",
-"ligne",
-"meeting"
-],
-[
-"campagne",
-"derniers",
-"direct",
-"evenements",
-"meetings",
-"suivez"
-]
+[]
 ]
 },
 "zemmour": {
@@ -190,22 +163,23 @@
 ]
 },
 "glucksmann": {
-"d": "2026-12-05",
-"n": 2,
-"t": "2026-12-05T12:15+01:00",
+"d": "2026-12-06",
+"n": 1,
+"t": "2026-12-06T08:00+01:00",
 "w": [
 [
-"distance",
-"gauche",
-"havre",
-"paris"
-],
-[
-"campagne",
-"derniers",
+"attendue",
+"calais",
+"cette",
+"cotes",
 "direct",
-"evenements",
+"giorgia",
+"italie",
+"journee",
 "meetings",
+"meloni",
+"nouvelle",
+"paris",
 "suivez"
 ]
 ]
