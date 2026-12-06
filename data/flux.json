@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+"d": "2026-12-06T21:37:51Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-dans-son-premier-grand-meeting-rapha%C3%ABl-glucksmann-appelle-%C3%A0-%C3%A9viter-un-second-tour-suicidaire-rn-lfi",
@@ -1844,30 +1853,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Plus j'ai, plus je dois partager\": Jean-Luc Mélenchon s'adresse a ceux qui ont \"des bons revenus\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-plus-j-ai-plus-je-dois-partager-melanchon-s-adresse-a-ceux-qui-ont-des-bons-revenus_VN-202612050313.html",
-"d": "2026-12-05T15:10:26Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 16,
+"franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 27,
-"France 24": 7,
+"France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-06T21:15:30Z"
+"maj": "2026-12-06T21:45:36Z"
 }
