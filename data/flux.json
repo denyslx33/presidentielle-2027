@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T12:03:49Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "“Le bracelet électronique sera le symbole d’une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen” selon Andréa Kotarac, porte-parole du Rassemblement National",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/le-bracelet-electronique-sera-le-symbole-d-une-obsession-qui-vise-a-freiner-la-dynamique-de-victoire-de-marine-le-pen-selon-andrea-kotarac-porte-parole-du-rassemblement-national_8317041.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -97,15 +106,6 @@
 "d": "2026-12-06T11:35:31Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T11:32:52Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -493,7 +493,7 @@
 "t": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
-"d": "2026-12-06T04:45:08Z",
+"d": "2026-12-06T04:45:05Z",
 "qui": []
 },
 {
@@ -1842,11 +1842,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 21,
+"BFMTV": 19,
 "France 24": 4,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T12:00:32Z"
+"maj": "2026-12-06T12:15:31Z"
 }
