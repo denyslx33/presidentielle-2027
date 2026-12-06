@@ -2,21 +2,39 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T18:53:26Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "\"On ira jusqu'au bout\" : au meeting de Roussel, les communistes font bloc derrière leur candidat",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+"d": "2026-12-06T18:48:34Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Rencontre entre Marine Le Pen et Giorgia Meloni : \"nous n'attendons pas que nos partenaires soient des clones\", commente la vice-présidente du RN, Edwige Diaz",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-06T18:45:18Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-06T18:26:05Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T18:20:41Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -55,7 +73,7 @@
 "t": "Raphaël Glucksmann veut instaurer la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu à l’Elysée",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/06/video-presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale-s-il-est-elu-a-l-elysee_6818850_823448.html",
-"d": "2026-12-06T17:55:59Z",
+"d": "2026-12-06T17:55:56Z",
 "qui": [
 "glucksmann"
 ]
@@ -909,6 +927,15 @@
 "t": "Présidentielle 2027 : pour Bally Bagayoko, Raphaël Glucksmann est « un candidat de droite » qui sera « terrassé dans les urnes »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pour-bally-bagayoko-raphael-glucksmann-est-un-candidat-de-droite-qui-sera-terrasse-dans-les-urnes-06-12-2026-SYS2RTQV7FE2PMFD3QKGPBQIX4.php",
+"d": "2026-12-06T12:00:00Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : « Rien n’est joué, tout dépend de nous ! »… À la Villette, Raphaël Glucksmann lâche les chevaux",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-rien-nest-joue-tout-depend-de-nous-a-la-villette-raphael-glucksmann-lache-les-chevaux-06-12-2026-YJS2C2WMRBH2BI6KLYUYZXBWZA.php",
 "d": "2026-12-06T12:00:00Z",
 "qui": [
 "glucksmann"
@@ -1814,33 +1841,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-darmanin-exhorte-son-ami-philippe-a-sortir-ses-tripes-dans-sa-campagne-05-12-2026-23JNQR7SUFD3NL3NMMF752Y2WQ.php",
 "d": "2026-12-05T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-et-giorgia-meloni-lheure-des-grandes-retrouvailles-05-12-2026-HFI33PCI5FDQFIHU4EWPI67PLE.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Mélenchon au Havre, Le Pen en Italie, Glucksmann à Paris… Les candidats multiplient les déplacements ce week-end",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-au-havre-le-pen-en-italie-glucksmann-a-paris-les-candidats-multiplient-les-deplacements-ce-week-end-05-12-2026-MWP3YEP2GZEBJJGB5WAG6C4TGM.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "« Édouard Philippe n’a pas encore disparu du tableau ! » : en meeting au Havre, Jean-Luc Mélenchon veut sonner « l’état d’alerte électoral »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/edouard-philippe-na-pas-encore-disparu-du-tableau-en-meeting-au-havre-jean-luc-melenchon-veut-sonner-letat-dalerte-electoral-05-12-2026-6BBJZHVDEVCATMI6UGL4FZEPKA.php",
-"d": "2026-12-05T12:00:00Z",
-"qui": [
-"melenchon",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1852,10 +1852,10 @@
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 29,
-"France 24": 6,
+"France 24": 7,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-06T18:45:29Z"
+"maj": "2026-12-06T19:00:34Z"
 }
