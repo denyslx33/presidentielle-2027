@@ -5,9 +5,47 @@
 "t": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T13:40:29Z",
+"d": "2026-12-06T13:49:49Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-06T13:44:54Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-06T13:44:54Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-06T13:44:54Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027: Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour débattre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-debattre_AV-202612060247.html",
+"d": "2026-12-06T13:44:54Z",
+"qui": [
+"attal",
+"philippe",
+"retailleau"
 ]
 },
 {
@@ -42,15 +80,6 @@
 "t": "François Bayrou assure que la stratégie d'Édouard Philippe consistant à se démarquer d'Emmanuel Macron \"est vouée à l'échec\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-assure-que-la-strategie-d-edourd-philippe-consistant-a-se-demarquer-d-emmanuel-macron-est-vouee-a-l-echec_AV-202612060222.html",
-"d": "2026-12-06T12:32:26Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
 "d": "2026-12-06T12:32:26Z",
 "qui": [
 "philippe"
@@ -205,7 +234,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : suivez les meetings de Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais",
+"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
 "d": "2026-12-06T10:15:08Z",
@@ -259,15 +288,6 @@
 ]
 },
 {
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-06T09:16:03Z",
-"qui": [
-"retailleau"
-]
-},
-{
 "t": "\"Avec plaisir\": Édouard Philippe répond favorablement à un appel à débattre avec Gabriel Attal, Bruno Retailleau et David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/avec-plaisir-edouard-philippe-repond-favorablement-a-un-appel-a-debattre-avec-gabriel-attal-bruno-retailleau-et-david-lisnard_AD-202612060156.html",
@@ -277,15 +297,6 @@
 "lisnard",
 "philippe",
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-06T09:16:03Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1826,15 +1837,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"L'IA va permettre d'augmenter de manière probablement considérable la productivité\", estime Marine Le Pen qui pointe tout de même des métiers \"en danger\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-ia-va-permettre-d-augmenter-de-maniere-probablement-considerable-la-productivite-estime-marine-le-pen-qui-pointe-tout-de-meme-des-metiers-en-danger_VN-202612040551.html",
-"d": "2026-12-04T13:58:21Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1845,11 +1847,11 @@
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 5,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T13:45:29Z"
+"maj": "2026-12-06T13:51:44Z"
 }
