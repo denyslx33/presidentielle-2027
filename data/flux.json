@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre-06-12-2026-HUCYUMPBDJDWHE4OP55KZVNBJY.php",
-"d": "2026-12-06T06:45:28Z",
+"d": "2026-12-06T07:00:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : retraites, impôts, finances publiques… L’austère programme économique du RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-finances-publiques-laustere-programme-economique-du-rn-06-12-2026-AUPMFAHXPRHB5AKYU7LD4NYF74.php",
-"d": "2026-12-06T06:45:28Z",
+"d": "2026-12-06T07:00:29Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +22,7 @@
 "t": "« Ce ne sera pas un truc plan-plan » : Raphaël Glucksmann en meeting pour sortir du faux plat et rassurer son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/ce-ne-sera-pas-un-truc-plan-plan-raphael-glucksmann-en-meeting-pour-sortir-du-faux-plat-et-rassurer-son-camp-06-12-2026-4PGYEK7S7BGH5GLNWCUKUWXI2Q.php",
-"d": "2026-12-06T06:45:28Z",
+"d": "2026-12-06T07:00:29Z",
 "qui": [
 "glucksmann"
 ]
@@ -31,9 +31,28 @@
 "t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T06:45:28Z",
+"d": "2026-12-06T07:00:29Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « David Lisnard est un concurrent redoutable pour Marine Le Pen »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-concurrent-redoutable-pour-marine-le-pen-06-12-2026-24T56F3KKZEBXFHLD3QVU4LSNY.php",
+"d": "2026-12-06T07:00:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T06:54:56Z",
+"qui": [
+"glucksmann",
+"lepen"
 ]
 },
 {
@@ -42,16 +61,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-rome-pour-un-pacte-avec-giorgia-meloni-et-pour-un-axe-des-droites-europeennes-paris-rome-madrid-de5cbfea-f0b8-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-06T06:45:03Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Raphaël Glucksmann en meeting à Paris, Marine Le Pen rencontre Giorgia Meloni en Italie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T06:37:17Z",
-"qui": [
-"glucksmann",
 "lepen"
 ]
 },
@@ -192,6 +201,15 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
 "d": "2026-12-06T04:45:08Z",
 "qui": []
+},
+{
+"t": "À Rome, Marine Le Pen cherche de nouvelles alliances européennes",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
+"d": "2026-12-06T04:35:39Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
@@ -1823,40 +1841,21 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "Présidentielle 2027. « Ceux qui s’apprêtent à voter pour moi ne voteront pas Mélenchon », déclare le candidat communiste Fabien Roussel",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ceux-qui-sappretent-a-voter-pour-moi-ne-voteront-pas-melenchon-declare-le-candidat-communiste-fabien-roussel-9be7ecd8-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-04T08:03:40Z",
-"qui": [
-"melenchon",
-"roussel"
-]
-},
-{
-"t": "Présidentielle 2027: “Une élection [de Marine Le Pen] provoquerait des convulsions du corps social et des réactions insurrectionnelles”, pressent Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-une-election-de-marine-le-pen-provoquerait-des-convulsions-du-corps-social-et-des-reactions-insurrectionnelles-pressent-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres_VN-202612040295.html",
-"d": "2026-12-04T07:57:39Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 13,
+"franceinfo": 12,
 "Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 2,
 "BFMTV": 23,
-"France 24": 3,
+"France 24": 4,
 "La Croix": 17,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-06T06:45:28Z"
+"maj": "2026-12-06T07:00:29Z"
 }
