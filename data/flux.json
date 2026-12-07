@@ -5,7 +5,33 @@
 "t": "DIRECT. Présidentielle 2027 : huit candidats passent un grand oral sur leur rapport à la presse, suivez la rencontre organisée à Paris",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:00:35Z",
+"d": "2026-12-07T09:15:29Z",
+"qui": []
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T09:12:45Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Budget 2027: les communistes \"voteront une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-communiste-francais/budget-2027-les-communistes-voteront-une-motion-de-censure-si-le-gouvernement-a-recours-au-49-3_AV-202612070333.html",
+"d": "2026-12-07T09:08:06Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Quels sont les principaux enseignements de l’enquête électorale ? Posez vos questions à Blanche Leridon, directrice des études France de l’Institut Montaigne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
+"d": "2026-12-07T09:03:42Z",
 "qui": []
 },
 {
@@ -18,15 +44,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T08:48:35Z",
-"qui": [
-"roussel"
-]
-},
-{
 "t": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -36,6 +53,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Budget: Fabien Roussel (PCF) assure que son parti \"votera une motion de censure\" en cas de 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-fabien-roussel-pcf-assure-que-son-parti-votera-une-motion-de-censure-en-cas-de-49-3_VN-202612070324.html",
+"d": "2026-12-07T08:39:11Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -1827,32 +1853,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Miss France 2027 : date, lieu, jury, diffusion télé, candidates… tout savoir sur l’élection de la future reine de beauté",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/culture/people/miss-france/miss-france-2027-date-lieu-diffusion-tele-candidates-tout-savoir-sur-lelection-de-la-future-reine-de-beaute-e39ded72-e298-11f1-a3b1-0c6de532ce7d?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T20:07:01Z",
-"qui": []
-},
-{
-"t": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-une-video-generee-par-ia-gabriel-attal-candidat-a-l-election-presidentielle-souhaite-verser-1-000-euros-sur-un-fonds-pour-chaque-enfant-pour-financer-sa-retraite-par-capitalisation_VN-202612050416.html",
-"d": "2026-12-05T19:50:30Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle: \"Il y a un climat de violence qui est absolument abominable et à condamner\", déclare Florence Portelli, vice-présidente des LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-il-y-a-un-climat-de-violence-qui-est-absolument-abominable-et-a-condamner-declare-florence-portelli-vice-presidente-des-lr_VN-202612050389.html",
-"d": "2026-12-05T19:01:16Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1869,5 +1869,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:00:35Z"
+"maj": "2026-12-07T09:15:29Z"
 }
