@@ -5,9 +5,30 @@
 "t": "DIRECT. Présidentielle 2027 : « La principale préoccupation des citoyens, c’est la vie chère », affirme Roussel qui propose un smic à 2 200 euros brut",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T08:15:37Z",
+"d": "2026-12-07T08:30:30Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "Présidentielle. « Je n’ai pas l’intention de quémander un poste ou que ce soit, Natacha Polony exclut tout ralliement à un gouvernement RN",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-je-nai-pas-lintention-de-quemander-un-poste-ou-que-ce-soit-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn-d8ff3606-f214-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T08:23:13Z",
+"qui": [
+"polony"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: le député et ancien ministre macroniste Guillaume Kasbarian rejoint les rangs de David Lisnard",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+"d": "2026-12-07T08:16:06Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -116,20 +137,10 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T06:49:54Z",
-"qui": [
-"lisnard",
-"roussel"
-]
-},
-{
 "t": "Présidentielle 2027 : le clivage de genre se déplace du RN vers la gauche radicale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-le-clivage-de-genre-se-deplace-du-rn-vers-la-gauche-radicale_6819079_823448.html",
-"d": "2026-12-07T06:41:18Z",
+"d": "2026-12-07T06:41:15Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -144,6 +155,16 @@
 "glucksmann",
 "lepen",
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T06:23:00Z",
+"qui": [
+"lisnard",
+"roussel"
 ]
 },
 {
@@ -219,7 +240,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « grand oral » des candidats sur la liberté d’informer… Suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html",
 "d": "2026-12-07T05:15:01Z",
@@ -1834,24 +1855,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027: Bruno Retailleau, candidat LR à l'élection, saisit le Conseil constitutionnel pour changer les dates du vote",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-bruno-retailleau-candidat-lr-a-l-election-saisit-le-conseil-constitutionnel-pour-changer-les-dates-du-vote_VN-202612050379.html",
-"d": "2026-12-05T18:29:27Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Élection, Quentin Deranque, Canon français: l'interview de Bruno Retailleau, candidat LR à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-quentin-deranque-canon-francais-l-interview-de-bruno-retailleau-candidat-lr-a-l-election-presidentielle_VN-202612050377.html",
-"d": "2026-12-05T18:24:49Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1861,12 +1864,12 @@
 "Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 20,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T08:15:37Z"
+"maj": "2026-12-07T08:30:30Z"
 }
