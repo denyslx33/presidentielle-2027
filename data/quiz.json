@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2237,6 +2237,25 @@
    },
    "id": "q129",
    "exp": "Le montant d'une retraite dépend des salaires et de la durée de cotisation. Il existe des minimums de pension, inférieurs au SMIC. Le SMIC tourne autour de 1 400 € net par mois pour un temps plein.",
+   "axe": [
+    "eco",
+    -1
+   ]
+  },
+  {
+   "theme": "Institutions",
+   "q": "Il faut démanteler les grands groupes privés de médias.",
+   "pos": {
+    "melenchon": 1
+   },
+   "src": {
+    "melenchon": "Démanteler les monopoles dans les médias et la culture"
+   },
+   "srcu": {
+    "melenchon": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-huit-candidats-defilent-face-a-la-presse-lfi-accuse-raphael-glucksmann-d-avoir-commis-une-faute-morale-a4aada23-bd57-4c58-be0a-09a7d4de7f2a"
+   },
+   "id": "q130",
+   "exp": "En France, plusieurs chaînes de télévision, radios et journaux appartiennent à de grands groupes privés. La loi de 1986 limite déjà le nombre de médias qu'un même propriétaire peut détenir. Démanteler un groupe voudrait dire l'obliger à se séparer d'une partie de ses médias.",
    "axe": [
     "eco",
     -1

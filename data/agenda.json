@@ -394,7 +394,7 @@
    "date": "2026-12-07",
    "heure": "19h",
    "type": "emission",
-   "titre": "« Le Grand Oral de la Jeunesse » : les candidats face aux étudiants",
+   "titre": "« Le Grand Oral de la Jeunesse » : les candidats face aux étudiants (reporté au 15 janvier 2027)",
    "lieu": "Paris, Cité des sciences",
    "chaine": "LCP et Public Sénat",
    "qui": [],
@@ -636,16 +636,28 @@
    "date": "2027-01-12",
    "heure": null,
    "type": "debat",
-   "titre": "\"Ça paraît très compliqué\": Gabriel Attal, pessimiste sur l'hypothèse d'une primaire de la droite et du centre, se dit favorable à \"un débat à quatre\" le 12 janvier",
+   "titre": "Débat proposé entre les candidats de la droite et du centre (Édouard Philippe, Gabriel Attal et Bruno Retailleau se disent d'accord)",
    "lieu": null,
    "chaine": null,
    "qui": [
-    "attal"
+    "philippe",
+    "attal",
+    "retailleau"
    ],
    "url": "https://www.bfmtv.com/politique/video-ca-parait-tres-complique-gabriel-attal-pessimiste-sur-l-hypothese-d-une-primaire-de-la-droite-et-du-centre-se-dit-favorable-a-un-debat-a-quatre-le-12-janvier_VN-202612070412.html",
    "source": "BFMTV",
    "auto": true,
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/e5iAkFWzWwqg90fli56JAUdVrB4=/0x0:1280x720/1280x0/images/Ca-parait-tres-complique-Gabriel-Attal-pessimiste-sur-l-hypothese-d-une-primaire-de-la-droite-et-du-centre-se-dit-favorable-a-un-debat-a-quatre-le-12-janvier-2397113.jpg"
+  },
+  {
+   "date": "2027-01-15",
+   "heure": "18h30",
+   "type": "debat",
+   "titre": "« Le Grand Oral de la Jeunesse » : les candidats face aux étudiants (nouvelle date)",
+   "lieu": null,
+   "chaine": null,
+   "qui": [],
+   "url": "https://www.eventbrite.fr/e/le-grand-oral-de-la-jeunesse-tickets-2005571143278"
   },
   {
    "date": "2027-01-24",
