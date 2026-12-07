@@ -2,6 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Sarah Knafo appelle le député LFI Raphaël Arnault à \"démissionner\" de son mandat",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/direct-colere-sociale-pouvoir-d-achat-presidentielle-sarah-knafo-est-l-invitee-de-face-a-bfm_LN-202612070841.html",
+"d": "2026-12-07T21:09:17Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "La candidature de David Lisnard \"remet de l'incertitude dans cette campagne\", explique Sarah Knafo, députée européenne Reconquête",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-candidature-de-david-lisnard-remet-de-l-incertitude-dans-cette-campagne-explique-sarah-knafo-deputee-europeenne-reconquete_VN-202612070889.html",
+"d": "2026-12-07T21:01:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"zemmour"
+]
+},
+{
+"t": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T20:55:15Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Budget 2027: Jordan Bardella affirme que la décision du RN de censurer le gouvernement en cas de 49.3 sera “prise dans les prochaines heures”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
@@ -9,16 +40,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Sarah Knafo appelle le député LFI Raphaël Arnault à \"démissionner\" de son mandat",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/direct-colere-sociale-pouvoir-d-achat-presidentielle-sarah-knafo-est-l-invitee-de-face-a-bfm_LN-202612070841.html",
-"d": "2026-12-07T20:51:19Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1837,25 +1858,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : un second tour Le Pen-Mélenchon, c’est « Poutine contre Poutine » tance Raphaël Glucksmann, en meeting à La Villette",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-second-tour-le-pen-melenchon-cest-poutine-contre-poutine-tance-raphael-glucksmann-en-meeting-a-la-villette-06-12-2026-HHCHNFU6U5HNHCUAFXH3WCP6VA.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: s’il est élu, Raphaël Glucksmann veut instaurer la proportionnelle avant de dissoudre l’Assemblée",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sil-est-elu-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-lassemblee-06-12-2026-GRITPXP5H5HA5HS7X6IQIJ4ZAM.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1872,5 +1874,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T21:00:30Z"
+"maj": "2026-12-07T21:15:31Z"
 }
