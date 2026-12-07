@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
+"d": "2026-12-07T12:27:18Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : La presse \"n'a pas de totem d'immunité\", affirme Marine Le Pen après ses propos visant Mediapart",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T12:20:05Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "\"Les drama queen, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -16,15 +35,6 @@
 "u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-07T12:05:56Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : La presse \"n'a pas de totem d'immunité\", affirme Marine Le Pen après ses propos visant Mediapart",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T12:03:11Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
@@ -275,7 +285,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Grand oral des candidats, conférence de presse de Sébastien Lecornu… Suivez la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Les journalistes n’ont pas « de totem d’immunité », et ils doivent pouvoir être critiqués, déclare Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
 "d": "2026-12-07T09:03:42Z",
@@ -1856,15 +1866,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "L'ÉDITO POLITIQUE - Marine Le Pen et Giorgia Meloni affichent leur rapprochement lors d'une rencontre à Rome",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-edito-politique-marine-le-pen-et-giorgia-meloni-affichent-leur-rapprochement-lors-d-une-rencontre-a-rome_VN-202612060082.html",
-"d": "2026-12-06T05:58:26Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1878,8 +1879,8 @@
 "BFMTV": 20,
 "France 24": 8,
 "La Croix": 18,
-"LCP": 41,
+"LCP": 42,
 "RFI": 5
 },
-"maj": "2026-12-07T12:25:14Z"
+"maj": "2026-12-07T12:30:29Z"
 }
