@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le président ukrainien Volodymyr Zelensky se dit « inquiet » d’une possible victoire de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-president-ukrainien-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-a092d708-f26b-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T18:50:54Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "BFM TV dément les rumeurs et continuera à inviter LFI sur son antenne malgré les critiques de Jean-Luc Mélenchon contre Rodolphe Saadé",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfm-tv-bannit-lfi-de-lantenne-jusqua-nouvel-ordre-apres-les-critiques-de-jean-luc-melenchon-contre-rodolphe-saade-lors-dun-meeting-ec1189d4-f254-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T18:49:43Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "En réponse aux critiques de Jean-Luc Mélenchon, BFMTV ne va plus inviter d’insoumis ces prochains jours",
+"s": "Libération",
+"u": "https://www.liberation.fr/economie/medias/en-reponse-aux-critiques-de-jean-luc-melenchon-bfmtv-ne-va-plus-inviter-dinsoumis-ces-prochains-jours-20261207_IYMLNVZFEZF2BBARFI7DJL6I5M/",
+"d": "2026-12-07T18:48:39Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -32,15 +59,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "En réponse aux critiques de Jean-Luc Mélenchon, BFMTV ne va plus inviter d’insoumis ces prochains jours",
-"s": "Libération",
-"u": "https://www.liberation.fr/economie/medias/en-reponse-aux-critiques-de-jean-luc-melenchon-bfmtv-ne-va-plus-inviter-dinsoumis-ces-prochains-jours-20261207_IYMLNVZFEZF2BBARFI7DJL6I5M/",
-"d": "2026-12-07T18:33:35Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -85,15 +103,6 @@
 "d": "2026-12-07T17:19:19Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "BFM TV bannit LFI de l’antenne « jusqu’à nouvel ordre » après les critiques de Jean-Luc Mélenchon contre Rodolphe Saadé lors d’un meeting",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfm-tv-bannit-lfi-de-lantenne-jusqua-nouvel-ordre-apres-les-critiques-de-jean-luc-melenchon-contre-rodolphe-saade-lors-dun-meeting-ec1189d4-f254-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T17:17:31Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1852,30 +1861,21 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
-"d": "2026-12-06T10:41:05Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 10,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 2,
 "BFMTV": 4,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T18:45:30Z"
+"maj": "2026-12-07T19:00:36Z"
 }
