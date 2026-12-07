@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T05:09:36Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
+"d": "2026-12-07T05:00:24Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-raphael-glucksmann-un-candidat-pas-tres-jupiterien-20261207_OWYU4HNRTJF7RIDTCQFFYOCSBY/",
+"d": "2026-12-07T05:00:01Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -267,15 +294,6 @@
 "d": "2026-12-06T18:48:34Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T18:26:05Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1831,30 +1849,12 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Travail, nucléaire, Trappes: la prise de parole de Jean-Luc Mélenchon, candidat LFI à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-travail-nucleaire-trappes-la-prise-de-parole-de-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050356.html",
-"d": "2026-12-05T16:20:18Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Face à \"une France en récession\", Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle, \"veut relancer une consommation populaire”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-face-a-une-france-en-recession-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle-veut-relancer-une-consommation-populaire_VN-202612050331.html",
-"d": "2026-12-05T16:09:21Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 11,
-"franceinfo": 15,
-"Libération": 26,
+"franceinfo": 14,
+"Libération": 27,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 8,
@@ -1865,5 +1865,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T05:00:31Z"
+"maj": "2026-12-07T05:15:29Z"
 }
