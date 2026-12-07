@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "APPEL A TEMOIGNAGES. Présidentielle 2027 : posez vos questions à David Lisnard, invité de \"L'Heure de vérité\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/appel-a-temoignages-presidentielle-2027-posez-vos-questions-a-david-lisnard-invite-de-l-heure-de-verite_8318241.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T14:29:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Les drama queens, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T14:25:14Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "David Lisnard, Jésus et le libéralisme",
 "s": "La Croix",
 "u": "https://www.la-croix.com/a-vif/david-lisnard-jesus-et-le-liberalisme-20261207",
@@ -83,15 +101,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-07T12:20:05Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Les drama queen, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T12:16:33Z",
 "qui": [
 "lepen"
 ]
@@ -514,16 +523,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : LFI dénonce « une faute politique » et « morale » de Raphaël Glucksmann qui a « mis sur le même plan » RN et LFI...",
+"t": "EN DIRECT Présidentielle 2027 : Attal s'inquiète pour la liberté de la presse, Le Pen revendique son droit à critiquer les médias...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
 "d": "2026-12-07T06:36:47Z",
 "qui": [
-"glucksmann"
-],
-"camp": [
-"lepen",
-"melenchon"
+"attal",
+"lepen"
 ]
 },
 {
@@ -1857,15 +1863,6 @@
 "melenchon",
 "philippe"
 ]
-},
-{
-"t": "TEMOIGNAGES. \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T07:09:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1876,11 +1873,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": "erreur: HTTPError",
+"BFMTV": 18,
+"France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T14:30:30Z"
+"maj": "2026-12-07T14:45:29Z"
 }
