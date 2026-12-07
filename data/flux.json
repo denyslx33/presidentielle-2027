@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Place des journalistes à l’Elysée, audiovisuel public, influenceurs… Les candidats à la présidentielle donnent leur vision des médias",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/place-des-journalistes-a-lelysee-audiovisuel-public-influenceurs-les-candidats-a-la-presidentielle-donnent-leur-vision-des-medias-20261207_ZGM2TY3IBVCHVLZUDQUAVNRVXI/",
+"d": "2026-12-07T20:07:05Z",
+"qui": []
+},
+{
+"t": "\"Glucksmann n'est pas parfait sauf qu'à chaque fois qu'on parle de lui, il y a un «mais »\" : Michel Hazanavicius, réalisateur",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/glucksmann-n-est-pas-parfait-sauf-qu-a-chaque-fois-qu-on-parle-de-lui-il-y-a-un-mais-michel-hazanavicius-realisateur_8318814.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T20:00:02Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Fabien Roussel « aurait pu » participer à un banquet du Canon français",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268528-20261207-presidentielle-2027-fabien-roussel-pu-participer-banquet-canon-francais?at_medium=display&at_campaign=149",
@@ -1838,31 +1854,12 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "« Capitalisme algorithmique », attaques contre Mélenchon, proportionnelle… Ce qu’il faut retenir du premier grand meeting de Raphaël Glucksmann",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/capitalisme-algorithmique-attaques-contre-melenchon-proportionnelle-ce-quil-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-06-12-2026-HCNICXIUERESTI2SLLJWJ7FA4U.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : pour Bally Bagayoko, Raphaël Glucksmann est « un candidat de droite » qui sera « terrassé dans les urnes »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pour-bally-bagayoko-raphael-glucksmann-est-un-candidat-de-droite-qui-sera-terrasse-dans-les-urnes-06-12-2026-SYS2RTQV7FE2PMFD3QKGPBQIX4.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 10,
-"Libération": 24,
+"Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 10,
@@ -1873,5 +1870,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T20:01:32Z"
+"maj": "2026-12-07T20:15:29Z"
 }
