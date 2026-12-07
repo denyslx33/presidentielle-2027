@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : « La principale préoccupation des citoyens, c’est la vie chère », affirme Roussel qui propose un smic à 2 200 euros brut",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T08:30:30Z",
+"d": "2026-12-07T08:45:32Z",
 "qui": [
 "roussel"
 ]
@@ -32,6 +32,15 @@
 ]
 },
 {
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T08:12:53Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -47,6 +56,24 @@
 "d": "2026-12-07T07:59:37Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Changement de date du second tour de l'élection présidentielle: \"Cela doit se faire au consensus\", indique Fabien Roussel, candidat PCF à l’élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-changement-de-date-du-second-tour-de-l-election-presidentielle-cela-doit-se-faire-au-consensus-indique-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070277.html",
+"d": "2026-12-07T07:57:17Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "“J’ai toujours défendu les banquets populaires”: Fabien Roussel, candidat PCF à la présidentielle, affirme qu’il aurait pu aller au banquet du Canon français mais refuse \"d'alimenter l'extrême droite\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/extreme-droite/video-j-ai-toujours-defendu-les-banquets-populaires-fabien-roussel-candidat-pcf-a-la-presidentielle-affirme-qu-il-aurait-pu-aller-au-banquet-du-canon-francais-mais-refuse-d-alimenter-l-extreme-droite_VN-202612070276.html",
+"d": "2026-12-07T07:55:44Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -155,16 +182,6 @@
 "glucksmann",
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T06:23:00Z",
-"qui": [
-"lisnard",
-"roussel"
 ]
 },
 {
@@ -292,7 +309,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
+"t": "Présidentielle 2027 : Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon lors de son meeting à La Villette",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
 "d": "2026-12-07T04:30:09Z",
@@ -1837,39 +1854,21 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Éric Zemmour a été chahuté lors d'un déplacement à Amiens ce samedi",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-eric-zemmour-a-ete-chahute-lors-d-un-deplacement-a-amiens-ce-samedi_VN-202612050388.html",
-"d": "2026-12-05T18:44:20Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Bruno Retailleau évoque un \"risque démocratique\" concernant les dates du scrutin",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/direct-presidentielle-2027-jean-luc-melenchon-en-meeting-au-havre-environ-5-000-sympathisants-attendus_LN-202612050282.html",
-"d": "2026-12-05T18:41:26Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 13,
+"franceinfo": 12,
 "Libération": 24,
-"Le Figaro": 8,
+"Le Figaro": "erreur: URLError",
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 2,
-"BFMTV": 20,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T08:30:30Z"
+"maj": "2026-12-07T08:45:32Z"
 }
