@@ -5,18 +5,9 @@
 "t": "DIRECT. Présidentielle 2027 : « La France n’a pas besoin d’un président qui sélectionne les journalistes qui couvrent son action », affirme Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:59:09Z",
+"d": "2026-12-07T10:00:30Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T09:58:01Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -29,21 +20,12 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-07T09:53:16Z",
+"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:53:53Z",
 "qui": [
-"glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-07T09:53:16Z",
-"qui": [
-"melenchon"
+"philippe"
 ]
 },
 {
@@ -57,15 +39,6 @@
 "camp": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T09:52:22Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -118,6 +91,15 @@
 "qui": [
 "lisnard",
 "villepin"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T08:48:35Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -309,6 +291,24 @@
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
 "d": "2026-12-07T05:30:07Z",
 "qui": []
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Edouard Philippe",
@@ -1878,5 +1878,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:59:09Z"
+"maj": "2026-12-07T10:00:30Z"
 }
