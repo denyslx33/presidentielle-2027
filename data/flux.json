@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T04:40:25Z",
+"d": "2026-12-07T04:55:56Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-avion-fabien-roussel-lance-sa-campagne-en-assurant-qu-il-ira-jusqu-au-bout_6819065_823448.html",
+"d": "2026-12-07T04:45:09Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -124,13 +133,11 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
+"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
 "d": "2026-12-06T20:57:57Z",
-"qui": [
-"glucksmann"
-]
+"qui": []
 },
 {
 "t": "Présidentielle: \"Édouard Philippe est au bout de la course\", observe Alain Minc, essayiste et auteur",
@@ -1842,19 +1849,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"On est au seuil d’une guerre généralisée\", observe Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-au-seuil-d-une-guerre-generalisee-observe-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050330.html",
-"d": "2026-12-05T16:04:13Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 11,
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
@@ -1867,5 +1865,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T04:45:28Z"
+"maj": "2026-12-07T05:00:31Z"
 }
