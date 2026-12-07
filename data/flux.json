@@ -5,9 +5,29 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T04:25:08Z",
+"d": "2026-12-07T04:40:25Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
+"d": "2026-12-07T04:30:18Z",
+"qui": [
+"glucksmann",
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/07/presidentielle-2027-david-lisnard-receptacle-des-electeurs-epris-de-liberalisme-economique-et-d-une-profonde-demande-d-ordre-et-de-securite_6819058_6205049.html",
+"d": "2026-12-07T04:30:09Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1831,28 +1851,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon, candidat insoumis à la présidentielle, réitère \"qu'il faut augmenter le Smic et les salaires\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-candidat-insoumis-a-la-presidentielle-reitere-qu-il-faut-augmenter-le-smic-et-les-salaires_VN-202612050327.html",
-"d": "2026-12-05T15:54:17Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: Jean-Luc Mélenchon appelle à \"élargir la base électorale\" de LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-luc-melenchon-appelle-a-elargir-la-base-electorale-de-lfi_VN-202612050326.html",
-"d": "2026-12-05T15:50:16Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
@@ -1865,5 +1867,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T04:30:30Z"
+"maj": "2026-12-07T04:45:28Z"
 }
