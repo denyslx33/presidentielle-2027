@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux de Notre-Dame de Paris",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T15:27:52Z",
+"qui": []
+},
+{
 "t": "Présidentielle : où est passée la gauche hors LFI ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/presidentielle-ou-est-passee-la-gauche-hors-lfi_8318250.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -43,16 +50,6 @@
 "d": "2026-12-07T14:23:57Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : doutes d’Attal sur une primaire ; Mélenchon contre les « monopoles » médiatiques",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T13:31:51Z",
-"qui": [
-"attal",
-"melenchon"
 ]
 },
 {
@@ -1865,18 +1862,18 @@
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 10,
 "Libération": 26,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 11,
+"Ouest-France": 0,
+"BFMTV": 8,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T15:15:31Z"
+"maj": "2026-12-07T15:30:30Z"
 }
