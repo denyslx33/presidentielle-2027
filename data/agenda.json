@@ -352,6 +352,18 @@
   },
   {
    "date": "2026-12-06",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
    "heure": "14h30",
    "type": "meeting",
    "titre": "Grand meeting de lancement de campagne de Raphaël Glucksmann (entrée libre sur inscription)",
@@ -373,18 +385,6 @@
    "titre": "Le grand oral 2027",
    "lieu": null,
    "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
    "qui": [],
    "url": null,
    "source": "Programme TV",
@@ -537,6 +537,20 @@
   },
   {
    "date": "2026-12-13",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de Jean-Luc Mélenchon",
+   "lieu": "Le Robert (Martinique)",
+   "chaine": null,
+   "qui": [
+    "melenchon"
+   ],
+   "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
+   "commune": "Le Robert",
+   "dep": "972"
+  },
+  {
+   "date": "2026-12-13",
    "heure": "15h",
    "type": "meeting",
    "titre": "Grand meeting de David Lisnard",
@@ -550,20 +564,6 @@
    "dep": "69",
    "lat": 45.7366,
    "lon": 4.9638
-  },
-  {
-   "date": "2026-12-13",
-   "heure": null,
-   "type": "meeting",
-   "titre": "Meeting de Jean-Luc Mélenchon",
-   "lieu": "Le Robert (Martinique)",
-   "chaine": null,
-   "qui": [
-    "melenchon"
-   ],
-   "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
-   "commune": "Le Robert",
-   "dep": "972"
   },
   {
    "date": "2026-12-14",
@@ -631,6 +631,21 @@
    "dep": "34",
    "lat": 43.61,
    "lon": 3.8742
+  },
+  {
+   "date": "2027-01-12",
+   "heure": null,
+   "type": "debat",
+   "titre": "\"Ça paraît très compliqué\": Gabriel Attal, pessimiste sur l'hypothèse d'une primaire de la droite et du centre, se dit favorable à \"un débat à quatre\" le 12 janvier",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "attal"
+   ],
+   "url": "https://www.bfmtv.com/politique/video-ca-parait-tres-complique-gabriel-attal-pessimiste-sur-l-hypothese-d-une-primaire-de-la-droite-et-du-centre-se-dit-favorable-a-un-debat-a-quatre-le-12-janvier_VN-202612070412.html",
+   "source": "BFMTV",
+   "auto": true,
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/e5iAkFWzWwqg90fli56JAUdVrB4=/0x0:1280x720/1280x0/images/Ca-parait-tres-complique-Gabriel-Attal-pessimiste-sur-l-hypothese-d-une-primaire-de-la-droite-et-du-centre-se-dit-favorable-a-un-debat-a-quatre-le-12-janvier-2397113.jpg"
   },
   {
    "date": "2027-01-24",
