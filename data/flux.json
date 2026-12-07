@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "\"C'est dangereux pour nous\": Volodymyr Zelensky déclare être \"inquiet\" d'une éventuelle victoire de Marine Le Pen à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-dangereux-pour-nous-volodymyr-zelensky-declare-etre-inquiet-d-une-eventuelle-victoire-de-marine-le-pen-a-la-presidentielle_AD-202612070713.html",
+"d": "2026-12-07T17:19:19Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "BFM TV bannit LFI de l’antenne « jusqu’à nouvel ordre » après les critiques de Jean-Luc Mélenchon contre Rodolphe Saadé lors d’un meeting",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfm-tv-bannit-lfi-de-lantenne-jusqua-nouvel-ordre-apres-les-critiques-de-jean-luc-melenchon-contre-rodolphe-saade-lors-dun-meeting-ec1189d4-f254-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T17:17:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
@@ -1840,24 +1858,6 @@
 "philippe",
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_VN-202612060150.html",
-"d": "2026-12-06T09:06:30Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Raphaël Glucksmann et le pari de la « radicalité raisonnable »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-raphael-glucksmann-et-le-pari-de-la-radicalite-raisonnable-20261204",
-"d": "2026-12-06T09:04:12Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1867,12 +1867,12 @@
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 0,
-"BFMTV": 3,
+"Ouest-France": 1,
+"BFMTV": 4,
 "France 24": 8,
 "La Croix": 19,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T17:15:34Z"
+"maj": "2026-12-07T17:24:00Z"
 }
