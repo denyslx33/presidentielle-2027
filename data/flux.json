@@ -196,6 +196,16 @@
 ]
 },
 {
+"t": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse",
+"d": "2026-12-07T11:27:32Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "Meeting de Raphaël Glucksmann : \"C'est une démonstration de réussite\", estime Olivier Rouquan, politologue",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1848,16 +1858,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027. « On est contre le racisme, on est contre la droite » : les jeunes stars de la musique s’engagent contre le RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/la-jeune-scene-francaise-sengage-345599de-f0dd-11f1-9e97-edcfe6f094d0?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T08:15:51Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1874,5 +1874,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T16:30:33Z"
+"maj": "2026-12-07T16:45:31Z"
 }
