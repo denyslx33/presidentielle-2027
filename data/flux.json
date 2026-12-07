@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : doutes d’Attal sur une primaire ; Mélenchon veut démanteler les « monopoles » médiatiques",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T13:27:50Z",
+"qui": [
+"attal",
+"melenchon"
+]
+},
+{
 "t": "INTERVIEW. \"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -86,11 +96,12 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-07T11:48:00Z",
-"qui": [
+"t": "Budget 2027 : Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/budget-2027-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement-07-12-2026-DLJHWXZY25BEDCCNWYNIEOGA24.php",
+"d": "2026-12-07T12:00:00Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -99,15 +110,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html",
 "d": "2026-12-07T11:47:59Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Budget 2027: Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T11:29:49Z",
 "qui": [
 "lepen"
 ]
@@ -141,27 +143,9 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; doutes d’Attal sur une primaire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T10:52:25Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "\"Ça paraît désormais un peu compliqué\": Gabriel Attal juge une primaire difficilement envisageable mais se dit favorable à \"des débats\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-republique-en-marche/ca-parait-desormais-un-peu-complique-gabriel-attal-juge-une-primaire-difficilement-envisageable-mais-se-dit-favorable-a-des-debats_AV-202612070405.html",
-"d": "2026-12-07T10:50:17Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
 "d": "2026-12-07T10:50:17Z",
 "qui": [
 "attal"
@@ -219,6 +203,15 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/07/presidentielle-2027-prendre-au-serieux-les-menaces-de-l-extreme-droite-contre-l-etat-de-droit_6819099_3232.html",
 "d": "2026-12-07T10:30:00Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: l'organisation d'une primaire de la droite et du centre \"paraît maintenant assez compliquée\" à Gabriel Attal, qui déplore une \"situation bloquée\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T10:26:28Z",
+"qui": [
+"attal"
+]
 },
 {
 "t": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l’Assemblée",
@@ -512,6 +505,24 @@
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
 "d": "2026-12-07T05:30:07Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"attal"
+]
 },
 {
 "t": "Edouard Philippe",
@@ -1857,15 +1868,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nimporte-qui-peut-il-vraiment-etre-candidat-a-lelection-supreme-d2fc9884-e9a9-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-06T07:02:05Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen à Rome pour un pacte avec Giorgia Meloni et pour un axe des droites européennes Paris, Rome, Madrid",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-rome-pour-un-pacte-avec-giorgia-meloni-et-pour-un-axe-des-droites-europeennes-paris-rome-madrid-de5cbfea-f0b8-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T06:45:03Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1873,7 +1875,7 @@
 "franceinfo": 9,
 "Libération": 26,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 20,
@@ -1882,5 +1884,5 @@
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T13:15:37Z"
+"maj": "2026-12-07T13:30:30Z"
 }
