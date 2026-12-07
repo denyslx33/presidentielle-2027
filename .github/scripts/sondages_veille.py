@@ -36,16 +36,17 @@ def titres():
     flux = json.load(open('data/flux.json', encoding='utf-8'))
     for it in (flux['items'] if isinstance(flux, dict) else flux):
         out.append((it.get('t', ''), it.get('u', ''), it.get('s', ''), it.get('d', '')))
-    q = urllib.parse.quote('sondage présidentielle 2027 intentions de vote')
-    try:
-        root = ET.fromstring(get(f'https://news.google.com/rss/search?q={q}&hl=fr&gl=FR&ceid=FR:fr'))
+    for q in ('sondage présidentielle 2027 intentions de vote',
+              'présidentielle 2027 (Harris OR Toluna OR Ifop OR Ipsos OR Elabe OR Odoxa OR OpinionWay OR Cluster17 OR Verian OR CSA)'):
+      try:
+        root = ET.fromstring(get(f'https://news.google.com/rss/search?q={urllib.parse.quote(q)}+when:3d&hl=fr&gl=FR&ceid=FR:fr'))
         for i in root.iter('item'):
             d = i.findtext('pubDate') or ''
             try: d = parsedate_to_datetime(d).astimezone(dt.timezone.utc).isoformat()
             except Exception: d = ''
             src = (i.find('source').text if i.find('source') is not None else 'Google Actualités')
             out.append((i.findtext('title') or '', i.findtext('link') or '', src, d))
-    except Exception as e:
+      except Exception as e:
         print('Google Actualités indisponible', e)
     return out
 
