@@ -2,6 +2,17 @@
  "maj": "2026-12-07",
  "items": [
   {
+   "date": "2026-12-06",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
+   "auto": true,
+   "titre": true
+  },
+  {
    "date": "2026-12-07",
    "qui": [
     "glucksmann"
@@ -554,20 +565,6 @@
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
    "parti": true
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "attal",
-    "glucksmann",
-    "lepen",
-    "retailleau"
-   ],
-   "texte": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
-   "auto": true,
-   "titre": true
   }
  ]
 }
