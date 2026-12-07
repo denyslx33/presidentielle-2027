@@ -2,13 +2,80 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Sandrine Rousseau espère que « les communistes et d’autres mouvements » rejoindront l’alliance LFI-Ecologistes",
+"t": "DIRECT. Présidentielle 2027 : « La principale préoccupation des citoyens, c’est la vie chère », affirme Roussel qui propose un smic à 2 200 euros brut (150)",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T07:45:41Z",
-"qui": [],
+"d": "2026-12-07T08:00:29Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle 2027. Les candidats de tout bord tirent à boulets rouges sur David Lisnard et cela le fait « doucement rire »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-de-tout-bord-tirent-a-boulets-rouges-sur-david-lisnard-et-cela-le-fait-doucement-rire-e92c1804-f210-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T07:59:37Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T07:58:13Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "\"Ça me heurte\": Fabien Roussel (PCF) réagit aux propos de Mathilde Panot (LFI) sous-entendant que les jeunes peuvent faire pression sur leurs grands-parents à Noël pour influencer leur vote",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ca-me-heurte-fabien-roussel-pcf-reagit-aux-propos-de-mathilde-panot-lfi-sous-entendant-que-les-jeunes-peuvent-faire-pression-sur-leurs-grands-parents-a-noel-pour-influencer-leur-vote_VN-202612070272.html",
+"d": "2026-12-07T07:53:41Z",
+"qui": [
+"roussel"
+],
 "camp": [
-"melenchon",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: “La gauche n’est pas assez forte pour pouvoir l’emporter”, estime Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-la-gauche-n-est-pas-assez-forte-pour-pouvoir-l-emporter-estime-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612070266.html",
+"d": "2026-12-07T07:52:21Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle 2027: le maire LFI de Saint-Denis, Bally Bagayoko, qualifie David Lisnard de \"terroriste sur le plan social\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-maire-lfi-de-saint-denis-bally-bagayoko-qualifie-david-lisnard-de-terroriste-sur-le-plan-social_VN-202612070273.html",
+"d": "2026-12-07T07:50:57Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Budget 2027: en raison \"de ponctions supplémentaires\" sur les retraités, \"nous voterons une motion de censure\", affirme Fabien Roussel, candidat PCF à l’élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-en-raison-de-ponctions-supplementaires-sur-les-retraites-nous-voterons-une-motion-de-censure-affirme-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070261.html",
+"d": "2026-12-07T07:45:53Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Énergie: Fabien Roussel, candidat PCF à la présidentielle, s’engage “à maintenir les investissements prévus pour la production de nouvelles centrales nucléaires”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-energie-fabien-roussel-candidat-pcf-a-la-presidentielle-s-engage-a-maintenir-les-investissements-prevus-pour-la-production-de-nouvelles-centrales-nucleaires_VN-202612070258.html",
+"d": "2026-12-07T07:44:02Z",
+"qui": [
 "roussel"
 ]
 },
@@ -46,16 +113,6 @@
 "d": "2026-12-07T06:56:05Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T06:49:54Z",
-"qui": [
-"lisnard",
-"roussel"
 ]
 },
 {
@@ -1794,81 +1851,21 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon s’érige en rempart contre l’ultralibéralisme au Havre, Marine Le Pen à Rome pour voir Giorgia Meloni : suivez le week-end de campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html",
-"d": "2026-12-05T18:16:45Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : le candidat d’extrême droite Éric Zemmour, chahuté lors d’un déplacement à Amiens, se réfugie dans la cathédrale",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-dextreme-droite-eric-zemmour-chahute-lors-dun-deplacement-a-amiens-se-refugie-dans-la-cathedrale-67d89536-f0c9-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T18:15:40Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
-"d": "2026-12-05T18:09:28Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale » afin d’accèder au second tour de l’élection présidentielle",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/05/video-presidentielle-2027-jean-luc-melenchon-appelle-lfi-a-elargir-sa-base-electorale-afin-d-acceder-au-second-tour-de-l-election-presidentielle_6818586_823448.html",
-"d": "2026-12-05T18:09:22Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Au Havre, Jean-Luc Mélenchon étrille Édouard Philippe et dénonce un \"alignement\" entre Marine Le Pen et David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard_AP-202612050365.html",
-"d": "2026-12-05T17:52:35Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon",
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027. « Il est cuit pour l’Élysée » : Jean-Luc Mélenchon défie Édouard Philippe au Havre",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-est-cuit-pour-lelysee-jean-luc-melenchon-defie-edouard-philippe-au-havre-2d622ecc-f0cd-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T17:44:40Z",
-"qui": [
-"melenchon",
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 14,
+"franceinfo": 13,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 19,
+"Ouest-France": 1,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T07:45:41Z"
+"maj": "2026-12-07T08:00:29Z"
 }
