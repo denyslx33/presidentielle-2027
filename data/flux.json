@@ -2,19 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : les principaux candidats auditionnés par l’Association de la presse présidentielle, Fabien Roussel attendu à la soirée « Fraternité humaine »",
+"t": "DIRECT. Présidentielle 2027 : Sandrine Rousseau espère que « les communistes et d’autres mouvements » rejoindront l’alliance LFI-Ecologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T06:45:35Z",
-"qui": [
+"d": "2026-12-07T07:00:36Z",
+"qui": [],
+"camp": [
+"melenchon",
 "roussel"
+]
+},
+{
+"t": "Toute l’info en 2 minutes : Glucksmann en reconquête, Bolloré jugé et le mystère du vol MH370",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/societe/4268328-20261207-toute-info-2-minutes-glucksmann-reconquete-bollore-juge-mystere-vol-mh370?at_medium=display&at_campaign=149",
+"d": "2026-12-07T06:56:05Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T06:42:17Z",
+"d": "2026-12-07T06:49:54Z",
 "qui": [
 "lisnard",
 "roussel"
@@ -169,7 +180,7 @@
 "t": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
-"d": "2026-12-07T04:30:18Z",
+"d": "2026-12-07T04:30:09Z",
 "qui": [
 "glucksmann",
 "lepen",
@@ -180,7 +191,7 @@
 "t": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/07/presidentielle-2027-david-lisnard-receptacle-des-electeurs-epris-de-liberalisme-economique-et-d-une-profonde-demande-d-ordre-et-de-securite_6819058_6205049.html",
-"d": "2026-12-07T04:30:09Z",
+"d": "2026-12-07T04:30:07Z",
 "qui": [
 "lisnard"
 ]
@@ -1842,24 +1853,15 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
-"d": "2026-12-05T17:09:37Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 14,
-"Libération": 26,
+"Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 52,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 8,
@@ -1867,5 +1869,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T06:45:35Z"
+"maj": "2026-12-07T07:00:36Z"
 }
