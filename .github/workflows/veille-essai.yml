@@ -1,0 +1,16 @@
+name: Essai veille sondages
+on:
+  workflow_dispatch:
+    inputs:
+      oublie:
+        description: "Instituts à considérer comme manquants (essai)"
+        required: false
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/sondages_veille.py
+        env:
+          VEILLE_TEST: "1"
+          VEILLE_OUBLIE: ${{ github.event.inputs.oublie }}
