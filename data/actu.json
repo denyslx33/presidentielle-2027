@@ -3,6 +3,17 @@
  "items": [
   {
    "date": "2026-12-07",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-07",
    "qui": [],
    "texte": "Huit candidats sont interrogés sur leur rapport à la presse et la liberté d'informer, devant l'Association de la presse présidentielle.",
    "source": "franceinfo",
@@ -555,17 +566,6 @@
    "texte": "Présidentielle 2027 : Que retenir du débat sur l’IA entre Attal, Glucksmann, Le Pen, Philippe et Retailleau ?",
    "source": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4267980-20261204-presidentielle-2027-retenir-debat-ia-entre-attal-glucksmann-pen-philippe-retailleau?at_medium=display&at_campaign=149",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
    "auto": true,
    "titre": true
   }
