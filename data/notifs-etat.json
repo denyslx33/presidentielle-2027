@@ -66,35 +66,16 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-06",
-"n": 3,
-"t": "2026-12-06T14:00+01:00",
+"d": "2026-12-07",
+"n": 1,
+"t": "2026-12-07T08:00+01:00",
 "w": [
 [
-"divergences",
-"droites",
-"giorgia",
-"leurs",
-"meloni",
-"migratoire",
-"minimiser",
-"politique",
-"soutien",
-"tenter",
-"ukraine",
-"union"
-],
-[
-"campagne",
-"derniere"
-],
-[
-"cassation",
-"envisage",
-"ineligibilite",
-"menacee",
-"pourvoi",
-"renoncer"
+"accentue",
+"gauche",
+"immiscer",
+"villette",
+"virage"
 ]
 ]
 },
@@ -135,16 +116,16 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-06",
-"n": 3,
-"t": "2026-12-06T15:45+01:00",
+"d": "2026-12-07",
+"n": 1,
+"t": "2026-12-07T08:00+01:00",
 "w": [
-[],
 [
-"etrille",
-"havre"
-],
-[]
+"conflictuel",
+"medias",
+"quinze",
+"rapport"
+]
 ]
 },
 "zemmour": {
@@ -183,34 +164,17 @@
 ]
 },
 "glucksmann": {
-"d": "2026-12-06",
-"n": 3,
-"t": "2026-12-06T17:00+01:00",
+"d": "2026-12-07",
+"n": 1,
+"t": "2026-12-07T08:00+01:00",
 "w": [
 [
-"attendue",
-"calais",
-"cette",
-"cotes",
-"direct",
-"giorgia",
-"italie",
-"journee",
-"meetings",
-"meloni",
-"nouvelle",
-"paris",
-"suivez"
-],
-[
-"appelle",
-"chance",
-"direct",
-"laisser",
-"moscovici",
-"pierre"
-],
-[]
+"accentue",
+"gauche",
+"immiscer",
+"villette",
+"virage"
+]
 ]
 },
 "bouamrane": {
@@ -321,32 +285,17 @@
 ]
 },
 "roussel": {
-"d": "2026-12-06",
-"n": 3,
-"t": "2026-12-06T20:15+01:00",
+"d": "2026-12-07",
+"n": 1,
+"t": "2026-12-07T08:00+01:00",
 "w": [
 [
+"assurant",
 "avion",
-"decembre",
-"dimanche",
-"journee",
-"marquee",
-"meetings",
-"paris",
-"suivez"
-],
-[
 "campagne",
-"communiste",
-"gauche",
-"grand",
-"meeting",
-"plaide",
-"premier",
-"rassembler",
-"sache"
-],
-[]
+"jusqu",
+"lance"
+]
 ]
 }
 },
