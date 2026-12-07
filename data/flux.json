@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : où est passée la gauche hors LFI ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/presidentielle-ou-est-passee-la-gauche-hors-lfi_8318250.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T15:00:02Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1852,28 +1862,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : un débat entre les candidats de la droite et du centre demandé par 187 parlementaires dans une tribune",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-un-debat-entre-les-candidats-de-la-droite-et-du-centre-demande-par-187-parlementaires-dans-une-tribune_6818790_823448.html",
-"d": "2026-12-06T07:50:58Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 26,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 20,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T15:05:37Z"
+"maj": "2026-12-07T15:15:31Z"
 }
