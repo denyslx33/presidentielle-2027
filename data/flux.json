@@ -5,11 +5,29 @@
 "t": "DIRECT. Présidentielle 2027 : Sandrine Rousseau espère que « les communistes et d’autres mouvements » rejoindront l’alliance LFI-Ecologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T07:30:29Z",
+"d": "2026-12-07T07:45:41Z",
 "qui": [],
 "camp": [
 "melenchon",
 "roussel"
+]
+},
+{
+"t": "Fabien Roussel, candidat PCF à la présidentielle, souhaite “mettre le Smic à 2.200 euros brut”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-fabien-roussel-candidat-pcf-a-la-presidentielle-souhaite-mettre-le-smic-a-2-200-euros-brut_VN-202612070252.html",
+"d": "2026-12-07T07:39:41Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Raphaël Glucksmann \"coupe l'herbe sous le pied\" de François Hollande, estime une politologue",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-coupe-l-herbe-sous-le-pied-de-francois-hollande-estime-une-politologue_8317779.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T07:35:52Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -186,13 +204,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
+"t": "Présidentielle 2027 : à La Villette, Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
 "d": "2026-12-07T04:30:09Z",
 "qui": [
 "glucksmann",
-"lepen",
 "melenchon"
 ]
 },
@@ -1837,22 +1854,6 @@
 "melenchon",
 "philippe"
 ]
-},
-{
-"t": "EXCLUSIF. «Les candidats à la présidentielle se trompent d’élection» : Yaël Braun-Pivet fait 25 propositions pour «un Big Bang démocratique»",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/exclusif-les-candidats-a-la-presidentielle-se-trompent-delection-yael-braun-pivet-fait-25-propositions-pour-un-big-bang-democratique-08bc73ea-efc2-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T17:30:12Z",
-"qui": []
-},
-{
-"t": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T17:24:47Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1869,5 +1870,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T07:30:29Z"
+"maj": "2026-12-07T07:45:41Z"
 }
