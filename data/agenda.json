@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -552,6 +552,20 @@
    "lon": 4.9638
   },
   {
+   "date": "2026-12-13",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de Jean-Luc Mélenchon",
+   "lieu": "Le Robert (Martinique)",
+   "chaine": null,
+   "qui": [
+    "melenchon"
+   ],
+   "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
+   "commune": "Le Robert",
+   "dep": "972"
+  },
+  {
    "date": "2026-12-14",
    "fin": "2026-12-16",
    "heure": null,
@@ -563,6 +577,44 @@
     "lepen"
    ],
    "url": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-en-visite-a-la-reunion-du-14-au-16-decembre-1758990.html"
+  },
+  {
+   "date": "2026-12-17",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de Jean-Luc Mélenchon",
+   "lieu": "Capesterre-Belle-Eau (Guadeloupe)",
+   "chaine": null,
+   "qui": [
+    "melenchon"
+   ],
+   "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-a-capesterre-belle-eau/",
+   "commune": "Capesterre-Belle-Eau",
+   "dep": "971"
+  },
+  {
+   "date": "2026-12-21",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion de soutien à David Lisnard",
+   "lieu": "Le Creusot (Saône-et-Loire)",
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.info-chalon.com/articles/2026/12/02/116127/presidentielles-une-reunion-de-soutien-a-david-lisnard-le-21-decembre-au-creusot/",
+   "commune": "Le Creusot",
+   "dep": "71"
+  },
+  {
+   "date": "2027-01-04",
+   "heure": null,
+   "type": "cle",
+   "titre": "Entrée en vigueur des règles de l'Arcom sur le temps de parole des candidats",
+   "lieu": null,
+   "chaine": null,
+   "qui": [],
+   "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027"
   },
   {
    "date": "2027-01-09",

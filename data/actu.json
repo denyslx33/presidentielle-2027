@@ -1,6 +1,106 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "items": [
+  {
+   "date": "2026-12-07",
+   "qui": [],
+   "texte": "Huit candidats sont interrogés sur leur rapport à la presse et la liberté d'informer, devant l'Association de la presse présidentielle.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel annonce que les communistes voteront une motion de censure si le gouvernement recourt au 49.3 sur le budget 2027.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-en-raison-de-ponctions-supplementaires-sur-les-retraites-nous-voterons-une-motion-de-censure-affirme-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070261.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel s'engage à maintenir les investissements prévus pour de nouvelles centrales nucléaires.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-energie-fabien-roussel-candidat-pcf-a-la-presidentielle-s-engage-a-maintenir-les-investissements-prevus-pour-la-production-de-nouvelles-centrales-nucleaires_VN-202612070258.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Fabien Roussel estime que « la gauche n'est pas assez forte pour pouvoir l'emporter ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-la-gauche-n-est-pas-assez-forte-pour-pouvoir-l-emporter-estime-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612070266.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Visé par les critiques de plusieurs candidats, David Lisnard répond que cela le fait « doucement rire ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-de-tout-bord-tirent-a-boulets-rouges-sur-david-lisnard-et-cela-le-fait-doucement-rire-e92c1804-f210-11f1-bc2f-c3f38f7e51a5"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Bally Bagayoko, maire LFI de Saint-Denis, qualifie David Lisnard de « terroriste sur le plan social ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-maire-lfi-de-saint-denis-bally-bagayoko-qualifie-david-lisnard-de-terroriste-sur-le-plan-social_VN-202612070273.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon est attendu en Martinique puis en Guadeloupe, où il doit tenir deux meetings.",
+   "source": "Martinique La 1ère",
+   "url": "https://la1ere.franceinfo.fr/martinique/macron-et-melenchon-attendus-en-martinique-une-semaine-politique-particulierement-chargee-1764956.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "glucksmann",
+    "melenchon"
+   ],
+   "texte": "La France insoumise s'indigne des propos de Raphaël Glucksmann, qui a parlé de « Poutine contre Poutine » à propos d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/meute-contre-meute-poutine-contre-poutine-les-propos-de-glucksmann-sur-melenchon-provoquent-lindignation-de-lfi-06-12-2026-2DRC2VCKVVBVFBHDPKO23XNYJE.php"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Raphaël Glucksmann désigne le « capitalisme algorithmique » comme son « ennemi ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "attal",
+    "glucksmann"
+   ],
+   "texte": "Patrick Vignal, conseiller politique de Gabriel Attal, juge que la fin du 49.3 avec Raphaël Glucksmann serait « une erreur ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html"
+  },
+  {
+   "date": "2026-12-06",
+   "qui": [
+    "polony",
+    "lepen"
+   ],
+   "texte": "« Je ne suis pas à vendre » : Natacha Polony écarte toute entrée dans un gouvernement de Marine Le Pen.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-suis-pas-a-vendre-evoquee-comme-ministre-natacha-polony-ecarte-toute-entree-dans-un-gouvernement-de-marine-le-pen-en-cas-de-victoire-du-rn_AV-202612060399.html"
+  },
   {
    "date": "2026-12-06",
    "qui": [
@@ -468,104 +568,6 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
    "auto": true,
    "titre": true
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Jordan Bardella, président du RN, est chahuté en Guadeloupe lors d'un déplacement de campagne dans les Antilles.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4267779-20261204-presidentielle-2027-jordan-bardella-chahute-guadeloupe-route-plateau-tele",
-   "parti": true
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Jean-Noël Barrot, ministre des Affaires étrangères, estime que Marine Le Pen « tourne le dos à la ligne historique de la France » en voulant revenir sur la reconnaissance de l'État de Palestine.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-annulation-de-la-reconnaissance-de-la-palestine-en-cas-d-election-marine-le-pen-tourne-le-dos-a-la-ligne-historique-de-la-france-reagit-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040290.html"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Deux enquêtes sont ouvertes dans le Nord visant Sébastien Chenu, vice-président du RN, qui dénonce « une opération politique ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/front-national/deux-enquetes-ouvertes-dans-le-nord-contre-sebastien-chenu-qui-denonce-une-operation-politique-orchestree-par-un-militant-lfi_AD-202612040125.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [],
-   "texte": "Cinq candidats à la présidentielle participent sur BFMTV à un débat consacré aux usages de l'intelligence artificielle. Jean-Luc Mélenchon n'y participe pas.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen dénonce une « stratégie de la tension » de LFI après le chahut visant Jordan Bardella en Guadeloupe.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-denonce-une-strategie-de-la-tension-de-lfi-apres-le-chahutage-de-jordan-bardella-en-guadeloupe-22964246-efc7-11f1-92a4-d1a3d49e8576"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Le ministre des Affaires étrangères Jean-Noël Barrot se dit « affligé » par les propos de Teddy Riner sur la guerre en Ukraine.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/jetais-afflige-parce-que-tout-etait-faux-jean-noel-barrot-torpille-teddy-riner-pour-ses-positions-sur-la-guerre-en-ukraine-04-12-2026-45C4YVJDLREBPGWSILNJM4EPBI.php"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Jean-Noël Barrot dit ne pas accepter les propos d'Édouard Philippe qualifiant le second quinquennat d'Emmanuel Macron de « plus raté de la Ve République ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/horizons/video-le-quinquennat-le-plus-rate-de-la-cinquieme-republique-le-ministre-des-affaires-etrangeres-n-accepte-pas-les-propos-d-edouard-philippe-candidat-a-l-election-presidentielle_VN-202612040282.html"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [],
-   "texte": "Le ministre des Comptes publics David Amiel plaide pour une « coalition » allant du centre gauche à la droite républicaine pour la présidentielle.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-ministre-charge-des-comptes-publics-david-amiel-plaide-pour-une-coalition-du-centre-gauche-a-la-droite-republicaine-04-12-2026-Z47FT67VKFAYJJXTUAOUDYTCOU.php"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "roussel",
-    "melenchon"
-   ],
-   "texte": "Fabien Roussel affirme que « ceux qui s'apprêtent à voter » pour lui « ne voteront pas Mélenchon ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ceux-qui-sappretent-a-voter-pour-moi-ne-voteront-pas-melenchon-declare-le-candidat-communiste-fabien-roussel-9be7ecd8-efb5-11f1-92a4-d1a3d49e8576"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Le président du conseil exécutif de la Martinique déclare qu'il fera « tout pour éviter que le Rassemblement national soit à la tête du pays ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ferai-tout-pour-eviter-que-le-rassemblement-national-soit-a-la-tete-du-pays-dit-le-president-de-la-martinique-65e55f2e-ef1c-11f1-abac-4b71c6510ef6"
-  },
-  {
-   "date": "2026-12-04",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Lors du débat sur l'intelligence artificielle, Bruno Retailleau propose de mettre en pause le règlement européen sur l'IA et le RGPD pour « entraîner les modèles ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reglementation-etouffe-l-innovation-bruno-retailleau-candidat-lr-veut-mettre-en-pause-l-ia-act-et-le-rgpd-pour-entrainer-les-modeles_VN-202612040575.html"
   }
  ]
 }
