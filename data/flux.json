@@ -2,12 +2,40 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : « La principale préoccupation des citoyens, c’est la vie chère », affirme Roussel qui propose un smic à 2 200 euros brut",
+"t": "DIRECT. Présidentielle 2027 : huit candidats passent un grand oral sur leur rapport à la presse, suivez la rencontre organisée à Paris",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T08:45:32Z",
+"d": "2026-12-07T09:00:35Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; David Lisnard critiqué",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T08:56:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T08:48:35Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T08:48:10Z",
+"qui": [
+"polony"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -29,15 +57,6 @@
 "d": "2026-12-07T08:16:06Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T08:12:53Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -194,6 +213,13 @@
 ]
 },
 {
+"t": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+"d": "2026-12-07T05:30:07Z",
+"qui": []
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -257,7 +283,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « grand oral » des candidats sur la liberté d’informer… Suivez la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, grand oral des candidats sur la liberté d’informer… Suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html",
 "d": "2026-12-07T05:15:01Z",
@@ -276,7 +302,7 @@
 "t": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
-"d": "2026-12-07T05:00:24Z",
+"d": "2026-12-07T05:00:15Z",
 "qui": [
 "melenchon"
 ]
@@ -1827,48 +1853,21 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
-"d": "2026-12-05T18:52:56Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Conspué et visé par des projectiles, Eric Zemmour écourte sa visite à Amiens",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/conspue-et-vise-par-des-projectiles-eric-zemmour-ecourte-sa-visite-a-amiens_8316483.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-05T18:51:40Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Présidentielle 2027: Éric Zemmour chahuté lors d'un déplacement sur le marché de Noël d'Amiens",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-eric-zemmour-chahute-lors-d-un-deplacement-sur-le-marche-de-noel-d-amiens_AP-202612050384.html",
-"d": "2026-12-05T18:46:03Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
-"franceinfo": 12,
+"Le Monde": 9,
+"franceinfo": 10,
 "Libération": 24,
-"Le Figaro": "erreur: URLError",
+"Le Figaro": 8,
 "Le Parisien": 52,
 "20 Minutes": 10,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": 8,
-"La Croix": 17,
+"La Croix": 18,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T08:45:32Z"
+"maj": "2026-12-07T09:00:35Z"
 }
