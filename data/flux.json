@@ -36,15 +36,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget 2027: Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T14:21:01Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : doutes d’Attal sur une primaire ; Mélenchon contre les « monopoles » médiatiques",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
@@ -162,6 +153,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html",
 "d": "2026-12-07T11:47:59Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T11:29:49Z",
 "qui": [
 "lepen"
 ]
@@ -1869,11 +1869,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 15,
-"France 24": "erreur: HTTPError",
+"BFMTV": 20,
+"France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T15:00:32Z"
+"maj": "2026-12-07T15:05:37Z"
 }
