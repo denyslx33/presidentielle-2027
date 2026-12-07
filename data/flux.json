@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T12:05:56Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : La presse \"n'a pas de totem d'immunité\", affirme Marine Le Pen après ses propos visant Mediapart",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T12:03:11Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
@@ -21,10 +37,28 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : La presse \"n'a pas de totem d'immunité\", affirme Marine Le Pen après ses propos visant Mediapart",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T11:57:35Z",
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-07T11:48:00Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Il vaut mieux un mauvais budget\": Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html",
+"d": "2026-12-07T11:47:59Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T11:29:49Z",
 "qui": [
 "lepen"
 ]
@@ -37,15 +71,6 @@
 "qui": [
 "glucksmann",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: l'organisation d'une primaire de la droite et du centre \"paraît maintenant assez compliquée\" à Gabriel Attal, qui déplore une \"situation bloquée\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T11:12:22Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -455,15 +480,6 @@
 "d": "2026-12-07T05:29:03Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1850,29 +1866,11 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : suivez cette nouvelle journée de meetings avec Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais ; Marine Le Pen attendue en Italie aux côtés de Giorgia Meloni",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html",
-"d": "2026-12-06T05:37:48Z",
-"qui": [
-"glucksmann",
-"lepen",
-"roussel"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
-"d": "2026-12-06T05:30:05Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 51,
@@ -1884,5 +1882,5 @@
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T12:00:33Z"
+"maj": "2026-12-07T12:15:29Z"
 }
