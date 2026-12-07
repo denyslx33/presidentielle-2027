@@ -2,19 +2,39 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : huit candidats passent un grand oral sur leur rapport à la presse, suivez la rencontre organisée à Paris",
+"t": "DIRECT. Présidentielle 2027 : Dominique de Villepin appelle à « sortir de l’hyperprésidence » et promet des conférences de presse régulières s’il est élu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:15:29Z",
-"qui": []
+"d": "2026-12-07T09:30:29Z",
+"qui": [
+"villepin"
+]
 },
 {
 "t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T09:12:45Z",
+"d": "2026-12-07T09:29:20Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "Présidentielle 2027. S’il est élu, Raphaël Glucksmann fera voter l’instauration de la proportionnelle avant de dissoudre l’Assemblée",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sil-est-elu-raphael-glucksmann-fera-voter-linstauration-de-la-proportionnelle-avant-de-dissoudre-lassemblee-50c1e89c-f21e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T09:25:54Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:25:38Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1835,24 +1855,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Jordan Bardella pris à partie en Guadeloupe: \"Je n'ai fait preuve d'aucune violence\", assure Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-pris-a-partie-en-guadeloupe-je-n-ai-fait-preuve-d-aucune-violence-assure-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050430.html",
-"d": "2026-12-05T20:48:48Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Jordan Bardella pris à partie en Guadeloupe: \"Oui, il y a eu un guet-apens\", estime Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-jordan-bardella-pris-a-partie-en-guadeloupe-oui-il-y-a-eu-un-guet-apens-estime-yoann-gillet-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612050426.html",
-"d": "2026-12-05T20:46:42Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1869,5 +1871,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:15:29Z"
+"maj": "2026-12-07T09:30:29Z"
 }
