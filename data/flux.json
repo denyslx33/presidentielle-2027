@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau « favorable » à une taxe des géants de l’IA pour financer la presse",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T11:00:34Z",
+"d": "2026-12-07T11:13:56Z",
 "qui": [
 "retailleau"
 ]
@@ -14,10 +14,19 @@
 "t": "DIRECT. Présidentielle 2027 : \"Il ne faut pas qu'il dirige la France\", estime Raphaël Glucksmann au sujet de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T10:55:32Z",
+"d": "2026-12-07T11:06:02Z",
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "Meeting de Raphaël Glucksmann : \"C'est une démonstration de réussite\", estime Olivier Rouquan, politologue",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/meeting-de-raphael-glucksmann-c-est-une-demonstration-de-reussite-estime-olivier-rouquan-politologue_8318163.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T11:05:08Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -25,15 +34,6 @@
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
 "d": "2026-12-07T10:52:25Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-07T10:50:17Z",
 "qui": [
 "attal"
 ]
@@ -101,15 +101,6 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle: l'organisation d'une primaire de la droite et du centre \"paraît maintenant assez compliquée\" à Gabriel Attal, qui déplore une \"situation bloquée\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T10:26:28Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l’Assemblée",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
@@ -128,6 +119,15 @@
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T09:58:01Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -204,7 +204,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Grand oral des candidats, conférence de presse de Sébastien Lecornu.. Suivez la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Grand oral des candidats, conférence de presse de Sébastien Lecornu… Suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
 "d": "2026-12-07T09:03:42Z",
@@ -401,6 +401,15 @@
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
 "d": "2026-12-07T05:30:07Z",
 "qui": []
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"attal"
+]
 },
 {
 "t": "Edouard Philippe",
@@ -1856,20 +1865,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Toute l'Europe tombera\" : à son meeting, Glucksmann alerte sur une victoire de l'extrême droite",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
-"d": "2026-12-06T04:33:32Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 9,
+"franceinfo": 8,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 51,
@@ -1881,5 +1881,5 @@
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T11:00:34Z"
+"maj": "2026-12-07T11:13:56Z"
 }
