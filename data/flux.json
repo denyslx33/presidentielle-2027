@@ -5,10 +5,17 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T03:58:55Z",
+"d": "2026-12-07T04:09:23Z",
 "qui": [
 "polony"
 ]
+},
+{
+"t": "Présidentielle 2027 : les effets de l’émiettement des candidatures et des mouvements sociaux observés dans la grande enquête électorale du « Monde »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/podcasts/article/2026/12/07/presidentielle-2027-les-effets-de-l-emiettement-des-candidatures-et-des-mouvements-sociaux-observes-dans-la-grande-enquete-electorale-du-monde_6819026_5463015.html",
+"d": "2026-12-07T04:00:11Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
@@ -1842,19 +1849,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Il faut tourner la page\" du nucléaire, pour Jean-Luc Mélenchon, candidat LFI à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-tourner-la-page-du-nucleaire-pour-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050323.html",
-"d": "2026-12-05T15:44:58Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 15,
 "Libération": 26,
 "Le Figaro": 8,
@@ -1867,5 +1865,5 @@
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T04:00:30Z"
+"maj": "2026-12-07T04:12:18Z"
 }
