@@ -5,9 +5,41 @@
 "t": "DIRECT. Présidentielle 2027 : Dominique de Villepin appelle à « sortir de l’hyperprésidence » et promet des conférences de presse régulières s’il est élu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:30:29Z",
+"d": "2026-12-07T09:45:29Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Présidentielle 2027. Edouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour débattre selon leurs entourages",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-debattre-selon-leurs-entourages-3b85826a-f221-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T09:43:40Z",
+"qui": [
+"attal",
+"philippe",
+"retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:41:45Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:36:39Z",
+"qui": [
+"polony"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -29,15 +61,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T09:25:38Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Budget 2027: les communistes \"voteront une motion de censure\" si le gouvernement a recours au 49.3",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-communiste-francais/budget-2027-les-communistes-voteront-une-motion-de-censure-si-le-gouvernement-a-recours-au-49-3_AV-202612070333.html",
@@ -48,11 +71,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Quels sont les principaux enseignements de l’enquête électorale ? Posez vos questions à Blanche Leridon, directrice des études France de l’Institut Montaigne",
+"t": "EN DIRECT, présidentielle 2027 | « Contrairement à l’entrée de David Lisnard, celle de Dominique de Villepin ne rebat, pour l’instant, pas les cartes de la campagne », analyse Blanche Leridon, de l’Institut Montaigne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
 "d": "2026-12-07T09:03:42Z",
-"qui": []
+"qui": [
+"lisnard",
+"villepin"
+]
 },
 {
 "t": "Présidentielle 2027 : grand oral des candidats sur la presse ; David Lisnard critiqué",
@@ -61,18 +87,6 @@
 "d": "2026-12-07T08:56:36Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "\"Je n'ai pas l'intention d'aller quémander un poste\" : Natacha Polony exclut tout ralliement à un gouvernement RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T08:48:10Z",
-"qui": [
-"polony"
-],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1052,17 +1066,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielles-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-un-debat-devant-des-parlementaires-c1c0412a-f182-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T15:15:23Z",
-"qui": [
-"attal",
-"philippe",
-"retailleau"
-]
-},
-{
 "t": "Présidentielle 2027: \"Si la France tombe en 2027, alors toute l'Europe tombera\", assure Raphaël Glucksmann, candidat PS-Place publique",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-si-la-france-tombe-en-2027-alors-toute-l-europe-tombera-assure-raphael-glucksmann-candidat-ps-place-publique_VN-202612060297.html",
@@ -1862,14 +1865,14 @@
 "franceinfo": 10,
 "Libération": 24,
 "Le Figaro": 8,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 21,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:30:29Z"
+"maj": "2026-12-07T09:45:29Z"
 }
