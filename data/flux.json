@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Nouvelle Énergie, le parti de David Lisnard, accusé de s’inventer des militants par IA",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia?at_medium=display&at_campaign=149",
+"d": "2026-12-07T17:37:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
@@ -593,13 +602,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le Pen veut pouvoir critiquer la presse, Lecornu « lucide » sur sa situation précaire...",
+"t": "EN DIRECT Présidentielle 2027 : Lecornu « lucide » sur sa situation précaire, Hollande ne votera pas la censure...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
 "d": "2026-12-07T06:36:47Z",
-"qui": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
@@ -1846,27 +1853,15 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"Avec plaisir\": Édouard Philippe répond favorablement à un appel à débattre avec Gabriel Attal, Bruno Retailleau et David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/avec-plaisir-edouard-philippe-repond-favorablement-a-un-appel-a-debattre-avec-gabriel-attal-bruno-retailleau-et-david-lisnard_AD-202612060156.html",
-"d": "2026-12-06T09:16:03Z",
-"qui": [
-"attal",
-"lisnard",
-"philippe",
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 7,
 "Le Parisien": 52,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 4,
 "France 24": 8,
@@ -1874,5 +1869,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T17:30:30Z"
+"maj": "2026-12-07T17:45:31Z"
 }
