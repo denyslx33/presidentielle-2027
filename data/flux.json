@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T00:09:43Z",
+"d": "2026-12-07T00:24:02Z",
 "qui": [
 "polony"
 ]
@@ -17,6 +17,15 @@
 "d": "2026-12-06T23:09:23Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+"d": "2026-12-06T22:59:04Z",
+"qui": [
+"polony"
 ]
 },
 {
@@ -245,15 +254,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T18:08:01Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -1861,11 +1861,11 @@
 "Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 27,
+"BFMTV": 24,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 7
 },
-"maj": "2026-12-07T00:15:30Z"
+"maj": "2026-12-07T00:30:29Z"
 }
