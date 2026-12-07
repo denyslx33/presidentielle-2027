@@ -5,9 +5,18 @@
 "t": "DIRECT. Présidentielle 2027 : « La France n’a pas besoin d’un président qui sélectionne les journalistes qui couvrent son action », affirme Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:58:12Z",
+"d": "2026-12-07T09:59:09Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T09:58:01Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -17,15 +26,6 @@
 "d": "2026-12-07T09:56:46Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T09:54:26Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -60,6 +60,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:52:22Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027. Edouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour débattre selon leurs entourages",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-daccord-pour-debattre-selon-leurs-entourages-3b85826a-f221-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -80,15 +89,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Budget 2027: Fabien Roussel votera \"une motion de censure\" si le gouvernement a recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T09:29:20Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -1878,5 +1878,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:58:12Z"
+"maj": "2026-12-07T09:59:09Z"
 }
