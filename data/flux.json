@@ -2,6 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T17:05:02Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : 8 candidats dévoilent leur regard sur la presse",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-8-candidats-devoilent-leur-regard-sur-la-presse-20261207",
+"d": "2026-12-07T17:02:31Z",
+"qui": []
+},
+{
+"t": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html",
+"d": "2026-12-07T17:00:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: «David Lisnard est un danger pour le pays», dénonce le député LFI Bastien Lachaud",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261207-pr%C3%A9sidentielle-2027-david-lisnard-est-un-danger-pour-le-pays-d%C3%A9nonce-le-d%C3%A9put%C3%A9-lfi-bastien-lachaud",
@@ -12,13 +35,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T15:27:52Z",
-"qui": []
 },
 {
 "t": "Présidentielle : où est passée la gauche hors LFI ?",
@@ -196,7 +212,7 @@
 ]
 },
 {
-"t": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
+"t": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse",
 "d": "2026-12-07T11:27:32Z",
@@ -559,7 +575,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le Pen veut pouvoir critiquer la presse, Matignon dévoile ses mesures pour les lycées...",
+"t": "EN DIRECT Présidentielle 2027 : Le Pen veut pouvoir critiquer la presse, Lecornu « lucide » sur sa situation précaire...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
 "d": "2026-12-07T06:36:47Z",
@@ -1842,37 +1858,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Le plus probable, c'est qu'ils n'aient jamais lieu\": pourquoi les candidats à la présidentielle veulent des référendums, sans vraiment y croire",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/le-plus-probable-c-est-qu-ils-n-aient-jamais-lieu-pourquoi-les-candidats-a-la-presidentielle-veulent-des-referendums-sans-vraiment-y-croire_AN-202612060055.html",
-"d": "2026-12-06T09:02:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Dernière campagne pour Marine Le Pen… Si elle perd",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268118-20261206-presidentielle-2027-derniere-campagne-marine-pen-si-perd?at_medium=display&at_campaign=149",
-"d": "2026-12-06T08:35:28Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 4,
-"France 24": "erreur: HTTPError",
-"La Croix": 18,
+"BFMTV": 3,
+"France 24": 8,
+"La Croix": 19,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T17:00:32Z"
+"maj": "2026-12-07T17:15:34Z"
 }
