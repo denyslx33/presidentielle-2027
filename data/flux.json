@@ -2,10 +2,20 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon veut \"briser\" les grands groupes s'il est élu et qualifie CNews de \"scandale public\"",
+"t": "INTERVIEW. \"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T13:14:02Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T12:53:15Z",
+"d": "2026-12-07T13:05:40Z",
 "qui": [
 "melenchon"
 ]
@@ -1856,15 +1866,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T06:19:40Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1878,8 +1879,8 @@
 "BFMTV": 20,
 "France 24": 8,
 "La Croix": 18,
-"LCP": 42,
+"LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T13:00:29Z"
+"maj": "2026-12-07T13:15:37Z"
 }
