@@ -2,24 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"roussel"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -197,6 +179,15 @@
 "d": "2026-12-06T22:10:47Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-06T22:01:26Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -443,6 +434,15 @@
 "d": "2026-12-06T17:31:25Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-06T17:31:23Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -1860,11 +1860,11 @@
 "Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 24,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T05:38:38Z"
+"maj": "2026-12-07T06:00:31Z"
 }
