@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon veut \"briser\" les grands groupes s'il est élu et qualifie CNews de \"scandale public\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T12:53:15Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Glucksmann se défend de mettre Mélenchon et Le Pen «sur un pied d’égalité»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-20261207_IFIUIE366JHMRFVGOA6IMQIQWA/",
+"d": "2026-12-07T12:49:26Z",
+"qui": [
+"glucksmann",
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
@@ -285,7 +305,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Les journalistes n’ont pas « de totem d’immunité », et ils doivent pouvoir être critiqués, déclare Marine Le Pen",
+"t": "Présidentielle 2027 | Meetings, enquête électorale et grand oral des candidats : retrouvez les informations politiques du samedi 5 au lundi 7 décembre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
 "d": "2026-12-07T09:03:42Z",
@@ -1845,34 +1865,13 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "« Ce ralliement à LFI est la dernière étape d’une dérive politique » : Alexis Braud quitte les Écologistes et fait campagne pour Glucksmann",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/eelv/ce-ralliement-a-lfi-est-la-derniere-etape-dune-derive-politique-alexis-braud-quitte-les-ecologistes-et-fait-campagne-pour-glucksmann-2751d9d0-eda6-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T06:14:05Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T05:58:26Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 8,
-"Libération": 25,
-"Le Figaro": 8,
+"franceinfo": 9,
+"Libération": 26,
+"Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 0,
@@ -1882,5 +1881,5 @@
 "LCP": 42,
 "RFI": 5
 },
-"maj": "2026-12-07T12:45:29Z"
+"maj": "2026-12-07T13:00:29Z"
 }
