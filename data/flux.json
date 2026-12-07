@@ -2,13 +2,58 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : « La France n’a pas besoin d’un président qui sélectionne les journalistes qui couvrent son action », affirme Glucksmann",
+"t": "DIRECT. Présidentielle 2027 : Bruno Retailleau « favorable » à une taxe des géants de l’IA pour financer la presse",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T10:30:30Z",
+"d": "2026-12-07T10:45:30Z",
 "qui": [
-"glucksmann"
+"retailleau"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Il ne faut pas qu'il dirige la France\", estime Raphaël Glucksmann au sujet de Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T10:40:02Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Des recours et des procès : le double jeu de Bruno Retailleau vis-à-vis du Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/des-recours-et-des-proces-le-double-jeu-de-bruno-retailleau-vis-a-vis-du-conseil-constitutionnel-20261207_HRGGBW2O6VGBNHWOXVMNUDSPLI/",
+"d": "2026-12-07T10:38:22Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"Il ne faut pas que Jean-Luc Mélenchon dirige la France\": Raphaël Glucksmann met en cause ses positions sur l’Ukraine",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
+"d": "2026-12-07T10:35:06Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Le RN dévoile comment Le Pen désobéira au Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/le-rn-devoile-comment-le-pen-desobeira-au-conseil-constitutionnel-20261207_2ETLYEWG3FFCPNAXUY6NPX3LOI/",
+"d": "2026-12-07T10:32:25Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : prendre au sérieux les menaces de l’extrême droite contre l’Etat de droit",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/07/presidentielle-2027-prendre-au-serieux-les-menaces-de-l-extreme-droite-contre-l-etat-de-droit_6819099_3232.html",
+"d": "2026-12-07T10:30:00Z",
+"qui": []
 },
 {
 "t": "DIRECT. Présidentielle: l'organisation d'une primaire de la droite et du centre \"paraît maintenant assez compliquée\" à Gabriel Attal, qui déplore une \"situation bloquée\"",
@@ -26,15 +71,6 @@
 "d": "2026-12-07T10:26:06Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T10:24:31Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -132,14 +168,11 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | « Contrairement à l’entrée de David Lisnard, celle de Dominique de Villepin ne rebat, pour l’instant, pas les cartes de la campagne », analyse Blanche Leridon, de l’Institut Montaigne",
+"t": "EN DIRECT, présidentielle 2027 | Grand oral des candidats, conférence de presse de Sébastien Lecornu.. Suivez la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
 "d": "2026-12-07T09:03:42Z",
-"qui": [
-"lisnard",
-"villepin"
-]
+"qui": []
 },
 {
 "t": "Budget: Fabien Roussel (PCF) assure que son parti \"votera une motion de censure\" en cas de 49.3",
@@ -1832,56 +1865,21 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Canon français: \"Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non\", déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-canon-francais-est-ce-qu-on-doit-interdire-ce-type-de-banquet-bien-evidemment-que-non-declare-jean-charles-orsucci-porte-parole-de-gabriel-attal_VN-202612050463.html",
-"d": "2026-12-05T22:34:19Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Éric Zemmour chahuté à Amiens: \"Ces choses-là ont toujours existé\", raconte Benjamin Lucas-Lundy, député Écologiste et Social",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-eric-zemmour-chahute-a-amiens-ces-choses-la-ont-toujours-existe-raconte-benjamin-lucas-lundy-depute-ecologiste-et-social_VN-202612050461.html",
-"d": "2026-12-05T22:32:49Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Présidentielle 2027 : 187 parlementaires réclament un débat entre les candidats de droite et du centre",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T21:54:20Z",
-"qui": []
-},
-{
-"t": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
-"d": "2026-12-05T21:49:09Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
-"franceinfo": 9,
-"Libération": 24,
+"Le Monde": 10,
+"franceinfo": 8,
+"Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": 8,
 "La Croix": 18,
-"LCP": 40,
+"LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T10:30:30Z"
+"maj": "2026-12-07T10:45:30Z"
 }
