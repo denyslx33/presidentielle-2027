@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau « favorable » à une taxe des géants de l’IA pour financer la presse",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T10:45:30Z",
+"d": "2026-12-07T11:00:34Z",
 "qui": [
 "retailleau"
 ]
@@ -14,10 +14,55 @@
 "t": "DIRECT. Présidentielle 2027 : \"Il ne faut pas qu'il dirige la France\", estime Raphaël Glucksmann au sujet de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T10:40:02Z",
+"d": "2026-12-07T10:55:32Z",
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; doutes d’Attal sur une primaire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T10:52:25Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-07T10:50:17Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "\"Ça paraît désormais un peu compliqué\": Gabriel Attal juge une primaire difficilement envisageable mais se dit favorable à \"des débats\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-republique-en-marche/ca-parait-desormais-un-peu-complique-gabriel-attal-juge-une-primaire-difficilement-envisageable-mais-se-dit-favorable-a-des-debats_AV-202612070405.html",
+"d": "2026-12-07T10:50:17Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une \"minorité de blocage\" en Europe",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T10:48:25Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027. « On aimerait beaucoup qu’elle passe » : Marine Le Pen attendue à Mayotte, « laboratoire de l’immigration »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-on-aimerait-beaucoup-quelle-passe-marine-le-pen-attendue-a-mayotte-laboratoire-de-limmigration-a1edb24c-efd4-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-07T10:44:44Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -71,15 +116,6 @@
 "d": "2026-12-07T10:26:06Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; doutes d’Attal sur une primaire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T10:10:56Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -373,15 +409,6 @@
 "d": "2026-12-07T05:29:03Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1838,48 +1865,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
-"d": "2026-12-05T23:25:01Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-05T23:11:04Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
-"d": "2026-12-05T22:41:52Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 20,
+"Ouest-France": 1,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T10:45:30Z"
+"maj": "2026-12-07T11:00:34Z"
 }
