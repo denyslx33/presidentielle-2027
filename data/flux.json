@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T17:29:59Z",
+"qui": []
+},
+{
 "t": "\"C'est dangereux pour nous\": Volodymyr Zelensky déclare être \"inquiet\" d'une éventuelle victoire de Marine Le Pen à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-dangereux-pour-nous-volodymyr-zelensky-declare-etre-inquiet-d-une-eventuelle-victoire-de-marine-le-pen-a-la-presidentielle_AD-202612070713.html",
@@ -18,13 +25,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T17:05:02Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : 8 candidats dévoilent leur regard sur la presse",
@@ -1870,9 +1870,9 @@
 "Ouest-France": 1,
 "BFMTV": 4,
 "France 24": 8,
-"La Croix": 19,
+"La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T17:24:00Z"
+"maj": "2026-12-07T17:30:30Z"
 }
