@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : les principaux candidats auditionnés par l’Association de la presse présidentielle, Fabien Roussel attendu à la soirée « Fraternité humaine »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T06:15:30Z",
+"d": "2026-12-07T06:30:30Z",
 "qui": [
 "roussel"
 ]
@@ -14,10 +14,19 @@
 "t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T06:00:21Z",
+"d": "2026-12-07T06:23:00Z",
 "qui": [
 "lisnard",
 "roussel"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-david-lisnard-le-troisieme-homme-qui-bouscule-tout-a-droite_VN-202612070136.html",
+"d": "2026-12-07T06:16:52Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1121,7 +1130,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «Notre jeunesse a été abandonnée», déplore Natacha Polony",
+"t": "Présidentielle 2027 : «Notre jeunesse a été abandonnée», déplore Natacha Polony",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-a-rome-raphael-glucksmann-en-meeting-a-paris-suivez-ce-dimanche-de-campagne-06-12-2026-PYXLIX6FLNGMVF3SYPM5FP4HAM.php",
 "d": "2026-12-06T12:00:00Z",
@@ -1839,15 +1848,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Mort de Quentin Deranque : Pour Bruno Retailleau, il est « impossible qu’on laisse siéger » Raphaël Arnault",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/assemblee_nationale/4268070-20261205-mort-quentin-deranque-bruno-retailleau-impossible-laisse-sieger-raphael-arnault?at_medium=display&at_campaign=149",
-"d": "2026-12-05T16:44:51Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1858,11 +1858,11 @@
 "Le Parisien": 52,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T06:15:30Z"
+"maj": "2026-12-07T06:30:30Z"
 }
