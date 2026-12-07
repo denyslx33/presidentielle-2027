@@ -537,12 +537,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Attal s'inquiète pour la liberté de la presse, Le Pen revendique son droit à critiquer les médias...",
+"t": "EN DIRECT Présidentielle 2027 : Le Pen veut pouvoir critiquer la presse, Matignon dévoile ses mesures pour les lycées...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
 "d": "2026-12-07T06:36:47Z",
 "qui": [
-"attal",
 "lepen"
 ]
 },
@@ -1867,13 +1866,13 @@
 "Libération": 26,
 "Le Figaro": 7,
 "Le Parisien": 52,
-"20 Minutes": 10,
+"20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 6,
-"France 24": 8,
+"BFMTV": 20,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T15:45:29Z"
+"maj": "2026-12-07T16:00:31Z"
 }
