@@ -5,10 +5,19 @@
 "t": "DIRECT. Sarah Knafo appelle le député LFI Raphaël Arnault à \"démissionner\" de son mandat",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/direct-colere-sociale-pouvoir-d-achat-presidentielle-sarah-knafo-est-l-invitee-de-face-a-bfm_LN-202612070841.html",
-"d": "2026-12-07T21:09:17Z",
+"d": "2026-12-07T21:28:28Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Violence de la campagne présidentielle, projet de David Lisnard... L'interview de Manuel Valls",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-violence-de-la-campagne-presidentielle-projet-de-david-lisnard-l-interview-de-manuel-valls_VN-202612070902.html",
+"d": "2026-12-07T21:03:54Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -155,7 +164,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors du grand oral devant la presse",
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
 "d": "2026-12-07T18:27:25Z",
@@ -1849,15 +1858,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : « On va voir ce qu’il a dans le coffre »… Désormais favori du bloc central, David Lisnard devient une cible",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-va-voir-ce-quil-a-dans-le-coffre-desormais-favori-du-bloc-central-david-lisnard-devient-une-cible-06-12-2026-NN26GEYJPRE45IUHXTRXWIWZM4.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1868,11 +1868,11 @@
 "Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 8,
+"BFMTV": 9,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T21:15:31Z"
+"maj": "2026-12-07T21:30:29Z"
 }
