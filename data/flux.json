@@ -2,6 +2,86 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-07T05:29:03Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Fabien Roussel exclut toujours de se retirer au profit d'un autre candidat de gauche, David Lisnard poursuit sa percée à droite",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T05:19:00Z",
+"qui": [
+"lisnard",
+"roussel"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html",
+"d": "2026-12-07T05:15:03Z",
+"qui": []
+},
+{
 "t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -120,15 +200,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-06T22:01:26Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Marine Le Pen estime que la France, l'Italie et l'Espagne pourraient réformer ensemble l'UE \"technocratique\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/marine-le-pen-estime-que-la-france-l-italie-et-l-espagne-pourraient-reformer-ensemble-l-ue-technocratique_AD-202612060446.html",
@@ -158,13 +229,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, « Grand Oral » des candidats sur la liberté d’informer… Suivez la campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
-"d": "2026-12-06T20:57:57Z",
-"qui": []
 },
 {
 "t": "Présidentielle: \"Édouard Philippe est au bout de la course\", observe Alain Minc, essayiste et auteur",
@@ -379,15 +443,6 @@
 "d": "2026-12-06T17:31:25Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-06T17:31:23Z",
-"qui": [
-"roussel"
 ]
 },
 {
@@ -657,15 +712,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-priorite-de-rapahel-glucksmann-candidat-ps-place-publique-a-la-presidentielle-est-de-restaurer-la-justice-sociale-et-fiscale_VN-202612060314.html",
 "d": "2026-12-06T15:51:39Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-06T15:51:05Z",
 "qui": [
 "glucksmann"
 ]
@@ -959,39 +1005,12 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-06T13:57:17Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
 "d": "2026-12-06T13:57:17Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-06T13:57:17Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-06T13:57:17Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1656,15 +1675,6 @@
 ]
 },
 {
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-05T18:46:04Z",
-"qui": [
-"zemmour"
-]
-},
-{
 "t": "Présidentielle 2027: Éric Zemmour chahuté lors d'un déplacement sur le marché de Noël d'Amiens",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-eric-zemmour-chahute-lors-d-un-deplacement-sur-le-marche-de-noel-d-amiens_AP-202612050384.html",
@@ -1840,15 +1850,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "\"Nous allons guérir le pays à coups de démocratie à la place de l'autorité absolue\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-allons-guerir-le-pays-a-coups-de-democratie-a-la-place-de-l-autorite-absolue-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612050338.html",
-"d": "2026-12-05T16:31:46Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1859,11 +1860,11 @@
 "Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 19,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 40,
 "RFI": 6
 },
-"maj": "2026-12-07T05:15:29Z"
+"maj": "2026-12-07T05:30:29Z"
 }
