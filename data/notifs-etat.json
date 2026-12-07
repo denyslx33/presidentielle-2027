@@ -107,15 +107,16 @@
 },
 "melenchon": {
 "d": "2026-12-07",
-"n": 1,
-"t": "2026-12-07T08:00+01:00",
+"n": 2,
+"t": "2026-12-07T11:45+01:00",
 "w": [
 [
 "conflictuel",
 "medias",
 "quinze",
 "rapport"
-]
+],
+[]
 ]
 },
 "zemmour": {
@@ -135,21 +136,16 @@
 ]
 },
 "retailleau": {
-"d": "2026-12-06",
-"n": 2,
-"t": "2026-12-06T15:45+01:00",
+"d": "2026-12-07",
+"n": 1,
+"t": "2026-12-07T11:45+01:00",
 "w": [
 [
-"arnault",
-"demission",
-"depute",
-"deranque",
-"quentin",
-"reclament"
-],
-[
 "accord",
-"debattre"
+"debattre",
+"entourages",
+"leurs",
+"selon"
 ]
 ]
 },
