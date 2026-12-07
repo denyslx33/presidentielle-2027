@@ -2,38 +2,48 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : « Je demande à ce que les journalistes respectent le secret d’instruction », affirme Marine Le Pen",
+"t": "DIRECT. Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T11:30:31Z",
+"d": "2026-12-07T11:45:30Z",
 "qui": [
-"lepen"
+"melenchon"
 ]
 },
 {
 "t": "Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen « sur un pied d’égalité »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-07-12-2026-UGPLMKBBLNDSJJQ3JU7NXJ4HDM.php",
-"d": "2026-12-07T11:30:31Z",
+"d": "2026-12-07T11:45:30Z",
 "qui": [
 "glucksmann",
 "melenchon"
 ]
 },
 {
-"t": "DIRECT. Présidentielle: l'organisation d'une primaire de la droite et du centre \"paraît maintenant assez compliquée\" à Gabriel Attal, qui déplore une \"situation bloquée\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-"d": "2026-12-07T11:28:36Z",
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon est \"incontestablement\" le candidat qui représente la plus grande menace pour la liberté de la presse, affirme Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T11:42:15Z",
 "qui": [
-"attal"
+"melenchon",
+"retailleau"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : \"Il ne faut pas qu'il dirige la France\", estime Raphaël Glucksmann au sujet de Jean-Luc Mélenchon",
+"t": "DIRECT. Budget 2027: Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+"d": "2026-12-07T11:29:49Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester  Mélenchon  est un programme\"",
 "s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T11:26:34Z",
+"u": "https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T11:27:35Z",
 "qui": [
 "glucksmann",
 "melenchon"
@@ -1859,20 +1869,11 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
 "d": "2026-12-06T05:30:05Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027: Marine Le Pen assure qu'elle ne se représentera plus si elle est de nouveau battue",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_AD-202612060066.html",
-"d": "2026-12-06T05:13:18Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 8,
 "Le Parisien": 51,
@@ -1884,5 +1885,5 @@
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T11:30:31Z"
+"maj": "2026-12-07T11:45:30Z"
 }
