@@ -69,8 +69,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-07",
-"n": 2,
-"t": "2026-12-07T11:00+01:00",
+"n": 3,
+"t": "2026-12-07T14:00+01:00",
 "w": [
 [
 "accentue",
@@ -87,6 +87,13 @@
 "poste",
 "quemander",
 "ralliement"
+],
+[
+"comment",
+"conseil",
+"constitutionnel",
+"desobeira",
+"devoile"
 ]
 ]
 },
