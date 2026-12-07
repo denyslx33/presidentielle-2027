@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "L'EFFET GRABLY - Jean-Luc Mélenchon a-t-il une stratégie de tension avec les médias?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-effet-grably-jean-luc-melenchon-a-t-il-une-strategie-de-tension-avec-les-medias_VN-202612070766.html",
+"d": "2026-12-07T18:13:39Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Nouvelle Énergie, le parti de David Lisnard, accusé de s’inventer des militants par IA",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia?at_medium=display&at_campaign=149",
@@ -1844,30 +1853,21 @@
 "attal",
 "lisnard"
 ]
-},
-{
-"t": "Campagne de Marine Le Pen, climat politique, rapprochement stratégique avec Giorgia Meloni... Le \"8h30 franceinfo\" d'Andréa Kotarac",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/campagne-de-marine-le-pen-climat-politique-rapprochement-strategique-avec-giorgia-meloni-le-8h30-franceinfo-d-andrea-kotarac_8272823.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T09:26:06Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 9,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 1,
+"BFMTV": 2,
 "France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T18:15:36Z"
+"maj": "2026-12-07T18:30:14Z"
 }
