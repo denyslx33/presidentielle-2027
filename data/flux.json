@@ -2,12 +2,61 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Dominique de Villepin appelle à « sortir de l’hyperprésidence » et promet des conférences de presse régulières s’il est élu",
+"t": "DIRECT. Présidentielle 2027 : « La France n’a pas besoin d’un président qui sélectionne les journalistes qui couvrent son action », affirme Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T09:45:29Z",
+"d": "2026-12-07T09:57:05Z",
 "qui": [
-"villepin"
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; doutes d’Attal sur une primaire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+"d": "2026-12-07T09:56:46Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-07T09:53:16Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-07T09:53:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: Manuel Bompard dénonce \"une faute politique et une faute morale\" de Raphaël Glucksmann qui a \"mis sur le même plan\" le RN et LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-manuel-bompard-denonce-une-faute-politique-et-une-faute-morale-de-raphael-glucksmann-qui-a-mis-sur-le-meme-plan-le-rn-et-lfi_AP-202612070365.html",
+"d": "2026-12-07T09:53:16Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T09:52:22Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -19,15 +68,6 @@
 "attal",
 "philippe",
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T09:41:45Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -78,15 +118,6 @@
 "qui": [
 "lisnard",
 "villepin"
-]
-},
-{
-"t": "Présidentielle 2027 : grand oral des candidats sur la presse ; David Lisnard critiqué",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T08:56:36Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -280,15 +311,6 @@
 "qui": []
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -304,15 +326,6 @@
 "d": "2026-12-07T05:29:03Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-07T05:29:03Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1849,20 +1862,11 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Je ne céderai pas\": Éric Zemmour a pris la parole après avoir été chahuté lors d'un déplacement à Amiens",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-je-ne-cederai-pas-eric-zemmour-a-pris-la-parole-apres-avoir-ete-chahute-lors-d-un-deplacement-a-amiens_VN-202612050434.html",
-"d": "2026-12-05T21:22:18Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 24,
 "Le Figaro": 8,
 "Le Parisien": 51,
@@ -1874,5 +1878,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-07T09:45:29Z"
+"maj": "2026-12-07T09:57:05Z"
 }
