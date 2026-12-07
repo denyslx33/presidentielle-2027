@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Multiples condamnations d'Éric Zemmour: Sarah Knafo, eurodéputée Reconquête, y voit \"un véritable harcèlement judiciaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-multiples-condamnations-d-eric-zemmour-sarah-knafo-eurodeputee-reconquete-y-voit-un-veritable-harcelement-judiciaire_VN-202612070955.html",
+"d": "2026-12-07T22:18:14Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "“La conclusion est inchangée”: pour le Parti socialiste, “le compte n’y est pas” avec le projet de budget",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/la-conclusion-est-inchangee-pour-le-parti-socialiste-le-compte-n-y-est-pas-avec-le-projet-de-budget_AD-202612070950.html",
@@ -1854,15 +1863,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Les désaccords de la droite, le grand raout de Mélenchon, le « Joyeux Noël » de Le Pen… Nos indiscrétions de la semaine",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/les-desaccords-de-la-droite-le-grand-raout-de-melenchon-le-joyeux-noel-de-le-pen-nos-indiscretions-de-la-semaine-06-12-2026-NTO2PGXLNZG6VA6UC5SLWT5DSI.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1879,5 +1879,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T22:15:29Z"
+"maj": "2026-12-07T22:30:30Z"
 }
