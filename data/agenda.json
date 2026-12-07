@@ -413,6 +413,30 @@
    "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/VISUEL%20CP%20GRAND%20ORAL%20APP.jpg?itok=2fKJNumo"
   },
   {
+   "date": "2026-12-07",
+   "heure": "19h",
+   "type": "emission",
+   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "heure": "21h30",
+   "type": "emission",
+   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-08",
    "heure": null,
    "type": "meeting",
@@ -495,6 +519,34 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-avec-deux-visites-et-un-aperitif-de-campagne-le-candidat-gabriel-attal-sera-dans-la-manche-jeudi-10-decembre-2bf0cc7c-f0ac-11f1-92a4-d1a3d49e8576"
   },
   {
+   "date": "2026-12-10",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion publique de la campagne de Raphaël Glucksmann",
+   "lieu": "Rouen (Seine-Maritime)",
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://76socialiste.fr/blog/2026/11/25/raphael-glucksmann-2027-reunion-publique/",
+   "commune": "Rouen",
+   "dep": "76"
+  },
+  {
+   "date": "2026-12-11",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de Nouvelle Énergie avec Guillaume Guérin, en soutien à David Lisnard",
+   "lieu": "Montauban (Tarn-et-Garonne)",
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.unenouvelleenergie.fr/event/cap-sur-2027-grand-meeting-de-nouvelle-energie-avec-guillaume-guerin-montauban-2026-12-11/",
+   "commune": "Montauban",
+   "dep": "82"
+  },
+  {
    "date": "2026-12-12",
    "fin": "2026-12-13",
    "heure": null,
@@ -534,6 +586,18 @@
    "url": "https://www.npolony.fr/espace/evenements/premier-meeting",
    "commune": "Paris",
    "dep": "75"
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "11h30",
+   "type": "emission",
+   "titre": "Le banquet : Y a-t-il une identité française ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-13",
@@ -577,6 +641,18 @@
     "lepen"
    ],
    "url": "https://la1ere.franceinfo.fr/reunion/marine-le-pen-en-visite-a-la-reunion-du-14-au-16-decembre-1758990.html"
+  },
+  {
+   "date": "2026-12-14",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion publique de Nouvelle Énergie, le parti de David Lisnard",
+   "lieu": "Saint-Jean-le-Blanc",
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-et-dedicaces-saint-jean-le-blanc-2026-12-14/"
   },
   {
    "date": "2026-12-17",
@@ -766,42 +842,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "19h",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "21h30",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "11h30",
-   "type": "emission",
-   "titre": "Le banquet : Y a-t-il une identité française ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

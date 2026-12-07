@@ -1590,13 +1590,18 @@
    "theme": "Institutions",
    "q": "Il faut supprimer l'article 49.3 de la Constitution.",
    "pos": {
-    "melenchon": 1
+    "melenchon": 1,
+    "glucksmann": 1
    },
    "src": {
-    "melenchon": "Supprimer le 49.3"
+    "melenchon": "Supprimer le 49.3",
+    "glucksmann": "Supprimer le 49.3"
    },
    "id": "q90",
-   "exp": "Cet article permet au gouvernement de faire adopter un texte sans vote des députés, sauf si une motion de censure le renverse."
+   "exp": "Cet article permet au gouvernement de faire adopter un texte sans vote des députés, sauf si une motion de censure le renverse.",
+   "srcu": {
+    "glucksmann": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html"
+   }
   },
   {
    "theme": "Institutions",

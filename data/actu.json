@@ -6,6 +6,52 @@
    "qui": [
     "melenchon"
    ],
+   "texte": "BFMTV n'invitera plus La France insoumise à l'antenne « jusqu'à nouvel ordre », après les critiques de Jean-Luc Mélenchon contre Rodolphe Saadé, propriétaire de la chaîne.",
+   "source": "Ouest-France",
+   "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfm-tv-bannit-lfi-de-lantenne-jusqua-nouvel-ordre-apres-les-critiques-de-jean-luc-melenchon-contre-rodolphe-saade-lors-dun-meeting-ec1189d4-f254-11f1-bc2f-c3f38f7e51a5"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Volodymyr Zelensky se dit « inquiet » d'une éventuelle victoire de Marine Le Pen à la présidentielle.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-dangereux-pour-nous-volodymyr-zelensky-declare-etre-inquiet-d-une-eventuelle-victoire-de-marine-le-pen-a-la-presidentielle_AD-202612070713.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen veut remettre les anciens vitraux à Notre-Dame de Paris si elle est élue.",
+   "source": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement sur le budget 2027 : « Il vaut mieux un mauvais budget ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html"
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Nouvelle Énergie, le parti de David Lisnard, est accusé d'avoir inventé des militants à l'aide de l'intelligence artificielle, rapporte 20 Minutes.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia",
+   "parti": true
+  },
+  {
+   "date": "2026-12-07",
+   "qui": [
+    "melenchon"
+   ],
    "texte": "Devant l'Association de la presse présidentielle, Jean-Luc Mélenchon dit vouloir « démanteler les monopoles » dans la culture et les médias.",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-huit-candidats-defilent-face-a-la-presse-lfi-accuse-raphael-glucksmann-d-avoir-commis-une-faute-morale-a4aada23-bd57-4c58-be0a-09a7d4de7f2a"
@@ -508,56 +554,6 @@
    "texte": "La présidente de l'Assemblée nationale, Yaël Braun-Pivet, présente 25 propositions pour « un Big Bang démocratique » et estime que « les candidats à la présidentielle se trompent d'élection ».",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/exclusif-les-candidats-a-la-presidentielle-se-trompent-delection-yael-braun-pivet-fait-25-propositions-pour-un-big-bang-democratique-08bc73ea-efc2-11f1-92a4-d1a3d49e8576"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Yannick Jadot, soutien de Raphaël Glucksmann, estime que François Hollande « sème un peu de confusion à gauche » dans la campagne présidentielle.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/francois-hollande-seme-un-peu-de-confusion-a-gauche-dans-la-campagne-presidentielle-deplore-yannick-jadot-soutien-de-raphael-glucksmann_8315913.html"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe déplore que, dans cette campagne, « la violence a pris le pas sur le débat » à certains moments.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-dans-cette-campagne-il-y-a-eu-des-moments-ou-la-violence-a-pris-le-pas-sur-le-debat-deplore-edouard-philippe_VN-202612050227.html"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "zemmour"
-   ],
-   "texte": "Éric Zemmour est chahuté lors d'un déplacement à Amiens et se réfugie dans la cathédrale.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-dextreme-droite-eric-zemmour-chahute-lors-dun-deplacement-a-amiens-se-refugie-dans-la-cathedrale-67d89536-f0c9-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "retailleau",
-    "lisnard"
-   ],
-   "texte": "Bruno Retailleau dit penser être le candidat de la droite à la présidentielle, mais n'exclut pas de se ranger derrière David Lisnard : « Nous verrons, mais les jeux ne sont pas faits ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nous-verrons-mais-les-jeux-ne-sont-pas-faits-bruno-retailleau-nexclut-pas-de-se-ranger-derriere-david-lisnard-05-12-2026-7HYXFIIIWRFKFMY3ZXP27R2C2E.php"
   }
  ]
 }
