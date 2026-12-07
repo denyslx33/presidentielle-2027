@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Fabien Roussel « aurait pu » participer à un banquet du Canon français",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268528-20261207-presidentielle-2027-fabien-roussel-pu-participer-banquet-canon-francais?at_medium=display&at_campaign=149",
+"d": "2026-12-07T19:52:49Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "\"Emmanuel Macron a voulu tout gâcher\": Marine Le Pen entend remettre les vitraux de Viollet-le-Duc à Notre-Dame de Paris si elle est élue",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/emmanuel-macron-a-voulu-tout-gacher-marine-le-pen-entend-remettre-les-vitraux-de-viollet-le-duc-a-notre-dame-de-paris-si-elle-est-elue_AN-202612070828.html",
+"d": "2026-12-07T19:30:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Volodymyr Zelensky \"inquiet\" d'une possible victoire de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-volodymyr-zelensky-inquiet-d-une-possible-victoire-de-marine-le-pen_VN-202612070829.html",
+"d": "2026-12-07T19:30:06Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
 "s": "Libération",
 "u": "https://www.liberation.fr/international/europe/presidentielle-2027-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-20261207_OE7BLNQZCVCA3NLYSL4YUKBQHM/",
@@ -1830,49 +1857,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Rien n’est joué, tout dépend de nous ! »… À la Villette, Raphaël Glucksmann lâche les chevaux",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-rien-nest-joue-tout-depend-de-nous-a-la-villette-raphael-glucksmann-lache-les-chevaux-06-12-2026-YJS2C2WMRBH2BI6KLYUYZXBWZA.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "« Meute contre meute, Poutine contre Poutine » : les propos de Glucksmann sur Mélenchon provoquent l’indignation de LFI",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/meute-contre-meute-poutine-contre-poutine-les-propos-de-glucksmann-sur-melenchon-provoquent-lindignation-de-lfi-06-12-2026-2DRC2VCKVVBVFBHDPKO23XNYJE.php",
-"d": "2026-12-06T12:00:00Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Guillaume Kasbarian et du député néo-calédonien Nicolas Metzdorf",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
-"d": "2026-12-06T11:42:45Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 10,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 4,
-"France 24": 8,
+"Ouest-France": 0,
+"BFMTV": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T19:45:34Z"
+"maj": "2026-12-07T20:00:33Z"
 }
