@@ -2,6 +2,58 @@
 "v": 4,
 "items": [
 {
+"t": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-07T18:37:27Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Julien Odoul, député RN, estime que Jean-Luc Mélenchon \"a fait de la violence un mode d'action politique\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-julien-odoul-depute-rn-estime-que-jean-luc-melenchon-a-fait-de-la-violence-un-mode-d-action-politique_VN-202612070790.html",
+"d": "2026-12-07T18:37:03Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Propos de Bally Bagayoko sur la \"désobéissance civique\" en cas de victoire du RN: Prisca Thevenot, soutien de Gabriel Attal, l'accuse de vouloir \"faire sécession avec les règles de la République",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-de-bally-bagayoko-sur-la-desobeissance-civique-en-cas-de-victoire-du-rn-prisca-thevenot-soutien-de-gabriel-attal-l-accuse-de-vouloir-faire-secession-avec-les-regles-de-la-republique_VN-202612070789.html",
+"d": "2026-12-07T18:35:23Z",
+"qui": [
+"attal"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "En réponse aux critiques de Jean-Luc Mélenchon, BFMTV ne va plus inviter d’insoumis ces prochains jours",
+"s": "Libération",
+"u": "https://www.liberation.fr/economie/medias/en-reponse-aux-critiques-de-jean-luc-melenchon-bfmtv-ne-va-plus-inviter-dinsoumis-ces-prochains-jours-20261207_IYMLNVZFEZF2BBARFI7DJL6I5M/",
+"d": "2026-12-07T18:33:35Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors du grand oral devant la presse",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
+"d": "2026-12-07T18:27:26Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "L'EFFET GRABLY - Jean-Luc Mélenchon a-t-il une stratégie de tension avec les médias?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-l-effet-grably-jean-luc-melenchon-a-t-il-une-strategie-de-tension-avec-les-medias_VN-202612070766.html",
@@ -55,7 +107,7 @@
 "t": "Carte Vitale : d’où viennent les milliards d’euros d’économies espérés par le camp de David Lisnard ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/carte-vitale-d-ou-viennent-les-milliards-d-euros-d-economies-esperes-par-le-camp-de-david-lisnard_6819148_4355770.html",
-"d": "2026-12-07T17:00:15Z",
+"d": "2026-12-07T17:00:04Z",
 "qui": [
 "lisnard"
 ]
@@ -1809,65 +1861,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206",
-"d": "2026-12-06T10:31:51Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "«Tous ces gens-là vont nous rendre des comptes» : BFM TV interrompt le discours de Mélenchon après des critiques envers la chaîne",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/tous-ces-gens-la-vont-nous-rendre-des-comptes-bfm-tv-interrompt-le-discours-de-melenchon-apres-des-critiques-envers-la-chaine-20261206_H7KYKJDWA5F35OKC5CDWLIFC7Q/",
-"d": "2026-12-06T10:13:42Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Je suis favorable à une primaire\" de la droite et du centre, annonce Marlène Schiappa",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T09:50:39Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027. « J’aime mon maire, mais ce sera dur pour lui » : au Havre, les avis sur la campagne d’Édouard Philippe sont partagés",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-edouard-philippe-est-il-cuit-ou-pas-des-havrais-commentent-sa-campagne-electorale-5ed9d194-f145-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T09:42:53Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T09:34:07Z",
-"qui": [
-"attal",
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 9,
-"Libération": 24,
+"franceinfo": 10,
+"Libération": 25,
 "Le Figaro": 7,
 "Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 2,
-"France 24": "erreur: HTTPError",
+"BFMTV": 4,
+"France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T18:30:14Z"
+"maj": "2026-12-07T18:45:30Z"
 }
