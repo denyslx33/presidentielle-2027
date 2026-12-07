@@ -118,7 +118,7 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
 "d": "2026-12-07T12:00:00Z",
@@ -1863,16 +1863,16 @@
 "sources": {
 "Le Monde": 9,
 "franceinfo": 9,
-"Libération": 26,
+"Libération": 25,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 20,
-"France 24": "erreur: HTTPError",
+"BFMTV": 4,
+"France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 5
 },
-"maj": "2026-12-07T16:00:31Z"
+"maj": "2026-12-07T16:14:13Z"
 }
