@@ -2,12 +2,11 @@
 "v": 4,
 "items": [
 {
-"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
-"d": "2026-12-08T21:21:48Z",
-"qui": [],
-"camp": [
+"t": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+"d": "2026-12-08T21:55:05Z",
+"qui": [
 "lepen"
 ]
 },
@@ -15,8 +14,18 @@
 "t": "DIRECT. Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T21:17:13Z",
+"d": "2026-12-08T21:51:37Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
+"d": "2026-12-08T21:21:48Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -1847,15 +1856,6 @@
 "lepen",
 "polony"
 ]
-},
-{
-"t": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
-"d": "2026-12-06T19:24:33Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1866,11 +1866,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T21:45:37Z"
+"maj": "2026-12-08T22:00:31Z"
 }
