@@ -2,6 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T12:45:34Z",
+"qui": [
+"lisnard",
+"philippe"
+],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Boycott de LFI et attaques répétées… On vous résume les tensions entre le parti de Jean-Luc Mélenchon et la chaîne d’info en 5 actes",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/boycott-de-lfi-et-attaques-repetees-on-vous-resume-les-tensions-entre-le-parti-de-jean-luc-melenchon-et-la-chaine-dinfo-en-5-actes-b3ac273c-f2fb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -83,19 +96,6 @@
 "d": "2026-12-08T12:00:00Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T11:46:45Z",
-"qui": [
-"lisnard",
-"philippe"
-],
-"camp": [
-"retailleau"
 ]
 },
 {
@@ -1875,12 +1875,12 @@
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 10,
-"Ouest-France": 2,
+"Ouest-France": "erreur: TimeoutError",
 "BFMTV": 17,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T12:45:30Z"
+"maj": "2026-12-08T12:52:00Z"
 }
