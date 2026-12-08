@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T17:44:35Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "LFI veut construire 400 000 logements par an, dont 200 000 logements publics",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T17:32:30Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
@@ -28,15 +47,6 @@
 "d": "2026-12-08T17:27:29Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T17:24:11Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -114,6 +124,15 @@
 "qui": [],
 "camp": [
 "tondelier"
+]
+},
+{
+"t": "Marine Le Pen modère son ton à l’endroit de l’Algérie et appelle à la « normalisation » des relations",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html",
+"d": "2026-12-08T16:00:05Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -628,12 +647,14 @@
 "qui": []
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : La BCE tacle la proposition de Mélenchon d’effacer la dette, qui serait « un désastre »...",
+"t": "EN DIRECT Budget 2027 : Sébastien Lecornu dégaine un premier 49.3 sur le budget de la Sécu, le PS et LFI déposent des motions de censure...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268561-20261208-direct-presidentielle-2027-sondage-donne-lisnard-gagnant-face-pen-second-tour?at_medium=display&at_campaign=149",
 "d": "2026-12-08T05:16:49Z",
-"qui": [
-"melenchon"
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
 ]
 },
 {
@@ -1846,37 +1867,15 @@
 "lepen",
 "polony"
 ]
-},
-{
-"t": "\"Je suis en train d'atteindre les 300 parrainages\", annonce Natacha Polony, candidate à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-suis-en-train-d-atteindre-les-300-parrainages-annonce-natacha-polony-candidate-a-la-presidentielle_VN-202612060362.html",
-"d": "2026-12-06T17:37:14Z",
-"qui": [
-"polony"
-]
-},
-{
-"t": "\"Je serai au second tour\": la réponse de Natacha Polony, candidate à la présidentielle, dans l'hypothèse d'un duel LFI/RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-serai-au-second-tour-la-reponse-de-natacha-polony-candidate-a-la-presidentielle-dans-l-hypothese-d-un-duel-lfi-rn_VN-202612060363.html",
-"d": "2026-12-06T17:36:58Z",
-"qui": [
-"polony"
-],
-"camp": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 50,
-"20 Minutes": 10,
+"20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 8,
 "France 24": 9,
@@ -1884,5 +1883,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-08T17:32:04Z"
+"maj": "2026-12-08T17:45:33Z"
 }
