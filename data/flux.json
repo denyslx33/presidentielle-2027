@@ -5,9 +5,22 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T14:29:09Z",
+"d": "2026-12-08T14:39:58Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027: «David Lisnard est le meilleur rempart contre Marine Le Pen», assure Ian Boucard député LR",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261208-pr%C3%A9sidentielle-2027-david-lisnard-est-le-meilleur-rempart-contre-marine-le-pen-assure-ian-boucard-d%C3%A9put%C3%A9-lr",
+"d": "2026-12-08T14:32:12Z",
+"qui": [
+"lepen",
+"lisnard"
+],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -1848,15 +1861,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Marion Maréchal, présidente d'Identité-Libertés, assure \"que les points de convergences sont extrêmement nombreux\" entre Marine Le Pen et Giorgia Meloni",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marion-marechal-presidente-d-identite-libertes-assure-que-les-points-de-convergences-sont-extremement-nombreux-entre-marine-le-pen-et-giorgia-meloni_VN-202612060345.html",
-"d": "2026-12-06T16:56:22Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1867,11 +1871,11 @@
 "Le Parisien": 50,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 14,
 "France 24": 9,
 "La Croix": 17,
 "LCP": 42,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-08T14:30:31Z"
+"maj": "2026-12-08T14:45:30Z"
 }
