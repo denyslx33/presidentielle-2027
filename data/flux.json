@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T11:30:31Z",
+"d": "2026-12-08T11:45:03Z",
 "qui": [
 "retailleau"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T11:30:31Z",
+"d": "2026-12-08T11:45:03Z",
 "qui": [
 "lisnard"
 ]
@@ -23,9 +23,18 @@
 "t": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mathieu-kassovitz-va-voter-pour-la-premiere-fois-de-sa-vie-pour-dominique-de-villepin-08-12-2026-SPVJG4GZCFHNXA7B3P5SDBJMTY.php",
-"d": "2026-12-08T11:30:31Z",
+"d": "2026-12-08T11:45:03Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Meeting de LFI : à Privas, les électeurs de Mélenchon viennent «pour le programme», rien que le programme",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/meeting-de-lfi-a-privas-les-electeurs-de-melenchon-viennent-pour-le-programme-rien-que-le-programme-20261208_3BGAABHVGFA53PXVSRH6ESJ4QU/",
+"d": "2026-12-08T11:39:37Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1851,15 +1860,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Si la France tombe en 2027, alors toute l'Europe tombera\", assure Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-si-la-france-tombe-en-2027-alors-toute-l-europe-tombera-assure-raphael-glucksmann_VN-202612060316.html",
-"d": "2026-12-06T15:54:19Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1876,5 +1876,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T11:30:31Z"
+"maj": "2026-12-08T11:45:03Z"
 }
