@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T09:15:29Z",
+"d": "2026-12-08T09:30:31Z",
 "qui": [
 "retailleau"
 ]
@@ -14,9 +14,29 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T09:15:29Z",
+"d": "2026-12-08T09:30:31Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Censure en cas de 49.3 sur le budget: \"Nous allons prendre une décision avec le groupe\", indique Estelle Mercier, députée PS de Meurthe-et-Moselle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-censure-en-cas-de-49-3-sur-le-budget-nous-allons-prendre-une-decision-avec-le-groupe-indique-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080332.html",
+"d": "2026-12-08T09:26:43Z",
+"qui": [],
+"camp": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T09:11:56Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -43,16 +63,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
 "d": "2026-12-08T08:45:32Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T08:40:43Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1850,15 +1860,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "\"Ni Dieu, ni César, ni tribun\": Raphaël Glucksmann, candidat PS-Place publique à la présidentielle assure qu'il sera \"un président démocrate\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ni-dieu-ni-cesar-ni-tribun-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle-assure-qu-il-sera-un-president-democrate_VN-202612060305.html",
-"d": "2026-12-06T15:35:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1875,5 +1876,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T09:15:29Z"
+"maj": "2026-12-08T09:30:31Z"
 }
