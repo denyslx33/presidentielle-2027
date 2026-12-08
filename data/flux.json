@@ -5,9 +5,34 @@
 "t": "DIRECT. Présidentielle 2027 : David Lisnard donné gagnant au second tour pour la première fois, plusieurs candidats débattent sur le logement ce matin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T06:30:29Z",
+"d": "2026-12-08T06:45:29Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
+"d": "2026-12-08T06:45:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : soutien à la relance du nucléaire ; débat sur le logement",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-soutien-a-la-relance-du-nucleaire-debat-sur-le-logement-20261208",
+"d": "2026-12-08T06:36:28Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique jupitérienne d’Emmanuel Macron",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+"d": "2026-12-08T06:30:04Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1833,48 +1858,21 @@
 "lisnard",
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, souhaite un SMIC à \"2.200 euros brut\" et \"indexer tous les salaires sur l'inflation\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-souhaite-un-smic-a-2-200-euros-brut-et-indexer-tous-les-salaires-sur-l-inflation_VN-202612060274.html",
-"d": "2026-12-06T14:29:25Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "\"Qu'ils rendent l'argent !\": Fabien Roussel, candidat PCF à la présidentielle, veut être \"intraitable avec les patrons voyous\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-qu-ils-rendent-l-argent-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-etre-intraitable-avec-les-patrons-voyous_VN-202612060272.html",
-"d": "2026-12-06T14:25:20Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "François Bayrou accuse David Lisnard de vouloir \"la destruction de tous les piliers sur lesquels nous avons construit la société\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-accuse-david-lisnard-de-vouloir-la-destruction-de-tous-les-piliers-sur-lesquels-nous-avons-construit-la-societe_AD-202612060270.html",
-"d": "2026-12-06T14:22:04Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 6,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 8,
-"La Croix": 17,
+"La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-08T06:30:29Z"
+"maj": "2026-12-08T06:45:29Z"
 }
