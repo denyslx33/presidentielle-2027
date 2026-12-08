@@ -5,9 +5,31 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T16:43:02Z",
+"d": "2026-12-08T16:55:44Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T16:54:16Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T16:47:53Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
 ]
 },
 {
@@ -25,17 +47,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parlement/budget-2027-lfi-et-le-ps-deposent-chacun-une-motion-de-censure-apres-le-recours-au-49-3-par-sebastien-lecornu_AN-202612080642.html",
 "d": "2026-12-08T16:30:18Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
-"t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, le PS et LFI vont déposer chacun une motion de censure",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T16:21:34Z",
 "qui": [],
 "camp": [
 "melenchon",
@@ -61,17 +72,6 @@
 "camp": [
 "melenchon",
 "roussel"
-]
-},
-{
-"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T16:03:23Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
 ]
 },
 {
@@ -1888,5 +1888,5 @@
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-08T16:45:29Z"
+"maj": "2026-12-08T17:00:39Z"
 }
