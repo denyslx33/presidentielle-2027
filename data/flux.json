@@ -5,9 +5,36 @@
 "t": "DIRECT. Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T12:55:41Z",
+"d": "2026-12-08T13:14:34Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "EN DIRECT, budget de la Sécurité sociale 2027 : avant un probable 49.3, le gouvernement suspendu au soutien du RN pour éviter la censure",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-avant-un-probable-49-3-le-gouvernement-suspendu-au-soutien-du-rn-pour-eviter-la-censure_6819389_823448.html",
+"d": "2026-12-08T13:03:14Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Election présidentielle 2027 : « Aucun projet ne peut continuer à tenir les quartiers populaires à distance »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/08/election-presidentielle-2027-aucun-projet-ne-peut-continuer-a-tenir-les-quartiers-populaires-a-distance_6819481_3232.html",
+"d": "2026-12-08T13:00:22Z",
+"qui": []
+},
+{
+"t": "« Le RN, suspecté de rester imprégné d’antisémitisme et de racisme, menacé par les affaires, est en train de se faire une virginité sur le plan budgétaire »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/08/le-rn-suspecte-de-rester-impregne-d-antisemitisme-et-de-racisme-menace-par-les-affaires-est-en-train-de-se-faire-une-virginite-sur-le-plan-budgetaire_6819479_3232.html",
+"d": "2026-12-08T13:00:14Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -425,6 +452,15 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-combien-gagne-un-president-de-la-republique-francaise-ouest-france-vous-repond-1e8565f8-f227-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-08T06:00:32Z",
 "qui": []
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : La BCE tacle la proposition de Mélenchon d’effacer la dette, qui serait « un désastre »...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268561-20261208-direct-presidentielle-2027-sondage-donne-lisnard-gagnant-face-pen-second-tour?at_medium=display&at_campaign=149",
+"d": "2026-12-08T05:16:49Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Budget 2027 : Sébastien Lecornu en passe d’enclencher une série de 49.3 avec le soutien tacite du RN",
@@ -1830,51 +1866,15 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Discours de Raphaël Glucksmann: \"Nous soutenons cette gauche démocratique\", affirme Yannick Jadot, sénateur de Paris",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-discours-de-raphael-glucksmann-nous-soutenons-cette-gauche-democratique-affirme-yannick-jadot-senateur-de-paris_VN-202612060326.html",
-"d": "2026-12-06T16:20:56Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: Raphaël Glucksmann veut \"un cap clair\" pour la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-veut-un-cap-clair-pour-la-france_VN-202612060329.html",
-"d": "2026-12-06T16:20:44Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : « Ne vous disputez pas » à Noël, lance Fabien Roussel, en réaction aux propos polémiques de Mathilde Panot",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ne-vous-disputez-pas-a-noel-lance-fabien-roussel-en-reaction-aux-propos-polemiques-de-mathilde-panot-73e199aa-f186-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T16:20:30Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "\"Pendant les fêtes de Noël, annoncez la bonne nouvelle: il y aura une belle surprise en avril et en mai et cette surprise ce sera nous\", lance Raphaël Glucksmann, candidat PS-Place publique",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pendant-les-fetes-de-noel-annoncez-la-bonne-nouvelle-il-y-aura-une-belle-surprise-en-avril-et-en-mai-et-cette-surprise-ce-sera-nous-lance-raphael-glucksmann-candidat-ps-place-publique_VN-202612060327.html",
-"d": "2026-12-06T16:20:01Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 8,
 "franceinfo": 9,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 49,
-"20 Minutes": 10,
+"20 Minutes": 11,
 "Ouest-France": 2,
 "BFMTV": 17,
 "France 24": 8,
@@ -1882,5 +1882,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T13:00:32Z"
+"maj": "2026-12-08T13:15:34Z"
 }
