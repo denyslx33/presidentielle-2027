@@ -5,8 +5,29 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T16:12:08Z",
+"d": "2026-12-08T16:22:22Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, le PS et LFI vont déposer chacun une motion de censure",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T16:21:34Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T16:21:07Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -213,12 +234,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen juge que les mesures du gouvernement pour les lycéens «sont un catalogue de faux-semblants»",
+"t": "DIRECT. Présidentielle 2027 : Sébastien Lecornu accuse LFI d'être prête à «couvrir le chaos sur les marchés financiers»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
 "d": "2026-12-08T12:00:00Z",
-"qui": [
-"lepen"
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -262,6 +284,13 @@
 "t": "Présidentielle 2027 : Marine Le Pen veut « interdire les frais abusifs » des banques et « rémunérer les comptes courants »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-interdire-les-frais-abusifs-des-banques-et-remunerer-les-comptes-courants-08-12-2026-VSYMYPUXEBB4LF3Z3PRTNNZM7E.php",
+"d": "2026-12-08T12:00:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : le maire de Lyon écrit à Emmanuel Macron pour abaisser la majorité électorale à 16 ans, « dès la prochaine élection »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-maire-de-lyon-ecrit-a-emmanuel-macron-pour-abaisser-la-majorite-electorale-a-16-ans-des-la-prochaine-election-08-12-2026-2WYS42YNERGSPOFYSMRKDGOCUI.php",
 "d": "2026-12-08T12:00:00Z",
 "qui": []
 },
@@ -1840,34 +1869,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "«Certains ont du mal à prononcer mon nom», raille Raphaël Glucksmann lors de son premier meeting à Paris, visant Jean-Luc Mélenchon",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/certains-ont-du-mal-a-prononcer-mon-nom-raille-raphael-glucksmann-lors-de-son-premier-meeting-a-paris-visant-jean-luc-melenchon-20261206",
-"d": "2026-12-06T17:25:58Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Natacha Polony, candidate à la présidentielle: \"La France est en train de voir monter des violences et des haines qui sont le signe d'une crise profonde\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-la-presidentielle-la-france-est-en-train-de-voir-monter-des-violences-et-des-haines-qui-sont-le-signe-d-une-crise-profonde_VN-202612060355.html",
-"d": "2026-12-06T17:24:49Z",
-"qui": [
-"polony"
-]
-},
-{
-"t": "«On a gagné, on a gagné» : Coco au meeting de Raphaël Glucksmann à Paris",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/on-a-gagne-on-a-gagne-coco-au-meeting-de-raphael-glucksmann-a-paris-20261206_H44SYBGAPFGW3GHXCRDCNP7WMY/",
-"d": "2026-12-06T17:21:13Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1875,14 +1876,14 @@
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 6,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 8,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-08T16:15:33Z"
+"maj": "2026-12-08T16:28:51Z"
 }
