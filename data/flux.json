@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: de l'hostilité à sa défense, les candidats répondent sur leurs relations avec la presse",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261208-pr%C3%A9sidentielle-2027-de-l-hostilit%C3%A9-%C3%A0-sa-d%C3%A9fense-les-candidats-r%C3%A9pondent-sur-leurs-relations-avec-la-presse",
+"d": "2026-12-08T00:36:55Z",
+"qui": []
+},
+{
 "t": "Condamnation d'Éric Zemmour: \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo, eurodéputée Reconquête",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-condamnation-d-eric-zemmour-le-marechal-petain-est-indefendable-assure-sarah-knafo-eurodeputee-reconquete_VN-202612070995.html",
@@ -1859,15 +1866,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle: François Bayrou, ancien Premier ministre, estime que David Lisnard veut \"détruire un certain nombre de piliers qui ont fait notre pays\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-francois-bayrou-ancien-premier-ministre-estime-que-david-lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays_VN-202612060240.html",
-"d": "2026-12-06T13:10:15Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1882,7 +1880,7 @@
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-08T00:00:11Z"
+"maj": "2026-12-08T00:45:29Z"
 }
