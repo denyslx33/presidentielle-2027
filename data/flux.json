@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : alors que le logement affronte « la crise la plus grave de l’après-guerre », que proposent les candidats ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/societe/logement/presidentielle-2027-alors-que-le-logement-affronte-la-crise-la-plus-grave-de-lapres-guerre-que-proposent-les-candidats-689296d8-f30e-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T18:24:58Z",
+"qui": []
+},
+{
 "t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
@@ -343,7 +350,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Sébastien Lecornu accuse LFI d'être prête à «couvrir le chaos sur les marchés financiers»",
+"t": "Présidentielle 2027 : Sébastien Lecornu accuse LFI d'être prête à «couvrir le chaos sur les marchés financiers»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
 "d": "2026-12-08T12:00:00Z",
@@ -402,6 +409,16 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-maire-de-lyon-ecrit-a-emmanuel-macron-pour-abaisser-la-majorite-electorale-a-16-ans-des-la-prochaine-election-08-12-2026-2WYS42YNERGSPOFYSMRKDGOCUI.php",
 "d": "2026-12-08T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : pour Gabriel Attal et Bruno Retailleau, les temps sont durs",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pour-gabriel-attal-et-bruno-retailleau-les-temps-sont-durs-08-12-2026-F7M3TJS7BJCCVEL7X7TVF4D5AA.php",
+"d": "2026-12-08T12:00:00Z",
+"qui": [
+"attal",
+"retailleau"
+]
 },
 {
 "t": "Meeting de LFI : à Privas, les électeurs de Mélenchon viennent «pour le programme», rien que le programme",
@@ -1841,29 +1858,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Présidentielle : Fabien Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-roussel-maintient-sa-candidature-et-attaque-le-rn-qui-vote-comme-le-medef-20261206_ZSSWU3IFSFBPNJ7ZCVITYJGO2M/",
-"d": "2026-12-06T18:11:57Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un \"second tour suicidaire\" entre Mélenchon et Le Pen",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-"d": "2026-12-06T17:56:49Z",
-"qui": [
-"glucksmann",
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1871,14 +1865,14 @@
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 6,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-08T18:15:32Z"
+"maj": "2026-12-08T18:30:30Z"
 }
