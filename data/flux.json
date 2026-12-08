@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T09:35:39Z",
+"d": "2026-12-08T09:45:30Z",
 "qui": [
 "retailleau"
 ]
@@ -14,19 +14,9 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T09:35:39Z",
+"d": "2026-12-08T09:45:30Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Censure en cas de 49.3 sur le budget: \"Nous allons prendre une décision avec le groupe\", indique Estelle Mercier, députée PS de Meurthe-et-Moselle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-censure-en-cas-de-49-3-sur-le-budget-nous-allons-prendre-une-decision-avec-le-groupe-indique-estelle-mercier-deputee-ps-de-meurthe-et-moselle_VN-202612080332.html",
-"d": "2026-12-08T09:26:43Z",
-"qui": [],
-"camp": [
-"glucksmann"
 ]
 },
 {
@@ -1860,6 +1850,19 @@
 "qui": [
 "roussel"
 ]
+},
+{
+"t": "Mort de Quentin Deranque : le porte-parole du gouvernement, David Lisnard et Bruno Retailleau réclament la démission du député LFI Raphaël Arnault",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
+"d": "2026-12-06T14:37:55Z",
+"qui": [
+"lisnard",
+"retailleau"
+],
+"camp": [
+"melenchon"
+]
 }
 ],
 "sources": {
@@ -1876,5 +1879,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T09:35:39Z"
+"maj": "2026-12-08T09:45:30Z"
 }
