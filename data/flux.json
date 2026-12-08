@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T11:00:33Z",
+"d": "2026-12-08T11:15:35Z",
 "qui": [
 "retailleau"
 ]
@@ -14,10 +14,36 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T11:00:33Z",
+"d": "2026-12-08T11:15:35Z",
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mathieu-kassovitz-va-voter-pour-la-premiere-fois-de-sa-vie-pour-dominique-de-villepin-08-12-2026-SPVJG4GZCFHNXA7B3P5SDBJMTY.php",
+"d": "2026-12-08T11:15:35Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T11:11:33Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Élection présidentielle 2027 : des Français en quête de modération et de compromis",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/election-presidentielle-2027-des-francais-en-quete-de-moderation-et-de-compromis-20261208",
+"d": "2026-12-08T11:00:26Z",
+"qui": []
 },
 {
 "t": "Budget: \"Pour éviter de tomber, le gouvernement renonce à la maîtrise des dépenses sociales\", regrette Marc Ferrracci, député Renaissance",
@@ -36,16 +62,6 @@
 "d": "2026-12-08T10:26:15Z",
 "qui": [
 "villepin"
-]
-},
-{
-"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T10:23:05Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -654,7 +670,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
+"t": "Présidentielle 2027 : Le Pen contre les nouveaux vitraux de Notre-Dame… Le résumé de ce lundi 7 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
 "d": "2026-12-07T17:29:59Z",
@@ -1844,39 +1860,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "La priorité de Rapahël Glucksmann, candidat PS-Place publique à la présidentielle, est de \"restaurer la justice sociale et fiscale\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-priorite-de-rapahel-glucksmann-candidat-ps-place-publique-a-la-presidentielle-est-de-restaurer-la-justice-sociale-et-fiscale_VN-202612060314.html",
-"d": "2026-12-06T15:51:39Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle: Raphaël Glucksmann assure que \"si la France tombe en 2027\" du côté de l'extrême droite \"toute l'Europe tombera\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-assure-que-si-la-france-tombe-en-2027-du-cote-de-l-extreme-droite-toute-l-europe-tombera_AV-202612060312.html",
-"d": "2026-12-06T15:51:05Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 6,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 16,
 "France 24": 8,
-"La Croix": 16,
+"La Croix": 17,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T11:00:33Z"
+"maj": "2026-12-08T11:15:35Z"
 }
