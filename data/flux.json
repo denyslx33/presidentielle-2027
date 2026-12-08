@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Soyons un beau cadavre\": l'acteur Mathieu Kassovitz annonce qu'il votera Dominique de Villepin à la présidentielle même s'il \"ne pourra rien changer\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/soyons-un-beau-cadavre-l-acteur-mathieu-kassovitz-annonce-qu-il-votera-dominique-de-villepin-a-la-presidentielle-meme-s-il-ne-pourra-rien-changer_AN-202612080472.html",
+"d": "2026-12-08T12:25:35Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "Budget 2027 : quatre questions sur l’abattement fiscal des retraités au cœur des tractations entre le gouvernement et le RN",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-quatre-questions-sur-labattement-fiscal-des-retraites-au-cur-des-tractations-entre-le-gouvernement-et-le-rn-16ec5f10-f2e3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -46,6 +55,25 @@
 "d": "2026-12-08T12:00:00Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "« Quand vous ouvrez TikTok, vous avez Lisnard, Lisnard, Lisnard » : Dominique de Villepin déplore l’ultra-présence de David Lisnard sur les réseaux sociaux",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/quand-vous-ouvrez-tiktok-vous-avez-lisnard-lisnard-lisnard-dominique-de-villepin-deplore-lultra-presence-de-david-lisnard-sur-les-reseaux-sociaux-08-12-2026-ICQFP55XCFAYREY23YFZDYQBWA.php",
+"d": "2026-12-08T12:00:00Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je ne vais pas forcer ma nature » : Édouard Philippe refuse la rhétorique du « clash »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-ne-vais-pas-forcer-ma-nature-edouard-philippe-pretend-refuser-la-rhetorique-du-clash-08-12-2026-E3IITOFSJZF2TMUA3BWHEP3SEY.php",
+"d": "2026-12-08T12:00:00Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1838,33 +1866,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "\"Il n'y a pas d'autre réalité politique que celle-là, en un mot: les États-Unis d'Europe\", assure Raphaël Glucksmann, candidat PS-Place publique",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-n-y-a-pas-d-autre-realite-politique-que-celle-la-en-un-mot-les-etats-unis-d-europe-assure-raphael-glucksmann-candidat-ps-place-publique_VN-202612060320.html",
-"d": "2026-12-06T16:07:03Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Raphaël Glucksmann, candidat PS-Place publique à la présidentielle: \"Je vous propose de construire avec moi une autre gauche, une autre France, une autre Europe, un autre monde\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle-je-vous-propose-de-construire-avec-moi-une-autre-gauche-une-autre-france-une-autre-europe-un-autre-monde_VN-202612060321.html",
-"d": "2026-12-06T16:05:31Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"Dès les premiers jours de ma présidence, je proposerai à nos partenaires européens un nouveau pacte\", détaille Raphaël Glucksmann, candidat PS-Place publique à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-des-les-premiers-jours-de-ma-presidence-je-proposerai-a-nos-partenaires-europeens-un-nouveau-pacte-detaille-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060319.html",
-"d": "2026-12-06T15:58:29Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1872,7 +1873,7 @@
 "franceinfo": 9,
 "Libération": 24,
 "Le Figaro": 6,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 17,
@@ -1881,5 +1882,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T12:15:30Z"
+"maj": "2026-12-08T12:30:30Z"
 }
