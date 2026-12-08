@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-08",
  "items": [
+  {
+   "date": "2026-12-08",
+   "qui": [
+    "villepin"
+   ],
+   "texte": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mathieu-kassovitz-va-voter-pour-la-premiere-fois-de-sa-vie-pour-dominique-de-villepin-08-12-2026-SPVJG4GZCFHNXA7B3P5SDBJMTY.php",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-07",
    "qui": [
@@ -547,13 +558,6 @@
    "texte": "Après les révélations du Figaro sur la mort de Quentin Deranque, David Lisnard réclame lui aussi la démission du député LFI Raphaël Arnault.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [],
-   "texte": "La présidente de l'Assemblée nationale, Yaël Braun-Pivet, présente 25 propositions pour « un Big Bang démocratique » et estime que « les candidats à la présidentielle se trompent d'élection ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/exclusif-les-candidats-a-la-presidentielle-se-trompent-delection-yael-braun-pivet-fait-25-propositions-pour-un-big-bang-democratique-08bc73ea-efc2-11f1-92a4-d1a3d49e8576"
   }
  ]
 }
