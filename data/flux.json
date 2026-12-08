@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268754-20261208-presidentielle-2027-pen-veut-interdire-frais-abusifs-remunerer-comptes-banques-repondent?at_medium=display&at_campaign=149",
+"d": "2026-12-08T19:44:05Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
@@ -1849,15 +1858,6 @@
 "lisnard",
 "roussel"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Je ne lâcherai rien…» Raphaël Glucksmann tente de se relancer (et de dissiper les doutes au PS)",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268152-20261206-presidentielle-2027-lacherai-rien-raphael-glucksmann-tente-relancer-dissiper-doutes-ps?at_medium=display&at_campaign=149",
-"d": "2026-12-06T19:09:58Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1866,13 +1866,13 @@
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 51,
-"20 Minutes": 11,
+"20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 9,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T19:45:31Z"
+"maj": "2026-12-08T20:00:30Z"
 }
