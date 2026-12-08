@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T08:15:29Z",
+"d": "2026-12-08T08:30:29Z",
 "qui": [
 "retailleau"
 ]
@@ -14,7 +14,36 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T08:15:29Z",
+"d": "2026-12-08T08:30:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T08:26:56Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027 : Craignant une crise financière, le RN ne censurera pas le gouvernement s’il utilise le 49.3",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/assemblee_nationale/4268579-20261208-budget-2027-craignant-crise-financiere-rn-censurera-gouvernement-utilise-49-3?at_medium=display&at_campaign=149",
+"d": "2026-12-08T08:24:29Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+"d": "2026-12-08T08:15:18Z",
 "qui": [
 "lisnard"
 ]
@@ -44,16 +73,6 @@
 "d": "2026-12-08T08:08:59Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Budget de la Sécurité sociale : le RN n'a pas encore \"décidé\" d'une potentielle censure du gouvernement en cas de recours au 49.3",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T08:05:59Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1840,30 +1859,10 @@
 "glucksmann",
 "lepen"
 ]
-},
-{
-"t": "Hypothèse d'un duel Mélenchon/Le Pen au second tour de la présidentielle: Raphaël Glucksmann, candidat PS-Place publique, évoque un \"second tour suicidaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-hypothese-d-un-duel-melenchon-le-pen-au-second-tour-de-la-presidentielle-raphael-glucksmann-candidat-ps-place-publique-evoque-un-second-tour-suicidaire_VN-202612060302.html",
-"d": "2026-12-06T15:22:19Z",
-"qui": [
-"glucksmann",
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "\"Je ne reconnais plus la France\", lance Raphaël Glucksmann, candidat PS-Place publique à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-reconnais-plus-la-france-lance-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060299.html",
-"d": "2026-12-06T15:17:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 6,
@@ -1876,5 +1875,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T08:15:29Z"
+"maj": "2026-12-08T08:30:29Z"
 }
