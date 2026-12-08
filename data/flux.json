@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T15:04:37Z",
+"d": "2026-12-08T15:13:45Z",
 "qui": [
 "lepen"
 ]
@@ -31,6 +31,13 @@
 "camp": [
 "retailleau"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027: les députés observent une minute de silence en hommage au jeune pompier mort dans l'Oise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T14:21:42Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
@@ -95,19 +102,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T12:45:34Z",
-"qui": [
-"lisnard",
-"philippe"
-],
-"camp": [
-"retailleau"
-]
-},
-{
 "t": "Boycott de LFI, interruption du direct et attaques… On vous résume les tensions entre BFMTV et le parti de Jean-Luc Mélenchon en 5 actes",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/boycott-de-lfi-et-attaques-repetees-on-vous-resume-les-tensions-entre-le-parti-de-jean-luc-melenchon-et-la-chaine-dinfo-en-5-actes-b3ac273c-f2fb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -146,7 +140,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : en mettant fin aux « dérives » bancaires, Marine Le Pen promet un gain de « 100 à 200 euros » par famille et par an",
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen juge que les mesures du gouvernement pour les lycéens «sont un catalogue de faux-semblants»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
 "d": "2026-12-08T12:00:00Z",
@@ -1877,11 +1871,11 @@
 "Le Parisien": 50,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 12,
 "France 24": 9,
 "La Croix": 17,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2026-12-08T15:07:45Z"
+"maj": "2026-12-08T15:15:31Z"
 }
