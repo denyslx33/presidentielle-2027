@@ -2,12 +2,60 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
+"d": "2026-12-08T13:27:07Z",
+"qui": []
+},
+{
+"t": "LES ÉCLAIREURS - Quel est le profil type du sympathisant de David Lisnard?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-eclaireurs-quel-est-le-profil-type-du-sympathisant-de-david-lisnard_VN-202612080503.html",
+"d": "2026-12-08T13:21:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T13:14:34Z",
+"d": "2026-12-08T13:21:32Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T13:21:22Z",
+"qui": [
+"lisnard",
+"philippe"
+],
+"camp": [
+"retailleau"
+]
+},
+{
+"t": "Présidentielle 2027. « Les banques auront l’obligation de rémunérer les comptes courants », selon le programme de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-banques-auront-lobligation-de-remunerer-les-comptes-courants-selon-le-programme-de-marine-le-pen-be556ddc-f306-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T13:19:21Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"On aurait un duo gagnant\": Stéphane Sautarel, soutien du maire de Cannes, demande à Bruno Retailleau de rejoindre David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-aurait-un-duo-gagnant-stephane-sautarel-soutien-du-maire-de-cannes-demande-a-bruno-retailleau-de-rejoindre-david-lisnard_VN-202612080500.html",
+"d": "2026-12-08T13:17:41Z",
+"qui": [
+"lisnard",
+"retailleau"
 ]
 },
 {
@@ -35,19 +83,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T12:45:34Z",
-"qui": [
-"lisnard",
-"philippe"
-],
-"camp": [
-"retailleau"
 ]
 },
 {
@@ -89,12 +124,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
+"t": "DIRECT. Présidentielle 2027 : en mettant fin aux « dérives » bancaires, Marine Le Pen promet un gain de « 100 à 200 euros » par famille et par an",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
 "d": "2026-12-08T12:00:00Z",
 "qui": [
-"retailleau"
+"lepen"
 ]
 },
 {
@@ -1830,42 +1865,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Marine Le Pen à Rome pour rencontrer Giorgia Meloni: les deux \"sont des patriotes\", déclare Marion Maréchal, présidente d'Identité-Libertés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-rome-pour-rencontrer-giorgia-meloni-les-deux-sont-des-patriotes-declare-marion-marechal-presidente-d-identite-libertes_VN-202612060336.html",
-"d": "2026-12-06T16:50:04Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"On a le même sentiment dans nos pays, surtout en France, que des lumières s'éteignent peu à peu\": Marine Le Pen, candidate RN à la présidentielle, est à Rome où elle rencontre Giorgia Meloni",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-a-le-meme-sentiment-dans-nos-pays-surtout-en-france-que-des-lumieres-s-eteignent-peu-a-peu-marine-le-pen-candidate-rn-a-la-presidentielle-est-a-rome-ou-elle-rencontre-giorgia-meloni_VN-202612060338.html",
-"d": "2026-12-06T16:49:32Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T16:39:53Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: le premier meeting de campagne de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-premier-meeting-de-campagne-de-raphael-glucksmann_VN-202612060352.html",
-"d": "2026-12-06T16:28:26Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1876,11 +1875,11 @@
 "Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 2,
-"BFMTV": 17,
-"France 24": 8,
+"BFMTV": 16,
+"France 24": 9,
 "La Croix": 17,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T13:15:34Z"
+"maj": "2026-12-08T13:30:30Z"
 }
