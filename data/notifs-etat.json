@@ -69,11 +69,21 @@
 "fav": {
 "lepen": {
 "d": "2026-12-08",
-"n": 2,
-"t": "2026-12-08T11:45+01:00",
+"n": 3,
+"t": "2026-12-08T14:45+01:00",
 "w": [
 [],
-[]
+[],
+[
+"abusifs",
+"comptes",
+"courants",
+"direct",
+"frais",
+"interdire",
+"propose",
+"remunerer"
+]
 ]
 },
 "lisnard": {
