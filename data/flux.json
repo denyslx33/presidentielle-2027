@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T09:00:31Z",
+"d": "2026-12-08T09:15:29Z",
 "qui": [
 "retailleau"
 ]
@@ -14,9 +14,19 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T09:00:31Z",
+"d": "2026-12-08T09:15:29Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EN DIRECT, budget de la Sécurité sociale 2027 : le RN n’a pas arrêté sa position quant à une éventuelle censure du gouvernement en cas de recours au 49.3",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-le-rn-n-a-pas-arrete-sa-position-quant-a-une-eventuelle-censure-du-gouvernement-en-cas-de-recours-au-49-3_6819389_823448.html",
+"d": "2026-12-08T09:07:39Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -26,6 +36,16 @@
 "d": "2026-12-08T08:48:16Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T08:45:32Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -70,6 +90,15 @@
 "t": "Présidentielle: Édouard Philippe estime que c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-estime-que-c-est-a-la-fin-du-mois-de-fevrier-qu-il-faudra-decider-qui-doit-etre-sur-la-ligne-de-depart_AD-202612080273.html",
+"d": "2026-12-08T08:08:59Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
 "d": "2026-12-08T08:08:59Z",
 "qui": [
 "philippe"
@@ -136,16 +165,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T07:40:45Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -186,15 +205,6 @@
 "d": "2026-12-08T06:30:03Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1849,31 +1859,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Raphaël Glucksmann ne veut \"pas laisser Mme. Le Pen entrer à l'Élysée\" et appelle \"à laisser l'extrême droite sur le paillasson\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-ne-veut-pas-laisser-mme-le-pen-entrer-a-l-elysee-et-appelle-a-laisser-l-extreme-droite-sur-le-paillasson_VN-202612060303.html",
-"d": "2026-12-06T15:27:20Z",
-"qui": [
-"glucksmann",
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 48,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 15,
+"Ouest-France": 0,
+"BFMTV": 17,
 "France 24": 8,
 "La Croix": 16,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T09:00:31Z"
+"maj": "2026-12-08T09:15:29Z"
 }
