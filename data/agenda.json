@@ -940,6 +940,54 @@
    "url": null,
    "source": "Programme TV",
    "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "13h20",
+   "type": "emission",
+   "titre": "Franc-jeu",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "18h30",
+   "type": "emission",
+   "titre": "C politique S18",
+   "lieu": null,
+   "chaine": "France 5",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "15h59",
+   "type": "emission",
+   "titre": "En immersion : La France qui compte",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
