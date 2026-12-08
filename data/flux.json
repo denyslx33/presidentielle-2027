@@ -5,10 +5,17 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T16:55:44Z",
+"d": "2026-12-08T17:13:47Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "« Je choisis de ne pas donner ma signature » : ce maire du Morbihan annonce qu’il ne parrainera aucun candidat à la présidentielle 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/bretagne/nivillac-56130/je-choisis-de-ne-pas-donner-ma-signature-ce-maire-du-morbihan-annonce-quil-ne-parrainera-aucun-candidat-a-la-presidentielle-2027-d48d0b12-f317-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T17:04:25Z",
+"qui": []
 },
 {
 "t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
@@ -1863,30 +1870,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Candidats de la droite et du centre à la présidentielle:  \"On a quand même 50 nuances de macronisme\", lance Natacha Polony, candidate à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidats-de-la-droite-et-du-centre-a-la-presidentielle-on-a-quand-meme-50-nuances-de-macronisme-lance-natacha-polony-candidate-a-la-presidentielle_VN-202612060360.html",
-"d": "2026-12-06T17:30:53Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 9,
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 8,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-08T17:00:39Z"
+"maj": "2026-12-08T17:15:32Z"
 }
