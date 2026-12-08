@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T19:38:51Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -81,17 +92,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T17:29:36Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
 ]
 },
 {
@@ -1868,11 +1868,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T19:39:41Z"
+"maj": "2026-12-08T19:45:31Z"
 }
