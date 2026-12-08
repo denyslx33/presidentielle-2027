@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Condamnation d'Éric Zemmour: \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo, eurodéputée Reconquête",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-condamnation-d-eric-zemmour-le-marechal-petain-est-indefendable-assure-sarah-knafo-eurodeputee-reconquete_VN-202612070995.html",
+"d": "2026-12-07T23:50:41Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "\"C'est une bonne nouvelle pour nous\": Sarah Knafo estime que la candidature de David Lisnard \"remet de l'incertitude dans cette campagne\" électorale",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-une-bonne-nouvelle-pour-nous-sarah-knafo-estime-que-la-candidature-de-david-lisnard-remet-de-l-incertitude-dans-cette-campagne-electorale_AV-202612070979.html",
@@ -1859,15 +1868,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "François Bayrou assure que la stratégie d'Édouard Philippe consistant à se démarquer d'Emmanuel Macron \"est vouée à l'échec\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-assure-que-la-strategie-d-edourd-philippe-consistant-a-se-demarquer-d-emmanuel-macron-est-vouee-a-l-echec_AV-202612060222.html",
-"d": "2026-12-06T12:32:26Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1878,11 +1878,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-07T23:45:29Z"
+"maj": "2026-12-08T00:00:11Z"
 }
