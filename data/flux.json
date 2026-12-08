@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : David Lisnard donné gagnant au second tour pour la première fois, plusieurs candidats débattent sur le logement ce matin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
+"d": "2026-12-08T06:30:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -1851,20 +1860,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann compte instaurer la proportionnelle avant de dissoudre l’Assemblée nationale s’il est élu à l’Elysée",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
-"d": "2026-12-06T14:19:40Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 49,
@@ -1876,5 +1876,5 @@
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-08T06:15:29Z"
+"maj": "2026-12-08T06:30:29Z"
 }
