@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
+"d": "2026-12-08T21:21:48Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T21:17:13Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -92,16 +111,6 @@
 "d": "2026-12-08T17:52:19Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
-"d": "2026-12-08T17:45:00Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1847,20 +1856,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Raphaël Glucksmann à la Villette : un premier grand oral pour retrouver le moral",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
-"d": "2026-12-06T19:19:11Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 51,
@@ -1872,5 +1872,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T21:00:31Z"
+"maj": "2026-12-08T21:30:30Z"
 }
