@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T07:45:30Z",
+"d": "2026-12-08T08:00:30Z",
 "qui": [
 "retailleau"
 ]
@@ -14,9 +14,49 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T07:45:30Z",
+"d": "2026-12-08T08:00:30Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle: “Marine Le Pen n’a pas vocation à aller immédiatement à Berlin\" si elle est élue, explique Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-n-a-pas-vocation-a-aller-immediatement-a-berlin-si-elle-est-elue-explique-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080261.html",
+"d": "2026-12-08T07:56:16Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "“On ne peut pas être le candidat à la fois de la rupture et de la continuité”: Sébastien Chenu, président du groupe RN à l’Assemblée nationale, réagit à la candidature de David Lisnard à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ne-peut-pas-etre-le-candidat-a-la-fois-de-la-rupture-et-de-la-continuite-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale-reagit-a-la-candidature-de-david-lisnard-a-la-presidentielle_VN-202612080253.html",
+"d": "2026-12-08T07:50:59Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T07:49:32Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027. Fabien Roussel invite des responsables religieux et politiques pour parler fraternité",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fabien-roussel-invite-des-responsables-religieux-et-politiques-pour-parler-fraternite-38b63f0c-f2da-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T07:48:49Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -30,10 +70,20 @@
 ]
 },
 {
-"t": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement",
+"t": "Budget 2027: \"Il reste des points de blocages importants\", notamment sur la question des retraites, assure Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T07:40:45Z",
+"u": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-reste-des-points-de-blocages-importants-notamment-sur-la-question-des-retraites-assure-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080247.html",
+"d": "2026-12-08T07:44:20Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: Sébastien Chenu, président du groupe RN à l’Assemblée nationale, affirme vouloir “faire voter par référendum la règle d’or budgétaire”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale-affirme-vouloir-faire-voter-par-referendum-la-regle-d-or-budgetaire_VN-202612080244.html",
+"d": "2026-12-08T07:42:20Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1809,66 +1859,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Présidentielle: \"Nous proposons qu’un individu condamné par la justice pour fraude fiscale soit automatiquement privé de ses droits civiques\", déclare Fabien Roussel, candidat PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-qu-un-individu-condamne-par-la-justice-pour-fraude-fiscale-soit-automatiquement-prive-de-ses-droits-civiques-declare-fabien-roussel-candidat-pcf_VN-202612060290.html",
-"d": "2026-12-06T15:04:21Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "\"Ces grandes fortunes à millions paient moins d'impôts qu'une infirmière, c'est un scandale d'État\", lance Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ces-grandes-fortunes-a-millions-paient-moins-d-impots-qu-une-infirmiere-c-est-un-scandale-d-etat-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612060286.html",
-"d": "2026-12-06T14:50:23Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle: \"La France n'est pas pauvre; elle est très, très, très, très riche\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-la-france-n-est-pas-pauvre-elle-est-tres-tres-tres-tres-riche_VN-202612060284.html",
-"d": "2026-12-06T14:42:33Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, veut \"un choc d'investissement dans le logement pour faire baisser le prix des loyers\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-un-choc-d-investissement-dans-le-logement-pour-faire-baisser-le-prix-des-loyers_VN-202612060282.html",
-"d": "2026-12-06T14:39:12Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle: \"Le grand remplacement que nous dénonçons, c'est celui des financiers à la place des travailleurs\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-le-grand-remplacement-que-nous-denoncons-c-est-celui-des-financiers-a-la-place-des-travailleurs_VN-202612060281.html",
-"d": "2026-12-06T14:38:10Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 8,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 48,
 "20 Minutes": 9,
-"Ouest-France": 0,
-"BFMTV": 15,
+"Ouest-France": 1,
+"BFMTV": 16,
 "France 24": 8,
 "La Croix": 16,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T07:45:30Z"
+"maj": "2026-12-08T08:00:30Z"
 }
