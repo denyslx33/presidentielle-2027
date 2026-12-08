@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T19:10:48Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -16,6 +25,17 @@
 "u": "https://www.ouest-france.fr/societe/logement/presidentielle-2027-alors-que-le-logement-affronte-la-crise-la-plus-grave-de-lapres-guerre-que-proposent-les-candidats-689296d8-f30e-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-08T18:24:58Z",
 "qui": []
+},
+{
+"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T18:13:07Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
 },
 {
 "t": "Cannes : « Honte à Lisnard ! »… La suppression d’une aide de la mairie à un festival LGBT+ fait polémique",
@@ -62,17 +82,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Budget 2027: le PS et LFI annoncent déposer chacun une motion de censure après le recours au 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T17:29:36Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
 ]
 },
 {
@@ -1849,20 +1858,11 @@
 "lepen",
 "polony"
 ]
-},
-{
-"t": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
-"d": "2026-12-06T18:48:34Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 51,
@@ -1874,5 +1874,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T19:00:30Z"
+"maj": "2026-12-08T19:15:32Z"
 }
