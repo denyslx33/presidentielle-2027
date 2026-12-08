@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-08T22:08:56Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_AD-202612080917.html",
+"d": "2026-12-08T22:08:55Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T22:05:34Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
@@ -192,16 +221,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T16:21:07Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -517,15 +536,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-08T09:45:24Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1846,16 +1856,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Je ne suis pas à vendre\": évoquée comme ministre, Natacha Polony écarte toute entrée dans un gouvernement de Marine Le Pen en cas de victoire du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-suis-pas-a-vendre-evoquee-comme-ministre-natacha-polony-ecarte-toute-entree-dans-un-gouvernement-de-marine-le-pen-en-cas-de-victoire-du-rn_AV-202612060399.html",
-"d": "2026-12-06T19:25:14Z",
-"qui": [
-"lepen",
-"polony"
-]
 }
 ],
 "sources": {
@@ -1866,11 +1866,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T22:00:31Z"
+"maj": "2026-12-08T22:15:35Z"
 }
