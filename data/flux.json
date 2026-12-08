@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T14:13:45Z",
+"d": "2026-12-08T14:29:09Z",
 "qui": [
 "lepen"
 ]
@@ -14,7 +14,7 @@
 "t": "DIRECT. Présidentielle 2027: les députés observent une minute de silence en hommage au jeune pompier mort dans l'Oise",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T14:11:28Z",
+"d": "2026-12-08T14:21:42Z",
 "qui": []
 },
 {
@@ -162,6 +162,13 @@
 "qui": [
 "philippe"
 ]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen veut « interdire les frais abusifs » des banques et « rémunérer les comptes courants »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-interdire-les-frais-abusifs-des-banques-et-remunerer-les-comptes-courants-08-12-2026-VSYMYPUXEBB4LF3Z3PRTNNZM7E.php",
+"d": "2026-12-08T12:00:00Z",
+"qui": []
 },
 {
 "t": "Meeting de LFI : à Privas, les électeurs de Mélenchon viennent «pour le programme», rien que le programme",
@@ -1850,23 +1857,14 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann en meeting à Paris… Le résumé de ce dimanche 6 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-"d": "2026-12-06T16:55:39Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 9,
 "Libération": 24,
 "Le Figaro": 6,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1875,5 +1873,5 @@
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T14:15:31Z"
+"maj": "2026-12-08T14:30:31Z"
 }
