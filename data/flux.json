@@ -5,9 +5,28 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T15:40:59Z",
+"d": "2026-12-08T15:57:24Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "2027 : le «livret santé» de Marine Le Pen vient contredire les votes des députés RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/2027-le-livret-sante-de-marine-le-pen-vient-contredire-les-votes-des-deputes-rn-20261208_ANZZLNZ7GNGPLHS7YIK4ZXYSHQ/",
+"d": "2026-12-08T15:57:24Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Plutôt des hommes, plutôt aisés… Qui sont les « électeurs » de Lisnard (et à qui les pique-t-il) ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268703-20261208-presidentielle-2027-plutot-hommes-plutot-aises-electeurs-lisnard-pique?at_medium=display&at_campaign=149",
+"d": "2026-12-08T15:50:55Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -42,11 +61,17 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: les députés observent une minute de silence en hommage au jeune pompier mort dans l'Oise",
+"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T14:21:42Z",
-"qui": []
+"d": "2026-12-08T14:02:44Z",
+"qui": [
+"lisnard",
+"philippe"
+],
+"camp": [
+"retailleau"
+]
 },
 {
 "t": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
@@ -1842,39 +1867,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Raphaël Glucksmann : \"Notre ennemi, c'est le capitalisme algorithmique\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T17:12:28Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : en meeting à Paris, Raphaël Glucksmann annonce plusieurs chantiers et lâche ses coups pour relancer sa campagne",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-meeting-a-paris-raphael-glucksmann-annonce-plusieurs-chantiers-et-lache-ses-coups-pour-relancer-sa-campagne-4edc9ce4-f173-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-06T17:06:45Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 24,
+"Libération": 25,
 "Le Figaro": 6,
-"Le Parisien": 50,
-"20 Minutes": 11,
+"Le Parisien": 49,
+"20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 9,
-"France 24": 9,
-"La Croix": 17,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
+"La Croix": 16,
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-08T15:45:31Z"
+"maj": "2026-12-08T16:00:31Z"
 }
