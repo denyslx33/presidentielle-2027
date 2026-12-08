@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T19:15:34Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Immigration : Raphaël Glucksmann veut “sortir de l’hypocrisie”",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/immigration-raphael-glucksmann-veut-sortir-de-l-hypocrisie_8320683.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -311,10 +321,10 @@
 "qui": []
 },
 {
-"t": "« Le RN, suspecté de rester imprégné d’antisémitisme et de racisme, menacé par les affaires, est en train de se faire une virginité sur le plan budgétaire »",
+"t": "« Le RN est en train de se faire une virginité sur le plan budgétaire »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/08/le-rn-suspecte-de-rester-impregne-d-antisemitisme-et-de-racisme-menace-par-les-affaires-est-en-train-de-se-faire-une-virginite-sur-le-plan-budgetaire_6819479_3232.html",
-"d": "2026-12-08T13:00:14Z",
+"d": "2026-12-08T13:00:03Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1848,21 +1858,11 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Natacha Polony possible ministre de Marine Le Pen? “Je ne suis pas à vendre”, répond la candidate à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-possible-ministre-de-marine-le-pen-je-ne-suis-pas-a-vendre-repond-la-candidate-a-la-presidentielle_VN-202612060391.html",
-"d": "2026-12-06T18:57:19Z",
-"qui": [
-"lepen",
-"polony"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 51,
@@ -1874,5 +1874,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T19:15:32Z"
+"maj": "2026-12-08T19:30:44Z"
 }
