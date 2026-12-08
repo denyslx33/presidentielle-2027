@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-2027-ca-suffit-de-faire-peur-aux-francais-ca-ne-va-pas-etre-le-chaos-si-demain-il-y-a-une-censure-ou-que-le-budget-n-est-pas-vote-explique-sabrina-sebaihi-deputee-les-ecologistes_VN-202612080935.html",
+"d": "2026-12-08T22:47:36Z",
+"qui": [],
+"camp": [
+"tondelier"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -1847,15 +1857,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T20:04:17Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1865,12 +1866,12 @@
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T22:45:30Z"
+"maj": "2026-12-08T23:00:32Z"
 }
