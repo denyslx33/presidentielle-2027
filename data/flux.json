@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T07:15:30Z",
+"d": "2026-12-08T07:30:30Z",
 "qui": [
 "retailleau"
 ]
@@ -14,9 +14,27 @@
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T07:15:30Z",
+"d": "2026-12-08T07:30:30Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T07:22:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T07:08:57Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -302,15 +320,6 @@
 ],
 "camp": [
 "zemmour"
-]
-},
-{
-"t": "Volodymyr Zelensky se dit \"inquiet\" d'une possible victoire de Marine Le Pen à la présidentielle française",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-se-dit-inquiet-d-une-possible-victoire-de-marine-le-pen-a-la-presidentielle-francaise_8318946.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T20:55:15Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1847,20 +1856,11 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, ne veut \"plus aucune pension de retraite inférieure au SMIC\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-ne-veut-plus-aucune-pension-de-retraite-inferieure-au-smic_VN-202612060277.html",
-"d": "2026-12-06T14:32:03Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 48,
@@ -1868,9 +1868,9 @@
 "Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 8,
-"La Croix": 17,
+"La Croix": 16,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-08T07:15:30Z"
+"maj": "2026-12-08T07:30:30Z"
 }
