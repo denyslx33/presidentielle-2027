@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-08T05:31:46Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027 : Sébastien Lecornu en passe d’enclencher une série de 49.3 avec le soutien tacite du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html",
@@ -93,7 +102,7 @@
 ]
 },
 {
-"t": "“La conclusion est inchangée”: pour le Parti socialiste, “le compte n’y est pas” avec le projet de budget",
+"t": "\"La conclusion est inchangée\": pour le Parti socialiste, \"le compte n’y est pas\" avec le projet de budget",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/la-conclusion-est-inchangee-pour-le-parti-socialiste-le-compte-n-y-est-pas-avec-le-projet-de-budget_AD-202612070950.html",
 "d": "2026-12-07T22:11:20Z",
@@ -522,15 +531,6 @@
 "d": "2026-12-07T12:00:00Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-07T11:48:00Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1873,13 +1873,13 @@
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 49,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 11,
 "France 24": 8,
-"La Croix": 18,
+"La Croix": 17,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-08T05:15:29Z"
+"maj": "2026-12-08T05:45:31Z"
 }
