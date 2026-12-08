@@ -11,16 +11,6 @@
 ]
 },
 {
-"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_AD-202612080917.html",
-"d": "2026-12-08T22:08:55Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1856,6 +1846,15 @@
 "qui": [
 "glucksmann"
 ]
+},
+{
+"t": "Raphaël Glucksmann à la Villette : un premier grand oral pour retrouver le moral",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
+"d": "2026-12-06T19:19:11Z",
+"qui": [
+"glucksmann"
+]
 }
 ],
 "sources": {
@@ -1866,11 +1865,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 11,
+"BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T22:15:35Z"
+"maj": "2026-12-08T22:42:04Z"
 }
