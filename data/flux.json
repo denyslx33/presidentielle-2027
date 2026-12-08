@@ -2,19 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : David Lisnard donné gagnant au second tour pour la première fois, plusieurs candidats débattent sur le logement ce matin",
+"t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T07:00:32Z",
+"d": "2026-12-08T07:15:30Z",
 "qui": [
-"lisnard"
+"retailleau"
 ]
 },
 {
 "t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T07:00:32Z",
+"d": "2026-12-08T07:15:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Toute l’info en 2 minutes : Le 49.3 en approche, des mesures pour les étudiants et Lisnard donné président",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/societe/4268564-20261208-toute-info-2-minutes-49-3-approche-mesures-etudiants-lisnard-donne-president?at_medium=display&at_campaign=149",
+"d": "2026-12-08T07:02:36Z",
 "qui": [
 "lisnard"
 ]
@@ -36,10 +45,10 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique jupitérienne d’Emmanuel Macron",
+"t": "Présidentielle 2027 : Raphaël Glucksmann veut instaurer la proportionnelle pour rompre avec la pratique « jupitérienne » d’Emmanuel Macron",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
-"d": "2026-12-08T06:30:04Z",
+"d": "2026-12-08T06:30:03Z",
 "qui": [
 "glucksmann"
 ]
@@ -1847,15 +1856,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, veut \"renouer avec une France où le travail permet de vivre dignement\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-veut-renouer-avec-une-france-ou-le-travail-permet-de-vivre-dignement_VN-202612060278.html",
-"d": "2026-12-06T14:31:50Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1864,13 +1864,13 @@
 "Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 48,
-"20 Minutes": 8,
+"20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 8,
-"La Croix": 18,
+"La Croix": 17,
 "LCP": 41,
 "RFI": 6
 },
-"maj": "2026-12-08T07:00:32Z"
+"maj": "2026-12-08T07:15:30Z"
 }
