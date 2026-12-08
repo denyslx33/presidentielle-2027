@@ -1860,17 +1860,17 @@
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
 "BFMTV": 10,
-"France 24": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T20:37:14Z"
+"maj": "2026-12-08T20:45:33Z"
 }
