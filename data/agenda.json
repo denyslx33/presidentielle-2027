@@ -880,6 +880,66 @@
    "url": null,
    "source": "Programme TV",
    "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "12h",
+   "type": "emission",
+   "titre": "Nous, les Européens",
+   "lieu": null,
+   "chaine": "France 3",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "9h25",
+   "type": "emission",
+   "titre": "Cap sur l'Elysée : A qui profite la colère ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "10h55",
+   "type": "emission",
+   "titre": "Les Glucksmann, une histoire de famille",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "12h55",
+   "type": "emission",
+   "titre": "Balladur - Chirac : mensonges et trahisons",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
