@@ -5,9 +5,30 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T16:27:27Z",
+"d": "2026-12-08T16:43:02Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-pourquoi-le-rn-ne-censurera-pas-le-gouvernement-20261208_J7RV576I2ZBJZHKZD6F6WG3UZI/",
+"d": "2026-12-08T16:35:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027: LFI et le PS déposent chacun une motion de censure après le recours au 49.3 par Sébastien Lecornu",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parlement/budget-2027-lfi-et-le-ps-deposent-chacun-une-motion-de-censure-apres-le-recours-au-49-3-par-sebastien-lecornu_AN-202612080642.html",
+"d": "2026-12-08T16:30:18Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
 ]
 },
 {
@@ -115,7 +136,7 @@
 "t": "Raphaël Glucksmann : on a analysé trois moments marquants de son discours à La Villette",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/08/raphael-glucksmann-on-a-analyse-trois-moments-marquants-de-son-discours-a-la-villette_6819498_823448.html",
-"d": "2026-12-08T14:58:38Z",
+"d": "2026-12-08T14:58:35Z",
 "qui": [
 "glucksmann"
 ]
@@ -1851,24 +1872,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Présidentielle 2027:  \"Faire barrage est malsain\", estime Natacha Polony, candidate à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-faire-barrage-est-malsain-estime-natacha-polony-candidate-a-la-presidentielle_VN-202612060359.html",
-"d": "2026-12-06T17:29:42Z",
-"qui": [
-"polony"
-]
-},
-{
-"t": "Natacha Polony, candidate à la présidentielle: \"Quand j'ai appris que [Pierre-Édouard Stérin] devait racheter le magazine Marianne, j'ai annoncé que je m'en allais\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-la-presidentielle-quand-j-ai-appris-que-pierre-edouard-sterin-devait-racheter-le-magazine-marianne-j-ai-annonce-que-je-m-en-allais_VN-202612060356.html",
-"d": "2026-12-06T17:28:11Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1885,5 +1888,5 @@
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-08T16:30:34Z"
+"maj": "2026-12-08T16:45:29Z"
 }
