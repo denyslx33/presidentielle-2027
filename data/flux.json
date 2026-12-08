@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : quatre questions sur l’abattement fiscal des retraités au cœur des tractations entre le gouvernement et le RN",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-quatre-questions-sur-labattement-fiscal-des-retraites-au-cur-des-tractations-entre-le-gouvernement-et-le-rn-16ec5f10-f2e3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T12:13:07Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-08T12:05:09Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Bruno Retailleau réitère son appel à une primaire de la droite, « sinon c’est l’élimination »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
@@ -26,6 +46,19 @@
 "d": "2026-12-08T12:00:00Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+"d": "2026-12-08T11:46:45Z",
+"qui": [
+"lisnard",
+"philippe"
+],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -128,16 +161,6 @@
 "d": "2026-12-08T08:48:16Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Budget 2027: Sébastien Chenu affirme que le RN n'a \"pas pris de décision\" sur une potentielle censure du gouvernement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-"d": "2026-12-08T08:45:32Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1842,39 +1865,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Mon ennemi, c'est le capitalisme algorithmique\", assure Raphaël Glucksmann, candidat PS-Place publique à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mon-ennemi-c-est-le-capitalisme-algorithmique-assure-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060317.html",
-"d": "2026-12-06T15:56:25Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"J'assumerai le bras de fer avec Pékin\", lance Raphaël Glucksmann, candidat PS-Place publique à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-assumerai-le-bras-de-fer-avec-pekin-lance-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060318.html",
-"d": "2026-12-06T15:55:56Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 48,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 1,
+"BFMTV": 17,
+"France 24": 8,
 "La Croix": 17,
 "LCP": 42,
 "RFI": 6
 },
-"maj": "2026-12-08T12:00:30Z"
+"maj": "2026-12-08T12:15:30Z"
 }
