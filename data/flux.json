@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-08T20:36:03Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "Budget 2027: après le déclenchement du 49.3, Marine Le Pen annonce \"déposer deux amendements dès demain matin\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-2027-apres-le-declenchement-du-49-3-marine-le-pen-annonce-deposer-deux-amendements-des-demain-matin_VN-202612080869.html",
+"d": "2026-12-08T20:33:20Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Le Pen veut « interdire les frais abusifs » et rémunérer les comptes, les banques lui répondent",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268754-20261208-presidentielle-2027-pen-veut-interdire-frais-abusifs-remunerer-comptes-banques-repondent?at_medium=display&at_campaign=149",
@@ -134,17 +154,6 @@
 "u": "https://www.ouest-france.fr/bretagne/nivillac-56130/je-choisis-de-ne-pas-donner-ma-signature-ce-maire-du-morbihan-annonce-quil-ne-parrainera-aucun-candidat-a-la-presidentielle-2027-d48d0b12-f317-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-08T17:04:25Z",
 "qui": []
-},
-{
-"t": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T16:47:53Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
 },
 {
 "t": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
@@ -1847,17 +1856,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-06T19:15:42Z",
-"qui": [
-"glucksmann",
-"lisnard",
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1867,12 +1865,12 @@
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
-"Ouest-France": 0,
-"BFMTV": 9,
+"Ouest-France": 1,
+"BFMTV": 10,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-08T20:00:30Z"
+"maj": "2026-12-08T20:37:14Z"
 }
