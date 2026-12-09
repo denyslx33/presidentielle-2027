@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T08:00:37Z",
+"d": "2026-12-09T08:15:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T08:00:37Z",
+"d": "2026-12-09T08:15:32Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,71 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T08:00:37Z",
+"d": "2026-12-09T08:15:32Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-09T08:13:32Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
+"d": "2026-12-09T08:05:10Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Édouard Philippe assume \"totalement\" son bilan lorsqu'il était Premier ministre d'Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+"d": "2026-12-09T08:04:47Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Pour financer sa campagne présidentielle, Édouard Philippe, candidat Horizons, assure \"pour l'instant\" avoir seulement utilisé \"les dons faits au parti\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-financer-sa-campagne-presidentielle-edouard-philippe-candidat-horizons-assure-pour-l-instant-avoir-seulement-utilise-les-dons-faits-au-parti_VN-202612090292.html",
+"d": "2026-12-09T08:02:46Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027: \"Les extrêmes sont mes deux adversaires\", estime Édouard Philippe, candidat Horizons",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-extremes-sont-mes-deux-adversaires-estime-edouard-philippe-candidat-horizons_VN-202612090288.html",
+"d": "2026-12-09T08:00:52Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Déficit de la France: \"Que peut faire le gouvernement? Pas grand-chose\", dépeint Édouard Philippe, candidat Horizons, qui l'explique par une absence de majorité",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-deficit-de-la-france-que-peut-faire-le-gouvernement-pas-grand-chose-depeint-edouard-philippe-candidat-horizons-qui-l-explique-par-une-absence-de-majorite_VN-202612090286.html",
+"d": "2026-12-09T07:58:41Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Pour \"remettre de l'ordre\", Édouard Philippe, candidat Horizons à la présidentielle, veut utiliser les ordonnances pour \"intervenir rapidement\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-pour-remettre-de-l-ordre-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-utiliser-les-ordonnances-pour-intervenir-rapidement_VN-202612090282.html",
+"d": "2026-12-09T07:56:35Z",
 "qui": [
 "philippe"
 ]
@@ -33,15 +97,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-veut-modifier-la-constitution-pour-faciliter-la-tenue-de-question-aux-francais-chaque-annee_VN-202612090271.html",
 "d": "2026-12-09T07:52:52Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Édouard Philippe assume \"totalement\" son bilan lorsqu'il était Premier ministre d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T07:51:24Z",
 "qui": [
 "philippe"
 ]
@@ -198,15 +253,6 @@
 "d": "2026-12-09T05:56:14Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -369,16 +415,6 @@
 "u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
 "d": "2026-12-08T21:55:05Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
-"d": "2026-12-08T21:21:48Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -1820,41 +1856,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T07:12:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Toute l’info en 2 minutes : Glucksmann en reconquête, Bolloré jugé et le mystère du vol MH370",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/societe/4268328-20261207-toute-info-2-minutes-glucksmann-reconquete-bollore-juge-mystere-vol-mh370?at_medium=display&at_campaign=149",
-"d": "2026-12-07T06:56:05Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : le clivage de genre se déplace du RN vers la gauche radicale",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-le-clivage-de-genre-se-deplace-du-rn-vers-la-gauche-radicale_6819079_823448.html",
-"d": "2026-12-07T06:41:15Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Lecornu « lucide » sur sa situation précaire, Hollande ne votera pas la censure",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
-"d": "2026-12-07T06:36:47Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1865,11 +1866,11 @@
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 24,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T08:00:37Z"
+"maj": "2026-12-09T08:15:32Z"
 }
