@@ -988,6 +988,42 @@
    "url": null,
    "source": "Programme TV",
    "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "23h",
+   "type": "emission",
+   "titre": "Élection de miss France : Miss France 2027",
+   "lieu": null,
+   "chaine": "TF1",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "heure": "16h55",
+   "type": "emission",
+   "titre": "C pas si loin : Les candidats à la présidentielle et leurs déplacements en Outre-mer",
+   "lieu": null,
+   "chaine": "France 5",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "23h01",
+   "type": "emission",
+   "titre": "Primaires, une machine à perdre?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
