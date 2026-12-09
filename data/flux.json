@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_VN-202612090085.html",
+"d": "2026-12-09T05:07:36Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-la-motion-de-censure-divise-les-deputes-ps-et-cree-des-tensions-avec-raphael-glucksmann_6819726_823448.html",
@@ -63,16 +73,6 @@
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-12-08T22:08:56Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_AD-202612080917.html",
-"d": "2026-12-08T22:08:55Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -1868,11 +1868,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 9,
 "La Croix": 16,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T05:00:41Z"
+"maj": "2026-12-09T05:11:42Z"
 }
