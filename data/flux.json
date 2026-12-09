@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T20:37:35Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
@@ -1806,15 +1816,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "BFM TV dément les rumeurs et continuera à inviter LFI sur son antenne malgré les critiques de Jean-Luc Mélenchon contre Rodolphe Saadé",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfm-tv-bannit-lfi-de-lantenne-jusqua-nouvel-ordre-apres-les-critiques-de-jean-luc-melenchon-contre-rodolphe-saade-lors-dun-meeting-ec1189d4-f254-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T18:49:43Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1831,5 +1832,5 @@
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T20:30:30Z"
+"maj": "2026-12-09T21:00:30Z"
 }
