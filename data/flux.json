@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027: \"On n'est pas du tout au niveau\", estime Guillaume Roubaud-Quashie (PCF)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-2027-on-n-est-pas-du-tout-au-niveau-estime-guillaume-roubaud-quashie-pcf_VN-202612090662.html",
+"d": "2026-12-09T16:26:47Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
+"t": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
+"d": "2026-12-09T16:14:36Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
@@ -256,6 +276,16 @@
 "d": "2026-12-09T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Les Français trancheront », face à « la percée » de David Lisnard, Édouard Philippe persiste et signe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-francais-trancheront-face-a-la-percee-de-david-lisnard-edouard-philippe-persiste-et-signe-09-12-2026-QLU7CILKZ5DXTF72XUHDWYCIGQ.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"lisnard",
+"philippe"
 ]
 },
 {
@@ -1792,34 +1822,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "INTERVIEW. \"Beaucoup de choses vont encore se passer\" : face à Jean-Luc Mélenchon, Raphaël Glucksmann peut-il encore inverser la tendance ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/interview-beaucoup-de-choses-vont-encore-se-passer-face-a-jean-luc-melenchon-raphael-glucksmann-peut-il-encore-inverser-la-tendance_8318070.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T13:14:02Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T13:05:40Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: \"Si on doit avoir l'unité autour d'un candidat, il faut que ce soit après un débat programmatique\", demande Julien Aubert, vice-président des Républicains et soutien de Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-si-on-doit-avoir-l-unite-autour-d-un-candidat-il-faut-que-ce-soit-apres-un-debat-programmatique-demande-julien-aubert-vice-president-des-republicains-et-soutien-de-bruno-retailleau_VN-202612070499.html",
-"d": "2026-12-07T13:00:44Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1827,14 +1829,14 @@
 "franceinfo": 9,
 "Libération": 20,
 "Le Figaro": 5,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 5
 },
-"maj": "2026-12-09T16:00:34Z"
+"maj": "2026-12-09T16:30:32Z"
 }
