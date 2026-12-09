@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
+"d": "2026-12-09T15:28:59Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T15:17:21Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Macron et le gouvernement ouvrent la voie à une modification des dates du scrutin",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin?at_medium=display&at_campaign=149",
@@ -9,11 +25,15 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T15:08:58Z",
-"qui": []
+"t": "L’ex-LFI Thomas Guénolé lance une formation à la désobéissance civile en cas de victoire du RN à la présidentielle",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/l-ex-lfi-thomas-guenole-lance-une-formation-a-la-desobeissance-civile-en-cas-de-victoire-du-rn-a-la-presidentielle-20261209",
+"d": "2026-12-09T15:01:28Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
@@ -22,15 +42,6 @@
 "d": "2026-12-09T14:41:54Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-"d": "2026-12-09T14:22:56Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -221,6 +232,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : David Lisnard promet de « continuer à déranger le petit microcosme politique »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-promet-de-continuer-a-deranger-le-petit-microcosme-politique-09-12-2026-PST4BZ7KVRCNNI54FCWGSSJB3Q.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -380,6 +400,17 @@
 "u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
 "d": "2026-12-09T08:46:53Z",
 "qui": []
+},
+{
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
 },
 {
 "t": "Edouard Philippe",
@@ -1791,47 +1822,21 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
-"d": "2026-12-07T12:27:18Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : La presse \"n'a pas de totem d'immunité\", affirme Marine Le Pen après ses propos visant Mediapart",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T12:20:05Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "ÉDITO. Présidentielle 2027 : tous gaullistes, ou presque",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T12:05:56Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 9,
 "Libération": 21,
 "Le Figaro": 5,
-"Le Parisien": 54,
+"Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"BFMTV": 12,
+"France 24": 8,
 "La Croix": 18,
 "LCP": 37,
-"RFI": 6
+"RFI": 5
 },
-"maj": "2026-12-09T15:15:30Z"
+"maj": "2026-12-09T15:30:30Z"
 }
