@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T13:52:58Z",
+"d": "2026-12-09T14:03:49Z",
 "qui": [
 "retailleau"
 ]
@@ -179,6 +179,16 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : deepfakes et faux scandales, comment Moscou tente de saboter la campagne de Philippe, Attal et Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/attal-philippe-glucksmann-des-campagnes-de-desinformation-russe-tentent-de-denigrer-les-candidats-pro-ukraine-selon-une-etude-09-12-2026-EHRF6GD4SJHFZO4SVRB5J2IRJY.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -247,15 +257,6 @@
 "d": "2026-12-09T10:29:25Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-09T10:19:43Z",
-"qui": [
 "lepen"
 ]
 },
@@ -578,6 +579,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
@@ -664,6 +674,16 @@
 "d": "2026-12-09T05:20:19Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_VN-202612090085.html",
+"d": "2026-12-09T05:07:36Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1801,25 +1821,6 @@
 "u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-07T12:05:56Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : « Pas un journal ne fermera » s'il est élu, lance Jean-Luc Mélenchon",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php",
-"d": "2026-12-07T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen « sur un pied d’égalité »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-07-12-2026-UGPLMKBBLNDSJJQ3JU7NXJ4HDM.php",
-"d": "2026-12-07T12:00:00Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1827,14 +1828,14 @@
 "franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 5,
-"Le Parisien": 54,
+"Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 23,
 "France 24": 10,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T14:00:34Z"
+"maj": "2026-12-09T14:15:36Z"
 }
