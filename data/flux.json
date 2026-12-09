@@ -2,13 +2,18 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
+"t": "Présidentielle 2027 : Macron et le gouvernement ouvrent la voie à une modification des dates du scrutin",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin?at_medium=display&at_campaign=149",
+"d": "2026-12-09T15:13:36Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T14:44:21Z",
-"qui": [
-"retailleau"
-]
+"d": "2026-12-09T15:08:58Z",
+"qui": []
 },
 {
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
@@ -207,6 +212,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Bruno Retailleau ne remettra pas en cause la reconnaissance de l’État palestinien s’il est élu président",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-ne-remettra-pas-en-cause-la-reconnaissance-de-letat-palestinien-sil-est-elu-president-09-12-2026-Z7I66I7ERBDILBMHEVKNZIRMOY.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -366,17 +380,6 @@
 "u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
 "d": "2026-12-09T08:46:53Z",
 "qui": []
-},
-{
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
 },
 {
 "t": "Edouard Philippe",
@@ -1814,31 +1817,21 @@
 "u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-07T12:05:56Z",
 "qui": []
-},
-{
-"t": "Budget 2027 : Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/budget-2027-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement-07-12-2026-DLJHWXZY25BEDCCNWYNIEOGA24.php",
-"d": "2026-12-07T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 9,
-"Libération": 22,
+"Libération": 21,
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 15,
-"France 24": 9,
+"BFMTV": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 37,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-09T15:00:32Z"
+"maj": "2026-12-09T15:15:30Z"
 }
