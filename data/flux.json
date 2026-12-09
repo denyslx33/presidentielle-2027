@@ -2,21 +2,21 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+"d": "2026-12-09T14:30:46Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
 "d": "2026-12-09T14:22:56Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T14:19:10Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -688,11 +688,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Macron demande au gouvernement de « nouvelles consultations » sur les dates de l'élection...",
+"t": "EN DIRECT Présidentielle 2027 : « Toc-toc, qui c'est qui arrive ? C'est nous ! », se réjouit David Lisnard...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268790-20261209-direct-presidentielle-2027-marine-pen-fait-monter-encheres-censurer-lecornu?at_medium=display&at_campaign=149",
 "d": "2026-12-09T04:58:10Z",
-"qui": []
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
@@ -1832,11 +1834,11 @@
 "Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 17,
 "France 24": 9,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T14:30:30Z"
+"maj": "2026-12-09T14:36:46Z"
 }
