@@ -4,6 +4,17 @@
   {
    "date": "2026-12-09",
    "qui": [
+    "philippe"
+   ],
+   "texte": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
     "lepen"
    ],
    "texte": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités et fait monter les enchères",
@@ -550,16 +561,6 @@
    "texte": "Jean-Luc Mélenchon appelle LFI à « impérativement élargir » sa base électorale et plaide pour le droit de vote à 16 ans.",
    "source": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4268010-20261205-direct-presidentielle-2027-philippe-doit-defendre-themes-droite-sociale-selon-darmanin"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "villepin",
-    "lisnard"
-   ],
-   "texte": "Dominique de Villepin accuse David Lisnard de vouloir « démanteler l'État » et d'être à la tête d'un « mouvement ultralibéral ». Le maire de Cannes lui répond.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html"
   }
  ]
 }
