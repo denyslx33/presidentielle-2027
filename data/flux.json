@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T10:54:15Z",
+"d": "2026-12-09T11:00:31Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T10:54:15Z",
+"d": "2026-12-09T11:00:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,14 +23,14 @@
 "t": "DIRECT. Présidentielle 2027 : Emmanuel Macron demande à Laurent Nuñez de « nouvelles consultations » sur les dates de l'élection",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T10:54:15Z",
+"d": "2026-12-09T11:00:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-teddy-riner-louise-montangon-qui-sont-les-politiques-les-plus-recherches-sur-google-cette-annee-09-12-2026-DXUIBF3PSJBNTPJAOYUIXAOHPY.php",
-"d": "2026-12-09T10:54:15Z",
+"d": "2026-12-09T11:00:31Z",
 "qui": [
 "lisnard",
 "riner"
@@ -40,16 +40,28 @@
 "t": "« Ça n’a pas non plus bouleversé ma vie » : l’étonnant cadeau de Sharon Stone à David Lisnard, lorsqu’il était à la tête du Palais des Festivals",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/cinema/ca-na-pas-non-plus-bouleverse-ma-vie-letonnant-cadeau-de-sharon-stone-a-david-lisnard-lorsquil-etait-a-la-tete-du-palais-des-festivals-09-12-2026-62DPEPTYIVD2NFFSJPCMAB3TYE.php",
-"d": "2026-12-09T10:54:15Z",
+"d": "2026-12-09T11:00:31Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-les-socialistes-sont-a-nouveau-tenus-par-la-france-insoumise-estime-gabriel-attal-09-12-2026-UZCDU777IFBFVLUQK2OX5HOMSE.php",
+"d": "2026-12-09T11:00:31Z",
+"qui": [
+"attal"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de \"nouvelles consultations\" sur les dates de l'élection, actuellement fixées au 18 avril et au 2 mai",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T10:51:02Z",
+"d": "2026-12-09T10:56:03Z",
 "qui": []
 },
 {
@@ -1815,15 +1827,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Le RN dévoile comment Le Pen désobéira au Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/le-rn-devoile-comment-le-pen-desobeira-au-conseil-constitutionnel-20261207_2ETLYEWG3FFCPNAXUY6NPX3LOI/",
-"d": "2026-12-07T10:32:25Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1840,5 +1843,5 @@
 "LCP": 38,
 "RFI": 7
 },
-"maj": "2026-12-09T10:54:15Z"
+"maj": "2026-12-09T11:00:31Z"
 }
