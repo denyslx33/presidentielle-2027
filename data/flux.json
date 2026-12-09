@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T13:42:51Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
@@ -17,15 +26,6 @@
 "d": "2026-12-09T13:26:36Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T13:26:35Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -107,12 +107,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Bruno Retailleau ne remettra pas en cause la reconnaissance de la Palestine s’il est élu",
+"t": "DIRECT. Présidentielle 2027 : LFI a récolté plus de 1,2 million d’euros de dons pour la campagne de Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
 "d": "2026-12-09T12:00:00Z",
 "qui": [
-"retailleau"
+"melenchon"
 ]
 },
 {
@@ -1824,17 +1824,17 @@
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
+"franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 18,
 "France 24": 10,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T13:30:29Z"
+"maj": "2026-12-09T13:45:30Z"
 }
