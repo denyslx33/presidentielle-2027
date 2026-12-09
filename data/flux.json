@@ -5,9 +5,37 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T06:00:31Z",
+"d": "2026-12-09T06:15:30Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
+"d": "2026-12-09T06:15:30Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T06:07:34Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : haro sur le couple franco-allemand, trop « romantique » pour Marine Le Pen et Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html",
+"d": "2026-12-09T06:06:03Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -17,15 +45,6 @@
 "d": "2026-12-09T06:00:00Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T05:57:30Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1831,40 +1850,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
-"d": "2026-12-06T22:59:04Z",
-"qui": [
-"polony"
-]
-},
-{
-"t": "Fin du 49.3 avec Raphaël Glucksmann : \"C'est une erreur, il doit exister\", estime Patrick Vignal, conseiller politique de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html",
-"d": "2026-12-06T22:57:22Z",
-"qui": [
-"attal",
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 11,
-"Libération": 24,
+"Libération": 23,
 "Le Figaro": 5,
-"Le Parisien": 52,
+"Le Parisien": 53,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 10,
-"France 24": 9,
+"France 24": 8,
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T06:00:31Z"
+"maj": "2026-12-09T06:15:30Z"
 }
