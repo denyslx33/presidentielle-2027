@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-09T15:54:23Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Bruno Retailleau critique la reconnaissance de l'État de Palestine par Emmanuel Macron mais \"ne reviendra pas\" dessus s'il est élu président",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
+"d": "2026-12-09T15:54:23Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
@@ -18,7 +36,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Macron et le gouvernement ouvrent la voie à une modification des dates du scrutin",
+"t": "Présidentielle 2027 : Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin?at_medium=display&at_campaign=149",
 "d": "2026-12-09T15:13:36Z",
@@ -675,15 +693,6 @@
 "d": "2026-12-09T05:56:14Z",
 "qui": [
 "arthaud"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1811,17 +1820,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Glucksmann se défend de mettre Mélenchon et Le Pen «sur un pied d’égalité»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-20261207_IFIUIE366JHMRFVGOA6IMQIQWA/",
-"d": "2026-12-07T12:49:26Z",
-"qui": [
-"glucksmann",
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1832,11 +1830,11 @@
 "Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 10,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 5
 },
-"maj": "2026-12-09T15:45:38Z"
+"maj": "2026-12-09T16:00:34Z"
 }
