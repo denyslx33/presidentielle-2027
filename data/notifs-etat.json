@@ -104,8 +104,8 @@
 },
 "lisnard": {
 "d": "2026-12-09",
-"n": 2,
-"t": "2026-12-09T13:38+01:00",
+"n": 3,
+"t": "2026-12-09T19:45+01:00",
 "w": [
 [
 "depasse",
@@ -118,6 +118,14 @@
 "festival",
 "retire",
 "ville"
+],
+[
+"etude",
+"mecanique",
+"percee",
+"reseaux",
+"revele",
+"sociaux"
 ]
 ]
 },
