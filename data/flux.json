@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T14:44:21Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T14:30:46Z",
+"d": "2026-12-09T14:41:54Z",
 "qui": [
 "lepen"
 ]
@@ -17,15 +26,6 @@
 "d": "2026-12-09T14:22:56Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T14:03:49Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1834,11 +1834,11 @@
 "Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T14:36:46Z"
+"maj": "2026-12-09T14:45:29Z"
 }
