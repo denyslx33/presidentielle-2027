@@ -465,6 +465,13 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : Marine Le Pen a « abandonné l’idée » d’apprendre l’anglais et parlera français si elle est élue",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-abandonne-lidee-dapprendre-langlais-et-parlera-francais-si-elle-est-elue-09-12-2026-GKLL3YGQ25EO3ANVESMK6LCQBM.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": []
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -1807,15 +1814,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : le président ukrainien Volodymyr Zelensky se dit « inquiet » d’une possible victoire de Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-president-ukrainien-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-a092d708-f26b-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T18:50:54Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1826,11 +1824,11 @@
 "Le Parisien": 56,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 10,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T21:00:30Z"
+"maj": "2026-12-09T21:11:36Z"
 }
