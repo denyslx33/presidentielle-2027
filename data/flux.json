@@ -432,6 +432,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027: Yaël Braun-Pivet assure qu’il n’« est pas impossible » qu’elle soit candidate, mais que « ce n’est pas d’actualité »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-yael-braun-pivet-assure-quil-n-est-pas-impossible-quelle-soit-candidate-mais-que-ce-nest-pas-dactualite-09-12-2026-W2L64UWEDBF6XDHV4CYZCSRMSU.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": []
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -1810,18 +1817,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Julien Odoul, député RN, estime que Jean-Luc Mélenchon \"a fait de la violence un mode d'action politique\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-julien-odoul-depute-rn-estime-que-jean-luc-melenchon-a-fait-de-la-violence-un-mode-d-action-politique_VN-202612070790.html",
-"d": "2026-12-07T18:37:03Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1838,5 +1833,5 @@
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T19:30:30Z"
+"maj": "2026-12-09T19:45:35Z"
 }
