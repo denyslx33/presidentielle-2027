@@ -600,17 +600,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -1817,6 +1806,13 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle : la radicalité n’est ni l’extrémisme ni l’autoritarisme, aux candidats de s’en rendre compte",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/la-radicalite-nest-ni-lextremisme-ni-lautoritarisme-aux-candidats-de-sen-rendre-compte-20261207_HSMIKMWYOVHB5BCTEHWOV4SECU/",
+"d": "2026-12-07T18:34:19Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1828,10 +1824,10 @@
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 11,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T19:56:36Z"
+"maj": "2026-12-09T20:00:29Z"
 }
