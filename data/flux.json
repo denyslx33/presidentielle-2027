@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin ; Lisnard promet de « déranger »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
+"d": "2026-12-09T17:06:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
@@ -61,15 +70,6 @@
 "d": "2026-12-09T15:54:23Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-"d": "2026-12-09T15:28:59Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -311,6 +311,13 @@
 "lisnard",
 "philippe"
 ]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de deux millions de signatures",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-toujours-pour-le-referendum-dinitiative-populaire-mais-a-partir-de-deux-millions-de-signatures-09-12-2026-57BDOF5L5JCUJGDZRCYCI5LJWQ.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": []
 },
 {
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
@@ -1812,13 +1819,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T14:53:25Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1830,10 +1830,10 @@
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 11,
-"France 24": 8,
+"France 24": 7,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 6
 },
-"maj": "2026-12-09T17:00:30Z"
+"maj": "2026-12-09T17:15:31Z"
 }
