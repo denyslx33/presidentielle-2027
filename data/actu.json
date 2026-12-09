@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "items": [
+  {
+   "date": "2026-12-09",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités et fait monter les enchères",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-08",
    "qui": [
@@ -549,15 +560,6 @@
    "texte": "Dominique de Villepin accuse David Lisnard de vouloir « démanteler l'État » et d'être à la tête d'un « mouvement ultralibéral ». Le maire de Cannes lui répond.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-accuse-david-lisnard-de-vouloir-demanteler-l-etat-et-d-etre-a-la-tete-d-un-mouvement-ultraliberal_8316243.html"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Après les révélations du Figaro sur la mort de Quentin Deranque, David Lisnard réclame lui aussi la démission du député LFI Raphaël Arnault.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
   }
  ]
 }
