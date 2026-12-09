@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T08:30:32Z",
+"d": "2026-12-09T08:45:31Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T08:30:32Z",
+"d": "2026-12-09T08:45:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,9 +23,48 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T08:30:32Z",
+"d": "2026-12-09T08:45:31Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T08:41:12Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Épisode 4: Jean-Luc Mélenchon",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261209-%C3%A9pisode-4-jean-luc-m%C3%A9lenchon",
+"d": "2026-12-09T08:40:34Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Budget, retraites, crise des lycéens, présidentielle... Le \"8h30 franceinfo\" de Gabriel Attal",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T08:35:35Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités, le gouvernement maintient son amendement",
+"s": "Libération",
+"u": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
+"d": "2026-12-09T08:35:00Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -36,18 +75,6 @@
 "qui": [
 "lisnard",
 "riner"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T08:26:02Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -223,21 +250,11 @@
 ]
 },
 {
-"t": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités et fait monter les enchères",
-"s": "Libération",
-"u": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
-"d": "2026-12-09T06:41:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : haro sur le couple franco-allemand, trop « romantique » pour Marine Le Pen et Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : haro sur le couple franco-allemand, trop « romantique » pour Marine Le Pen et Jean-Luc Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html",
-"d": "2026-12-09T06:06:03Z",
+"d": "2026-12-09T06:06:02Z",
 "qui": [
-"lepen",
 "melenchon"
 ]
 },
@@ -1842,39 +1859,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Budget 2027: en raison \"de ponctions supplémentaires\" sur les retraités, \"nous voterons une motion de censure\", affirme Fabien Roussel, candidat PCF à l’élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-en-raison-de-ponctions-supplementaires-sur-les-retraites-nous-voterons-une-motion-de-censure-affirme-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070261.html",
-"d": "2026-12-07T07:45:53Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Énergie: Fabien Roussel, candidat PCF à la présidentielle, s’engage “à maintenir les investissements prévus pour la production de nouvelles centrales nucléaires”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-energie-fabien-roussel-candidat-pcf-a-la-presidentielle-s-engage-a-maintenir-les-investissements-prevus-pour-la-production-de-nouvelles-centrales-nucleaires_VN-202612070258.html",
-"d": "2026-12-07T07:44:02Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 24,
-"France 24": "erreur: HTTPError",
+"BFMTV": 23,
+"France 24": 8,
 "La Croix": 17,
 "LCP": 38,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-09T08:30:32Z"
+"maj": "2026-12-09T08:45:31Z"
 }
