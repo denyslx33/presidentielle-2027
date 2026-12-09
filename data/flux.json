@@ -5,10 +5,17 @@
 "t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T12:39:52Z",
+"d": "2026-12-09T12:54:39Z",
 "qui": [
 "retailleau"
 ]
+},
+{
+"t": "Élection présidentielle 2027 : « Nouvelles consultations », arguments, calendrier… Cinq questions sur le débat autour des dates du scrutin",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-09T12:51:07Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen favorable au retour du septennat et à la non-limitation du nombre de mandats",
@@ -18,10 +25,19 @@
 "qui": []
 },
 {
+"t": "Marine Le Pen souhaite imposer \"la gratuité des services bancaires essentiels\": Jean-René Cazeneuve, député Ensemble pour la République, fustige une \"promesse démagogique\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-marine-le-pen-souhaite-imposer-la-gratuite-des-services-bancaires-essentiels-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-fustige-une-promesse-demagogique_VN-202612090486.html",
+"d": "2026-12-09T12:31:58Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html",
-"d": "2026-12-09T12:27:09Z",
+"d": "2026-12-09T12:27:07Z",
 "qui": [
 "retailleau"
 ]
@@ -1805,26 +1821,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester  Mélenchon  est un programme\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/mathilde-panot-raphael-glucksmann-doit-arreter-de-penser-que-detester-melenchon-est-un-programme_8318253.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T11:27:35Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse",
-"d": "2026-12-07T11:27:32Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1834,12 +1830,12 @@
 "Le Figaro": 5,
 "Le Parisien": 53,
 "20 Minutes": 12,
-"Ouest-France": 0,
-"BFMTV": 18,
+"Ouest-France": 1,
+"BFMTV": 17,
 "France 24": 10,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T12:45:30Z"
+"maj": "2026-12-09T13:00:31Z"
 }
