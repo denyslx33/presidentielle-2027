@@ -135,8 +135,8 @@
 },
 "glucksmann": {
 "d": "2026-12-09",
-"n": 1,
-"t": "2026-12-09T08:00+01:00",
+"n": 2,
+"t": "2026-12-09T11:54+01:00",
 "w": [
 [
 "budget",
@@ -145,6 +145,16 @@
 "divise",
 "motion",
 "tensions"
+],
+[
+"campagne",
+"censure",
+"faure",
+"finance",
+"parti",
+"position",
+"rappelle",
+"respecter"
 ]
 ]
 },
