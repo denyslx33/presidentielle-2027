@@ -5,9 +5,38 @@
 "t": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T18:07:50Z",
+"d": "2026-12-09T18:16:42Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "«On n’a jamais essayé le RN» : à Carcassonne, malheureusement si",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/editorial/on-na-jamais-essaye-le-rn-a-carcassonne-malheureusement-si-20261209_HIJ2LEWWPVCI5GT5NZIH5SWRIM/",
+"d": "2026-12-09T18:16:27Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "SIGNÉ CONSIGNY - Présidentielle 2027: Gabriel Attal et Édouard Philippe \"n'ont rien à dire\", estime l'avocat et essayiste",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-signe-consigny-presidentielle-2027-gabriel-attal-et-edouard-philippe-n-ont-rien-a-dire-estime-l-avocat-et-essayiste_VN-202612090777.html",
+"d": "2026-12-09T18:11:58Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
+"t": "\"Le 20.27\" - Présidentielle 2027: Édouard Philippe, un candidat déjà KO?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/sondages/video-le-20-27-presidentielle-2027-edouard-philippe-un-candidat-deja-ko_VN-202612090769.html",
+"d": "2026-12-09T18:05:53Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -77,6 +106,16 @@
 "qui": [],
 "camp": [
 "roussel"
+]
+},
+{
+"t": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
+"d": "2026-12-09T16:14:36Z",
+"qui": [],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -219,12 +258,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : LFI a récolté plus de 1,2 million d’euros de dons pour la campagne de Jean-Luc Mélenchon",
+"t": "DIRECT. Présidentielle 2027 : Dominique de Villepin «ne pense pas» que Jean-Luc Mélenchon sera au second tour",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
 "d": "2026-12-09T12:00:00Z",
 "qui": [
-"melenchon"
+"melenchon",
+"villepin"
 ]
 },
 {
@@ -1781,41 +1821,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Le Pen contre les nouveaux vitraux de Notre-Dame… Le résumé de ce lundi 7 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
-"d": "2026-12-07T17:29:59Z",
-"qui": []
-},
-{
-"t": "\"C'est dangereux pour nous\": Volodymyr Zelensky déclare être \"inquiet\" d'une éventuelle victoire de Marine Le Pen à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-dangereux-pour-nous-volodymyr-zelensky-declare-etre-inquiet-d-une-eventuelle-victoire-de-marine-le-pen-a-la-presidentielle_AD-202612070713.html",
-"d": "2026-12-07T17:19:19Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : 8 candidats dévoilent leur regard sur la presse",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-8-candidats-devoilent-leur-regard-sur-la-presse-20261207",
-"d": "2026-12-07T17:02:31Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: «David Lisnard est un danger pour le pays», dénonce le député LFI Bastien Lachaud",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261207-pr%C3%A9sidentielle-2027-david-lisnard-est-un-danger-pour-le-pays-d%C3%A9nonce-le-d%C3%A9put%C3%A9-lfi-bastien-lachaud",
-"d": "2026-12-07T16:18:19Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1823,14 +1828,14 @@
 "franceinfo": 7,
 "Libération": 20,
 "Le Figaro": 5,
-"Le Parisien": 56,
+"Le Parisien": 57,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 10,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 35,
 "RFI": 5
 },
-"maj": "2026-12-09T18:15:36Z"
+"maj": "2026-12-09T18:30:29Z"
 }
