@@ -2,12 +2,22 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : l'entourage de Bruno Retailleau se dit \"satisfait\" que le sujet des dates de l'élection \"soit remis sur la table\" par Emmanuel Macron",
+"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T12:08:48Z",
+"d": "2026-12-09T12:24:07Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "ÉDITO. Quel intérêt pour le RN de ne pas voter la censure ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/edito-quel-interet-pour-le-rn-de-ne-pas-voter-la-censure_8321646.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T12:09:43Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -89,6 +99,15 @@
 "d": "2026-12-09T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : le cinéaste Michel Hazanavicius affirme son soutien à Raphaël Glucksmann, « celui qui nous correspond le plus »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/le-cineaste-michel-hazanavicius-affirme-son-soutien-a-raphael-glucksmann-09-12-2026-RCFX3IIPYNDVDJZPEHTATHRV7U.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -742,16 +761,6 @@
 "d": "2026-12-08T17:39:44Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "LFI veut construire 400 000 logements par an, dont 200 000 logements publics",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/lfi-veut-construire-400-000-logements-par-an-dont-200-000-logements-publics_8296938.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T17:32:30Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1818,15 +1827,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "\"Ça paraît désormais un peu compliqué\": Gabriel Attal juge une primaire difficilement envisageable mais se dit favorable à \"des débats\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-republique-en-marche/ca-parait-desormais-un-peu-complique-gabriel-attal-juge-une-primaire-difficilement-envisageable-mais-se-dit-favorable-a-des-debats_AV-202612070405.html",
-"d": "2026-12-07T10:50:17Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1834,7 +1834,7 @@
 "franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 5,
-"Le Parisien": 52,
+"Le Parisien": 53,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 17,
@@ -1843,5 +1843,5 @@
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T12:15:34Z"
+"maj": "2026-12-09T12:30:32Z"
 }
