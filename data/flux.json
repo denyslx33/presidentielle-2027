@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
+"d": "2026-12-09T23:02:19Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html",
@@ -1805,15 +1814,6 @@
 "u": "https://www.liberation.fr/politique/elections/place-des-journalistes-a-lelysee-audiovisuel-public-influenceurs-les-candidats-a-la-presidentielle-donnent-leur-vision-des-medias-20261207_ZGM2TY3IBVCHVLZUDQUAVNRVXI/",
 "d": "2026-12-07T20:07:05Z",
 "qui": []
-},
-{
-"t": "\"Glucksmann n'est pas parfait sauf qu'à chaque fois qu'on parle de lui, il y a un «mais »\" : Michel Hazanavicius, réalisateur",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/glucksmann-n-est-pas-parfait-sauf-qu-a-chaque-fois-qu-on-parle-de-lui-il-y-a-un-mais-michel-hazanavicius-realisateur_8318814.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T20:00:02Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1830,5 +1830,5 @@
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-09T23:00:36Z"
+"maj": "2026-12-09T23:15:29Z"
 }
