@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
+"d": "2026-12-09T20:07:48Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin… Le résumé de ce mercredi 9 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
+"d": "2026-12-09T20:03:35Z",
+"qui": []
+},
+{
+"t": "Jean-Luc Mélenchon : quel rapport aux médias ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-quel-rapport-aux-medias_8322300.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T20:00:06Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT, budget 2027 : le groupe RN ne votera pas les motions de censure déposées par la gauche",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
@@ -91,15 +116,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin ; Lisnard promet de « déranger »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-"d": "2026-12-09T17:06:35Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1797,27 +1813,11 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "BFMTV n'invitera plus LFI sur ses plateaux \"jusqu'à nouvel ordre\" après des critiques de Jean-Luc Mélenchon contre la chaîne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/bfmtv-n-invitera-plus-lfi-sur-ses-plateaux-jusqu-a-nouvel-ordre-apres-des-critiques-de-jean-luc-melenchon-contre-la-chaine_8318832.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T18:37:27Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : la radicalité n’est ni l’extrémisme ni l’autoritarisme, aux candidats de s’en rendre compte",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/la-radicalite-nest-ni-lextremisme-ni-lautoritarisme-aux-candidats-de-sen-rendre-compte-20261207_HSMIKMWYOVHB5BCTEHWOV4SECU/",
-"d": "2026-12-07T18:34:19Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 6,
+"franceinfo": 5,
 "Libération": 20,
 "Le Figaro": 5,
 "Le Parisien": 56,
@@ -1829,5 +1829,5 @@
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T20:00:29Z"
+"maj": "2026-12-09T20:15:31Z"
 }
