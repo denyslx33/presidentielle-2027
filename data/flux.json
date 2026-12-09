@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, budget 2027 : le groupe RN ne votera pas les motions de censure déposées par la gauche",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
+"d": "2026-12-09T19:19:45Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-bruno-retailleau-droit-dans-ses-bottes-gaulliennes-20261209_TZ2HGLSRUZGNJMWMP4ESIKEWNA/",
@@ -1812,18 +1822,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Propos de Bally Bagayoko sur la \"désobéissance civique\" en cas de victoire du RN: Prisca Thevenot, soutien de Gabriel Attal, l'accuse de vouloir \"faire sécession avec les règles de la République",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-de-bally-bagayoko-sur-la-desobeissance-civique-en-cas-de-victoire-du-rn-prisca-thevenot-soutien-de-gabriel-attal-l-accuse-de-vouloir-faire-secession-avec-les-regles-de-la-republique_VN-202612070789.html",
-"d": "2026-12-07T18:35:23Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1837,8 +1835,8 @@
 "BFMTV": 11,
 "France 24": 7,
 "La Croix": 18,
-"LCP": 35,
+"LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T19:15:35Z"
+"maj": "2026-12-09T19:30:30Z"
 }
