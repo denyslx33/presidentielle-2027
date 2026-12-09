@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "A Marseille, militants identitaires et réseau Stérin nourris par la campagne municipale de l’élu RN Franck Allisio",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/a-marseille-militants-identitaires-et-reseau-sterin-nourris-par-la-campagne-municipale-de-lelu-rn-franck-allisio-20261209_IQZ6BQ5SHZF5PBGSVHJF2JNWJU/",
+"d": "2026-12-09T17:26:13Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin ; Lisnard promet de « déranger »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
@@ -42,16 +52,6 @@
 "qui": [],
 "camp": [
 "roussel"
-]
-},
-{
-"t": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
-"d": "2026-12-09T16:14:36Z",
-"qui": [],
-"camp": [
-"retailleau"
 ]
 },
 {
@@ -1824,16 +1824,16 @@
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 20,
+"Libération": 21,
 "Le Figaro": 5,
 "Le Parisien": 56,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 10,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 6
 },
-"maj": "2026-12-09T17:15:31Z"
+"maj": "2026-12-09T17:30:32Z"
 }
