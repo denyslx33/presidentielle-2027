@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T06:30:32Z",
+"d": "2026-12-09T06:45:30Z",
 "qui": [
 "lisnard"
 ]
@@ -14,16 +14,25 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T06:30:32Z",
+"d": "2026-12-09T06:45:30Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen fait monter les enchères après le 49.3, Édouard Philippe publie un livre",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
+"d": "2026-12-09T06:45:30Z",
+"qui": [
+"philippe"
 ]
 },
 {
 "t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T06:28:14Z",
+"d": "2026-12-09T06:38:13Z",
 "qui": [
 "lepen"
 ]
@@ -1841,15 +1850,6 @@
 "u": "https://www.lemonde.fr/podcasts/article/2026/12/07/presidentielle-2027-les-effets-de-l-emiettement-des-candidatures-et-des-mouvements-sociaux-observes-dans-la-grande-enquete-electorale-du-monde_6819026_5463015.html",
 "d": "2026-12-07T04:00:11Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
-"d": "2026-12-06T23:09:23Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1866,5 +1866,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T06:30:32Z"
+"maj": "2026-12-09T06:45:30Z"
 }
