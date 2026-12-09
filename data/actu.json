@@ -4,6 +4,17 @@
   {
    "date": "2026-12-09",
    "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
     "lisnard"
    ],
    "texte": "David Lisnard retire une aide de la ville de Cannes à un festival de cinéma LGBT+",
@@ -553,18 +564,6 @@
    "texte": "BFMTV interrompt la retransmission du discours de Jean-Luc Mélenchon au Havre après ses attaques contre la chaîne.",
    "source": "Ouest-France",
    "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/bfmtv-interrompt-le-discours-de-jean-luc-melenchon-apres-ses-attaques-contre-la-chaine-a8afe5c0-f0ef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "melenchon",
-    "lepen",
-    "lisnard",
-    "philippe"
-   ],
-   "texte": "En meeting au Havre, Jean-Luc Mélenchon dénonce un « alignement » entre Marine Le Pen et David Lisnard et s'en prend à Édouard Philippe.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/la-france-insoumise/au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard_AP-202612050365.html"
   }
  ]
 }
