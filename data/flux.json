@@ -2,21 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T13:08:08Z",
-"qui": [
-"retailleau"
-]
-},
-{
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T13:03:29Z",
+"d": "2026-12-09T13:28:19Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : Marine Le Pen décidera de censurer ou non le gouvernement quand \"on connaîtra la copie finale\", déclare le député RN Jean-Philippe Tanguy",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T13:26:36Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T13:26:35Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -26,15 +35,6 @@
 "d": "2026-12-09T13:01:35Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. Budget de la Sécurité sociale : Marine Le Pen décidera de censurer ou non le gouvernement quand \"on connaîtra la copie finale\", déclare le député RN Jean-Philippe Tanguy",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T12:55:11Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -107,11 +107,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Emmanuel Macron demande à Laurent Nuñez de « nouvelles consultations » sur les dates de l'élection",
+"t": "DIRECT. Présidentielle 2027 : Bruno Retailleau ne remettra pas en cause la reconnaissance de la Palestine s’il est élu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
 "d": "2026-12-09T12:00:00Z",
-"qui": []
+"qui": [
+"retailleau"
+]
 },
 {
 "t": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
@@ -258,7 +260,7 @@
 ]
 },
 {
-"t": "\"Unique ou non\", le retour du septennat “fait partie des réflexions” de Marine Le Pen en cas d’accession au pouvoir",
+"t": "\"Unique ou non\", le retour du septennat \"fait partie des réflexions\" de Marine Le Pen en cas d’accession au pouvoir",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/unique-ou-non-le-retour-du-septennat-fait-partie-des-reflexions-de-marine-le-pen-en-cas-d-accession-au-pouvoir_AN-202612090389.html",
 "d": "2026-12-09T10:19:43Z",
@@ -343,6 +345,17 @@
 "u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
 "d": "2026-12-09T08:46:53Z",
 "qui": []
+},
+{
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
 },
 {
 "t": "Edouard Philippe",
@@ -1807,16 +1820,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Budget 2027 : Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/budget-2027-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement-07-12-2026-DLJHWXZY25BEDCCNWYNIEOGA24.php",
-"d": "2026-12-07T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1828,10 +1831,10 @@
 "20 Minutes": 12,
 "Ouest-France": 1,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 10,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T13:15:30Z"
+"maj": "2026-12-09T13:30:29Z"
 }
