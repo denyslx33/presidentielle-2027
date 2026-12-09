@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T07:00:05Z",
+"d": "2026-12-09T07:15:37Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T07:00:05Z",
+"d": "2026-12-09T07:15:37Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,7 @@
 "t": "DIRECT. Présidentielle 2027 : Marine Le Pen fait monter les enchères après le 49.3, Édouard Philippe publie un livre",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T07:00:05Z",
+"d": "2026-12-09T07:15:37Z",
 "qui": [
 "philippe"
 ]
@@ -32,7 +32,7 @@
 "t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T06:59:13Z",
+"d": "2026-12-09T07:04:36Z",
 "qui": [
 "lepen"
 ]
@@ -1860,13 +1860,13 @@
 "Libération": 23,
 "Le Figaro": 5,
 "Le Parisien": 53,
-"20 Minutes": 12,
+"20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 15,
-"France 24": 8,
+"France 24": "erreur: HTTPError",
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T07:00:05Z"
+"maj": "2026-12-09T07:15:37Z"
 }
