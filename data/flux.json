@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "L'EFFET GRABLY - Les algorithmes poussent-ils David Lisnard sur les réseaux sociaux?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-les-algorithmes-poussent-ils-david-lisnard-sur-les-reseaux-sociaux_VN-202612090796.html",
+"d": "2026-12-09T18:33:16Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1812,15 +1821,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Nouvelle Énergie, le parti de David Lisnard, accusé de s’inventer des militants par IA",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia?at_medium=display&at_campaign=149",
-"d": "2026-12-07T17:37:14Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1828,14 +1828,14 @@
 "franceinfo": 7,
 "Libération": 20,
 "Le Figaro": 5,
-"Le Parisien": 57,
+"Le Parisien": 56,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 7,
 "La Croix": 18,
 "LCP": 35,
 "RFI": 5
 },
-"maj": "2026-12-09T18:30:29Z"
+"maj": "2026-12-09T18:45:16Z"
 }
