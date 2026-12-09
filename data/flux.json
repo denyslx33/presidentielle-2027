@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
+"d": "2026-12-09T05:45:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : L’ex-LFI Thomas Guénolé forme à la désobéissance civile en cas de victoire de l’extrême droite",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268625-20261209-presidentielle-2027-ex-lfi-thomas-guenole-forme-desobeissance-civile-cas-victoire-extreme-droite?at_medium=display&at_campaign=149",
+"d": "2026-12-09T05:32:36Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
+"d": "2026-12-09T05:30:27Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Édouard Philippe continue d’y croire",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-continue-d-y-croire-20261208",
@@ -19,6 +47,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen fait monter les enchères pour ne pas censurer Lecornu…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268790-20261209-direct-presidentielle-2027-marine-pen-fait-monter-encheres-censurer-lecornu?at_medium=display&at_campaign=149",
+"d": "2026-12-09T04:58:10Z",
+"qui": []
 },
 {
 "t": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
@@ -421,16 +456,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/08/election-presidentielle-2027-aucun-projet-ne-peut-continuer-a-tenir-les-quartiers-populaires-a-distance_6819481_3232.html",
 "d": "2026-12-08T13:00:22Z",
 "qui": []
-},
-{
-"t": "« Le RN est en train de se faire une virginité sur le plan budgétaire »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/08/le-rn-suspecte-de-rester-impregne-d-antisemitisme-et-de-racisme-menace-par-les-affaires-est-en-train-de-se-faire-une-virginite-sur-le-plan-budgetaire_6819479_3232.html",
-"d": "2026-12-08T13:00:03Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Boycott de LFI, interruption du direct et attaques… On vous résume les tensions entre BFMTV et le parti de Jean-Luc Mélenchon en 5 actes",
@@ -1827,46 +1852,15 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
-"d": "2026-12-06T21:37:51Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: dans son premier grand meeting, Raphaël Glucksmann appelle à éviter «un second tour suicidaire» RN-LFI",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-dans-son-premier-grand-meeting-rapha%C3%ABl-glucksmann-appelle-%C3%A0-%C3%A9viter-un-second-tour-suicidaire-rn-lfi",
-"d": "2026-12-06T21:10:44Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: \"Édouard Philippe est au bout de la course\", observe Alain Minc, essayiste et auteur",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-edouard-philippe-est-au-bout-de-la-course-observe-alain-minc-essayiste-et-auteur_VN-202612060425.html",
-"d": "2026-12-06T20:49:37Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 24,
 "Le Figaro": 6,
-"Le Parisien": 51,
-"20 Minutes": 11,
+"Le Parisien": 52,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 11,
 "France 24": 9,
@@ -1874,5 +1868,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T05:30:28Z"
+"maj": "2026-12-09T05:45:29Z"
 }
