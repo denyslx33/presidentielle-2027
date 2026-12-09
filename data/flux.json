@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
+"d": "2026-12-09T16:55:23Z",
+"qui": []
+},
+{
+"t": "\"Face à la coalition du déclin\": la sénatrice RN Edwige Diaz votera contre le projet de budget 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-face-a-la-coalition-du-declin-la-senatrice-rn-edwige-diaz-votera-contre-le-projet-de-budget-2027_VN-202612090673.html",
+"d": "2026-12-09T16:46:07Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Si elle est élue, Marine Le Pen compte bien vivre à l’Élysée, « seule » avec ses chats",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4268971-20261209-presidentielle-2027-si-elue-marine-pen-compte-bien-vivre-elysee-seule-chats?at_medium=display&at_campaign=149",
@@ -1802,24 +1819,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-07T14:53:25Z",
 "qui": []
-},
-{
-"t": "APPEL A TEMOIGNAGES. Présidentielle 2027 : posez vos questions à David Lisnard, invité de \"L'Heure de vérité\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/appel-a-temoignages-presidentielle-2027-posez-vos-questions-a-david-lisnard-invite-de-l-heure-de-verite_8318241.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T14:29:35Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Les drama queens, c'est bon quoi !\" : Marine Le Pen qualifie de \"grotesque\" la polémique qui a suivi ses propos visant Mediapart",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/les-drama-queen-c-est-bon-quoi-marine-le-pen-qualifie-de-grotesque-la-polemique-qui-a-suivi-ses-propos-visant-mediapart_8318295.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T14:25:14Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1828,13 +1827,13 @@
 "Libération": 20,
 "Le Figaro": 5,
 "Le Parisien": 56,
-"20 Minutes": 13,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 11,
 "France 24": 8,
 "La Croix": 18,
 "LCP": 37,
-"RFI": 5
+"RFI": 6
 },
-"maj": "2026-12-09T16:45:31Z"
+"maj": "2026-12-09T17:00:30Z"
 }
