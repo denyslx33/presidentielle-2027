@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T08:45:31Z",
+"d": "2026-12-09T09:00:31Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T08:45:31Z",
+"d": "2026-12-09T09:00:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T08:45:31Z",
+"d": "2026-12-09T09:00:31Z",
 "qui": [
 "philippe"
 ]
@@ -32,12 +32,48 @@
 "t": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T08:41:12Z",
+"d": "2026-12-09T08:56:37Z",
 "qui": [
 "tondelier"
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : à Chartres, les évêques choisissent l’écologie pour lancer leur cycle de réflexion",
+"s": "La Croix",
+"u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
+"d": "2026-12-09T08:46:53Z",
+"qui": []
+},
+{
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-09T08:45:42Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
+"d": "2026-12-09T08:45:41Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -75,15 +111,6 @@
 "qui": [
 "lisnard",
 "riner"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-09T08:13:32Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -360,7 +387,7 @@
 "t": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
-"d": "2026-12-09T05:30:27Z",
+"d": "2026-12-09T05:30:17Z",
 "qui": [
 "melenchon"
 ]
@@ -1826,54 +1853,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "\"Ça me heurte\": Fabien Roussel (PCF) réagit aux propos de Mathilde Panot (LFI) sous-entendant que les jeunes peuvent faire pression sur leurs grands-parents à Noël pour influencer leur vote",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ca-me-heurte-fabien-roussel-pcf-reagit-aux-propos-de-mathilde-panot-lfi-sous-entendant-que-les-jeunes-peuvent-faire-pression-sur-leurs-grands-parents-a-noel-pour-influencer-leur-vote_VN-202612070272.html",
-"d": "2026-12-07T07:53:41Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: “La gauche n’est pas assez forte pour pouvoir l’emporter”, estime Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-la-gauche-n-est-pas-assez-forte-pour-pouvoir-l-emporter-estime-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612070266.html",
-"d": "2026-12-07T07:52:21Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Présidentielle 2027: le maire LFI de Saint-Denis, Bally Bagayoko, qualifie David Lisnard de \"terroriste sur le plan social\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-maire-lfi-de-saint-denis-bally-bagayoko-qualifie-david-lisnard-de-terroriste-sur-le-plan-social_VN-202612070273.html",
-"d": "2026-12-07T07:50:57Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 5,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 23,
-"France 24": 8,
-"La Croix": 17,
+"France 24": 9,
+"La Croix": 18,
 "LCP": 38,
 "RFI": 7
 },
-"maj": "2026-12-09T08:45:31Z"
+"maj": "2026-12-09T09:00:31Z"
 }
