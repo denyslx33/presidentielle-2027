@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html",
+"d": "2026-12-09T22:42:32Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
@@ -564,7 +573,7 @@
 ]
 },
 {
-"t": "\"Unique ou non\", le retour du septennat “fait partie des réflexions” de Marine Le Pen en cas d’accession au pouvoir",
+"t": "\"Unique ou non\", le retour du septennat \"fait partie des réflexions\" de Marine Le Pen en cas d’accession au pouvoir",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/unique-ou-non-le-retour-du-septennat-fait-partie-des-reflexions-de-marine-le-pen-en-cas-d-accession-au-pouvoir_AN-202612090389.html",
 "d": "2026-12-09T10:19:43Z",
@@ -1805,30 +1814,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Fabien Roussel « aurait pu » participer à un banquet du Canon français",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268528-20261207-presidentielle-2027-fabien-roussel-pu-participer-banquet-canon-francais?at_medium=display&at_campaign=149",
-"d": "2026-12-07T19:52:49Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 6,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-09T22:45:29Z"
+"maj": "2026-12-09T23:00:36Z"
 }
