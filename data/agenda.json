@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-09",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -403,17 +403,6 @@
   },
   {
    "date": "2026-12-07",
-   "heure": "9h30",
-   "type": "emission",
-   "titre": "« Les candidats face à la presse présidentielle » : matinée de débats avec les candidats",
-   "lieu": null,
-   "chaine": "LCP et Public Sénat",
-   "qui": [],
-   "url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en",
-   "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/VISUEL%20CP%20GRAND%20ORAL%20APP.jpg?itok=2fKJNumo"
-  },
-  {
-   "date": "2026-12-07",
    "heure": "19h",
    "type": "emission",
    "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
@@ -435,6 +424,17 @@
    "url": null,
    "source": "Programme TV",
    "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "heure": "9h30",
+   "type": "emission",
+   "titre": "« Les candidats face à la presse présidentielle » : matinée de débats avec les candidats",
+   "lieu": null,
+   "chaine": "LCP et Public Sénat",
+   "qui": [],
+   "url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en",
+   "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/VISUEL%20CP%20GRAND%20ORAL%20APP.jpg?itok=2fKJNumo"
   },
   {
    "date": "2026-12-08",
@@ -464,6 +464,32 @@
    "source": "Programme TV",
    "auto": true,
    "image": "https://www.francetvpro.fr/sites/default/files/default_images/FTV_IMAGE_BANDEAU_DEFAUT.png"
+  },
+  {
+   "date": "2026-12-08",
+   "heure": "20h20",
+   "type": "emission",
+   "titre": "La parole est à vous : Raphaël Glucksmann",
+   "lieu": null,
+   "chaine": "France 3",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "heure": "16h55",
+   "type": "emission",
+   "titre": "C pas si loin : Les candidats à la présidentielle et leurs déplacements en Outre-mer",
+   "lieu": null,
+   "chaine": "France 5",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-09",
@@ -547,6 +573,18 @@
    "dep": "82"
   },
   {
+   "date": "2026-12-11",
+   "heure": "21h04",
+   "type": "emission",
+   "titre": "En immersion : La France qui compte",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-12",
    "fin": "2026-12-13",
    "heure": null,
@@ -600,6 +638,30 @@
    "auto": true
   },
   {
+   "date": "2026-12-12",
+   "heure": "21h10",
+   "type": "emission",
+   "titre": "Élection de miss France",
+   "lieu": null,
+   "chaine": "TF1",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "23h",
+   "type": "emission",
+   "titre": "Élection de miss France : Miss France 2027",
+   "lieu": null,
+   "chaine": "TF1",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-13",
    "heure": null,
    "type": "meeting",
@@ -612,6 +674,80 @@
    "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
    "commune": "Le Robert",
    "dep": "972"
+  },
+  {
+   "date": "2026-12-13",
+   "heure": null,
+   "type": "meeting",
+   "titre": "EN DIRECT, présidentielle 2027 : Raphaël Glucksmann tiendra son deuxième meeting de campagne à Toulouse dimanche 31 janvier",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html",
+   "source": "Le Monde",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "10h55",
+   "type": "emission",
+   "titre": "Les Glucksmann, une histoire de famille",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "12h",
+   "type": "emission",
+   "titre": "Nous, les Européens",
+   "lieu": null,
+   "chaine": "France 3",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "12h55",
+   "type": "emission",
+   "titre": "Balladur - Chirac : mensonges et trahisons",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "13h20",
+   "type": "emission",
+   "titre": "Franc-jeu",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-13",
@@ -628,6 +764,66 @@
    "dep": "69",
    "lat": 45.7366,
    "lon": 4.9638
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "15h59",
+   "type": "emission",
+   "titre": "En immersion : La France qui compte",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "18h30",
+   "type": "emission",
+   "titre": "C politique S18",
+   "lieu": null,
+   "chaine": "France 5",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "23h01",
+   "type": "emission",
+   "titre": "Primaires, une machine à perdre?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "9h25",
+   "type": "emission",
+   "titre": "Cap sur l'Elysée : A qui profite la colère ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-14",
@@ -842,188 +1038,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "21h10",
-   "type": "emission",
-   "titre": "Élection de miss France",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "heure": "20h20",
-   "type": "emission",
-   "titre": "La parole est à vous : Raphaël Glucksmann",
-   "lieu": null,
-   "chaine": "France 3",
-   "qui": [
-    "glucksmann"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "heure": "21h04",
-   "type": "emission",
-   "titre": "En immersion : La France qui compte",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "12h",
-   "type": "emission",
-   "titre": "Nous, les Européens",
-   "lieu": null,
-   "chaine": "France 3",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "9h25",
-   "type": "emission",
-   "titre": "Cap sur l'Elysée : A qui profite la colère ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "10h55",
-   "type": "emission",
-   "titre": "Les Glucksmann, une histoire de famille",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "12h55",
-   "type": "emission",
-   "titre": "Balladur - Chirac : mensonges et trahisons",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "13h20",
-   "type": "emission",
-   "titre": "Franc-jeu",
-   "lieu": null,
-   "chaine": "France 2",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "18h30",
-   "type": "emission",
-   "titre": "C politique S18",
-   "lieu": null,
-   "chaine": "France 5",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "15h59",
-   "type": "emission",
-   "titre": "En immersion : La France qui compte",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "23h",
-   "type": "emission",
-   "titre": "Élection de miss France : Miss France 2027",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "heure": "16h55",
-   "type": "emission",
-   "titre": "C pas si loin : Les candidats à la présidentielle et leurs déplacements en Outre-mer",
-   "lieu": null,
-   "chaine": "France 5",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "23h01",
-   "type": "emission",
-   "titre": "Primaires, une machine à perdre?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

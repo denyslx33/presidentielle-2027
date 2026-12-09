@@ -5,9 +5,36 @@
 "t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T12:54:39Z",
+"d": "2026-12-09T13:08:08Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+"d": "2026-12-09T13:03:29Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : Raphaël Glucksmann tiendra son deuxième meeting de campagne à Toulouse dimanche 31 janvier",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html",
+"d": "2026-12-09T13:01:35Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : Marine Le Pen décidera de censurer ou non le gouvernement quand \"on connaîtra la copie finale\", déclare le député RN Jean-Philippe Tanguy",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T12:55:11Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -143,6 +170,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Emmanuel Macron remet sur la table un possible changement des dates",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-remet-sur-la-table-un-possible-changement-des-dates-09-12-2026-7OGJETRRZBEE7IXFGT72V66ZN4.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": []
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -165,15 +199,6 @@
 "d": "2026-12-09T11:33:29Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Budget de la Sécurité sociale : Marine Le Pen décidera de censurer ou non le gouvernement quand \"on connaîtra la copie finale\", déclare le député RN Jean-Philippe Tanguy",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T11:19:01Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -320,17 +345,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -393,15 +407,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Édouard Philippe assume \"totalement\" son bilan lorsqu'il était Premier ministre d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T08:04:47Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1812,15 +1817,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Il vaut mieux un mauvais budget\": Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html",
-"d": "2026-12-07T11:47:59Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1828,14 +1824,14 @@
 "franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 5,
-"Le Parisien": 53,
+"Le Parisien": 54,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 17,
-"France 24": 10,
+"BFMTV": 18,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T13:00:31Z"
+"maj": "2026-12-09T13:15:30Z"
 }
