@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Édouard Philippe continue d’y croire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-continue-d-y-croire-20261208",
+"d": "2026-12-09T05:20:19Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/video-budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_VN-202612090085.html",
@@ -15,7 +24,7 @@
 "t": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-la-motion-de-censure-divise-les-deputes-ps-et-cree-des-tensions-avec-raphael-glucksmann_6819726_823448.html",
-"d": "2026-12-09T04:45:07Z",
+"d": "2026-12-09T04:45:06Z",
 "qui": [
 "glucksmann"
 ]
@@ -1849,15 +1858,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"La nouveauté de David Lisnard, contribue à expliquer cette dynamique\", observe Thibault de Montbrial, président du mouvement Concorde",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nouveaute-de-david-lisnard-contribue-a-expliquer-cette-dynamique-observe-thibault-de-montbrial-president-du-mouvement-concorde_VN-202612060427.html",
-"d": "2026-12-06T20:48:43Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1870,9 +1870,9 @@
 "Ouest-France": 0,
 "BFMTV": 11,
 "France 24": 9,
-"La Croix": 16,
+"La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T05:11:42Z"
+"maj": "2026-12-09T05:30:28Z"
 }
