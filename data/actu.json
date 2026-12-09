@@ -4,6 +4,17 @@
   {
    "date": "2026-12-09",
    "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard retire une aide de la ville de Cannes à un festival de cinéma LGBT+",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/culture/cinema/david-lisnard-retire-une-aide-de-la-ville-de-cannes-a-un-festival-de-cinema-lgbt_8321487.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
     "philippe"
    ],
    "texte": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"",
@@ -554,15 +565,6 @@
    "texte": "En meeting au Havre, Jean-Luc Mélenchon dénonce un « alignement » entre Marine Le Pen et David Lisnard et s'en prend à Édouard Philippe.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/la-france-insoumise/au-havre-jean-luc-melenchon-etrille-edouard-philippe-et-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard_AP-202612050365.html"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Au Havre, Jean-Luc Mélenchon appelle à « tourner la page » du nucléaire et réitère qu'il faut augmenter le Smic et les salaires.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-tourner-la-page-du-nucleaire-pour-jean-luc-melenchon-candidat-lfi-a-l-election-presidentielle_VN-202612050323.html"
   }
  ]
 }
