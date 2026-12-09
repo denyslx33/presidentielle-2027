@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : l'entourage de Bruno Retailleau se dit \"satisfait\" que le sujet des dates de l'élection \"soit remis sur la table\" par Emmanuel Macron",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T12:08:48Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"Pour le contenu de son projet de rupture\": Olivier Galzi, maire DVD d'Avignon explique les raisons de son soutien à David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-le-contenu-de-son-projet-de-rupture-olivier-galzi-maire-dvd-d-avignon-explique-les-raisons-de-son-soutien-a-david-lisnard_VN-202612090467.html",
+"d": "2026-12-09T12:04:20Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
@@ -65,20 +83,20 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon dévoile le montant de sa retraite et se dit prêt à « payer davantage »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-jean-luc-melenchon-devoile-le-montant-de-sa-retraite-et-se-dit-pret-a-payer-davantage-09-12-2026-T7PV2Y7XCJEFRGXBEM7XJR4WDQ.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
 "d": "2026-12-09T11:53:33Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'entourage de Bruno Retailleau se dit \"satisfait\" que le sujet des dates de l'élection \"soit remis sur la table\" par Emmanuel Macron",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T11:50:54Z",
-"qui": [
-"retailleau"
-]
 },
 {
 "t": "Attal appelle à la démission de Raphaël Arnault",
@@ -1809,32 +1827,14 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une \"minorité de blocage\" en Europe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T10:48:25Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. « On aimerait beaucoup qu’elle passe » : Marine Le Pen attendue à Mayotte, « laboratoire de l’immigration »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-on-aimerait-beaucoup-quelle-passe-marine-le-pen-attendue-a-mayotte-laboratoire-de-limmigration-a1edb24c-efd4-11f1-8acf-855600396791?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T10:44:44Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 5,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 17,
@@ -1843,5 +1843,5 @@
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T12:00:33Z"
+"maj": "2026-12-09T12:15:34Z"
 }
