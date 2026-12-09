@@ -2,21 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T14:03:49Z",
+"t": "Présidentielle 2027 : Macron rouvre le débat sur les dates du scrutin ; Lisnard promet de « déranger »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
+"d": "2026-12-09T14:22:56Z",
 "qui": [
-"retailleau"
+"lisnard"
 ]
 },
 {
 "t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T13:28:19Z",
+"d": "2026-12-09T14:19:10Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Mieux vaut tard que jamais\", réagit Bruno Retailleau après l'annonce de nouvelles consultations sur les dates du scrutin",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T14:03:49Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -189,6 +198,15 @@
 ]
 },
 {
+"t": "« Ça ne fonctionne plus » : Marine Tondelier appelle à mettre fin au 49.3 et à la « monarchie présidentielle »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/ca-ne-fonctionne-plus-marine-tondelier-appelle-a-mettre-fin-au-493-et-a-la-monarchie-presidentielle-09-12-2026-GIX7RS2AG5FGTJVZCMMXQHBJ3U.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"tondelier"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -212,13 +230,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron demande de nouvelles consultations sur les dates du scrutin",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-"d": "2026-12-09T11:17:20Z",
-"qui": []
 },
 {
 "t": "Emmanuel Macron demande de \"nouvelles consultations\" sur les dates de l'élection présidentielle",
@@ -264,6 +275,15 @@
 "t": "\"Unique ou non\", le retour du septennat \"fait partie des réflexions\" de Marine Le Pen en cas d’accession au pouvoir",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/unique-ou-non-le-retour-du-septennat-fait-partie-des-reflexions-de-marine-le-pen-en-cas-d-accession-au-pouvoir_AN-202612090389.html",
+"d": "2026-12-09T10:19:43Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-12-09T10:19:43Z",
 "qui": [
 "lepen"
@@ -579,15 +599,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
@@ -674,16 +685,6 @@
 "d": "2026-12-09T05:20:19Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/video-budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_VN-202612090085.html",
-"d": "2026-12-09T05:07:36Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -787,16 +788,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Budget de la Sécurité sociale : \"Le gouvernement ne doit pas croire qu'il a un chèque en blanc\", prévient le député RN Gaëtan Dussausaye",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-gouvernement-ne-doit-pas-croire-qu-il-a-un-cheque-en-blanc-previent-le-depute-rn-gaetan-dussausaye_8320662.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T19:15:34Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1821,21 +1812,31 @@
 "u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-tous-gaullistes-ou-presque_8318316.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-07T12:05:56Z",
 "qui": []
+},
+{
+"t": "Budget 2027 : Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/budget-2027-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement-07-12-2026-DLJHWXZY25BEDCCNWYNIEOGA24.php",
+"d": "2026-12-07T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 55,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 23,
-"France 24": 10,
+"BFMTV": 18,
+"France 24": 9,
 "La Croix": 18,
 "LCP": 37,
 "RFI": 7
 },
-"maj": "2026-12-09T14:15:36Z"
+"maj": "2026-12-09T14:30:30Z"
 }
