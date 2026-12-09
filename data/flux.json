@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard, un libéral sur la ligne de départ de la présidentielle",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/podcasts/article/2026/12/09/david-lisnard-un-liberal-sur-la-ligne-de-depart-de-la-presidentielle_6819718_5463015.html",
+"d": "2026-12-09T04:00:13Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1848,19 +1857,10 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Rencontre entre Marine Le Pen et Giorgia Meloni : \"nous n'attendons pas que nos partenaires soient des clones\", commente la vice-présidente du RN, Edwige Diaz",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/rencontre-entre-marine-le-pen-et-giorgia-meloni-nous-n-attendons-pas-que-nos-partenaires-soient-des-clones-commente-la-vice-presidente-du-rn-edwige-diaz_8317437.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-06T20:13:25Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 11,
 "Libération": 24,
 "Le Figaro": 6,
@@ -1873,5 +1873,5 @@
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T02:45:31Z"
+"maj": "2026-12-09T04:15:29Z"
 }
