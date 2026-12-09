@@ -88,13 +88,20 @@
 },
 "lisnard": {
 "d": "2026-12-09",
-"n": 1,
-"t": "2026-12-09T10:31+01:00",
+"n": 2,
+"t": "2026-12-09T13:38+01:00",
 "w": [
 [
 "depasse",
 "polymarket",
 "premiere"
+],
+[
+"cannes",
+"cinema",
+"festival",
+"retire",
+"ville"
 ]
 ]
 },
