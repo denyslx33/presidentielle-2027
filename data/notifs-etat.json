@@ -69,10 +69,21 @@
 "fav": {
 "lepen": {
 "d": "2026-12-09",
-"n": 1,
-"t": "2026-12-09T08:00+01:00",
+"n": 2,
+"t": "2026-12-09T11:00+01:00",
 "w": [
-[]
+[],
+[
+"coalition",
+"entre",
+"georgia",
+"gouvernementale",
+"italie",
+"malaise",
+"meloni",
+"rapprochement",
+"suscite"
+]
 ]
 },
 "lisnard": {
@@ -185,12 +196,21 @@
 },
 "philippe": {
 "d": "2026-12-09",
-"n": 1,
-"t": "2026-12-09T08:00+01:00",
+"n": 2,
+"t": "2026-12-09T11:00+01:00",
 "w": [
 [
 "continue",
 "croire"
+],
+[
+"horizons",
+"mesure",
+"premiere",
+"president",
+"reforme",
+"retraites",
+"serait"
 ]
 ]
 },
