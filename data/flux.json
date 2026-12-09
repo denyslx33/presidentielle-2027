@@ -472,6 +472,15 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : les comptes Facebook de Jean-Luc Mélenchon épinglés par Mediapart pour des posts antisémites et complotistes",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-comptes-facebook-de-jean-luc-melenchon-epingles-par-mediapart-pour-des-posts-antisemites-et-complotistes-09-12-2026-246LBHYXORAMXBC5WRLBJLFE6A.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
@@ -1805,15 +1814,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Volodymyr Zelensky se dit «inquiet» d’une possible victoire de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/international/europe/presidentielle-2027-volodymyr-zelensky-se-dit-inquiet-dune-possible-victoire-de-marine-le-pen-20261207_OE7BLNQZCVCA3NLYSL4YUKBQHM/",
-"d": "2026-12-07T19:29:56Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1830,5 +1830,5 @@
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T21:30:30Z"
+"maj": "2026-12-09T21:45:31Z"
 }
