@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T07:45:29Z",
+"d": "2026-12-09T08:00:37Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T07:45:29Z",
+"d": "2026-12-09T08:00:37Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,16 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T07:45:29Z",
+"d": "2026-12-09T08:00:37Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe, candidat Horizons à l’élection présidentielle, veut modifier la constitution pour faciliter la tenue de \"question aux Français\" chaque année",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-veut-modifier-la-constitution-pour-faciliter-la-tenue-de-question-aux-francais-chaque-annee_VN-202612090271.html",
+"d": "2026-12-09T07:52:52Z",
 "qui": [
 "philippe"
 ]
@@ -32,7 +41,61 @@
 "t": "DIRECT. Présidentielle: Édouard Philippe assume \"totalement\" son bilan lorsqu'il était Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T07:45:09Z",
+"d": "2026-12-09T07:51:24Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe, candidat Horizons à l'élection présidentielle, assure que l'école est \"la première priorité\" et veut donner \"une beaucoup plus grande autonomie aux établissements scolaires\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-assure-que-l-ecole-est-la-premiere-priorite-et-veut-donner-une-beaucoup-plus-grande-autonomie-aux-etablissements-scolaires_VN-202612090268.html",
+"d": "2026-12-09T07:49:25Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "La première mesure d'Édouard Philippe, candidat Horizons, s'il est élu président, serait une réforme des retraites",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-premiere-mesure-d-edouard-philippe-candidat-horizons-s-il-est-elu-president-serait-une-reforme-des-retraites_VN-202612090267.html",
+"d": "2026-12-09T07:48:12Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Les députés de mon groupe ne censureront pas\" le gouvernement, assure Gabriel Attal",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/les-deputes-de-mon-groupe-ne-censureront-pas-le-gouvernement-assure-gabriel-attal_8321247.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T07:47:09Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "DIRECT. Budget de la Sécurité sociale : Gabriel Attal dénonce une \"forme de gérontocratie\" après les arbitrages du gouvernement sur les retraites",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T07:46:48Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Crise financière: \"Nous sommes aujourd'hui le pays d'Europe qui tient le moins bien ses comptes\", déclare Édouard Philippe, candidat Horizons à l’élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-financiere-nous-sommes-aujourd-hui-le-pays-d-europe-qui-tient-le-moins-bien-ses-comptes-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612090264.html",
+"d": "2026-12-09T07:46:41Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe, candidat Horizons à la présidentielle, \"ne s'excuse pas\" d'avoir été Premier ministre sous Emmanuel Macron et \"assume totalement\" son bilan",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-la-presidentielle-ne-s-excuse-pas-d-avoir-ete-premier-ministre-sous-emmanuel-macron-et-assume-totalement-son-bilan_VN-202612090263.html",
+"d": "2026-12-09T07:45:20Z",
 "qui": [
 "philippe"
 ]
@@ -69,15 +132,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-09T07:17:13Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T07:04:36Z",
 "qui": [
 "lepen"
 ]
@@ -1801,71 +1855,21 @@
 "u": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi?at_medium=display&at_campaign=149",
 "d": "2026-12-07T06:36:47Z",
 "qui": []
-},
-{
-"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-david-lisnard-le-troisieme-homme-qui-bouscule-tout-a-droite_VN-202612070136.html",
-"d": "2026-12-07T06:16:52Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
-"d": "2026-12-07T05:30:07Z",
-"qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Enseignements de notre enquête électorale, grand oral des candidats sur la liberté d’informer… Suivez la campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-enseignements-de-notre-enquete-electorale-grand-oral-des-candidats-sur-la-liberte-d-informer-suivez-la-campagne_6818550_823448.html",
-"d": "2026-12-07T05:15:01Z",
-"qui": []
-},
-{
-"t": "REPORTAGE. Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T05:09:36Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html",
-"d": "2026-12-07T05:00:15Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-raphael-glucksmann-un-candidat-pas-tres-jupiterien-20261207_OWYU4HNRTJF7RIDTCQFFYOCSBY/",
-"d": "2026-12-07T05:00:01Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T07:45:29Z"
+"maj": "2026-12-09T08:00:37Z"
 }
