@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T06:15:30Z",
+"d": "2026-12-09T06:30:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T06:15:30Z",
+"d": "2026-12-09T06:30:32Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,7 @@
 "t": "DIRECT. Budget : Marine Le Pen conditionne sa décision de censurer ou non le gouvernement à de nouvelles concessions",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T06:07:34Z",
+"d": "2026-12-09T06:28:14Z",
 "qui": [
 "lepen"
 ]
@@ -45,6 +45,87 @@
 "d": "2026-12-09T06:00:00Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Nathalie Arthaud",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"arthaud"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-09T05:56:14Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -80,6 +161,16 @@
 "d": "2026-12-09T05:20:19Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_VN-202612090085.html",
+"d": "2026-12-09T05:07:36Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -143,25 +234,6 @@
 "qui": [],
 "camp": [
 "tondelier"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-08T22:08:56Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget: le RN va déposer un amendement pour \"rétablir totalement\" l'abattement fiscal des retraités",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/budget-le-rn-va-deposer-un-amendement-pour-retablir-totalement-l-abattement-fiscal-des-retraites_AD-202612080917.html",
-"d": "2026-12-08T22:08:55Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -269,15 +341,6 @@
 ]
 },
 {
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-08T17:52:19Z",
-"qui": [
-"roussel"
-]
-},
-{
 "t": "\"Il y a une cohérence idéologique\": l'ancien ministre macroniste Guillaume Kasbarian explique pourquoi il rejoint la campagne de David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-coherence-ideologique-l-ancien-ministre-macroniste-guillaume-kasbarian-explique-pourquoi-il-rejoint-la-campagne-de-david-lisnard_VN-202612080735.html",
@@ -293,15 +356,6 @@
 "d": "2026-12-08T17:32:30Z",
 "qui": [],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-08T17:27:29Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -702,15 +756,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-08T08:08:59Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle: “Marine Le Pen n’a pas vocation à aller immédiatement à Berlin\" si elle est élue, explique Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-n-a-pas-vocation-a-aller-immediatement-a-berlin-si-elle-est-elue-explique-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080261.html",
@@ -811,51 +856,6 @@
 "d": "2026-12-08T06:30:03Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"arthaud"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-08T06:13:05Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1860,11 +1860,11 @@
 "Le Parisien": 53,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 15,
 "France 24": 8,
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T06:15:30Z"
+"maj": "2026-12-09T06:30:32Z"
 }
