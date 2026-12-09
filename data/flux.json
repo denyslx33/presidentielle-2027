@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-bruno-retailleau-droit-dans-ses-bottes-gaulliennes-20261209_TZ2HGLSRUZGNJMWMP4ESIKEWNA/",
+"d": "2026-12-09T19:11:21Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "L'EFFET GRABLY - Les algorithmes poussent-ils David Lisnard sur les réseaux sociaux?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-effet-grably-les-algorithmes-poussent-ils-david-lisnard-sur-les-reseaux-sociaux_VN-202612090796.html",
@@ -106,6 +115,16 @@
 "u": "https://www.20minutes.fr/politique/4268971-20261209-presidentielle-2027-si-elue-marine-pen-compte-bien-vivre-elysee-seule-chats?at_medium=display&at_campaign=149",
 "d": "2026-12-09T16:36:39Z",
 "qui": []
+},
+{
+"t": "EN DIRECT, budget 2027 : le RN affirme auprès de l’AFP qu’il ne votera pas les motions de censure de la gauche",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+"d": "2026-12-09T16:32:37Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Budget 2027: \"On n'est pas du tout au niveau\", estime Guillaume Roubaud-Quashie (PCF)",
@@ -1805,26 +1824,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle : la radicalité n’est ni l’extrémisme ni l’autoritarisme, aux candidats de s’en rendre compte",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/la-radicalite-nest-ni-lextremisme-ni-lautoritarisme-aux-candidats-de-sen-rendre-compte-20261207_HSMIKMWYOVHB5BCTEHWOV4SECU/",
-"d": "2026-12-07T18:34:19Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon et Marine Le Pen assument la conflictualité avec les journalistes lors d’un grand oral devant la presse",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/economie/article/2026/12/07/presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-assument-la-conflictualite-avec-les-journalistes-lors-du-grand-oral-devant-la-presse_6819161_3234.html",
-"d": "2026-12-07T18:27:25Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 20,
 "Le Figaro": 5,
@@ -1837,5 +1840,5 @@
 "LCP": 35,
 "RFI": 5
 },
-"maj": "2026-12-09T19:00:31Z"
+"maj": "2026-12-09T19:15:35Z"
 }
