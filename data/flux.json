@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T09:15:33Z",
+"d": "2026-12-09T09:30:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T09:15:33Z",
+"d": "2026-12-09T09:30:32Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T09:15:33Z",
+"d": "2026-12-09T09:30:32Z",
 "qui": [
 "philippe"
 ]
@@ -32,10 +32,28 @@
 "t": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-teddy-riner-louise-montangon-qui-sont-les-politiques-les-plus-recherches-sur-google-cette-annee-09-12-2026-DXUIBF3PSJBNTPJAOYUIXAOHPY.php",
-"d": "2026-12-09T09:15:33Z",
+"d": "2026-12-09T09:30:32Z",
 "qui": [
 "lisnard",
 "riner"
+]
+},
+{
+"t": "«Honte à Lisnard !» : la mairie de Cannes retire une aide de 2 000 euros à un festival LGBT +",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/honte-a-lisnard-la-mairie-de-cannes-retire-une-aide-de-2-000-euros-a-un-festival-lgbt-20261209_HLFNJ47EGJFQ5N7V4E2J47CQEQ/",
+"d": "2026-12-09T09:19:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T09:14:25Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1831,32 +1849,11 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Présidentielle. « Je n’ai pas l’intention de quémander un poste ou que ce soit, Natacha Polony exclut tout ralliement à un gouvernement RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-je-nai-pas-lintention-de-quemander-un-poste-ou-que-ce-soit-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn-d8ff3606-f214-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-07T08:23:13Z",
-"qui": [
-"polony"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle: le député et ancien ministre macroniste Guillaume Kasbarian rejoint les rangs de David Lisnard",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
-"d": "2026-12-07T08:16:06Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 51,
@@ -1868,5 +1865,5 @@
 "LCP": 38,
 "RFI": 7
 },
-"maj": "2026-12-09T09:15:33Z"
+"maj": "2026-12-09T09:30:32Z"
 }
