@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T09:06:30Z",
+"d": "2026-12-09T09:15:33Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T09:06:30Z",
+"d": "2026-12-09T09:15:33Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,7 +23,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T09:06:30Z",
+"d": "2026-12-09T09:15:33Z",
 "qui": [
 "philippe"
 ]
@@ -32,7 +32,7 @@
 "t": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-teddy-riner-louise-montangon-qui-sont-les-politiques-les-plus-recherches-sur-google-cette-annee-09-12-2026-DXUIBF3PSJBNTPJAOYUIXAOHPY.php",
-"d": "2026-12-09T09:06:30Z",
+"d": "2026-12-09T09:15:33Z",
 "qui": [
 "lisnard",
 "riner"
@@ -42,12 +42,21 @@
 "t": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T09:01:48Z",
+"d": "2026-12-09T09:12:04Z",
 "qui": [
 "tondelier"
 ],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Il est impossible de gagner la présidentielle \"si on ne cherche pas à construire une coalition beaucoup plus large\", assure Gabriel Attal",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T09:06:08Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -1843,20 +1852,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T08:07:03Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 51,
@@ -1868,5 +1868,5 @@
 "LCP": 38,
 "RFI": 7
 },
-"maj": "2026-12-09T09:06:30Z"
+"maj": "2026-12-09T09:15:33Z"
 }
