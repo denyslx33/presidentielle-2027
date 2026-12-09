@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-09-12-2026-YZXQMNPB3NEVTBT4TB4KDDSFSQ.php",
-"d": "2026-12-09T08:15:32Z",
+"d": "2026-12-09T08:30:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Budget de la Sécu : les députés Place publique, le parti de Raphaël Glucksmann, ne voteront pas la censure après le 49.3 de Sébastien Lecornu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-de-la-secu-les-deputes-place-publique-le-parti-de-raphael-glucksmann-ne-voteront-pas-la-censure-apres-le-493-de-sebastien-lecornu-09-12-2026-LFPNVSBNPRAGZNYY2QJCZMFP4I.php",
-"d": "2026-12-09T08:15:32Z",
+"d": "2026-12-09T08:30:32Z",
 "qui": [
 "glucksmann"
 ]
@@ -23,9 +23,31 @@
 "t": "DIRECT. Présidentielle 2027 : « Je ne m’excuse pas d’avoir été Premier ministre », Édouard Philippe « assume » son bilan à Matignon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T08:15:32Z",
+"d": "2026-12-09T08:30:32Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "« Pour qui dois-je voter », curiosité en hausse pour David Lisnard et Teddy Riner : l’élection présidentielle de 2027 s’invite sur Google",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/pour-qui-dois-je-voter-curiosite-en-hausse-pour-david-lisnard-et-teddy-riner-lelection-presidentielle-de-2027-sinvite-sur-google-98eb4c26-f31d-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-09T08:30:06Z",
+"qui": [
+"lisnard",
+"riner"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l'écologiste Marine Tondelier se dit \"fière de l'alliance avec LFI\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T08:26:02Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1838,24 +1860,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, souhaite “mettre le Smic à 2.200 euros brut”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-fabien-roussel-candidat-pcf-a-la-presidentielle-souhaite-mettre-le-smic-a-2-200-euros-brut_VN-202612070252.html",
-"d": "2026-12-07T07:39:41Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Raphaël Glucksmann \"coupe l'herbe sous le pied\" de François Hollande, estime une politologue",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-coupe-l-herbe-sous-le-pied-de-francois-hollande-estime-une-politologue_8317779.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-07T07:35:52Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1865,12 +1869,12 @@
 "Le Figaro": 5,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 24,
-"France 24": 8,
+"France 24": "erreur: HTTPError",
 "La Croix": 17,
 "LCP": 38,
 "RFI": 6
 },
-"maj": "2026-12-09T08:15:32Z"
+"maj": "2026-12-09T08:30:32Z"
 }
