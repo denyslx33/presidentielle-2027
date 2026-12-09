@@ -68,22 +68,11 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-08",
-"n": 3,
-"t": "2026-12-08T14:45+01:00",
+"d": "2026-12-09",
+"n": 1,
+"t": "2026-12-09T08:00+01:00",
 "w": [
-[],
-[],
-[
-"abusifs",
-"comptes",
-"courants",
-"direct",
-"frais",
-"interdire",
-"propose",
-"remunerer"
-]
+[]
 ]
 },
 "lisnard": {
@@ -115,17 +104,10 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-08",
-"n": 2,
-"t": "2026-12-08T18:45+01:00",
+"d": "2026-12-09",
+"n": 1,
+"t": "2026-12-09T08:00+01:00",
 "w": [
-[
-"autant",
-"ciblent",
-"edito",
-"medias",
-"pourquoi"
-],
 []
 ]
 },
@@ -154,22 +136,17 @@
 ]
 },
 "glucksmann": {
-"d": "2026-12-08",
-"n": 2,
-"t": "2026-12-08T20:31+01:00",
+"d": "2026-12-09",
+"n": 1,
+"t": "2026-12-09T08:00+01:00",
 "w": [
 [
-"analyse",
-"discours",
-"marquants",
-"moments",
-"trois",
-"villette"
-],
-[
-"hypocrisie",
-"immigration",
-"sortir"
+"budget",
+"censure",
+"deputes",
+"divise",
+"motion",
+"tensions"
 ]
 ]
 },
@@ -223,18 +200,13 @@
 ]
 },
 "philippe": {
-"d": "2026-12-08",
-"n": 2,
-"t": "2026-12-08T14:30+01:00",
+"d": "2026-12-09",
+"n": 1,
+"t": "2026-12-09T08:00+01:00",
 "w": [
-[],
 [
-"decider",
-"depart",
-"direct",
-"faudra",
-"fevrier",
-"ligne"
+"continue",
+"croire"
 ]
 ]
 },
