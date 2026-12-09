@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-09T21:52:38Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -640,17 +649,6 @@
 "u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
 "d": "2026-12-09T08:46:53Z",
 "qui": []
-},
-{
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
 },
 {
 "t": "Edouard Philippe",
@@ -1817,18 +1815,18 @@
 }
 ],
 "sources": {
-"Le Monde": 9,
-"franceinfo": 5,
+"Le Monde": 8,
+"franceinfo": 6,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 56,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 10,
-"France 24": 6,
+"BFMTV": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 18,
 "LCP": 34,
 "RFI": 5
 },
-"maj": "2026-12-09T21:45:31Z"
+"maj": "2026-12-09T22:00:30Z"
 }
