@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Lisnard raconte ses échanges de SMS (qui datent) avec Macron",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269037-20261210-presidentielle-2027-lisnard-raconte-echanges-sms-datent-macron?at_medium=display&at_campaign=149",
+"d": "2026-12-10T01:34:27Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : « Mediapart » épingle Mélenchon pour le relais de posts Facebook antisémites",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269020-20261210-presidentielle-2027-mediapart-epingle-melenchon-relais-posts-facebook-antisemites?at_medium=display&at_campaign=149",
@@ -1804,15 +1813,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Violence de la campagne présidentielle, projet de David Lisnard... L'interview de Manuel Valls",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-violence-de-la-campagne-presidentielle-projet-de-david-lisnard-l-interview-de-manuel-valls_VN-202612070902.html",
-"d": "2026-12-07T21:03:54Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1829,5 +1829,5 @@
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T01:15:31Z"
+"maj": "2026-12-10T01:45:30Z"
 }
