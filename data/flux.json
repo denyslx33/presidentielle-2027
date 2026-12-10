@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T15:04:34Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Campagne présidentielle : Gabriel Attal en déplacement dans la Manche promet des mesures sur les salaires",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-gabriel-attal-en-deplacement-dans-la-manche-promet-des-mesures-sur-les-salaires_VN-202612100607.html",
+"d": "2026-12-10T14:57:25Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
@@ -250,6 +268,18 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-chirac-sarkozy-hollande-mitterand-quel-etait-le-niveau-danglais-des-anciens-locataires-de-lelysee-10-12-2026-2VPUIYQEFFCMHMGUNIXL5JYZUQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Breton, Montebourg, Lisnard ou encore Borloo… Chenu appelle à un « gouvernement d’union nationale » en cas de victoire du RN",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-breton-montebourg-lisnard-ou-encore-borloo-chenu-appelle-a-un-gouvernement-dunion-nationale-en-cas-de-victoire-du-rn-10-12-2026-W5FNPG5FO5DZBBB4IC4BFZPKDE.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
@@ -1779,46 +1809,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Il y a une cohérence idéologique\": l'ancien ministre macroniste Guillaume Kasbarian explique pourquoi il rejoint la campagne de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-une-coherence-ideologique-l-ancien-ministre-macroniste-guillaume-kasbarian-explique-pourquoi-il-rejoint-la-campagne-de-david-lisnard_VN-202612080735.html",
-"d": "2026-12-08T17:39:44Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "VRAI/FAUX. Jean-Luc Mélenchon a-t-il été condamné pour \"sédition\", comme l'affirme Sarah Knafo?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/vrai-faux-jean-luc-melenchon-a-t-il-ete-condamne-pour-sedition-comme-l-affirme-sarah-knafo_AN-202612080699.html",
-"d": "2026-12-08T17:27:29Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027. « Cette génération est extraordinaire par sa prise de conscience »:la gauche radicale bien vue d’une jeunesse en colère",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cette-generation-est-extraordinaire-par-sa-prise-de-conscience-la-gauche-radicale-bien-vue-dune-jeunesse-en-colere-22e17a1c-f329-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T17:24:08Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 7,
+"BFMTV": 8,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T15:00:30Z"
+"maj": "2026-12-10T15:15:30Z"
 }
