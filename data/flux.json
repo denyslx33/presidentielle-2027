@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Le Pen refusera de parler anglais ; vote interne des écologistes",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T15:17:53Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -82,15 +91,6 @@
 "d": "2026-12-10T13:29:19Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Poutine prêt à « rétablir des relations » avec la France ; Édouard Philippe à Berlin",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T13:28:09Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1396,17 +1396,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1809,6 +1798,16 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-pourquoi-le-rn-ne-censurera-pas-le-gouvernement-20261208_J7RV576I2ZBJZHKZD6F6WG3UZI/",
+"d": "2026-12-08T16:35:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 }
 ],
 "sources": {
@@ -1816,14 +1815,14 @@
 "franceinfo": 11,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 53,
+"Le Parisien": 52,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 8,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T15:15:30Z"
+"maj": "2026-12-10T15:30:30Z"
 }
