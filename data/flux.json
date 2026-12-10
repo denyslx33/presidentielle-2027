@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
+"d": "2026-12-10T13:11:56Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T13:09:27Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-posez-vos-questions-a-marine-tondelier-invitee-du-grand-jury-rtl-avec-ouest-france-ce-dimanche-dea49812-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -35,16 +55,6 @@
 "u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T12:42:58Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:23:04Z",
-"qui": [],
-"camp": [
 "melenchon"
 ]
 },
@@ -115,14 +125,14 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Attal et Retailleau n'y croient plus très fort mais les choses vont se décanter début 2027 »",
+"t": "DIRECT. David Lisnard : « Il mord principalement sur l'électorat d'Edouard Philippe et un peu sur Marine Le Pen »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"attal",
+"lepen",
 "lisnard",
-"retailleau"
+"philippe"
 ]
 },
 {
@@ -1799,31 +1809,21 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "2027 : le «livret santé» de Marine Le Pen vient contredire les votes des députés RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/2027-le-livret-sante-de-marine-le-pen-vient-contredire-les-votes-des-deputes-rn-20261208_ANZZLNZ7GNGPLHS7YIK4ZXYSHQ/",
-"d": "2026-12-08T15:57:24Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 6,
-"Le Parisien": 55,
+"Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 8,
+"BFMTV": 9,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T13:00:31Z"
+"maj": "2026-12-10T13:15:30Z"
 }
