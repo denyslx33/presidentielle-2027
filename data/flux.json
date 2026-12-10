@@ -5,9 +5,36 @@
 "t": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T19:24:02Z",
+"d": "2026-12-10T19:40:37Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « A l’écoute des propos du président russe »… Quand Teddy Riner reparle d’Ukraine",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269292-20261210-presidentielle-2027-ecoute-propos-president-russe-quand-teddy-riner-reparle-ukraine?at_medium=display&at_campaign=149",
+"d": "2026-12-10T19:38:54Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Examen du pourvoi en cassation de Marine Le Pen: cela ne change \"rien du tout\" dans la campagne, affirme Laurent Jacobelli, porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-examen-du-pourvoi-en-cassation-de-marine-le-pen-cela-ne-change-rien-du-tout-dans-la-campagne-affirme-laurent-jacobelli-porte-parole-du-rn_VN-202612100844.html",
+"d": "2026-12-10T19:38:28Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T19:33:07Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -47,15 +74,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T19:00:50Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Présidentielle : Teddy Riner refait surface sur les réseaux sociaux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-teddy-riner-refait-surface-sur-les-reseaux-sociaux-20261210_Q2ZC74EUURB7HN4USZZOPWGL3Y/",
@@ -65,7 +83,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : sans prêt bancaire pour compléter le financement de sa campagne, Bruno Retailleau réduit la voilure sur les dépenses",
+"t": "Présidentielle 2027 : sans prêt bancaire pour compléter le financement de sa campagne, Bruno Retailleau réduit les dépenses",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sans-pret-bancaire-pour-completer-le-financement-de-sa-campagne-bruno-retailleau-reduit-la-voilure-sur-les-depenses-515a3d80-f4bd-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-10T18:54:20Z",
@@ -1781,39 +1799,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Rencontre entre Giorgia Meloni et Marine Le Pen : \"J'ouvre le réseau européen qui est le mien (...) pour multiplier justement les alliances possibles\", confie Marion Maréchal",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/rencontre-entre-giorgia-meloni-et-marine-le-pen-j-ouvre-le-reseau-europeen-qui-est-le-mien-pour-multiplier-justement-les-alliances-possibles-confie-marion-marechal_8319576.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T07:17:13Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T06:55:55Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
-"franceinfo": 12,
+"Le Monde": 4,
+"franceinfo": 11,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 50,
-"20 Minutes": 13,
+"20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 12,
+"BFMTV": 13,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T19:30:30Z"
+"maj": "2026-12-10T19:45:30Z"
 }
