@@ -5,7 +5,7 @@
 "t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T16:09:13Z",
+"d": "2026-12-10T16:27:30Z",
 "qui": [
 "glucksmann"
 ]
@@ -227,13 +227,12 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Bruno Retailleau était persuadé que l'aventure Lisnard ne durerait pas »",
+"t": "DIRECT. David Lisnard : « Son franc-parler, qui n'empêche pas, parfois, les polémiques, séduit également »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"lisnard",
-"retailleau"
+"lisnard"
 ]
 },
 {
@@ -293,6 +292,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : « Aujourd’hui, je n’ai pas décidé d’être candidat mais… », François Hollande entretient toujours le doute sur ses intentions",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-aujourdhui-je-nai-pas-decide-detre-candidat-mais-francois-hollande-entretient-toujours-le-doute-sur-ses-intentions-10-12-2026-DCMSEXP5LRFV5KT2OVEUNGMTJQ.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": []
 },
 {
 "t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
@@ -741,12 +747,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Un président français doit parler en français, pas en anglais, estime Marine Le Pen…",
+"t": "EN DIRECT Présidentielle 2027 : « En tant que candidat », Raphaël Glucksmann n’est pas favorable à la censure sur le budget…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election?at_medium=display&at_campaign=149",
 "d": "2026-12-10T04:58:35Z",
 "qui": [
-"lepen"
+"glucksmann"
 ]
 },
 {
@@ -1792,19 +1798,10 @@
 "u": "https://www.ouest-france.fr/societe/logement/presidentielle-2027-alors-que-le-logement-affronte-la-crise-la-plus-grave-de-lapres-guerre-que-proposent-les-candidats-689296d8-f30e-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-08T18:24:58Z",
 "qui": []
-},
-{
-"t": "Cannes : « Honte à Lisnard ! »… La suppression d’une aide de la mairie à un festival LGBT+ fait polémique",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268749-20261208-cannes-honte-lisnard-suppression-aide-mairie-festival-lgbt-fait-polemique?at_medium=display&at_campaign=149",
-"d": "2026-12-08T18:08:50Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 10,
 "Libération": 18,
 "Le Figaro": 6,
@@ -1817,5 +1814,5 @@
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T16:15:31Z"
+"maj": "2026-12-10T16:30:30Z"
 }
