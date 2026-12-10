@@ -5,7 +5,7 @@
 "t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T17:11:54Z",
+"d": "2026-12-10T17:17:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -17,6 +17,16 @@
 "d": "2026-12-10T17:11:25Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T17:08:43Z",
+"qui": [
+"glucksmann",
+"tondelier"
 ]
 },
 {
@@ -63,16 +73,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T16:42:25Z",
-"qui": [
-"glucksmann",
-"tondelier"
 ]
 },
 {
@@ -353,6 +353,17 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-aujourdhui-je-nai-pas-decide-detre-candidat-mais-francois-hollande-entretient-toujours-le-doute-sur-ses-intentions-10-12-2026-DCMSEXP5LRFV5KT2OVEUNGMTJQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": []
+},
+{
+"t": "Une grande partie des Français souhaite éviter un second tour Le Pen-Mélenchon, Lisnard perçu comme le seul capable d’empêcher ce scénario",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-deux-tiers-des-francais-ne-veulent-pas-dun-duel-le-pen-melenchon-selon-un-sondage-10-12-2026-KSBHGUOOSBB4DDSZ2RJPVC5UT4.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
 },
 {
 "t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
@@ -1788,31 +1799,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-2027-ca-suffit-de-faire-peur-aux-francais-ca-ne-va-pas-etre-le-chaos-si-demain-il-y-a-une-censure-ou-que-le-budget-n-est-pas-vote-explique-sabrina-sebaihi-deputee-les-ecologistes_VN-202612080935.html",
-"d": "2026-12-08T22:47:36Z",
-"qui": [],
-"camp": [
-"tondelier"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 12,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 13,
 "Ouest-France": 1,
 "BFMTV": 8,
 "France 24": 6,
 "La Croix": 20,
-"LCP": 35,
+"LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T17:15:31Z"
+"maj": "2026-12-10T17:30:30Z"
 }
