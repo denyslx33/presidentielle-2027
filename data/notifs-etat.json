@@ -79,8 +79,8 @@
 },
 "lisnard": {
 "d": "2026-12-10",
-"n": 1,
-"t": "2026-12-10T08:00+01:00",
+"n": 2,
+"t": "2026-12-10T11:00+01:00",
 "w": [
 [
 "adversaires",
@@ -91,15 +91,32 @@
 "liberal",
 "projet",
 "verite"
+],
+[
+"automne",
+"decryptage",
+"phenomene",
+"politique"
 ]
 ]
 },
 "melenchon": {
 "d": "2026-12-10",
-"n": 1,
-"t": "2026-12-10T08:00+01:00",
+"n": 2,
+"t": "2026-12-10T11:00+01:00",
 "w": [
-[]
+[],
+[
+"accuse",
+"antisemites",
+"avoir",
+"defend",
+"diffuse",
+"election",
+"facebook",
+"mediapart",
+"messages"
+]
 ]
 },
 "zemmour": {
