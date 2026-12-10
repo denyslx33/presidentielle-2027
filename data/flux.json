@@ -20,15 +20,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T21:43:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/",
@@ -60,6 +51,15 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T20:53:01Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T20:44:34Z",
 "qui": [
 "lisnard"
 ]
@@ -222,7 +222,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, revient sur ses propos polémiques au sujet du massacre du 17 octobre 1961",
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, continue de prôner une primaire de la droite et du centre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
 "d": "2026-12-10T17:35:22Z",
@@ -1664,17 +1664,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1801,6 +1790,15 @@
 "qui": [
 "attal"
 ]
+},
+{
+"t": "Budget 2027 : les deux députés pro-Glucksmann ne voteront pas la censure",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-les-deux-deputes-pro-glucksmann-ne-voteront-pas-la-censure-20261209_7GDKWGW3PZA4ZOGDRKJI25ZLXI/",
+"d": "2026-12-09T07:30:46Z",
+"qui": [
+"glucksmann"
+]
 }
 ],
 "sources": {
@@ -1811,11 +1809,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 14,
-"France 24": 6,
+"BFMTV": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T21:53:24Z"
+"maj": "2026-12-10T22:00:30Z"
 }
