@@ -4,6 +4,17 @@
   {
    "date": "2026-12-10",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
     "lisnard"
    ],
    "texte": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
@@ -563,16 +574,6 @@
    "texte": "L'ancien ministre Guillaume Kasbarian et le député Nicolas Metzdorf, membres du groupe présidé par Gabriel Attal à l'Assemblée, annoncent soutenir David Lisnard.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "lisnard",
-    "philippe"
-   ],
-   "texte": "François Bayrou estime que la candidature de David Lisnard « conduirait la France sur des chemins de désordre » et juge la « stratégie » d'Édouard Philippe « vouée à l'échec ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
   }
  ]
 }
