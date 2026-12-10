@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -507,20 +507,6 @@
   },
   {
    "date": "2026-12-10",
-   "heure": "20h40",
-   "type": "emission",
-   "titre": "David Lisnard invité de « L'Heure de vérité »",
-   "lieu": null,
-   "chaine": "France 2",
-   "qui": [
-    "lisnard"
-   ],
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018",
-   "source": "Ouest-France",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
    "fin": "2026-12-13",
    "heure": null,
    "type": "vote",
@@ -559,6 +545,34 @@
    "dep": "76"
   },
   {
+   "date": "2026-12-10",
+   "heure": "20h40",
+   "type": "emission",
+   "titre": "David Lisnard invité de « L'Heure de vérité »",
+   "lieu": null,
+   "chaine": "France 2",
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-david-lisnard-sera-le-prochain-invite-de-lheure-de-verite-jeudi-10-decembre-sur-france-2-bc903994-ef2f-11f1-a017-cdc15e202018",
+   "source": "Ouest-France",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "heure": "21h",
+   "type": "emission",
+   "titre": "Le grand entretien *2020 : Dominique de Villepin",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [
+    "villepin"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-11",
    "heure": null,
    "type": "meeting",
@@ -571,6 +585,20 @@
    "url": "https://www.unenouvelleenergie.fr/event/cap-sur-2027-grand-meeting-de-nouvelle-energie-avec-guillaume-guerin-montauban-2026-12-11/",
    "commune": "Montauban",
    "dep": "82"
+  },
+  {
+   "date": "2026-12-11",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Bruno Retailleau en Normandie, avec une étape à Caen",
+   "lieu": "Caen (Calvados)",
+   "chaine": null,
+   "qui": [
+    "retailleau"
+   ],
+   "url": "https://www.tendanceouest.com/actualite-444862-election-presidentielle-2027-bruno-retailleau-sera-a-caen-vendredi-11-decembre",
+   "commune": "Caen",
+   "dep": "14"
   },
   {
    "date": "2026-12-11",
@@ -627,6 +655,18 @@
   },
   {
    "date": "2026-12-12",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion publique d'Édouard Philippe près de Rennes",
+   "lieu": "Près de Rennes (Ille-et-Vilaine)",
+   "chaine": null,
+   "qui": [
+    "philippe"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
+  },
+  {
+   "date": "2026-12-12",
    "heure": "11h30",
    "type": "emission",
    "titre": "Le banquet : Y a-t-il une identité française ?",
@@ -674,20 +714,6 @@
    "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
    "commune": "Le Robert",
    "dep": "972"
-  },
-  {
-   "date": "2026-12-13",
-   "heure": null,
-   "type": "meeting",
-   "titre": "EN DIRECT, présidentielle 2027 : Raphaël Glucksmann tiendra son deuxième meeting de campagne à Toulouse dimanche 31 janvier",
-   "lieu": null,
-   "chaine": null,
-   "qui": [
-    "glucksmann"
-   ],
-   "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html",
-   "source": "Le Monde",
-   "auto": true
   },
   {
    "date": "2026-12-13",
@@ -949,6 +975,22 @@
    "lon": 2.7679
   },
   {
+   "date": "2027-01-31",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Deuxième meeting de campagne de Raphaël Glucksmann",
+   "lieu": "Toulouse (Haute-Garonne)",
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html",
+   "source": "Le Monde",
+   "auto": true,
+   "commune": "Toulouse",
+   "dep": "31"
+  },
+  {
    "date": "2027-02-07",
    "heure": null,
    "type": "cle",
@@ -1038,20 +1080,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-10",
-   "heure": "21h",
-   "type": "emission",
-   "titre": "Le grand entretien *2020 : Dominique de Villepin",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [
-    "villepin"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

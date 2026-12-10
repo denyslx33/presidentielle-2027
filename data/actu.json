@@ -13,6 +13,35 @@
    "titre": true
   },
   {
+   "date": "2026-12-10",
+   "qui": [
+    "tondelier"
+   ],
+   "texte": "Les adhérents des Écologistes votent du 10 au 13 décembre sur l'accord de coalition avec La France insoumise.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-debut-de-trois-jours-de-votes-pour-les-ecologistes-appeles-a-se-prononcer-sur-l-accord-de-coalition-avec-lfi_AD-202612100140.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe se rend en Allemagne, où il doit rencontrer le chancelier Friedrich Merz.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-en-deplacement-en-allemagne-et-va-rencontrer-le-chancelier-merz_AD-202612100247.html"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "melenchon",
+    "lepen"
+   ],
+   "texte": "Jean-Luc Mélenchon et Marine Le Pen sont en déplacement dans les Outre-mer.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html"
+  },
+  {
    "date": "2026-12-09",
    "qui": [
     "lisnard"
@@ -88,6 +117,56 @@
    "url": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [],
+   "texte": "Emmanuel Macron demande au ministre de l'Intérieur, Laurent Nuñez, de nouvelles consultations sur les dates de la présidentielle, dont le second tour est prévu au lendemain du 1er-Mai.",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [],
+   "texte": "Le ministre de l'Intérieur annonce que les dates de l'élection seront fixées « au plus tard » fin janvier ou début février.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html"
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Arthur Delaporte, porte-parole du groupe socialiste à l'Assemblée, se dit favorable, avec Raphaël Glucksmann, à l'idée d'avancer l'élection.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html"
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen veut rétablir le septennat, sans trancher sur la limitation du nombre de mandats.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-retablir-le-septennat-sans-trancher-sur-la-limite-des-mandats-09-12-2026-WCMC3OKSQJFU7HSWPJUYSE4AUY.php"
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen souhaite imposer la gratuité des services bancaires essentiels.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-marine-le-pen-souhaite-imposer-la-gratuite-des-services-bancaires-essentiels-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-fustige-une-promesse-demagogique_VN-202612090486.html"
+  },
+  {
+   "date": "2026-12-09",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Raphaël Glucksmann tiendra son deuxième meeting de campagne à Toulouse le dimanche 31 janvier.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html"
   },
   {
    "date": "2026-12-08",
@@ -492,86 +571,6 @@
    "texte": "Selon Libération, Marine Le Pen envisage de renoncer à son pourvoi en cassation dans l'affaire des assistants parlementaires.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Pierre Moscovici appelle à « laisser sa chance » à Raphaël Glucksmann, alors que se pose la question d'une candidature de François Hollande.",
-   "source": "Le Figaro",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [],
-   "texte": "Marlène Schiappa se dit favorable à une primaire de la droite et du centre.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann tient à Paris son premier grand meeting de campagne.",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel tient son premier grand meeting de campagne à Avion, dans le Pas-de-Calais.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen se rend à Rome pour rencontrer Giorgia Meloni et défend un axe des droites européennes entre Paris, Rome et Madrid.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-rome-pour-un-pacte-avec-giorgia-meloni-et-pour-un-axe-des-droites-europeennes-paris-rome-madrid-de5cbfea-f0b8-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Selon Le Monde, Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Alexis Braud quitte Les Écologistes, dénonce le ralliement du parti à LFI et fait campagne pour Raphaël Glucksmann.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/politique/eelv/ce-ralliement-a-lfi-est-la-derniere-etape-dune-derive-politique-alexis-braud-quitte-les-ecologistes-et-fait-campagne-pour-glucksmann-2751d9d0-eda6-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen assure qu'elle ne se représentera plus à l'élection présidentielle si elle est de nouveau battue.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-si-elle-est-de-nouveau-battue_AD-202612060066.html"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [
-    "lepen",
-    "lisnard"
-   ],
-   "texte": "« Je n'ai pas particulièrement peur de David Lisnard », déclare Marine Le Pen.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
   }
  ]
 }

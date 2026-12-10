@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-10",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -1662,13 +1662,18 @@
    "theme": "Institutions",
    "q": "Le mandat présidentiel doit revenir à sept ans.",
    "pos": {
-    "dupont-aignan": 1
+    "dupont-aignan": 1,
+    "lepen": 1
    },
    "src": {
-    "dupont-aignan": "Retour au septennat avec référendum révocatoire"
+    "dupont-aignan": "Retour au septennat avec référendum révocatoire",
+    "lepen": "Rétablir le septennat"
    },
    "id": "q95",
-   "exp": "Le mandat du président est de cinq ans depuis le référendum de 2000. Il était de sept ans auparavant (le septennat)."
+   "exp": "Le mandat du président est de cinq ans depuis le référendum de 2000. Il était de sept ans auparavant (le septennat).",
+   "srcu": {
+    "lepen": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-retablir-le-septennat-sans-trancher-sur-la-limite-des-mandats-09-12-2026-WCMC3OKSQJFU7HSWPJUYSE4AUY.php"
+   }
   },
   {
    "theme": "Institutions",
