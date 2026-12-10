@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T08:51:07Z",
+"d": "2026-12-10T09:00:31Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T08:51:07Z",
+"d": "2026-12-10T09:00:31Z",
 "qui": [
 "melenchon"
 ]
@@ -24,19 +24,61 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T08:51:07Z",
+"d": "2026-12-10T09:00:31Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Les réunions publiques pour David Lisnard font salle comble même quand le candidat n'est pas là »",
+"t": "DIRECT. Présidentielle 2027 : « Oui, David Lisnard propose de pouvoir revenir sur la question des 35 heures »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T08:51:07Z",
+"d": "2026-12-10T09:00:31Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour se prononcer sur l'accord avec La France insoumise",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-se-prononcer-sur-l",
+"d": "2026-12-10T09:00:20Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T08:54:57Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: \"On serait complètement à la rue de ne pas se réunir\", insiste Nicolas Metzdorf, soutien de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-on-serait-completement-a-la-rue-de-ne-pas-se-reunir-insiste-nicolas-metzdorf-soutien-de-david-lisnard_VN-202612100334.html",
+"d": "2026-12-10T08:54:33Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe en Allemagne",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T08:54:04Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -55,16 +97,6 @@
 "d": "2026-12-10T08:38:52Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T08:38:09Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1779,36 +1811,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle: “Marine Le Pen n’a pas vocation à aller immédiatement à Berlin\" si elle est élue, explique Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-n-a-pas-vocation-a-aller-immediatement-a-berlin-si-elle-est-elue-explique-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080261.html",
-"d": "2026-12-08T07:56:16Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "“On ne peut pas être le candidat à la fois de la rupture et de la continuité”: Sébastien Chenu, président du groupe RN à l’Assemblée nationale, réagit à la candidature de David Lisnard à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ne-peut-pas-etre-le-candidat-a-la-fois-de-la-rupture-et-de-la-continuite-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale-reagit-a-la-candidature-de-david-lisnard-a-la-presidentielle_VN-202612080253.html",
-"d": "2026-12-08T07:50:59Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Fabien Roussel invite des responsables religieux et politiques pour parler fraternité",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fabien-roussel-invite-des-responsables-religieux-et-politiques-pour-parler-fraternite-38b63f0c-f2da-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T07:48:49Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1819,11 +1821,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 2,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 6,
-"La Croix": 18,
+"La Croix": 19,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T08:51:07Z"
+"maj": "2026-12-10T09:00:31Z"
 }
