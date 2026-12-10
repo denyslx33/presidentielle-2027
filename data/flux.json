@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T10:45:29Z",
+"d": "2026-12-10T11:00:31Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T10:45:29Z",
+"d": "2026-12-10T11:00:31Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T10:45:29Z",
+"d": "2026-12-10T11:00:31Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,7 +34,7 @@
 "t": "DIRECT. David Lisnard : « L'ours Grogneur, une peluche générée par IA qui s'invite dans la campagne, est le fait d'un sympathisant qui n'aurait rien à voir avec son équipe »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T10:45:29Z",
+"d": "2026-12-10T11:00:31Z",
 "qui": [
 "lisnard"
 ]
@@ -43,7 +43,7 @@
 "t": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-"d": "2026-12-10T10:45:29Z",
+"d": "2026-12-10T11:00:31Z",
 "qui": [
 "riner"
 ]
@@ -52,10 +52,58 @@
 "t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T10:40:07Z",
+"d": "2026-12-10T10:55:19Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T10:55:11Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-10T10:55:11Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "L'ours en peluche qui roule pour David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/l-ours-en-peluche-qui-roule-pour-david-lisnard_8323398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T10:51:19Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027. « Le seul ultralibéral qui souhaite augmenter les impôts » : face à David Lisnard qui escalade, le RN cherche la parade",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-seul-ultraliberal-qui-souhaite-augmenter-les-impots-face-a-david-lisnard-qui-escalade-le-rn-cherche-la-parade-32498c7c-f484-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T10:47:33Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Procès du RN en cassation : le parquet général préconise de ne pas transmettre les questions prioritaires de constitutionnalité de Marine Le Pen au Conseil constitutionnel",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T10:42:22Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -166,15 +214,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T09:32:42Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe à Berlin",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
@@ -187,7 +226,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Discours d’Emmanuel Macron sur la défense : le président plaide pour que l’Europe défende l’entreprise française Mistral AI",
+"t": "EN DIRECT, présidentielle 2027 : après le discours d’Emmanuel Macron sur la défense, retrouvez les dernières informations politiques",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
 "d": "2026-12-10T09:08:25Z",
@@ -257,15 +296,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-gouvernement-nest-pas-sourd-au-debat-les-dates-du-scrutin-vont-elles-changer-c6fb72bc-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-10T08:30:26Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-10T08:20:40Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
@@ -1784,49 +1814,21 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Sébastien Lecornu accuse LFI d'être prête à «couvrir le chaos sur les marchés financiers»",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : « Son succès, c’est la nouveauté »... La hausse sondagière de David Lisnard, ils l’avaient tous prédite ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-son-succes-cest-la-nouveaute-la-hausse-sondagiere-de-david-lisnard-ils-lavaient-tous-predite-08-12-2026-LYLMOOPRUBEBRNMJ5I7H2QLLVQ.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mathieu-kassovitz-va-voter-pour-la-premiere-fois-de-sa-vie-pour-dominique-de-villepin-08-12-2026-SPVJG4GZCFHNXA7B3P5SDBJMTY.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": [
-"villepin"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
-"franceinfo": 8,
+"Le Monde": 8,
+"franceinfo": 9,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 15,
+"Ouest-France": 1,
+"BFMTV": 10,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T10:45:29Z"
+"maj": "2026-12-10T11:00:31Z"
 }
