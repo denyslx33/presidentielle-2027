@@ -4,6 +4,17 @@
   {
    "date": "2026-12-10",
    "qui": [
+    "lisnard"
+   ],
+   "texte": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
     "lepen"
    ],
    "texte": "Budget 2027 : Le RN de Marine Le Pen ne votera pas la censure vendredi, offrant un sursis à Lecornu",
@@ -562,15 +573,6 @@
    "texte": "François Bayrou estime que la candidature de David Lisnard « conduirait la France sur des chemins de désordre » et juge la « stratégie » d'Édouard Philippe « vouée à l'échec ».",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Selon Libération, Marine Le Pen envisage de renoncer à son pourvoi en cassation dans l'affaire des assistants parlementaires.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/"
   }
  ]
 }
