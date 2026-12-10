@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
+"d": "2026-12-10T17:57:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
+"d": "2026-12-10T17:56:18Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T17:54:58Z",
+"qui": [
+"glucksmann",
+"tondelier"
+]
+},
+{
 "t": "Budget: Raphaël Glucksmann n'est pas favorable à la censure “en tant que candidat à la présidentielle”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-raphael-glucksmann-n-est-pas-favorable-a-la-censure-en-tant-que-candidat-a-la-presidentielle_VN-202612100748.html",
@@ -11,13 +39,11 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
+"t": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html",
 "d": "2026-12-10T17:36:48Z",
-"qui": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
@@ -53,25 +79,6 @@
 "d": "2026-12-10T17:11:25Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T17:08:43Z",
-"qui": [
-"glucksmann",
-"tondelier"
-]
-},
-{
-"t": "Raphaël Glucksmann est contre la censure du gouvernement Lecornu, au motif «de la stabilité» pour la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
-"d": "2026-12-10T17:05:03Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1506,17 +1513,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1809,10 +1805,10 @@
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 10,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T17:45:31Z"
+"maj": "2026-12-10T18:00:31Z"
 }
