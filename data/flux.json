@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T11:00:31Z",
+"d": "2026-12-10T11:15:30Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T11:00:31Z",
+"d": "2026-12-10T11:15:30Z",
 "qui": [
 "melenchon"
 ]
@@ -24,17 +24,17 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T11:00:31Z",
+"d": "2026-12-10T11:15:30Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « L'ours Grogneur, une peluche générée par IA qui s'invite dans la campagne, est le fait d'un sympathisant qui n'aurait rien à voir avec son équipe »",
+"t": "DIRECT. David Lisnard : « Il espère 200 milliards d'euros d'économies par an mais il va devoir expliquer comment il compte faire »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T11:00:31Z",
+"d": "2026-12-10T11:15:30Z",
 "qui": [
 "lisnard"
 ]
@@ -43,19 +43,38 @@
 "t": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-"d": "2026-12-10T11:00:31Z",
+"d": "2026-12-10T11:15:30Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : « il pourrait être mon Premier ministre », Bruno Retailleau pas contre un « tandem » avec David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-pourrait-etre-mon-premier-ministre-bruno-retailleau-pas-contre-un-tandem-avec-david-lisnard-10-12-2026-APTZW5FVUFDXRDBF25IZJB5HAA.php",
+"d": "2026-12-10T11:15:30Z",
+"qui": [
+"lisnard",
+"retailleau"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T10:55:19Z",
+"d": "2026-12-10T11:10:48Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "«Pas tabou» : quand Tanguy (RN) était «ouvert au débat» sur l’abattement des retraités auquel Le Pen ne veut plus toucher",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/pas-tabou-quand-tanguy-rn-etait-ouvert-au-debat-sur-labattement-des-retraites-auquel-le-pen-ne-veut-plus-toucher-20261210_P6FEPJ5TJBHGFNDVL3ORXYZOFE/",
+"d": "2026-12-10T11:01:08Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1794,34 +1813,14 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "Budget 2027 : quatre questions sur l’abattement fiscal des retraités au cœur des tractations entre le gouvernement et le RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-quatre-questions-sur-labattement-fiscal-des-retraites-au-cur-des-tractations-entre-le-gouvernement-et-le-rn-16ec5f10-f2e3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T12:13:07Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "ÉDITO. Pourquoi Jean-Luc Mélenchon et Marine Le Pen ciblent-ils autant les médias ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/edito-pourquoi-jean-luc-melenchon-et-marine-le-pen-ciblent-ils-autant-les-medias_8320056.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T12:05:09Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 9,
-"Libération": 18,
+"Libération": 19,
 "Le Figaro": 5,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 14,
 "Ouest-France": 1,
 "BFMTV": 10,
@@ -1830,5 +1829,5 @@
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T11:00:31Z"
+"maj": "2026-12-10T11:15:30Z"
 }
