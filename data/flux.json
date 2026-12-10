@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T14:55:22Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -27,16 +37,6 @@
 "d": "2026-12-10T14:07:18Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T13:53:18Z",
-"qui": [
-"lisnard",
-"philippe"
 ]
 },
 {
@@ -243,6 +243,13 @@
 "lisnard",
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : Chirac, Sarkozy, Hollande, Mitterand… Quel était le niveau d’anglais des anciens locataires de l’Élysée ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-chirac-sarkozy-hollande-mitterand-quel-etait-le-niveau-danglais-des-anciens-locataires-de-lelysee-10-12-2026-2VPUIYQEFFCMHMGUNIXL5JYZUQ.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": []
 },
 {
 "t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
@@ -1797,13 +1804,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cette-generation-est-extraordinaire-par-sa-prise-de-conscience-la-gauche-radicale-bien-vue-dune-jeunesse-en-colere-22e17a1c-f329-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-08T17:24:08Z",
 "qui": []
-},
-{
-"t": "« Je choisis de ne pas donner ma signature » : ce maire du Morbihan annonce qu’il ne parrainera aucun candidat à la présidentielle 2027",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/bretagne/nivillac-56130/je-choisis-de-ne-pas-donner-ma-signature-ce-maire-du-morbihan-annonce-quil-ne-parrainera-aucun-candidat-a-la-presidentielle-2027-d48d0b12-f317-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-08T17:04:25Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1820,5 +1820,5 @@
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T14:45:30Z"
+"maj": "2026-12-10T15:00:30Z"
 }
