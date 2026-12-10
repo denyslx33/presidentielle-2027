@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T08:15:38Z",
+"d": "2026-12-10T08:30:36Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T08:15:38Z",
+"d": "2026-12-10T08:30:36Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T08:15:38Z",
+"d": "2026-12-10T08:30:36Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,18 +34,62 @@
 "t": "DIRECT. Présidentielle 2027 : « Les réunions publiques pour David Lisnard font salle comble même quand le candidat n'est pas là »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T08:15:38Z",
+"d": "2026-12-10T08:30:36Z",
 "qui": [
 "lisnard"
 ]
 },
 {
+"t": "Présidentielle 2027. « Le gouvernement n’est pas sourd au débat » : les dates du scrutin vont-elles changer ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-gouvernement-nest-pas-sourd-au-debat-les-dates-du-scrutin-vont-elles-changer-c6fb72bc-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T08:30:26Z",
+"qui": []
+},
+{
 "t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T08:12:34Z",
+"d": "2026-12-10T08:25:31Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T08:22:36Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-10T08:20:40Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des",
+"d": "2026-12-10T08:20:10Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T08:13:33Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -83,16 +127,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/nous-ne-censurons-pas-le-gouvernement-sur-le-plfss-parce-que-nous-avons-eu-gain-de-cause-estime-la-deputee-rn-laure-lavalette_8323089.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T08:03:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T08:00:53Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -171,15 +205,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
@@ -240,15 +265,6 @@
 ]
 },
 {
-"t": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T05:03:55Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027. Accord Ecologistes-LFI : les militants verts s’attendent à un « petit oui » voté sans conviction",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-accord-ecologistes-lfi-les-militants-verts-sattendent-a-un-petit-oui-vote-sans-conviction-b39331a6-f30e-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -280,7 +296,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Lisnard raconte ses échanges de SMS (qui datent) avec Macron",
+"t": "Présidentielle 2027 : David Lisnard raconte ses échanges de SMS (qui datent) avec Emmanuel Macron",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269037-20261210-presidentielle-2027-lisnard-raconte-echanges-sms-datent-macron?at_medium=display&at_campaign=149",
 "d": "2026-12-10T01:34:27Z",
@@ -1795,25 +1811,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle: Sébastien Chenu, président du groupe RN à l’Assemblée nationale, affirme vouloir “faire voter par référendum la règle d’or budgétaire”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale-affirme-vouloir-faire-voter-par-referendum-la-regle-d-or-budgetaire_VN-202612080244.html",
-"d": "2026-12-08T07:42:20Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "EDITO. Attaquer la presse est une vieille ficelle des politiques mais la violence verbale de Jean-Luc Mélenchon est inédite",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-attaquer-la-presse-est-une-vieille-ficelle-des-politiques-mais-la-violence-verbale-de-jean-luc-melenchon-est-inedite_8296932.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T07:22:17Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1823,12 +1820,12 @@
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 14,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T08:15:38Z"
+"maj": "2026-12-10T08:30:36Z"
 }
