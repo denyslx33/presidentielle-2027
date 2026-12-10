@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T10:34:32Z",
+"d": "2026-12-10T10:45:29Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T10:34:32Z",
+"d": "2026-12-10T10:45:29Z",
 "qui": [
 "melenchon"
 ]
@@ -24,19 +24,18 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T10:34:32Z",
+"d": "2026-12-10T10:45:29Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Une alliance avec Marine Le Pen ? Il répond niet et juge «impensable de devenir le croupion du RN» »",
+"t": "DIRECT. David Lisnard : « L'ours Grogneur, une peluche générée par IA qui s'invite dans la campagne, est le fait d'un sympathisant qui n'aurait rien à voir avec son équipe »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T10:34:32Z",
+"d": "2026-12-10T10:45:29Z",
 "qui": [
-"lepen",
 "lisnard"
 ]
 },
@@ -44,10 +43,27 @@
 "t": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-"d": "2026-12-10T10:34:32Z",
+"d": "2026-12-10T10:45:29Z",
 "qui": [
 "riner"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T10:40:07Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: jusqu'à quand les dates de l'élection peuvent-elles être modifiées?",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees",
+"d": "2026-12-10T10:38:11Z",
+"qui": []
 },
 {
 "t": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
@@ -55,16 +71,6 @@
 "u": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
 "d": "2026-12-10T10:33:15Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T10:29:54Z",
-"qui": [],
-"camp": [
 "melenchon"
 ]
 },
@@ -1806,16 +1812,6 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "« Quand vous ouvrez TikTok, vous avez Lisnard, Lisnard, Lisnard » : Dominique de Villepin déplore l’ultra-présence de David Lisnard sur les réseaux sociaux",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/quand-vous-ouvrez-tiktok-vous-avez-lisnard-lisnard-lisnard-dominique-de-villepin-deplore-lultra-presence-de-david-lisnard-sur-les-reseaux-sociaux-08-12-2026-ICQFP55XCFAYREY23YFZDYQBWA.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": [
-"lisnard",
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1826,11 +1822,11 @@
 "Le Parisien": 55,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 15,
 "France 24": 7,
 "La Croix": 20,
-"LCP": 34,
+"LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T10:34:32Z"
+"maj": "2026-12-10T10:45:29Z"
 }
