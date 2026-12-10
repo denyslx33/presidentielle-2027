@@ -2,19 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "David Lisnard veut s’installer dans la présidentielle en candidat du réel et du bon sens",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210",
-"d": "2026-12-10T22:09:35Z",
+"t": "DIRECT. David Lisnard se dit à nouveau favorable à une primaire de la droite et du centre, dans \"L'Heure de vérité\" sur France 2",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T22:24:18Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "DIRECT. \"On est devenus les cancres de l'Europe\" en matière d'éducation, déplore David Lisnard dans \"L'Heure de vérité\" sur France 2",
+"t": "\"Je suis le meilleur antidote à tous les extrêmes\" : les séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
 "s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T21:48:25Z",
+"u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T22:15:52Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard veut s’installer dans la présidentielle en candidat du réel et du bon sens",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210",
+"d": "2026-12-10T22:09:35Z",
 "qui": [
 "lisnard"
 ]
@@ -1792,15 +1801,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "La première mesure d'Édouard Philippe, candidat Horizons, s'il est élu président, serait une réforme des retraites",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-premiere-mesure-d-edouard-philippe-candidat-horizons-s-il-est-elu-president-serait-une-reforme-des-retraites_VN-202612090267.html",
-"d": "2026-12-09T07:48:12Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1817,5 +1817,5 @@
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T22:15:30Z"
+"maj": "2026-12-10T22:30:30Z"
 }
