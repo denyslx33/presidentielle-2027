@@ -4,6 +4,17 @@
   {
    "date": "2026-12-10",
    "qui": [
+    "glucksmann"
+   ],
+   "texte": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
     "riner"
    ],
    "texte": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
@@ -564,17 +575,6 @@
    "texte": "De jeunes artistes de la scène musicale française s'engagent contre le RN.",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/la-jeune-scene-francaise-sengage-345599de-f0dd-11f1-9e97-edcfe6f094d0"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "philippe",
-    "attal",
-    "retailleau"
-   ],
-   "texte": "Édouard Philippe, Gabriel Attal et Bruno Retailleau se disent d'accord pour débattre entre candidats de la droite et du centre, comme le demande une tribune de 187 parlementaires.",
-   "source": "La Croix",
-   "url": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
   }
  ]
 }
