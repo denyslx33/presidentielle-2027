@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+"d": "2026-12-10T00:29:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
@@ -1807,13 +1816,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Place des journalistes à l’Elysée, audiovisuel public, influenceurs… Les candidats à la présidentielle donnent leur vision des médias",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/place-des-journalistes-a-lelysee-audiovisuel-public-influenceurs-les-candidats-a-la-presidentielle-donnent-leur-vision-des-medias-20261207_ZGM2TY3IBVCHVLZUDQUAVNRVXI/",
-"d": "2026-12-07T20:07:05Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1830,5 +1832,5 @@
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-09T23:39:13Z"
+"maj": "2026-12-10T00:30:30Z"
 }
