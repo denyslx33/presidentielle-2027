@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T19:13:45Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210",
+"d": "2026-12-10T19:11:59Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Procès des assistants parlementaires du RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T19:11:28Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle : Teddy Riner refait surface sur les réseaux sociaux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-teddy-riner-refait-surface-sur-les-reseaux-sociaux-20261210_Q2ZC74EUURB7HN4USZZOPWGL3Y/",
@@ -29,15 +58,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T18:46:38Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -124,6 +144,15 @@
 ]
 },
 {
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T17:11:54Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Budget : Sébastien Lecornu durcit encore la copie et refuse de céder à Marine Le Pen",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-durcit-encore-la-copie-et-refuse-de-ceder-a-marine-le-pen-20261210",
@@ -139,15 +168,6 @@
 "d": "2026-12-10T17:03:44Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T17:00:02Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -365,13 +385,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Glucksmann pas favorable à la censure, Riner veut «continuer d’accompagner l’Ukraine»",
+"t": "DIRECT. Présidentielle 2027 : l’examen du pourvoi de Marine Le Pen dans le procès du RN «devrait se tenir» le 4 mars 2027",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"glucksmann",
-"riner"
+"lepen"
 ]
 },
 {
@@ -1784,39 +1803,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 12,
-"Libération": 20,
+"Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 13,
-"Ouest-France": 1,
-"BFMTV": 12,
+"Ouest-France": 2,
+"BFMTV": 8,
 "France 24": 6,
-"La Croix": 20,
+"La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T19:00:31Z"
+"maj": "2026-12-10T19:15:33Z"
 }
