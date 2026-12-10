@@ -2,13 +2,59 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
+"t": "Jean-Luc Mélenchon accusé d’antisémitisme : LFI se défend, les Écologistes restent « vigilants », les socialistes parlent d’un « naufrage »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/jean-luc-melenchon-accuse-dantisemitisme-lfi-se-defend-les-ecologistes-restent-vigilants-les-socialistes-parlent-dun-naufrage-8b81d410-f4a3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T19:57:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T19:56:36Z",
+"qui": [
+"glucksmann",
+"tondelier"
+]
+},
+{
+"t": "Procès des assistants parlementaires du RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T19:54:57Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Sécurité, retraites, services publics... Suivez \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T19:40:37Z",
+"d": "2026-12-10T19:54:55Z",
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210",
+"d": "2026-12-10T19:51:18Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
+"d": "2026-12-10T19:50:27Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : « A l’écoute des propos du président russe »… Quand Teddy Riner reparle d’Ukraine",
@@ -29,47 +75,11 @@
 ]
 },
 {
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T19:33:07Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
 "d": "2026-12-10T19:23:43Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
-"d": "2026-12-10T19:22:16Z",
-"qui": []
-},
-{
-"t": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210",
-"d": "2026-12-10T19:11:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Procès des assistants parlementaires du RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T19:11:28Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -101,6 +111,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T18:19:27Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -143,16 +162,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T17:54:58Z",
-"qui": [
-"glucksmann",
-"tondelier"
-]
-},
-{
 "t": "Budget: Raphaël Glucksmann n'est pas favorable à la censure “en tant que candidat à la présidentielle”",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-raphael-glucksmann-n-est-pas-favorable-a-la-censure-en-tant-que-candidat-a-la-presidentielle_VN-202612100748.html",
@@ -169,7 +178,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : suivez avec nous l’entretien de David Lisnard sur France 2",
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut incarner « un projet qui porte la liberté comme source émancipatrice »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
 "d": "2026-12-10T17:35:22Z",
@@ -200,15 +209,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-l-effet-grably-enquete-de-mediapart-sur-des-partages-sur-facebook-jean-luc-melenchon-se-defend-et-invoque-des-erreurs-de-moderation-et-de-transmission_VN-202612100706.html",
 "d": "2026-12-10T17:03:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon accusé d’antisémitisme : LFI se défend, les Écologistes restent « vigilants », les socialistes parlent d’un « naufrage »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/jean-luc-melenchon-accuse-dantisemitisme-lfi-se-defend-les-ecologistes-restent-vigilants-les-socialistes-parlent-dun-naufrage-8b81d410-f4a3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T16:56:21Z",
 "qui": [
 "melenchon"
 ]
@@ -1809,11 +1809,11 @@
 "Le Parisien": 50,
 "20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 13,
+"BFMTV": 11,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T19:45:30Z"
+"maj": "2026-12-10T20:00:31Z"
 }
