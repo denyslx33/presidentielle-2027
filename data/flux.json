@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T10:15:35Z",
+"d": "2026-12-10T10:30:30Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T10:15:35Z",
+"d": "2026-12-10T10:30:30Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T10:15:35Z",
+"d": "2026-12-10T10:30:30Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,7 +34,7 @@
 "t": "DIRECT. David Lisnard : « Une alliance avec Marine Le Pen ? Il répond niet et juge «impensable de devenir le croupion du RN» »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T10:15:35Z",
+"d": "2026-12-10T10:30:30Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -44,9 +44,19 @@
 "t": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-"d": "2026-12-10T10:15:35Z",
+"d": "2026-12-10T10:30:30Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T10:29:54Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -55,6 +65,15 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
 "d": "2026-12-10T10:14:27Z",
 "qui": []
+},
+{
+"t": "DIRECT. Marine Tondelier assure que les Écologistes seront \"très exigeants\" dans la lutte contre l’antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T10:14:25Z",
+"qui": [
+"tondelier"
+]
 },
 {
 "t": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
@@ -72,6 +91,15 @@
 "d": "2026-12-10T10:06:49Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: Robert Ménard n'a \"aucune nouvelle\" de Teddy Riner après avoir conditionné son parrainage à un déplacement en Ukraine",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-robert-menard-n-a-aucune-nouvelle-de-teddy-riner-apres-avoir-conditionne-son-parrainage-a-un-deplacement-en-ukraine_AV-202612100390.html",
+"d": "2026-12-10T10:00:47Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -120,6 +148,15 @@
 "qui": [
 "melenchon",
 "tondelier"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T09:32:42Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -197,26 +234,6 @@
 "d": "2026-12-10T08:38:52Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T08:38:09Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T08:38:05Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -335,15 +352,6 @@
 "d": "2026-12-10T07:29:03Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T06:57:18Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1105,17 +1113,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1818,18 +1815,18 @@
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 1,
-"BFMTV": 14,
-"France 24": 7,
+"Ouest-France": 0,
+"BFMTV": 16,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T10:15:35Z"
+"maj": "2026-12-10T10:30:30Z"
 }
