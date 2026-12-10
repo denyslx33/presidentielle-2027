@@ -2,6 +2,17 @@
  "maj": "2026-12-10",
  "items": [
   {
+   "date": "2026-12-10",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Budget 2027 : Le RN de Marine Le Pen ne votera pas la censure vendredi, offrant un sursis à Lecornu",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4269032-20261210-budget-2027-rn-marine-pen-votera-censure-vendredi-offrant-sursis-lecornu?at_medium=display&at_campaign=149",
+   "auto": true,
+   "titre": true
+  },
+  {
    "date": "2026-12-09",
    "qui": [
     "lisnard"
@@ -561,13 +572,6 @@
    "texte": "« Je n'ai pas particulièrement peur de David Lisnard », déclare Marine Le Pen.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-%5Bpolitique%5D"
-  },
-  {
-   "date": "2026-12-05",
-   "qui": [],
-   "texte": "Dans une tribune, 187 parlementaires réclament un débat entre les candidats de la droite et du centre.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-187-parlementaires-reclament-un-debat-entre-les-candidats-de-droite-et-du-centre-176c2958-f0f3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
   }
  ]
 }
