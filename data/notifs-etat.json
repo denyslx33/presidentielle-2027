@@ -71,8 +71,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-10",
-"n": 2,
-"t": "2026-12-10T12:30+01:00",
+"n": 3,
+"t": "2026-12-10T15:30+01:00",
 "w": [
 [],
 [
@@ -87,6 +87,21 @@
 "proces",
 "questions",
 "transmettre"
+],
+[
+"abattement",
+"budget",
+"censure",
+"direct",
+"fiscal",
+"gouvernement",
+"laisse",
+"maintient",
+"plafonnement",
+"planer",
+"position",
+"retraites",
+"suspense"
 ]
 ]
 },
