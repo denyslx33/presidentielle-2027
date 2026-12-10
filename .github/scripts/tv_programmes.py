@@ -83,7 +83,11 @@ def main():
         t = norm(' '.join([titre, sous, desc]))
         qui = [c for c, n in noms.items() if norm(n) in t]
         # « 2027 » seul ne suffit pas (« Miss France 2027 ») : il faut aussi un mot de politique
-        if not (SUJET.search(t) or ((qui or re.search(r'\b2027\b', t)) and POLITIQUE.search(t))):
+        tt = norm(titre + ' ' + sous)
+        actuel = bool(qui) or bool(re.search(r'\b2027\b', t))
+        # le titre parle de la présidentielle, ou le résumé en parle ET la rattache à 2027 ou à un candidat actuel
+        # (écarte les documentaires d'archive : « Balladur - Chirac »)
+        if not ((SUJET.search(tt) and not re.search(r'(?<!\d)(19\d\d|20[01]\d)(?!\d)', tt)) or (SUJET.search(t) and actuel) or (actuel and POLITIQUE.search(t))):
             continue
         if re.search(r"\brediffusion\b|\(r\)", t):
             continue
