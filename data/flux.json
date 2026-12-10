@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T09:00:31Z",
+"d": "2026-12-10T09:15:30Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T09:00:31Z",
+"d": "2026-12-10T09:15:30Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T09:00:31Z",
+"d": "2026-12-10T09:15:30Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,15 +34,54 @@
 "t": "DIRECT. Présidentielle 2027 : « Oui, David Lisnard propose de pouvoir revenir sur la question des 35 heures »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T09:00:31Z",
+"d": "2026-12-10T09:15:30Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe à Berlin",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T09:13:01Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : Emmanuel Macron prononcera jeudi matin un « discours stratégique » sur la défense",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
+"d": "2026-12-10T09:08:25Z",
+"qui": []
+},
+{
+"t": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook, le candidat à l’élection présidentielle se défend",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/mediapart-accuse-jean-luc-melenchon-davoir-diffuse-des-messages-antisemites-sur-facebook-le-candidat-a-lelection-presidentielle-se-defend-92a411ce-f46f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T09:03:38Z",
+"qui": [
+"melenchon"
 ]
 },
 {
 "t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour se prononcer sur l'accord avec La France insoumise",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-se-prononcer-sur-l",
+"d": "2026-12-10T09:00:20Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour valider l'accord avec La France insoumise",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec",
 "d": "2026-12-10T09:00:20Z",
 "qui": [],
 "camp": [
@@ -67,18 +106,6 @@
 "d": "2026-12-10T08:54:33Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe en Allemagne",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T08:54:04Z",
-"qui": [
-"philippe"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -370,15 +397,6 @@
 "d": "2026-12-10T00:36:45Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
-"d": "2026-12-10T00:29:02Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -856,6 +874,15 @@
 "d": "2026-12-09T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Qui est vraiment David Lisnard ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/video/actualites/politique/qui-est-vraiment-david-lisnard-09-12-2026-ZMKQOUA3EBFT5JBLLKC5K6NPK4.php",
+"d": "2026-12-09T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1783,49 +1810,21 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Budget 2027 : Craignant une crise financière, le RN ne censurera pas le gouvernement s’il utilise le 49.3",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/assemblee_nationale/4268579-20261208-budget-2027-craignant-crise-financiere-rn-censurera-gouvernement-utilise-49-3?at_medium=display&at_campaign=149",
-"d": "2026-12-08T08:24:29Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
-"d": "2026-12-08T08:15:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle: Édouard Philippe estime que c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-edouard-philippe-estime-que-c-est-a-la-fin-du-mois-de-fevrier-qu-il-faudra-decider-qui-doit-etre-sur-la-ligne-de-depart_AD-202612080273.html",
-"d": "2026-12-08T08:08:59Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 5,
-"Le Parisien": 54,
+"Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 2,
+"Ouest-France": 3,
 "BFMTV": 16,
 "France 24": 6,
 "La Croix": 19,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T09:00:31Z"
+"maj": "2026-12-10T09:15:30Z"
 }
