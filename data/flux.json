@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T16:09:13Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T16:02:43Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Que les sciences sociales s’invitent dans la discussion politique est une bonne chose, mais leurs outils sont dénoncés sans être expliqués »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/10/presidentielle-2027-que-les-sciences-sociales-s-invitent-dans-la-discussion-politique-est-une-bonne-chose-mais-leurs-outils-sont-denonces-sans-etre-expliques_6820347_3232.html",
+"d": "2026-12-10T16:00:23Z",
+"qui": []
+},
+{
 "t": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -17,16 +42,6 @@
 "d": "2026-12-10T15:37:50Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T15:36:40Z",
-"qui": [
-"lisnard",
-"philippe"
 ]
 },
 {
@@ -52,15 +67,6 @@
 "d": "2026-12-10T14:57:25Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T14:18:31Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1795,20 +1801,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/budget-2027-pourquoi-le-rn-ne-censurera-pas-le-gouvernement-20261208_J7RV576I2ZBJZHKZD6F6WG3UZI/",
-"d": "2026-12-08T16:35:42Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 18,
 "Le Figaro": 6,
@@ -1821,5 +1817,5 @@
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T16:00:31Z"
+"maj": "2026-12-10T16:15:31Z"
 }
