@@ -507,7 +507,7 @@
   },
   {
    "date": "2026-12-10",
-   "heure": null,
+   "heure": "20h40",
    "type": "emission",
    "titre": "David Lisnard invité de « L'Heure de vérité »",
    "lieu": null,
@@ -1038,6 +1038,20 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-10",
+   "heure": "21h",
+   "type": "emission",
+   "titre": "Le grand entretien *2020 : Dominique de Villepin",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [
+    "villepin"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
