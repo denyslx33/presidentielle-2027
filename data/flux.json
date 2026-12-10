@@ -2,10 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. David Lisnard se dit à nouveau favorable à une primaire de la droite et du centre, dans \"L'Heure de vérité\" sur France 2",
+"t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T22:24:18Z",
+"d": "2026-12-10T22:42:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Une erreur troublante\" : les messages antisémites relayés sur des comptes de Jean-Luc Mélenchon interrogent",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T22:36:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/",
+"d": "2026-12-10T22:33:43Z",
 "qui": [
 "lisnard"
 ]
@@ -29,6 +47,15 @@
 ]
 },
 {
+"t": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+"d": "2026-12-10T21:56:10Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: David Lisnard se prononce pour la déchéance de nationalité pour les délinquants récidivistes récemment naturalisés",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-prononce-pour-la-decheance-de-nationalite-pour-les-delinquants-recidivistes-recemment-naturalises_AD-202612100916.html",
@@ -42,15 +69,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
 "d": "2026-12-10T21:43:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/",
-"d": "2026-12-10T21:37:58Z",
 "qui": [
 "lisnard"
 ]
@@ -240,7 +258,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, continue de prôner une primaire de la droite et du centre",
+"t": "EN DIRECT, présidentielle 2027 : retrouvez l’essentiel de l’interview de David Lisnard sur France 2",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
 "d": "2026-12-10T17:35:22Z",
@@ -1783,39 +1801,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Édouard Philippe, candidat Horizons à l’élection présidentielle, veut modifier la constitution pour faciliter la tenue de \"question aux Français\" chaque année",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-veut-modifier-la-constitution-pour-faciliter-la-tenue-de-question-aux-francais-chaque-annee_VN-202612090271.html",
-"d": "2026-12-09T07:52:52Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Édouard Philippe, candidat Horizons à l'élection présidentielle, assure que l'école est \"la première priorité\" et veut donner \"une beaucoup plus grande autonomie aux établissements scolaires\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-assure-que-l-ecole-est-la-premiere-priorite-et-veut-donner-une-beaucoup-plus-grande-autonomie-aux-etablissements-scolaires_VN-202612090268.html",
-"d": "2026-12-09T07:49:25Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 21,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 14,
-"France 24": 6,
+"France 24": 7,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T22:30:30Z"
+"maj": "2026-12-10T22:45:34Z"
 }
