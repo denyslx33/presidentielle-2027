@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:04:58Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rhétorique anti-russe\" pendant sa conférence annuelle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T12:01:33Z",
+"qui": []
+},
+{
 "t": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html",
@@ -31,11 +47,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
+"t": "DIRECT. Présidentielle 2027 : le RN ouvre la porte à plusieurs personnalités politiques dont David Lisnard et Thierry Breton",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
 "d": "2026-12-10T12:00:00Z",
-"qui": [],
+"qui": [
+"lisnard"
+],
 "camp": [
 "lepen"
 ]
@@ -70,10 +88,10 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T11:55:06Z",
+"d": "2026-12-10T11:56:15Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -89,15 +107,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T11:46:13Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/",
@@ -105,13 +114,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rhétorique anti-russe\" pendant sa conférence annuelle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T11:42:25Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : ce que contient l’accord entre LFI et Les Ecologistes",
@@ -133,7 +135,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir leur candidat, les jeunes en tête",
+"t": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir son candidat, les jeunes en tête",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pres-dun-francais-sur-deux-pourrait-utiliser-lia-pour-choisir-leur-candidat-les-jeunes-en-tete-de233a8e-f489-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-10T11:37:45Z",
@@ -1823,5 +1825,5 @@
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T12:00:30Z"
+"maj": "2026-12-10T12:12:21Z"
 }
