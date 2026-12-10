@@ -20,6 +20,16 @@
 ]
 },
 {
+"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T15:36:40Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : pourquoi les dates pressenties ont toutes des défauts ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/le-gouvernement-relance-une-concertation-pourquoi-les-dates-pressenties-pour-la-presidentielle-2027-ont-toutes-des-defauts-56334e4c-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -70,16 +80,6 @@
 "d": "2026-12-10T14:07:18Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T13:53:18Z",
-"qui": [
-"lisnard",
-"philippe"
 ]
 },
 {
@@ -1812,14 +1812,14 @@
 "franceinfo": 10,
 "Libération": 18,
 "Le Figaro": 6,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 13,
-"Ouest-France": 1,
-"BFMTV": 7,
+"Ouest-France": 0,
+"BFMTV": 8,
 "France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T15:45:31Z"
+"maj": "2026-12-10T16:00:31Z"
 }
