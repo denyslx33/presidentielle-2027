@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Dates de la présidentielle : le difficile arbitrage entre deux mauvais choix",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/dates-de-la-presidentielle-le-difficile-arbitrage-entre-deux-mauvais-choix-20261210_MINMTHAXIZHHNPMT3LPW5X7PLI/",
+"d": "2026-12-10T12:13:08Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:06:57Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -85,16 +102,6 @@
 "qui": [
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T11:56:15Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1802,28 +1809,21 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
-"d": "2026-12-08T13:27:07Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 9,
-"Libération": 18,
+"Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 8,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T12:12:21Z"
+"maj": "2026-12-10T12:15:29Z"
 }
