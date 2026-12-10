@@ -2,19 +2,37 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. David Lisnard à \"L'Heure de vérité\" : \"Mon adversaire, c'est le conformisme\", lance le candidat à la présidentielle, qui déplore \"la résignation permanente\" et \"la peur du futur\"",
+"t": "DIRECT. \"On est devenus les cancres de l'Europe\" en matière d'éducation, déplore David Lisnard dans \"L'Heure de vérité\" sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T21:12:05Z",
+"d": "2026-12-10T21:22:32Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
+"t": "Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T21:15:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "VIDEO. David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T20:53:01Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T20:44:34Z",
 "qui": [
 "lisnard"
 ]
@@ -92,15 +110,6 @@
 ]
 },
 {
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T19:00:50Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Présidentielle : Teddy Riner refait surface sur les réseaux sociaux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-teddy-riner-refait-surface-sur-les-reseaux-sociaux-20261210_Q2ZC74EUURB7HN4USZZOPWGL3Y/",
@@ -143,7 +152,7 @@
 ]
 },
 {
-"t": "Des Ecologistes sidérés devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+"t": "Les Ecologistes sidérés devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/",
 "d": "2026-12-10T18:12:07Z",
@@ -1793,30 +1802,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Édouard Philippe, candidat Horizons à l’élection présidentielle, table son programme sur \"une remise ordre dans les comptes\" et \"ordre dans la rue\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-candidat-horizons-a-l-election-presidentielle-table-son-programme-sur-une-remise-ordre-dans-les-comptes-et-ordre-dans-la-rue_VN-202612090258.html",
-"d": "2026-12-09T07:42:20Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 3,
 "franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 13,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T21:15:35Z"
+"maj": "2026-12-10T21:30:30Z"
 }
