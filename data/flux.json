@@ -11,7 +11,7 @@
 ]
 },
 {
-"t": "Face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
+"t": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
 "d": "2026-12-10T17:56:18Z",
@@ -1513,6 +1513,17 @@
 "qui": []
 },
 {
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1784,16 +1795,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : Le RN ne votera pas les premières motions de censure contre Lecornu vendredi",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268790-20261209-direct-presidentielle-2027-marine-pen-fait-monter-encheres-censurer-lecornu?at_medium=display&at_campaign=149",
-"d": "2026-12-09T04:58:10Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1805,10 +1806,10 @@
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 10,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 20,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T18:00:31Z"
+"maj": "2026-12-10T18:15:31Z"
 }
