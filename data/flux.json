@@ -2,13 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T15:40:35Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen refusera de parler anglais ; vote interne des écologistes",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T15:17:53Z",
+"d": "2026-12-10T15:37:50Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : pourquoi les dates pressenties ont toutes des défauts ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/le-gouvernement-relance-une-concertation-pourquoi-les-dates-pressenties-pour-la-presidentielle-2027-ont-toutes-des-defauts-56334e4c-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T15:35:11Z",
+"qui": []
 },
 {
 "t": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
@@ -26,16 +42,6 @@
 "d": "2026-12-10T14:57:25Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T14:55:22Z",
-"qui": [
-"lisnard",
-"philippe"
 ]
 },
 {
@@ -67,6 +73,16 @@
 ]
 },
 {
+"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T13:53:18Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
@@ -89,15 +105,6 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
 "d": "2026-12-10T13:29:19Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T13:23:11Z",
 "qui": [
 "melenchon"
 ]
@@ -585,16 +592,6 @@
 ]
 },
 {
-"t": "\"Nous ne censurons pas le gouvernement sur le PLFSS parce que nous avons eu gain de cause\", estime la députée RN Laure Lavalette",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/nous-ne-censurons-pas-le-gouvernement-sur-le-plfss-parce-que-nous-avons-eu-gain-de-cause-estime-la-deputee-rn-laure-lavalette_8323089.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T08:03:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "\"On partage un très grand nombre de choses sur le plan économique\", affirme l'économiste Nicolas Bouzou à propos de David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-partage-un-tres-grand-nombre-de-choses-sur-le-plan-economique-affirme-l-economiste-nicolas-bouzou-a-propos-de-david-lisnard_VN-202612100276.html",
@@ -738,12 +735,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Vives réactions sur les messages attribués à Mélenchon, les Écologistes votent sur l'accord avec LFI…",
+"t": "EN DIRECT Présidentielle 2027 : Un président français doit parler en français, pas en anglais, estime Marine Le Pen…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election?at_medium=display&at_campaign=149",
 "d": "2026-12-10T04:58:35Z",
 "qui": [
-"melenchon"
+"lepen"
 ]
 },
 {
@@ -1812,17 +1809,17 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 52,
-"20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 8,
+"20 Minutes": 13,
+"Ouest-France": 1,
+"BFMTV": 7,
 "France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T15:30:30Z"
+"maj": "2026-12-10T15:45:31Z"
 }
