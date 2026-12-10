@@ -5,10 +5,26 @@
 "t": "DIRECT. Sécurité, retraites, services publics... David Lisnard est l'invité de \"L'Heure de vérité\" sur France 2 à partir de 20h40",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T19:13:45Z",
+"d": "2026-12-10T19:24:02Z",
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+"d": "2026-12-10T19:23:43Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
+"d": "2026-12-10T19:22:16Z",
+"qui": []
 },
 {
 "t": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
@@ -28,6 +44,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T19:00:50Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -126,12 +151,12 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
+"t": "EN DIRECT, présidentielle 2027 : suivez avec nous l’entretien de David Lisnard sur France 2",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
 "d": "2026-12-10T17:35:22Z",
 "qui": [
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -139,15 +164,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html",
 "d": "2026-12-10T17:29:38Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T17:11:54Z",
 "qui": [
 "glucksmann"
 ]
@@ -1783,41 +1799,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Edouard Philippe en visite à Berlin pour défendre le couple franco-allemand, jugé trop « romantique » par Le Pen et Mélenchon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html",
-"d": "2026-12-09T06:06:02Z",
-"qui": [
-"lepen",
-"melenchon",
-"philippe"
-]
-},
-{
-"t": "Ordre, austérité, 17 octobre… On a lu pour vous «le Pari de la vérité» d’Edouard Philippe",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/ordre-austerite-17-octobre-on-a-lu-pour-vous-le-pari-de-la-verite-dedouard-philippe-20261209_CY3P6ODTXZDNJBCGWKQHKX4VQE/",
-"d": "2026-12-09T06:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 12,
-"Libération": 19,
+"Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 13,
 "Ouest-France": 2,
-"BFMTV": 8,
+"BFMTV": 12,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T19:15:33Z"
+"maj": "2026-12-10T19:30:30Z"
 }
