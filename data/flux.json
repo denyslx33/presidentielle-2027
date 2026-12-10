@@ -2,9 +2,47 @@
 "v": 4,
 "items": [
 {
+"t": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
+"d": "2026-12-10T14:11:34Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
+"d": "2026-12-10T14:07:18Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. \"Curieux de voir ce qu'ils penseront\": Édouard Philippe dit que \"beaucoup de gens ne connaissent pas encore David Lisnard\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T13:53:18Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
+"d": "2026-12-10T13:34:37Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
 "d": "2026-12-10T13:34:37Z",
 "qui": [
 "melenchon"
@@ -35,6 +73,16 @@
 "d": "2026-12-10T13:23:11Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
+"d": "2026-12-10T13:11:56Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -98,13 +146,6 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rhétorique anti-russe\" pendant sa conférence annuelle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T12:01:33Z",
-"qui": []
-},
-{
 "t": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html",
@@ -146,12 +187,13 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Son essor peut très bien se poursuivre et s'amplifier, comme retomber »",
+"t": "DIRECT. David Lisnard : « Bruno Retailleau était persuadé que l'aventure Lisnard ne durerait pas »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"lisnard"
+"lisnard",
+"retailleau"
 ]
 },
 {
@@ -209,30 +251,12 @@
 "qui": []
 },
 {
-"t": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
-"d": "2026-12-10T11:33:52Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "«Pas tabou» : quand Tanguy (RN) était «ouvert au débat» sur l’abattement des retraités auquel Le Pen ne veut plus toucher",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/pas-tabou-quand-tanguy-rn-etait-ouvert-au-debat-sur-labattement-des-retraites-auquel-le-pen-ne-veut-plus-toucher-20261210_P6FEPJ5TJBHGFNDVL3ORXYZOFE/",
 "d": "2026-12-10T11:01:08Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T10:55:11Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1783,41 +1807,21 @@
 "melenchon",
 "roussel"
 ]
-},
-{
-"t": "Budget 2027: Sandrine Rousseau, députée Les Écologistes, dénonce \"l'obsession de la Macronie que d'aller chercher les économies chez les plus fragiles\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-2027-sandrine-rousseau-deputee-les-ecologistes-denonce-l-obsession-de-la-macronie-que-d-aller-chercher-les-economies-chez-les-plus-fragiles_VN-202612080616.html",
-"d": "2026-12-08T16:00:33Z",
-"qui": [],
-"camp": [
-"tondelier"
-]
-},
-{
-"t": "2027 : le «livret santé» de Marine Le Pen vient contredire les votes des députés RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/2027-le-livret-sante-de-marine-le-pen-vient-contredire-les-votes-des-deputes-rn-20261208_ANZZLNZ7GNGPLHS7YIK4ZXYSHQ/",
-"d": "2026-12-08T15:57:24Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 10,
-"Libération": 19,
+"Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 53,
 "20 Minutes": 14,
-"Ouest-France": 1,
-"BFMTV": 8,
+"Ouest-France": 0,
+"BFMTV": 7,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 35,
-"RFI": 7
+"RFI": 8
 },
-"maj": "2026-12-10T14:00:33Z"
+"maj": "2026-12-10T14:15:31Z"
 }
