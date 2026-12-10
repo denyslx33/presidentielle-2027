@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T06:00:33Z",
+"d": "2026-12-10T06:15:32Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,11 +15,18 @@
 "t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T05:59:37Z",
+"d": "2026-12-10T06:06:32Z",
 "qui": [],
 "camp": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : quelles sont les règles concernant les 500 parrainages à obtenir avant de se présenter à l’élection ? On vous répond",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-quelles-sont-les-regles-concernant-les-500-parrainages-a-obtenir-avant-de-se-presenter-a-lelection-on-vous-repond-345faaba-f2e9-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T06:00:48Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
@@ -1794,16 +1801,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Vous avez fini bon dernier à la primaire\" sociale-démocrate: passe d'armes entre Sarah Knafo, eurodéputée Reconquête, et Jérôme Guedj, député socialiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-vous-avez-fini-bon-dernier-a-la-primaire-sociale-democrate-passe-d-armes-entre-sarah-knafo-eurodeputee-reconquete-et-jerome-guedj-depute-socialiste_VN-202612070977.html",
-"d": "2026-12-07T23:09:29Z",
-"qui": [],
-"camp": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1811,7 +1808,7 @@
 "franceinfo": 6,
 "Libération": 18,
 "Le Figaro": 5,
-"Le Parisien": 54,
+"Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 1,
 "BFMTV": 10,
@@ -1820,5 +1817,5 @@
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T06:00:33Z"
+"maj": "2026-12-10T06:15:32Z"
 }
