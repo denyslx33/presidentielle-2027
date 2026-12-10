@@ -2,6 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon visé pour des posts antisémites",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:42:58Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. \"On a aucunement abandonné l'Ukraine et l'Europe\": Marine Tondelier défend son accord avec LFI sur le plan international",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T12:36:39Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:23:04Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "\"On est contre le fait d'opposer les retraités par rapport aux actifs ou aux inactifs\", lance Julien Cornillet, maire DVD de Montélimar, porte-parole de Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-on-est-contre-le-fait-d-opposer-les-retraites-par-rapport-aux-actifs-ou-aux-inactifs-lance-julien-cornillet-maire-dvd-de-montelimar-porte-parole-de-gabriel-attal_VN-202612100503.html",
@@ -11,11 +42,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rhétorique anti-russe\" pendant sa conférence annuelle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T12:19:04Z",
-"qui": []
+"t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:20:29Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Dates de la présidentielle : le difficile arbitrage entre deux mauvais choix",
@@ -23,25 +56,6 @@
 "u": "https://www.liberation.fr/politique/dates-de-la-presidentielle-le-difficile-arbitrage-entre-deux-mauvais-choix-20261210_MINMTHAXIZHHNPMT3LPW5X7PLI/",
 "d": "2026-12-10T12:13:08Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:06:57Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:04:58Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
@@ -1796,15 +1810,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Raphaël Glucksmann : on a analysé trois moments marquants de son discours à La Villette",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/08/raphael-glucksmann-on-a-analyse-trois-moments-marquants-de-son-discours-a-la-villette_6819498_823448.html",
-"d": "2026-12-08T14:58:35Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1821,5 +1826,5 @@
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T12:30:30Z"
+"maj": "2026-12-10T12:45:33Z"
 }
