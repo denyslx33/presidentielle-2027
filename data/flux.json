@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T18:19:27Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Budget 2027: \"On ne peut pas faire confiance au Rassemblement national\", déclare Gabriel Attal, candidat Renaissance à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
+"d": "2026-12-10T18:12:28Z",
+"qui": [
+"attal"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Les Ecologistes sidérés devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/",
+"d": "2026-12-10T18:12:07Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
@@ -59,15 +89,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html",
 "d": "2026-12-10T17:29:38Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T17:17:31Z",
 "qui": [
 "glucksmann"
 ]
@@ -1777,39 +1798,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Evasion fiscale : la France peut-elle instaurer un impôt universel, comme le propose Jean-Luc Mélenchon ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/evasion-fiscale-la-france-peut-elle-instaurer-un-impot-universel-comme-le-propose-jean-luc-melenchon_6819738_4355770.html",
-"d": "2026-12-09T05:30:17Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Édouard Philippe continue d’y croire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-continue-d-y-croire-20261208",
-"d": "2026-12-09T05:20:19Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 12,
-"Libération": 18,
+"Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T18:15:31Z"
+"maj": "2026-12-10T18:30:30Z"
 }
