@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T08:45:30Z",
+"d": "2026-12-10T08:51:07Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T08:45:30Z",
+"d": "2026-12-10T08:51:07Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T08:45:30Z",
+"d": "2026-12-10T08:51:07Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,9 +34,37 @@
 "t": "DIRECT. Présidentielle 2027 : « Les réunions publiques pour David Lisnard font salle comble même quand le candidat n'est pas là »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T08:45:30Z",
+"d": "2026-12-10T08:51:07Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T08:43:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"On est prêt à une primaire\", rappelle Jonas Haddad, soutien de Bruno Retailleau à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-est-pret-a-une-primaire-rappelle-jonas-haddad-soutien-de-bruno-retailleau-a-l-election-presidentielle_VN-202612100318.html",
+"d": "2026-12-10T08:38:52Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T08:38:09Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -55,6 +83,15 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-gouvernement-nest-pas-sourd-au-debat-les-dates-du-scrutin-vont-elles-changer-c6fb72bc-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-10T08:30:26Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-10T08:20:40Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
@@ -150,6 +187,15 @@
 ]
 },
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-10T07:29:03Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Jean-Luc Mélenchon et LFI plaident des \"erreurs\" après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur ses comptes Facebook",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-son-compte-facebook_AN-202612100205.html",
@@ -159,39 +205,10 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon et Marine Le Pen en déplacement dans les Outre-mer, Édouard Philippe en Allemagne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T06:46:18Z",
-"qui": [
-"lepen",
-"melenchon",
-"philippe"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T06:18:27Z",
+"d": "2026-12-10T06:57:18Z",
 "qui": [
 "melenchon"
 ]
@@ -1792,41 +1809,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "\"Nous ne ferons pas le choix du désordre\": Jordan Bardella laisse entendre que le RN ne votera pas la censure du gouvernement",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/nous-ne-ferons-pas-le-choix-du-desordre-jordan-bardella-laisse-entendre-que-le-rn-ne",
-"d": "2026-12-08T07:45:14Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027: \"Il reste des points de blocages importants\", notamment sur la question des retraites, assure Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-reste-des-points-de-blocages-importants-notamment-sur-la-question-des-retraites-assure-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_VN-202612080247.html",
-"d": "2026-12-08T07:44:20Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 2,
-"BFMTV": 12,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T08:45:30Z"
+"maj": "2026-12-10T08:51:07Z"
 }
