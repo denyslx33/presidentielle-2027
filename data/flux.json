@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. \"Aujourd'hui, le Code du travail protège surtout le chômage\", lance David Lisnard dans \"L'Heure de vérité\" sur France 2",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T20:10:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Jean-Luc Mélenchon accusé d’antisémitisme : LFI se défend, les Écologistes restent « vigilants », les socialistes parlent d’un « naufrage »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/jean-luc-melenchon-accuse-dantisemitisme-lfi-se-defend-les-ecologistes-restent-vigilants-les-socialistes-parlent-dun-naufrage-8b81d410-f4a3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -28,15 +37,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Sécurité, retraites, services publics... Suivez \"L'Heure de vérité\" avec David Lisnard sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T19:54:55Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -72,6 +72,15 @@
 "d": "2026-12-10T19:38:28Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T19:33:07Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -111,15 +120,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T18:19:27Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -419,12 +419,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : l’examen du pourvoi de Marine Le Pen dans le procès du RN «devrait se tenir» le 4 mars 2027",
+"t": "DIRECT. Présidentielle 2027 : « Pourquoi j’aurais fait ça ? » Jean-Luc Mélenchon se défend face aux révélations de Mediapart",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"lepen"
+"melenchon"
 ]
 },
 {
@@ -510,6 +510,16 @@
 "lepen",
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "Procès du RN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, juste avant la présidentielle",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-la-presidentielle-10-12-2026-RL765KTRXRHDZC5RUDM23TXUNI.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1790,30 +1800,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Budget 2027 : les deux députés pro-Glucksmann ne voteront pas la censure",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/budget-2027-les-deux-deputes-pro-glucksmann-ne-voteront-pas-la-censure-20261209_7GDKWGW3PZA4ZOGDRKJI25ZLXI/",
-"d": "2026-12-09T07:30:46Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 11,
+"BFMTV": 13,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T20:00:31Z"
+"maj": "2026-12-10T20:15:30Z"
 }
