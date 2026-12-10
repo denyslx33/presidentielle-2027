@@ -86,6 +86,10 @@ def main():
             continue
         if re.search(r"\brediffusion\b|\(r\)", t):
             continue
+        # archive : un titre marqué d'une année passée (« Le grand entretien *2020 ») n'est pas une émission de campagne
+        ans = [int(a) for a in re.findall(r"(?<!\d)(19\d\d|20[0-2]\d)(?!\d)", titre + ' ' + sous)]
+        if any(a < now.year for a in ans):
+            continue
         libelle = titre + (' : ' + sous if sous and norm(sous) not in norm(titre) else '')
         if qui and not any(norm(noms[c]) in norm(libelle) for c in qui):
             libelle += ' (avec ' + ', '.join(noms[c] for c in qui) + ')'

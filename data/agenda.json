@@ -352,18 +352,6 @@
   },
   {
    "date": "2026-12-06",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
    "heure": "14h30",
    "type": "meeting",
    "titre": "Grand meeting de lancement de campagne de Raphaël Glucksmann (entrée libre sur inscription)",
@@ -379,18 +367,6 @@
    "lon": 2.347
   },
   {
-   "date": "2026-12-06",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-07",
    "heure": "19h",
    "type": "emission",
@@ -400,30 +376,6 @@
    "qui": [],
    "url": "https://lcp.fr/presse/communiques-de-presse/emission-speciale-presidentielle-2027-les-candidats-face-aux-etudiants",
    "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/GOJ.png?itok=mMoemj58"
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "19h",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "21h30",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   },
   {
    "date": "2026-12-07",
@@ -559,20 +511,6 @@
    "auto": true
   },
   {
-   "date": "2026-12-10",
-   "heure": "21h",
-   "type": "emission",
-   "titre": "Le grand entretien *2020 : Dominique de Villepin",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [
-    "villepin"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-11",
    "heure": null,
    "type": "meeting",
@@ -690,18 +628,6 @@
    "auto": true
   },
   {
-   "date": "2026-12-12",
-   "heure": "23h",
-   "type": "emission",
-   "titre": "Élection de miss France : Miss France 2027",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-13",
    "heure": null,
    "type": "meeting",
@@ -722,18 +648,6 @@
    "titre": "Les Glucksmann, une histoire de famille",
    "lieu": null,
    "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
    "qui": [],
    "url": null,
    "source": "Programme TV",
@@ -798,18 +712,6 @@
    "titre": "En immersion : La France qui compte",
    "lieu": null,
    "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
    "qui": [],
    "url": null,
    "source": "Programme TV",
