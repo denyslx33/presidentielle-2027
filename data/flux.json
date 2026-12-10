@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Enquête de Mediapart : Jean-Luc Mélenchon a-t-il partagé des posts antisémites sur ses réseaux sociaux ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/enquete-de-mediapart-jean-luc-melenchon-a-t-il-partage-des-posts-antisemites-sur-ses-reseaux-sociaux_8323647.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T14:18:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
@@ -213,6 +222,16 @@
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : après les révélations de Mediapart sur Mélenchon, Tondelier assure que les Écologistes seront « vigilants » sur l’antisémitisme",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-les-revelations-de-mediapart-sur-melenchon-tondelier-assure-que-les-ecologistes-seront-vigilants-sur-lantisemitisme-10-12-2026-R254APH4CBDNLNSR42CJDWV7Q4.php",
+"d": "2026-12-10T12:00:00Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1330,17 +1349,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1796,17 +1804,6 @@
 "melenchon",
 "glucksmann"
 ]
-},
-{
-"t": "Budget 2027: Hadrien Clouet, député LFI, annonce que les groupes communistes, écologistes et insoumis \"s'associent pour déposer une motion de censure\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-budget-2027-hadrien-clouet-depute-lfi-annonce-que-les-groupes-communistes-ecologistes-et-insoumis-s-associent-pour-deposer-une-motion-de-censure_VN-202612080620.html",
-"d": "2026-12-08T16:05:44Z",
-"qui": [],
-"camp": [
-"melenchon",
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1818,10 +1815,10 @@
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 7,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-10T14:15:31Z"
+"maj": "2026-12-10T14:30:30Z"
 }
