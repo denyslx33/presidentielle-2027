@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T06:15:32Z",
+"d": "2026-12-10T06:30:30Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,91 @@
 "t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T06:06:32Z",
+"d": "2026-12-10T06:26:39Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon et LFI plaident des \"erreurs\" après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-facebook_VN-202612100167.html",
+"d": "2026-12-10T06:21:05Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon et Marine Le Pen en déplacement dans les Outre-mer, Édouard Philippe en Allemagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T06:10:27Z",
+"qui": [
+"lepen",
+"melenchon",
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027: début de trois jours de votes pour les Écologistes, appelés à se prononcer sur l'accord de coalition avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-debut-de-trois-jours-de-votes-pour-les-ecologistes-appeles-a-se-prononcer-sur-l-accord-de-coalition-avec-lfi_AD-202612100140.html",
+"d": "2026-12-10T06:05:39Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -333,25 +417,6 @@
 "qui": [],
 "camp": [
 "roussel"
-]
-},
-{
-"t": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
-"d": "2026-12-09T16:14:36Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-09T15:54:23Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -708,24 +773,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-09T10:19:43Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-09T09:46:52Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Budget 2027: Gabriel Attal appelle à \"ne pas faire confiance\" au Rassemblement national",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-republique-en-marche/budget-2027-gabriel-attal-appelle-a-ne-pas-faire-confiance-au-rassemblement-national_AD-202612090362.html",
@@ -803,15 +850,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-09T08:45:42Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1032,24 +1070,6 @@
 "d": "2026-12-09T05:56:14Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-09T05:56:14Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -1783,24 +1803,6 @@
 "u": "https://www.rfi.fr/fr/france/20261208-pr%C3%A9sidentielle-2027-de-l-hostilit%C3%A9-%C3%A0-sa-d%C3%A9fense-les-candidats-r%C3%A9pondent-sur-leurs-relations-avec-la-presse",
 "d": "2026-12-08T00:36:55Z",
 "qui": []
-},
-{
-"t": "Condamnation d'Éric Zemmour: \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo, eurodéputée Reconquête",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-condamnation-d-eric-zemmour-le-marechal-petain-est-indefendable-assure-sarah-knafo-eurodeputee-reconquete_VN-202612070995.html",
-"d": "2026-12-07T23:50:41Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "\"C'est une bonne nouvelle pour nous\": Sarah Knafo estime que la candidature de David Lisnard \"remet de l'incertitude dans cette campagne\" électorale",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-une-bonne-nouvelle-pour-nous-sarah-knafo-estime-que-la-candidature-de-david-lisnard-remet-de-l-incertitude-dans-cette-campagne-electorale_AV-202612070979.html",
-"d": "2026-12-07T23:15:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1811,11 +1813,11 @@
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 10,
+"BFMTV": 12,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T06:15:32Z"
+"maj": "2026-12-10T06:30:30Z"
 }
