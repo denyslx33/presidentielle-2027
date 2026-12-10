@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Poutine prêt à « rétablir des relations » avec la France ; Édouard Philippe à Berlin",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T13:28:09Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T13:23:11Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
@@ -152,15 +170,6 @@
 "qui": [
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : Poutine prêt à « rétablir des relations » avec la France ; Édouard Philippe à Berlin",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T11:51:12Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -363,11 +372,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : après le discours d’Emmanuel Macron sur la défense, retrouvez les dernières informations politiques",
+"t": "EN DIRECT, présidentielle 2027 : les adhérents écologistes votent entre jeudi et dimanche sur l’accord de coalition avec LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
 "d": "2026-12-10T09:08:25Z",
-"qui": []
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook, le candidat à l’élection présidentielle se défend",
@@ -1799,16 +1811,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Budget 2027: \"Ce gouvernement n'a pas été en mesure, ou capable même, de rechercher un compromis\", dénonce Olivier Faure (PS)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-2027-ce-gouvernement-n-a-pas-ete-en-mesure-ou-capable-meme-de-rechercher-un-compromis-denonce-olivier-faure-ps_VN-202612080608.html",
-"d": "2026-12-08T15:57:52Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1819,11 +1821,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 9,
+"BFMTV": 6,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T13:15:30Z"
+"maj": "2026-12-10T13:30:30Z"
 }
