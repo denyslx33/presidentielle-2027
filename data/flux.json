@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T13:34:37Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
+"d": "2026-12-10T13:34:37Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologiste doivent voter jusqu’à dimanche",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
+"d": "2026-12-10T13:29:19Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Poutine prêt à « rétablir des relations » avec la France ; Édouard Philippe à Berlin",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
@@ -143,14 +170,12 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Il mord principalement sur l'électorat d'Edouard Philippe et un peu sur Marine Le Pen »",
+"t": "DIRECT. David Lisnard : « Les réunions publiques sont remplies même quand lui, le candidat, n'est pas là »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"lepen",
-"lisnard",
-"philippe"
+"lisnard"
 ]
 },
 {
@@ -223,15 +248,6 @@
 "d": "2026-12-10T11:01:08Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T10:55:11Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1792,25 +1808,6 @@
 "camp": [
 "tondelier"
 ]
-},
-{
-"t": "Marine Le Pen modère son ton à l’endroit de l’Algérie et appelle à la « normalisation » des relations",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/afrique/article/2026/12/08/face-a-l-algerie-marine-le-pen-modere-son-ton-et-appelle-a-la-normalisation_6819512_3212.html",
-"d": "2026-12-08T16:00:05Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027: LFI dépose une motion de censure après le déclenchement du 49.3",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-budget-2027-lfi-depose-une-motion-de-censure-apres-le-declenchement-du-49-3_VN-202612080613.html",
-"d": "2026-12-08T15:59:11Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1821,11 +1818,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 6,
-"France 24": 7,
+"BFMTV": 7,
+"France 24": 6,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T13:30:30Z"
+"maj": "2026-12-10T13:45:35Z"
 }
