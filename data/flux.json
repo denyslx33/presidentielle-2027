@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
+"d": "2026-12-10T06:00:33Z",
+"qui": [
+"philippe",
+"retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T05:59:37Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
@@ -1784,32 +1804,11 @@
 "camp": [
 "zemmour"
 ]
-},
-{
-"t": "\"Votre vision de la société, que vous qualifiez d'humaniste, c'est celle du chacun pour soi\", affirme Jérôme Guedj, soutien de Raphaël Glucksmann, à Sarah Knafo, eurodéputée Reconquête",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-votre-vision-de-la-societe-que-vous-qualifiez-d-humaniste-c-est-celle-du-chacun-pour-soi-affirme-jerome-guedj-soutien-de-raphael-glucksmann-a-sarah-knafo-eurodeputee-reconquete_VN-202612070969.html",
-"d": "2026-12-07T22:49:06Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"zemmour"
-]
-},
-{
-"t": "Éric Zemmour condamné pour avoir déclaré que le maréchal Pétain avait \"sauvé les juifs français\": \"Le maréchal Pétain est indéfendable\", assure Sarah Knafo, eurodéputée Reconquête",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-eric-zemmour-condamne-pour-avoir-declare-que-le-marechal-petain-avait-sauve-les-juifs-francais-le-marechal-petain-est-indefendable-assure-sarah-knafo-eurodeputee-reconquete_VN-202612070966.html",
-"d": "2026-12-07T22:42:53Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 54,
@@ -1821,5 +1820,5 @@
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T05:45:30Z"
+"maj": "2026-12-10T06:00:33Z"
 }
