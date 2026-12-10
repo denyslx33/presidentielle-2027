@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Budget: \"En tant que candidat à la présidentielle\", Raphaël Glucksmann n'est pas favorable à la censure mais comprend qu'une majorité de députés PS l'aient déposée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html",
+"d": "2026-12-10T17:29:38Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
@@ -1470,17 +1479,6 @@
 "qui": []
 },
 {
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1808,12 +1806,12 @@
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 13,
-"Ouest-France": 1,
-"BFMTV": 8,
-"France 24": 6,
+"Ouest-France": 0,
+"BFMTV": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 20,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T17:30:30Z"
+"maj": "2026-12-10T17:35:33Z"
 }
