@@ -2,12 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. \"Aujourd'hui, le Code du travail protège surtout le chômage\", lance David Lisnard dans \"L'Heure de vérité\" sur France 2",
+"t": "DIRECT. David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T20:10:24Z",
+"d": "2026-12-10T20:25:54Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : vote sur la candidature de Tondelier… Le résumé de ce jeudi 10 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
+"d": "2026-12-10T20:24:21Z",
+"qui": [
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T20:20:38Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -17,16 +35,6 @@
 "d": "2026-12-10T19:57:02Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T19:56:36Z",
-"qui": [
-"glucksmann",
-"tondelier"
 ]
 },
 {
@@ -72,15 +80,6 @@
 "d": "2026-12-10T19:38:28Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Budget: Raphaël Glucksmann dit ne pas être favorable à la censure \"en tant que candidat à la présidentielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T19:33:07Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -419,12 +418,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Pourquoi j’aurais fait ça ? » Jean-Luc Mélenchon se défend face aux révélations de Mediapart",
+"t": "DIRECT. Présidentielle 2027 : David Lisnard veut la « déchéance de nationalité » pour les délinquants récemment naturalisés",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -1807,14 +1806,14 @@
 "franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 6,
-"Le Parisien": 50,
+"Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 13,
 "France 24": 6,
 "La Croix": 21,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T20:15:30Z"
+"maj": "2026-12-10T20:30:30Z"
 }
