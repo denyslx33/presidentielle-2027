@@ -616,18 +616,6 @@
    "auto": true
   },
   {
-   "date": "2026-12-12",
-   "heure": "21h10",
-   "type": "emission",
-   "titre": "Élection de miss France",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-13",
    "heure": null,
    "type": "meeting",
@@ -1026,18 +1014,6 @@
    "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
    "lieu": null,
    "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "23h",
-   "type": "emission",
-   "titre": "Élection de miss France : Miss France 2027",
-   "lieu": null,
-   "chaine": "TF1",
    "qui": [],
    "url": null,
    "source": "Programme TV",

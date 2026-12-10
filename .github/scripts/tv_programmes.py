@@ -14,7 +14,7 @@ CHAINES = {  # morceau de l'identifiant xmltv -> nom affiché
     'bfmtv': 'BFMTV', 'lci': 'LCI', 'franceinfo': 'franceinfo', 'cnews': 'CNews', 'lcp': 'LCP', 'lachaineparlementaire': 'LCP', 'publicsenat': 'Public Sénat',
     'france2': 'France 2', 'france3': 'France 3', 'france5': 'France 5', 'tf1': 'TF1', 'm6': 'M6', 'tmc': 'TMC', 'c8': 'C8', 'arte': 'Arte',
 }
-SUJET = re.compile(r"presidentielle|\b2027\b|election presidentielle|debat (des|entre les) candidats|face aux candidats|candidats? a l'elysee|course a l'elysee")
+SUJET = re.compile(r"presidentielle|election presidentielle|debat (des|entre les) candidats|face aux candidats|candidats? a l'elysee|course a l'elysee")
 POLITIQUE = re.compile(r"debat|entretien|interview|invite|face a|grand oral|questions|politique|emission speciale|edition speciale|soiree electorale")
 TEST = os.environ.get('TV_TEST') == '1'
 
@@ -82,7 +82,8 @@ def main():
         desc = (p.findtext('desc') or '').strip()
         t = norm(' '.join([titre, sous, desc]))
         qui = [c for c, n in noms.items() if norm(n) in t]
-        if not (SUJET.search(t) or (qui and POLITIQUE.search(t))):
+        # « 2027 » seul ne suffit pas (« Miss France 2027 ») : il faut aussi un mot de politique
+        if not (SUJET.search(t) or ((qui or re.search(r'\b2027\b', t)) and POLITIQUE.search(t))):
             continue
         if re.search(r"\brediffusion\b|\(r\)", t):
             continue
