@@ -2,12 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T21:43:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. \"On est devenus les cancres de l'Europe\" en matière d'éducation, déplore David Lisnard dans \"L'Heure de vérité\" sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T21:22:32Z",
+"d": "2026-12-10T21:43:23Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon, accusé d’avoir relayé des messages antisémites sur Facebook, évoque des « erreurs de transmission »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/10/jean-luc-melenchon-accuse-d-avoir-relaye-des-messages-antisemites-sur-facebook-evoque-des-erreurs-de-transmission_6820394_823448.html",
+"d": "2026-12-10T21:37:55Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -24,15 +42,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T20:53:01Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T20:44:34Z",
 "qui": [
 "lisnard"
 ]
@@ -195,7 +204,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, se présente comme « le meilleur antidote aux extrêmes »",
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut des « établissements pour les primo-délinquants »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
 "d": "2026-12-10T17:35:22Z",
@@ -405,16 +414,6 @@
 "u": "https://www.liberation.fr/politique/dates-de-la-presidentielle-le-difficile-arbitrage-entre-deux-mauvais-choix-20261210_MINMTHAXIZHHNPMT3LPW5X7PLI/",
 "d": "2026-12-10T12:13:08Z",
 "qui": []
-},
-{
-"t": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html",
-"d": "2026-12-10T12:00:14Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
@@ -1805,7 +1804,7 @@
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 10,
 "Libération": 20,
 "Le Figaro": 6,
@@ -1818,5 +1817,5 @@
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T21:30:30Z"
+"maj": "2026-12-10T21:45:30Z"
 }
