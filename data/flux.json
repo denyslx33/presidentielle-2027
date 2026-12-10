@@ -2,15 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T13:34:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
@@ -20,7 +11,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologiste doivent voter jusqu’à dimanche",
+"t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologistes doivent voter jusqu’à dimanche",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
 "d": "2026-12-10T13:29:19Z",
@@ -47,16 +38,6 @@
 ]
 },
 {
-"t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
-"d": "2026-12-10T13:11:56Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -73,18 +54,6 @@
 "d": "2026-12-10T13:00:13Z",
 "qui": [
 "tondelier"
-]
-},
-{
-"t": "DIRECT. \"On a aucunement abandonné l'Ukraine et l'Europe\": Marine Tondelier défend son accord avec LFI sur le plan international",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T12:59:44Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -129,6 +98,13 @@
 "qui": []
 },
 {
+"t": "DIRECT. Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rhétorique anti-russe\" pendant sa conférence annuelle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T12:01:33Z",
+"qui": []
+},
+{
 "t": "« Avec la montée du RN et de l’AfD, c’est au cœur de l’Europe que se joue le défi posé à l’UE »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html",
@@ -170,7 +146,7 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Les réunions publiques sont remplies même quand lui, le candidat, n'est pas là »",
+"t": "DIRECT. David Lisnard : « Son essor peut très bien se poursuivre et s'amplifier, comme retomber »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
@@ -248,6 +224,15 @@
 "d": "2026-12-10T11:01:08Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T10:55:11Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1808,6 +1793,16 @@
 "camp": [
 "tondelier"
 ]
+},
+{
+"t": "2027 : le «livret santé» de Marine Le Pen vient contredire les votes des députés RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/2027-le-livret-sante-de-marine-le-pen-vient-contredire-les-votes-des-deputes-rn-20261208_ANZZLNZ7GNGPLHS7YIK4ZXYSHQ/",
+"d": "2026-12-08T15:57:24Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 }
 ],
 "sources": {
@@ -1815,14 +1810,14 @@
 "franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 6,
-"Le Parisien": 54,
+"Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 7,
+"BFMTV": 8,
 "France 24": 6,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T13:45:35Z"
+"maj": "2026-12-10T14:00:33Z"
 }
