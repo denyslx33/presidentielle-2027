@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T10:00:33Z",
+"d": "2026-12-10T10:15:35Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T10:00:33Z",
+"d": "2026-12-10T10:15:35Z",
 "qui": [
 "melenchon"
 ]
@@ -24,7 +24,7 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T10:00:33Z",
+"d": "2026-12-10T10:15:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -34,19 +34,55 @@
 "t": "DIRECT. David Lisnard : « Une alliance avec Marine Le Pen ? Il répond niet et juge «impensable de devenir le croupion du RN» »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T10:00:33Z",
+"d": "2026-12-10T10:15:35Z",
 "qui": [
 "lepen",
 "lisnard"
 ]
 },
 {
-"t": "Présidentielle : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
+"t": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-"d": "2026-12-10T10:00:33Z",
+"d": "2026-12-10T10:15:35Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+"d": "2026-12-10T10:14:27Z",
+"qui": []
+},
+{
+"t": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/edouard-philippe/bon-courage-les-sympathisants-d-edouard-philippe-profitent-d-une-seance-de-dedicaces-pour-soutenir-leur-candidat_8323209.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T10:06:50Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : « Tout était dans les tuyaux et toc toc, qui c’est qui arrive ? » David Lisnard promet de « continuer à déranger »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-tout-etait-dans-les-tuyaux-et-toc-toc-qui-cest-qui-arrive-david-lisnard-promet-de-continuer-a-deranger-2fcca330-f47f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T10:06:49Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+"d": "2026-12-10T09:57:21Z",
+"qui": [],
+"camp": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -77,24 +113,6 @@
 ]
 },
 {
-"t": "DIRECT. Marine Tondelier assure que les Écologistes seront \"très exigeants\" dans la lutte contre l’antisémitisme",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T09:35:05Z",
-"qui": [
-"tondelier"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T09:32:42Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: Marine Tondelier assure que Les Écologistes seront \"très exigeants\" sur l'antisémitisme",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-marine-tondelier-assure-que-les-ecologistes-seront-tres-exigeants-sur-l-antisemitisme_AD-202612100369.html",
@@ -117,7 +135,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Discours d’Emmanuel Macron sur la défense : « La guerre en Ukraine est à la fois une guerre des tranchées et une guerre des technologies »",
+"t": "EN DIRECT, présidentielle 2027 | Discours d’Emmanuel Macron sur la défense : le président plaide pour que l’Europe défende l’entreprise française Mistral AI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
 "d": "2026-12-10T09:08:25Z",
@@ -179,6 +197,16 @@
 "d": "2026-12-10T08:38:52Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T08:38:09Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -307,6 +335,15 @@
 "d": "2026-12-10T07:29:03Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T06:57:18Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1068,6 +1105,17 @@
 "qui": []
 },
 {
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1767,63 +1815,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-interdire-les-frais-abusifs-des-banques-et-remunerer-les-comptes-courants-08-12-2026-VSYMYPUXEBB4LF3Z3PRTNNZM7E.php",
 "d": "2026-12-08T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : le maire de Lyon écrit à Emmanuel Macron pour abaisser la majorité électorale à 16 ans, « dès la prochaine élection »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-maire-de-lyon-ecrit-a-emmanuel-macron-pour-abaisser-la-majorite-electorale-a-16-ans-des-la-prochaine-election-08-12-2026-2WYS42YNERGSPOFYSMRKDGOCUI.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : pour Gabriel Attal et Bruno Retailleau, les temps sont durs",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pour-gabriel-attal-et-bruno-retailleau-les-temps-sont-durs-08-12-2026-F7M3TJS7BJCCVEL7X7TVF4D5AA.php",
-"d": "2026-12-08T12:00:00Z",
-"qui": [
-"attal",
-"retailleau"
-]
-},
-{
-"t": "Meeting de LFI : à Privas, les électeurs de Mélenchon viennent «pour le programme», rien que le programme",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/meeting-de-lfi-a-privas-les-electeurs-de-melenchon-viennent-pour-le-programme-rien-que-le-programme-20261208_3BGAABHVGFA53PXVSRH6ESJ4QU/",
-"d": "2026-12-08T11:39:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Élection présidentielle 2027 : des Français en quête de modération et de compromis",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/election-presidentielle-2027-des-francais-en-quete-de-moderation-et-de-compromis-20261208",
-"d": "2026-12-08T11:00:26Z",
-"qui": []
-},
-{
-"t": "« C’est un vrai gaulliste »… Mathieu Kassovitz déclare qu’il votera pour Dominique de Villepin au premier tour",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/arts-stars/people/4268596-20261208-vrai-gaulliste-mathieu-kassovitz-declare-votera-dominique-villepin-premier-tour?at_medium=display&at_campaign=149",
-"d": "2026-12-08T10:26:15Z",
-"qui": [
-"villepin"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 2,
-"BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 1,
+"BFMTV": 14,
+"France 24": 7,
 "La Croix": 20,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T10:00:33Z"
+"maj": "2026-12-10T10:15:35Z"
 }
