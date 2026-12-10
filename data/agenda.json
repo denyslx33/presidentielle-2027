@@ -539,18 +539,6 @@
    "dep": "14"
   },
   {
-   "date": "2026-12-11",
-   "heure": "21h04",
-   "type": "emission",
-   "titre": "En immersion : La France qui compte",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-12",
    "fin": "2026-12-13",
    "heure": null,
@@ -604,18 +592,6 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
   },
   {
-   "date": "2026-12-12",
-   "heure": "11h30",
-   "type": "emission",
-   "titre": "Le banquet : Y a-t-il une identité française ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-13",
    "heure": null,
    "type": "meeting",
@@ -628,54 +604,6 @@
    "url": "https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/",
    "commune": "Le Robert",
    "dep": "972"
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "10h55",
-   "type": "emission",
-   "titre": "Les Glucksmann, une histoire de famille",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "12h",
-   "type": "emission",
-   "titre": "Nous, les Européens",
-   "lieu": null,
-   "chaine": "France 3",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "12h55",
-   "type": "emission",
-   "titre": "Balladur - Chirac : mensonges et trahisons",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "13h20",
-   "type": "emission",
-   "titre": "Franc-jeu",
-   "lieu": null,
-   "chaine": "France 2",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   },
   {
    "date": "2026-12-13",
@@ -692,54 +620,6 @@
    "dep": "69",
    "lat": 45.7366,
    "lon": 4.9638
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "15h59",
-   "type": "emission",
-   "titre": "En immersion : La France qui compte",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "18h30",
-   "type": "emission",
-   "titre": "C politique S18",
-   "lieu": null,
-   "chaine": "France 5",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "23h01",
-   "type": "emission",
-   "titre": "Primaires, une machine à perdre?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "9h25",
-   "type": "emission",
-   "titre": "Cap sur l'Elysée : A qui profite la colère ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   },
   {
    "date": "2026-12-14",
@@ -1014,18 +894,6 @@
    "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
    "lieu": null,
    "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
    "qui": [],
    "url": null,
    "source": "Programme TV",
