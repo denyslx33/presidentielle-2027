@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T09:30:32Z",
+"d": "2026-12-10T09:45:29Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T09:30:32Z",
+"d": "2026-12-10T09:45:29Z",
 "qui": [
 "melenchon"
 ]
@@ -24,19 +24,48 @@
 "t": "DIRECT. Présidentielle 2027 : « Notre grande force est d’être libres et assez imprévisibles », affirme le RN qui écarte une censure sur le budget de la Sécu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-en-allemagne-les-ecologistes-votent-sur-un-accord-avec-lfi-10-12-2026-WU35WLPLHVD7DOO2HRXIU4SAFA.php",
-"d": "2026-12-10T09:30:32Z",
+"d": "2026-12-10T09:45:29Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Oui, David Lisnard propose de pouvoir revenir sur la question des 35 heures »",
+"t": "DIRECT. David Lisnard : « Une alliance avec Marine Le Pen ? Il répond niet et juge «impensable de devenir le croupion du RN» »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
-"d": "2026-12-10T09:30:32Z",
+"d": "2026-12-10T09:45:29Z",
 "qui": [
+"lepen",
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Marine Tondelier assure que les Écologistes seront \"très exigeants\" dans la lutte contre l’antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T09:35:05Z",
+"qui": [
+"tondelier"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-10T09:32:42Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: Marine Tondelier assure que Les Écologistes seront \"très exigeants\" sur l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-marine-tondelier-assure-que-les-ecologistes-seront-tres-exigeants-sur-l-antisemitisme_AD-202612100369.html",
+"d": "2026-12-10T09:32:42Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -87,16 +116,6 @@
 "camp": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "DIRECT. \"Nous avons eu gain de cause\": Laure Lavalette justifie le choix du RN de ne pas censurer le PLFSS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T08:54:57Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -258,15 +277,6 @@
 "t": "Jean-Luc Mélenchon et LFI plaident des \"erreurs\" après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur ses comptes Facebook",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-son-compte-facebook_AN-202612100205.html",
-"d": "2026-12-10T06:57:18Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
 "d": "2026-12-10T06:57:18Z",
 "qui": [
 "melenchon"
@@ -1800,16 +1810,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT, budget de la Sécurité sociale 2027 : les discussions entre le PS et le gouvernement sur le budget 2027 restent dans l’impasse",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-le-rn-n-a-pas-arrete-sa-position-quant-a-une-eventuelle-censure-du-gouvernement-en-cas-de-recours-au-49-3_6819389_823448.html",
-"d": "2026-12-08T09:07:39Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1817,14 +1817,14 @@
 "franceinfo": 7,
 "Libération": 18,
 "Le Figaro": 5,
-"Le Parisien": 55,
+"Le Parisien": 54,
 "20 Minutes": 14,
-"Ouest-France": 2,
-"BFMTV": 16,
-"France 24": 6,
+"Ouest-France": 1,
+"BFMTV": 17,
+"France 24": 5,
 "La Croix": 19,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T09:30:32Z"
+"maj": "2026-12-10T09:45:29Z"
 }
