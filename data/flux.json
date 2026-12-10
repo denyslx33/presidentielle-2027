@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « On fait attention à la moindre dépense », la campagne à l’économie d’Édouard Philippe et Bruno Retailleau",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-fait-attention-a-la-moindre-depense-la-campagne-a-leconomie-dedouard-philippe-et-bruno-retailleau-10-12-2026-6KAWZZ5MHFAVRCQSQAM6Z2YUYQ.php",
-"d": "2026-12-10T07:45:29Z",
+"d": "2026-12-10T08:00:31Z",
 "qui": [
 "philippe",
 "retailleau"
@@ -15,19 +15,19 @@
 "t": "Présidentielle 2027 : « Ça peut créer quelque chose », pourquoi le vote des Écologistes est déterminant pour la campagne de Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-peut-creer-quelque-chose-pourquoi-le-vote-des-ecologistes-est-determinant-pour-la-campagne-de-melenchon-10-12-2026-WPJDRA7XIFGWVCIG6IE3NTTU7E.php",
-"d": "2026-12-10T07:45:29Z",
+"d": "2026-12-10T08:00:31Z",
 "qui": [
 "melenchon"
 ]
 },
 {
-"t": "DIRECT. Budget de la Sécu: le gouvernement se satisfait du choix du RN de ne pas censurer",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T07:40:51Z",
+"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T07:47:56Z",
 "qui": [],
 "camp": [
-"lepen"
+"melenchon"
 ]
 },
 {
@@ -49,31 +49,12 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-10T07:29:03Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle 2027: Édouard Philippe en déplacement en Allemagne et va rencontrer le chancelier Merz",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-en-deplacement-en-allemagne-et-va-rencontrer-le-chancelier-merz_AD-202612100247.html",
 "d": "2026-12-10T07:29:03Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T06:57:23Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -92,6 +73,26 @@
 "d": "2026-12-10T06:57:18Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon et Marine Le Pen en déplacement dans les Outre-mer, Édouard Philippe en Allemagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T06:55:05Z",
+"qui": [
+"lepen",
+"melenchon",
+"philippe"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-10T06:18:27Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -202,12 +203,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Les yeux vers LFI, les Écologistes votent sur la stratégie pour l’élection…",
+"t": "EN DIRECT Présidentielle 2027 : Le RN ne censurera pas le gouvernement, les Écologistes votent sur l'accord avec LFI…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election?at_medium=display&at_campaign=149",
 "d": "2026-12-10T04:58:35Z",
 "qui": [],
 "camp": [
+"lepen",
 "melenchon"
 ]
 },
@@ -1815,11 +1817,11 @@
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 12,
 "France 24": 6,
 "La Croix": 18,
 "LCP": 34,
 "RFI": 6
 },
-"maj": "2026-12-10T07:45:29Z"
+"maj": "2026-12-10T08:00:31Z"
 }
