@@ -2,23 +2,39 @@
 "v": 4,
 "items": [
 {
-"t": "Jean-Luc Mélenchon visé pour des posts antisémites",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:42:58Z",
+"t": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-posez-vos-questions-a-marine-tondelier-invitee-du-grand-jury-rtl-avec-ouest-france-ce-dimanche-dea49812-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-10T13:00:13Z",
 "qui": [
-"melenchon"
+"tondelier"
 ]
 },
 {
 "t": "DIRECT. \"On a aucunement abandonné l'Ukraine et l'Europe\": Marine Tondelier défend son accord avec LFI sur le plan international",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T12:36:39Z",
+"d": "2026-12-10T12:59:44Z",
 "qui": [
 "tondelier"
 ],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "ÉDITO. Présidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-voter-le-2-mai-est-ce-bien-raisonnable-dans-le-climat-de-tension-actuel_8323578.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:53:25Z",
+"qui": []
+},
+{
+"t": "Jean-Luc Mélenchon visé pour des posts antisémites",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-10T12:42:58Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -99,11 +115,12 @@
 ]
 },
 {
-"t": "DIRECT. David Lisnard : « Bruno Retailleau était persuadé que l'aventure Lisnard ne durerait pas »",
+"t": "DIRECT. David Lisnard : « Attal et Retailleau n'y croient plus très fort mais les choses vont se décanter début 2027 »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-david-lisnard-est-il-toujours-favori-des-sondages-a-droite-quel-est-son-programme-posez-nous-vos-questions-10-12-2026-4SL3KYDDSFDMBBJOMBHJYNXODQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": [
+"attal",
 "lisnard",
 "retailleau"
 ]
@@ -1792,39 +1809,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Plutôt des hommes, plutôt aisés… Qui sont les « électeurs » de Lisnard (et à qui les pique-t-il) ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268703-20261208-presidentielle-2027-plutot-hommes-plutot-aises-electeurs-lisnard-pique?at_medium=display&at_campaign=149",
-"d": "2026-12-08T15:50:55Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"L'heure de vérité\". Avec David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/l-heure-de-verite-avec-david-lisnard_8315673.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T15:13:53Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 55,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 8,
 "France 24": 7,
 "La Croix": 20,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-10T12:45:33Z"
+"maj": "2026-12-10T13:00:31Z"
 }

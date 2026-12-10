@@ -352,6 +352,18 @@
   },
   {
    "date": "2026-12-06",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
    "heure": "14h30",
    "type": "meeting",
    "titre": "Grand meeting de lancement de campagne de Raphaël Glucksmann (entrée libre sur inscription)",
@@ -367,6 +379,18 @@
    "lon": 2.347
   },
   {
+   "date": "2026-12-06",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-07",
    "heure": "19h",
    "type": "emission",
@@ -376,6 +400,30 @@
    "qui": [],
    "url": "https://lcp.fr/presse/communiques-de-presse/emission-speciale-presidentielle-2027-les-candidats-face-aux-etudiants",
    "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/GOJ.png?itok=mMoemj58"
+  },
+  {
+   "date": "2026-12-07",
+   "heure": "19h",
+   "type": "emission",
+   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "heure": "21h30",
+   "type": "emission",
+   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-07",
@@ -607,6 +655,20 @@
   },
   {
    "date": "2026-12-13",
+   "heure": null,
+   "type": "emission",
+   "titre": "Posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "tondelier"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-posez-vos-questions-a-marine-tondelier-invitee-du-grand-jury-rtl-avec-ouest-france-ce-dimanche-dea49812-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "source": "Ouest-France",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
    "heure": "15h",
    "type": "meeting",
    "titre": "Grand meeting de David Lisnard",
@@ -620,6 +682,18 @@
    "dep": "69",
    "lat": 45.7366,
    "lon": 4.9638
+  },
+  {
+   "date": "2026-12-13",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2026-12-14",
@@ -850,66 +924,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-06",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "19h",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "heure": "21h30",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
