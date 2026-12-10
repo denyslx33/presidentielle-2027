@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Budget: Raphaël Glucksmann n'est pas favorable à la censure “en tant que candidat à la présidentielle”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-raphael-glucksmann-n-est-pas-favorable-a-la-censure-en-tant-que-candidat-a-la-presidentielle_VN-202612100748.html",
+"d": "2026-12-10T17:42:45Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html",
+"d": "2026-12-10T17:36:48Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : les réactions se multiplient après les révélations de « Mediapart », qui accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
+"d": "2026-12-10T17:35:22Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Budget: \"En tant que candidat à la présidentielle\", Raphaël Glucksmann n'est pas favorable à la censure mais comprend qu'une majorité de députés PS l'aient déposée",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html",
@@ -1479,6 +1506,17 @@
 "qui": []
 },
 {
+"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
+"d": "2026-12-09T08:46:22Z",
+"qui": [],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
 "t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
@@ -1760,58 +1798,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Budget 2027 : la motion de censure divise les députés PS et crée des tensions avec Raphaël Glucksmann",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-la-motion-de-censure-divise-les-deputes-ps-et-cree-des-tensions-avec-raphael-glucksmann_6819726_823448.html",
-"d": "2026-12-09T04:45:06Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Budget 2027 : Sébastien Lecornu entame son marathon de 49.3 en espérant échapper à la censure grâce au RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-sebastien-lecornu-entame-son-marathon-de-49-3-en-esperant-echapper-a-la-censure-grace-au-rn_6819723_823448.html",
-"d": "2026-12-09T04:32:09Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "David Lisnard, un libéral sur la ligne de départ de la présidentielle",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/podcasts/article/2026/12/09/david-lisnard-un-liberal-sur-la-ligne-de-depart-de-la-presidentielle_6819718_5463015.html",
-"d": "2026-12-09T04:00:07Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : \"On a perdu du temps\", déplore Edouard Philippe, qui fustige \"l'instabilité ministérielle\" et \"l'immobilisme\" du second mandat d'Emmanuel Macron",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-08T23:10:04Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 12,
 "Libération": 18,
 "Le Figaro": 6,
 "Le Parisien": 50,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 9,
-"France 24": "erreur: HTTPError",
+"BFMTV": 10,
+"France 24": 6,
 "La Croix": 20,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T17:35:33Z"
+"maj": "2026-12-10T17:45:31Z"
 }
