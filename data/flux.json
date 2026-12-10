@@ -5,7 +5,16 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T22:58:00Z",
+"d": "2026-12-10T23:11:17Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Ce qu’il faut retenir de « L’heure de vérité » de David Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269304-20261211-presidentielle-2027-faut-retenir-heure-verite-david-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-10T23:07:38Z",
 "qui": [
 "lisnard"
 ]
@@ -20,7 +29,7 @@
 ]
 },
 {
-"t": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+"t": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-10T22:46:18Z",
@@ -1051,12 +1060,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : « En tant que candidat », Raphaël Glucksmann n’est pas favorable à la censure sur le budget…",
+"t": "EN DIRECT Présidentielle 2027 : Lisnard reste favorable à une primaire pour désigner le candidat de la droite et du centre…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election?at_medium=display&at_campaign=149",
 "d": "2026-12-10T04:58:35Z",
 "qui": [
-"glucksmann"
+"lisnard"
 ]
 },
 {
@@ -1792,15 +1801,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Déficit de la France: \"Que peut faire le gouvernement? Pas grand-chose\", dépeint Édouard Philippe, candidat Horizons, qui l'explique par une absence de majorité",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-deficit-de-la-france-que-peut-faire-le-gouvernement-pas-grand-chose-depeint-edouard-philippe-candidat-horizons-qui-l-explique-par-une-absence-de-majorite_VN-202612090286.html",
-"d": "2026-12-09T07:58:41Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1809,7 +1809,7 @@
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 48,
-"20 Minutes": 12,
+"20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 13,
 "France 24": 7,
@@ -1817,5 +1817,5 @@
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-10T23:00:31Z"
+"maj": "2026-12-10T23:15:30Z"
 }
