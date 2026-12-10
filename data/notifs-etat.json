@@ -71,10 +71,23 @@
 "fav": {
 "lepen": {
 "d": "2026-12-10",
-"n": 1,
-"t": "2026-12-10T09:16+01:00",
+"n": 2,
+"t": "2026-12-10T12:30+01:00",
 "w": [
-[]
+[],
+[
+"cassation",
+"conseil",
+"constitutionnalite",
+"constitutionnel",
+"general",
+"parquet",
+"preconise",
+"prioritaires",
+"proces",
+"questions",
+"transmettre"
+]
 ]
 },
 "lisnard": {
