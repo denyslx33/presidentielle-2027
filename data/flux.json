@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "De la Croisette à Bolloré, plongée dans le système Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/de-la-croisette-a-bollore-plongee-dans-le-systeme-lisnard-20261211_2Y727WGJVJFP7O4DU6RRMA53CU/",
+"d": "2026-12-11T19:21:27Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Vladimir Poutine sur l'élection présidentielle en France: \"Il est très prudent et très en retrait dans sa déclaration\", observe Dominique de Villepin, candidat à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-vladimir-poutine-sur-l-election-presidentielle-en-france-il-est-tres-prudent-et-tres-en-retrait-dans-sa-declaration-observe-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110799.html",
+"d": "2026-12-11T19:20:52Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "\"Les Français vont découvrir que David Lisnard les emmène dans un monde d'inégalités et d'injustice sociale\", affirme Dominique de Villepin, candidat à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-vont-decouvrir-que-david-lisnard-les-emmene-dans-un-monde-d-inegalites-et-d-injustice-sociale-affirme-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110798.html",
+"d": "2026-12-11T19:17:24Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
 "t": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
@@ -151,10 +179,10 @@
 ]
 },
 {
-"t": "La France insoumise annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
+"t": "LFI annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html",
-"d": "2026-12-11T16:47:49Z",
+"d": "2026-12-11T16:47:45Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -1812,49 +1840,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : les militants écologistes divisés sur le vote de l’alliance avec LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/10/presidentielle-2027-les-militants-ecologistes-divises-sur-le-vote-de-l-alliance-avec-lfi_6820290_6205049.html",
-"d": "2026-12-10T08:12:05Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Mediapart accuse Mélenchon d’avoir relayé des messages antisémites sur Facebook",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/mediapart-accuse-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-20261210",
-"d": "2026-12-10T08:07:10Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"On partage un très grand nombre de choses sur le plan économique\", affirme l'économiste Nicolas Bouzou à propos de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-partage-un-tres-grand-nombre-de-choses-sur-le-plan-economique-affirme-l-economiste-nicolas-bouzou-a-propos-de-david-lisnard_VN-202612100276.html",
-"d": "2026-12-10T07:45:31Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 4,
-"Libération": 19,
+"Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 6,
+"BFMTV": 12,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T19:15:37Z"
+"maj": "2026-12-11T19:30:35Z"
 }
