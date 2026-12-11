@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T06:30:29Z",
+"d": "2026-12-11T06:45:31Z",
 "qui": [
 "melenchon"
 ]
@@ -14,9 +14,18 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T06:29:42Z",
+"d": "2026-12-11T06:34:56Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "L'examen du pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain_VN-202612110168.html",
+"d": "2026-12-11T06:29:21Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -26,6 +35,16 @@
 "d": "2026-12-11T06:22:12Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Le pourvoi en cassation de Le Pen examiné le 4 mars, Lisnard se veut l'«antidote aux êxtrêmes »...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
+"d": "2026-12-11T06:09:59Z",
+"qui": [
+"lepen",
+"lisnard"
 ]
 },
 {
@@ -1177,7 +1196,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard reste favorable à une primaire pour désigner le candidat de la droite et du centre…",
+"t": "Présidentielle 2027 : Lisnard reste favorable à une primaire pour désigner le candidat de la droite et du centre",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269042-20261210-direct-presidentielle-2027-yeux-vers-lfi-ecologistes-votent-strategie-election?at_medium=display&at_campaign=149",
 "d": "2026-12-10T04:58:35Z",
@@ -1785,24 +1804,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T09:14:25Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Il est impossible de gagner la présidentielle \"si on ne cherche pas à construire une coalition beaucoup plus large\", assure Gabriel Attal",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T09:06:08Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1813,11 +1814,11 @@
 "Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 36,
 "RFI": 7
 },
-"maj": "2026-12-11T06:30:29Z"
+"maj": "2026-12-11T06:45:31Z"
 }
