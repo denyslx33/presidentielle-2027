@@ -11,6 +11,24 @@
 ]
 },
 {
+"t": "Extension aux crimes et délits les plus graves, «période d’essai» : le projet de déchéance de nationalité de David Lisnard est-il constitutionnel ?",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/extension-aux-crimes-et-delits-les-plus-graves-periode-d-essai-le-projet-de-decheance-de-nationalite-de-david-lisnard-est-il-constitutionnel-20261211",
+"d": "2026-12-11T14:07:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Oise: Marine Tondelier auprès d'habitants de Rantigny mobilisés contre un projet de datacenter",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-oise-marine-tondelier-aupres-d-habitants-de-rantigny-mobilises-contre-un-projet-de-datacenter_VN-202612110563.html",
+"d": "2026-12-11T14:03:03Z",
+"qui": [
+"tondelier"
+]
+},
+{
 "t": "Présidentielle 2027. « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -266,7 +284,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Mélenchon aux Antilles vendredi pour consolider son électorat",
+"t": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
 "d": "2026-12-11T09:01:40Z",
@@ -1801,37 +1819,21 @@
 "camp": [
 "roussel"
 ]
-},
-{
-"t": "Bruno Retailleau critique la reconnaissance de l'État de Palestine par Emmanuel Macron mais \"ne reviendra pas\" dessus s'il est élu président",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
-"d": "2026-12-09T15:54:23Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T15:17:21Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 9,
 "Libération": 21,
-"Le Figaro": 6,
+"Le Figaro": 7,
 "Le Parisien": 45,
 "20 Minutes": 13,
 "Ouest-France": 1,
-"BFMTV": 5,
+"BFMTV": 4,
 "France 24": 7,
 "La Croix": 24,
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T14:15:30Z"
+"maj": "2026-12-11T14:30:30Z"
 }
