@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T08:30:31Z",
+"d": "2026-12-11T08:45:29Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
+"d": "2026-12-11T08:45:29Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -110,7 +119,7 @@
 ]
 },
 {
-"t": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
+"t": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/",
 "d": "2026-12-11T06:57:19Z",
@@ -1799,15 +1808,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-abandonne-lidee-dapprendre-langlais-et-parlera-francais-si-elle-est-elue-09-12-2026-GKLL3YGQ25EO3ANVESMK6LCQBM.php",
 "d": "2026-12-09T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : les comptes Facebook de Jean-Luc Mélenchon épinglés par Mediapart pour des posts antisémites et complotistes",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-comptes-facebook-de-jean-luc-melenchon-epingles-par-mediapart-pour-des-posts-antisemites-et-complotistes-09-12-2026-246LBHYXORAMXBC5WRLBJLFE6A.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1815,14 +1815,14 @@
 "franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 5,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 17,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 23,
-"LCP": 35,
+"LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-11T08:30:31Z"
+"maj": "2026-12-11T08:45:29Z"
 }
