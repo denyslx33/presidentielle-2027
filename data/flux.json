@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
+"d": "2026-12-11T19:01:08Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Second mandat d'Emmanuel Macron: \"Un président fantôme\", selon Dominique de Villepin, candidat à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-second-mandat-d-emmanuel-macron-un-president-fantome-selon-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110788.html",
@@ -65,15 +74,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/idees-et-debats/editorial/david-lisnard-lami-des-patrons-qui-se-la-joue-proche-du-peuple-20261211_ZQWSYGE7W5GUHMD44VXZKU76WI/",
 "d": "2026-12-11T18:28:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
-"d": "2026-12-11T18:13:02Z",
 "qui": [
 "lisnard"
 ]
@@ -1844,17 +1844,17 @@
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 5,
+"franceinfo": 4,
 "Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 10,
+"BFMTV": 6,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T19:00:29Z"
+"maj": "2026-12-11T19:15:37Z"
 }
