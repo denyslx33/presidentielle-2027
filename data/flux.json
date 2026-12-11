@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T09:15:30Z",
+"d": "2026-12-11T09:30:31Z",
 "qui": [
 "melenchon"
 ]
@@ -14,7 +14,7 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T09:15:30Z",
+"d": "2026-12-11T09:30:31Z",
 "qui": [
 "lisnard"
 ]
@@ -23,8 +23,30 @@
 "t": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T09:10:03Z",
+"d": "2026-12-11T09:25:25Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Macron admet un bilan aux Antilles « pas à la hauteur » ; le RN menace de censurer le budget",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
+"d": "2026-12-11T09:21:52Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "«C’est quand même un gros beauf» : au RN, malgré le mépris, l’inquiétude Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/cest-quand-meme-un-gros-beauf-au-rn-malgre-le-mepris-linquietude-lisnard-20261211_7I3UWYLSU5D7PI7H6FSMWZH7OE/",
+"d": "2026-12-11T09:12:40Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
@@ -43,7 +65,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
+"t": "Présidentielle 2027 : Dans « L’heure de vérité», David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-pose-en-candidat-du-bon-sens-et-antidote-face-aux-extremes-04b18e98-f535-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-11T07:54:44Z",
@@ -1794,35 +1816,21 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Présidentielle 2027: Yaël Braun-Pivet assure qu’il n’« est pas impossible » qu’elle soit candidate, mais que « ce n’est pas d’actualité »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-yael-braun-pivet-assure-quil-n-est-pas-impossible-quelle-soit-candidate-mais-que-ce-nest-pas-dactualite-09-12-2026-W2L64UWEDBF6XDHV4CYZCSRMSU.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen a « abandonné l’idée » d’apprendre l’anglais et parlera français si elle est élue",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-a-abandonne-lidee-dapprendre-langlais-et-parlera-francais-si-elle-est-elue-09-12-2026-GKLL3YGQ25EO3ANVESMK6LCQBM.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 9,
-"Libération": 19,
+"franceinfo": 8,
+"Libération": 20,
 "Le Figaro": 5,
 "Le Parisien": 47,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 5,
+"BFMTV": 13,
 "France 24": 7,
-"La Croix": 23,
+"La Croix": 24,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-11T09:15:30Z"
+"maj": "2026-12-11T09:30:31Z"
 }
