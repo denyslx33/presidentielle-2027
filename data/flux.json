@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T06:00:31Z",
+"d": "2026-12-11T06:15:29Z",
 "qui": [
 "melenchon"
 ]
@@ -14,9 +14,18 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T05:58:53Z",
+"d": "2026-12-11T06:14:01Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+"d": "2026-12-11T06:05:12Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -146,7 +155,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : dans « L’Heure de vérité », David Lisnard se projette en président du « bon sens » et défend la déchéance de nationalité pour les délinquants récemment naturalisés",
+"t": "Présidentielle 2027 : David Lisnard, dans « L’Heure de vérité », se projette en président du « bon sens » et défend la déchéance de nationalité pour les délinquants récemment naturalisés",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html",
 "d": "2026-12-11T04:30:08Z",
@@ -168,7 +177,7 @@
 "t": "Marine Le Pen menacée par le couperet judiciaire avant la présidentielle de 2027",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/11/marine-le-pen-menacee-par-le-couperet-judiciaire-avant-la-presidentielle-de-2027_6820642_823448.html",
-"d": "2026-12-11T04:15:04Z",
+"d": "2026-12-11T04:15:02Z",
 "qui": [
 "lepen"
 ]
@@ -1794,30 +1803,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "En Italie, le rapprochement entre Marine Le Pen et Georgia Meloni suscite un malaise au sein de la coalition gouvernementale",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/international/article/2026/12/09/en-italie-le-rapprochement-entre-marine-le-pen-et-georgia-meloni-suscite-un-malaise-au-sein-de-la-coalition-gouvernementale_6819760_3210.html",
-"d": "2026-12-09T09:00:18Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 10,
 "Libération": 20,
-"Le Figaro": 7,
+"Le Figaro": 6,
 "Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 18,
 "France 24": 7,
 "La Croix": 23,
-"LCP": 35,
-"RFI": 8
+"LCP": 36,
+"RFI": 7
 },
-"maj": "2026-12-11T06:00:31Z"
+"maj": "2026-12-11T06:15:29Z"
 }
