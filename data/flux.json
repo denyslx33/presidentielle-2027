@@ -5,10 +5,17 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T08:15:29Z",
+"d": "2026-12-11T08:30:31Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T08:22:57Z",
+"qui": []
 },
 {
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
@@ -55,13 +62,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T07:46:41Z",
-"qui": []
 },
 {
 "t": "\"Marine Le Pen n'est pas traitée comme une justiciable comme les autres\", estime Jean-Philippe Tanguy, député Rassemblement national, alors que son pourvoi en cassation doit être examiné le 4 mars prochain",
@@ -1812,17 +1812,17 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 46,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 13,
-"France 24": "erreur: HTTPError",
+"BFMTV": 17,
+"France 24": 7,
 "La Croix": 23,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-11T08:15:29Z"
+"maj": "2026-12-11T08:30:31Z"
 }
