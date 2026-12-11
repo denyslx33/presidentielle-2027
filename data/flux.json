@@ -5,9 +5,18 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T04:00:07Z",
+"d": "2026-12-11T04:08:50Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Emotion chez Les Ecologistes après les révélations de messages antisémites sur le compte Facebook de Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/11/emotion-chez-les-ecologistes-apres-les-revelations-de-messages-antisemites-sur-le-compte-facebook-de-jean-luc-melenchon_6820616_823448.html",
+"d": "2026-12-11T04:00:45Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1792,19 +1801,10 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027: \"Les extrêmes sont mes deux adversaires\", estime Édouard Philippe, candidat Horizons",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-extremes-sont-mes-deux-adversaires-estime-edouard-philippe-candidat-horizons_VN-202612090288.html",
-"d": "2026-12-09T08:00:52Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 11,
 "Libération": 21,
 "Le Figaro": 7,
@@ -1817,5 +1817,5 @@
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-11T04:00:29Z"
+"maj": "2026-12-11T04:10:06Z"
 }
