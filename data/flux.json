@@ -5,7 +5,16 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T01:57:48Z",
+"d": "2026-12-11T02:08:01Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
+"d": "2026-12-10T23:21:00Z",
 "qui": [
 "lisnard"
 ]
@@ -78,15 +87,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-prononce-pour-la-decheance-de-nationalite-pour-les-delinquants-recidivistes-recemment-naturalises_AD-202612100916.html",
 "d": "2026-12-10T21:45:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html",
-"d": "2026-12-10T21:43:29Z",
 "qui": [
 "lisnard"
 ]
@@ -1817,5 +1817,5 @@
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-11T02:00:30Z"
+"maj": "2026-12-11T02:15:31Z"
 }
