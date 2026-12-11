@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -522,13 +522,15 @@
    "date": "2026-12-10",
    "heure": null,
    "type": "evenement",
-   "titre": "Déplacement de Gabriel Attal dans le sud de la Manche, avec un apéritif de campagne",
-   "lieu": "Manche",
+   "titre": "Déplacement de Gabriel Attal dans le sud de la Manche, à Granville, avec un apéritif de campagne",
+   "lieu": "Granville (Manche)",
    "chaine": null,
    "qui": [
     "attal"
    ],
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-avec-deux-visites-et-un-aperitif-de-campagne-le-candidat-gabriel-attal-sera-dans-la-manche-jeudi-10-decembre-2bf0cc7c-f0ac-11f1-92a4-d1a3d49e8576"
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-avec-deux-visites-et-un-aperitif-de-campagne-le-candidat-gabriel-attal-sera-dans-la-manche-jeudi-10-decembre-2bf0cc7c-f0ac-11f1-92a4-d1a3d49e8576",
+   "commune": "Granville",
+   "dep": "50"
   },
   {
    "date": "2026-12-10",
@@ -585,6 +587,32 @@
    "url": "https://www.tendanceouest.com/actualite-444862-election-presidentielle-2027-bruno-retailleau-sera-a-caen-vendredi-11-decembre",
    "commune": "Caen",
    "dep": "14"
+  },
+  {
+   "date": "2026-12-11",
+   "heure": "21h",
+   "type": "emission",
+   "titre": "C'est Canteloup : C'est Canteloup du 14 décembre 2026",
+   "lieu": null,
+   "chaine": "TF1",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Gabriel Attal à Gouville-sur-Mer et Coutances",
+   "lieu": "Coutances (Manche)",
+   "chaine": null,
+   "qui": [
+    "attal"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-granville-le-candidat-gabriel-attal-se-rendra-a-gouville-sur-mer-et-coutances-ce-vendredi-11-decembre-e7dbf0e6-f3eb-11f1-af69-3079f260c458",
+   "commune": "Coutances",
+   "dep": "50"
   },
   {
    "date": "2026-12-12",
@@ -924,18 +952,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-11",
-   "heure": "21h",
-   "type": "emission",
-   "titre": "C'est Canteloup : C'est Canteloup du 14 décembre 2026",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

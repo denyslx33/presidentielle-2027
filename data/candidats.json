@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "principaux": [
   {
    "id": "arthaud",
@@ -451,7 +451,7 @@
    "nom": "Marine Le Pen",
    "parti": "Rassemblement national",
    "role": "Députée du Pas-de-Calais, candidate en 2012, 2017 et 2022.",
-   "annonce": "Candidate depuis le 7 juillet 2026, après sa condamnation en appel. Son pourvoi en cassation est pendant : décision attendue avant le premier tour.",
+   "annonce": "Candidate depuis le 7 juillet 2026, après sa condamnation en appel. L'examen de son pourvoi en cassation est prévu le 4 mars 2027, avec une décision possible début avril.",
    "mesures": [
     "Plan d'économies de 142 Md€ d'ici 2032",
     "Blocage temporaire des prix de l'énergie financé par une taxe sur les énergéticiens",
@@ -638,7 +638,8 @@
        "Fin de l'automaticité du droit du sol",
        "Supprimer l'AME, remplacée par une aide d'urgence",
        "Réviser l'accord de 1968 avec l'Algérie",
-       "« Green card à la française »"
+       "« Green card à la française »",
+       "Déchéance de nationalité pour les délinquants récemment naturalisés"
       ]
      },
      {
@@ -887,7 +888,8 @@
       "mesures": [
        "Le garde des Sceaux peut donner des instructions aux procureurs",
        "Pouvoir de sanction aux maires pour les petites infractions",
-       "250 000 postes de fonctionnaires en moins"
+       "250 000 postes de fonctionnaires en moins",
+       "« Votations annuelles » pour consulter les Français"
       ]
      },
      {
@@ -1018,9 +1020,9 @@
     "url": null
    },
    "finances": {
-    "texte": "Cherchait encore un prêt début octobre.",
-    "source": "La Libre / Le Monde, oct. 2026",
-    "url": "https://www.quebecnouvelles.com/presidentielle-2027-en-france-pourquoi-tant-de-candidats-ont-ils-du-mal-a-financer-leur-campagne-1483041.html"
+    "texte": "Dit ne pas avoir obtenu de prêt bancaire pour sa campagne et réduit ses dépenses (décembre 2026).",
+    "source": "Ouest-France, 10 déc. 2026",
+    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sans-pret-bancaire-pour-completer-le-financement-de-sa-campagne-bruno-retailleau-reduit-la-voilure-sur-les-depenses-515a3d80-f4bd-11f1-9da8-b471bf7a4477"
    },
    "programme": {
     "url": "https://republicains.fr/qrtravail/",

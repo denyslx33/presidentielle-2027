@@ -1,6 +1,15 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "items": [
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe propose des « votations annuelles » pour consulter les Français.",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+  },
   {
    "date": "2026-12-10",
    "qui": [
@@ -84,6 +93,33 @@
    "texte": "Jean-Luc Mélenchon et Marine Le Pen sont en déplacement dans les Outre-mer.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Invité de « L'Heure de vérité » sur France 2, David Lisnard se prononce pour la déchéance de nationalité des délinquants récemment naturalisés.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Sans prêt bancaire pour compléter le financement de sa campagne, Bruno Retailleau réduit ses dépenses.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sans-pret-bancaire-pour-completer-le-financement-de-sa-campagne-bruno-retailleau-reduit-la-voilure-sur-les-depenses-515a3d80-f4bd-11f1-9da8-b471bf7a4477"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen ne fixe pas encore de calendrier pour le référendum constitutionnel qu'elle propose.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html"
   },
   {
    "date": "2026-12-09",
@@ -541,40 +577,6 @@
    "texte": "Fabien Roussel propose de produire en France un million de petits véhicules électriques vendus à moins de 10 000 euros.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-de-produire-en-france-un-million-de-petits-vehicules-electriques-accessibles-a-tous-a-moins-de-10-000-euros-a-l-achat-annonce-fabien-roussel-candidat-pcf_VN-202612060294.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel propose que toute personne condamnée pour fraude fiscale soit automatiquement privée de ses droits civiques.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-qu-un-individu-condamne-par-la-justice-pour-fraude-fiscale-soit-automatiquement-prive-de-ses-droits-civiques-declare-fabien-roussel-candidat-pcf_VN-202612060290.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel exclut de se retirer au profit d'un autre candidat et confirme qu'il sera présent au premier tour : « J'y serai ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/il-y-a-une-chose-que-je-peux-vous-dire-avec-certitude-c-est-que-j-y-serai-fabien-roussel-exclut-toujours-de-se-retirer-de-la-presidentielle-au-profit-d-un-autre-candidat_AV-202612060357.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "zemmour"
-   ],
-   "texte": "Après les jets de projectiles à Amiens, Éric Zemmour dénonce des « milices d'extrême gauche qui veulent pourrir le débat ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-eric-zemmour-victime-de-jets-de-projectiles-a-amiens-le-candidat-reconquete-denonce-des-milices-d-extreme-gauche-qui-veulent-pourrir-le-debat_VN-202612060189.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [],
-   "texte": "De jeunes artistes de la scène musicale française s'engagent contre le RN.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/la-jeune-scene-francaise-sengage-345599de-f0dd-11f1-9e97-edcfe6f094d0"
   }
  ]
 }
