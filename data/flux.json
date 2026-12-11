@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "Second mandat d'Emmanuel Macron: \"Un président fantôme\", selon Dominique de Villepin, candidat à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-second-mandat-d-emmanuel-macron-un-president-fantome-selon-dominique-de-villepin-candidat-a-la-presidentielle_VN-202612110788.html",
+"d": "2026-12-11T18:56:07Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "\"Quand les Français écoutent Marine Le Pen, ils se disent que ce programme n'est pas solide\", assure Hervé Morin, président de la région Normandie et soutien de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-les-francais-ecoutent-marine-le-pen-ils-se-disent-que-ce-programme-n-est-pas-solide-assure-herve-morin-president-de-la-region-normandie-et-soutien-de-david-lisnard_VN-202612110782.html",
+"d": "2026-12-11T18:46:13Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Présidentielle: \"Les Français ne veulent pas du cauchemar du second tour qu'on veut leur imposer entre Jean-Luc Mélenchon et Marine Le Pen\", estime Hervé Morin, président de la région Normandie et soutien de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-francais-ne-veulent-pas-du-cauchemar-du-second-tour-qu-on-veut-leur-imposer-entre-jean-luc-melenchon-et-marine-le-pen-estime-herve-morin-president-de-la-region-normandie-et-soutien-de-david-lisnard_VN-202612110779.html",
+"d": "2026-12-11T18:43:44Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Gabriel Attal pourrait rejoindre David Lisnard? \"On n'est pas du tout là-dedans\", assure Céline Géraud, porte-parole de la campagne de Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-gabriel-attal-pourrait-rejoindre-david-lisnard-on-n-est-pas-du-tout-la-dedans-assure-celine-geraud-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110776.html",
@@ -1810,33 +1840,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon se défend et LFI plaide des “erreurs” après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur Facebook",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-se-defend-et-lfi-plaide-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-facebook_VN-202612100269.html",
-"d": "2026-12-10T07:37:38Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T07:37:07Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: Édouard Philippe en déplacement en Allemagne et va rencontrer le chancelier Merz",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-en-deplacement-en-allemagne-et-va-rencontrer-le-chancelier-merz_AD-202612100247.html",
-"d": "2026-12-10T07:29:03Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1847,11 +1850,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 6,
+"BFMTV": 10,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T18:50:19Z"
+"maj": "2026-12-11T19:00:29Z"
 }
