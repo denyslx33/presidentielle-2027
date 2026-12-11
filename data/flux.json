@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, tests pour Lisnard, le récap hebdo",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
+"d": "2026-12-11T16:08:54Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T16:08:50Z",
+"qui": []
+},
+{
+"t": "Comment le RN est devenu incontournable à Mayotte, l’archipel musulman où Le Pen bat des records",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-larchipel-musulman-ou-le-pen-bat-des-records-20261211_C4W3AITMCBAA7ASOMO2V5IBTAE/",
+"d": "2026-12-11T16:05:00Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Lecornu dénonce une « fuite en avant » de candidats sur la censure ; Mélenchon aux Antilles",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
@@ -39,16 +64,6 @@
 "lepen",
 "melenchon",
 "philippe"
-]
-},
-{
-"t": "Tensions BFMTV et LFI : invitée ce dimanche, Clémence Guetté se désiste, la chaîne réaffirme vouloir donner la parole à tous les partis",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/tensions-bfmtv-et-lfi-invitee-ce-dimanche-clemence-guette-se-desiste-la-chaine-reaffirme-vouloir-donner-la-parole-a-tous-les-partis-c4f96ca0-f569-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T15:52:58Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -205,6 +220,25 @@
 "d": "2026-12-11T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « On ne va pas laisser un enfant pleurer », Marine Tondelier s’interrompt pour son bébé au milieu de sa prise de parole",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-ne-va-pas-laisser-un-enfant-pleurer-marine-tondelier-sinterrompt-pour-son-bebe-au-milieu-de-sa-prise-de-parole-11-12-2026-ZPMLVQGRDBBHPAHCFSMSVNLD24.php",
+"d": "2026-12-11T12:00:00Z",
+"qui": [
+"tondelier"
+]
+},
+{
+"t": "DIRECT. Budget 2027 : Sébastien Lecornu déclenche un nouveau 49.3, le RN ne devrait pas voter les motions de censure de la gauche",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/direct-budget-le-gouvernement-reuni-en-seminaire-avant-lexamen-des-deux-motions-de-censure-a-lassemblee-11-12-2026-YKERWC2LWZGEFLPK5MT3PPPAFI.php",
+"d": "2026-12-11T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -500,11 +534,14 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle : Pas de censure du gouvernement ce vendredi, Lecornu critique la « fuite en avant » des candidats...",
+"t": "EN DIRECT Budget 2027: Sébastien Lecornu déclenche un nouveau 49.3, deux motions de censure que le RN ne devrait pas voter...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
 "d": "2026-12-11T06:09:59Z",
-"qui": []
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
@@ -1789,44 +1826,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T18:16:42Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "«On n’a jamais essayé le RN» : à Carcassonne, malheureusement si",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/editorial/on-na-jamais-essaye-le-rn-a-carcassonne-malheureusement-si-20261209_HIJ2LEWWPVCI5GT5NZIH5SWRIM/",
-"d": "2026-12-09T18:16:27Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "SIGNÉ CONSIGNY - Présidentielle 2027: Gabriel Attal et Édouard Philippe \"n'ont rien à dire\", estime l'avocat et essayiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-signe-consigny-presidentielle-2027-gabriel-attal-et-edouard-philippe-n-ont-rien-a-dire-estime-l-avocat-et-essayiste_VN-202612090777.html",
-"d": "2026-12-09T18:11:58Z",
-"qui": [
-"attal",
-"philippe"
-]
-},
-{
-"t": "\"Le 20.27\" - Présidentielle 2027: Édouard Philippe, un candidat déjà KO?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/sondages/video-le-20-27-presidentielle-2027-edouard-philippe-un-candidat-deja-ko_VN-202612090769.html",
-"d": "2026-12-09T18:05:53Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1834,14 +1833,14 @@
 "franceinfo": 9,
 "Libération": 20,
 "Le Figaro": 6,
-"Le Parisien": 47,
+"Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 2,
-"BFMTV": 4,
-"France 24": 7,
+"Ouest-France": 1,
+"BFMTV": 3,
+"France 24": 8,
 "La Croix": 24,
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T16:04:39Z"
+"maj": "2026-12-11T16:15:30Z"
 }
