@@ -70,88 +70,40 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-10",
-"n": 3,
-"t": "2026-12-10T15:30+01:00",
+"d": "2026-12-11",
+"n": 1,
+"t": "2026-12-11T08:00+01:00",
 "w": [
-[],
 [
-"cassation",
-"conseil",
-"constitutionnalite",
-"constitutionnel",
-"general",
-"parquet",
-"preconise",
-"prioritaires",
-"proces",
-"questions",
-"transmettre"
-],
-[
-"abattement",
-"budget",
-"censure",
-"direct",
-"fiscal",
-"gouvernement",
-"laisse",
-"maintient",
-"plafonnement",
-"planer",
-"position",
-"retraites",
-"suspense"
+"avant",
+"couperet",
+"judiciaire",
+"menacee"
 ]
 ]
 },
 "lisnard": {
-"d": "2026-12-10",
-"n": 3,
-"t": "2026-12-10T14:00+01:00",
+"d": "2026-12-11",
+"n": 1,
+"t": "2026-12-11T08:00+01:00",
 "w": [
 [
-"adversaires",
-"critiques",
-"defendre",
-"heure",
-"invite",
-"liberal",
-"projet",
-"verite"
-],
-[
-"automne",
-"decryptage",
-"phenomene",
-"politique"
-],
-[
-"peluche",
-"roule"
+"decomplexe",
+"entre",
+"liberalisme",
+"prudence"
 ]
 ]
 },
 "melenchon": {
-"d": "2026-12-10",
-"n": 3,
-"t": "2026-12-10T14:00+01:00",
+"d": "2026-12-11",
+"n": 1,
+"t": "2026-12-11T08:00+01:00",
 "w": [
-[],
 [
-"accuse",
-"antisemites",
-"avoir",
-"defend",
-"diffuse",
-"election",
-"facebook",
-"mediapart",
-"messages"
-],
-[
-"antisemites",
-"posts"
+"operation",
+"outre",
+"seduction"
 ]
 ]
 },
