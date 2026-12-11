@@ -71,8 +71,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-11",
-"n": 2,
-"t": "2026-12-11T11:00+01:00",
+"n": 3,
+"t": "2026-12-11T14:00+01:00",
 "w": [
 [
 "avant",
@@ -89,13 +89,21 @@
 "pourvoi",
 "proces",
 "selon"
+],
+[
+"affecte",
+"artillerie",
+"calme",
+"lourde",
+"proches",
+"sortent"
 ]
 ]
 },
 "lisnard": {
 "d": "2026-12-11",
-"n": 2,
-"t": "2026-12-11T11:00+01:00",
+"n": 3,
+"t": "2026-12-11T14:00+01:00",
 "w": [
 [
 "decomplexe",
@@ -112,6 +120,14 @@
 "minutes",
 "toute",
 "verite"
+],
+[
+"affecte",
+"artillerie",
+"calme",
+"lourde",
+"proches",
+"sortent"
 ]
 ]
 },
