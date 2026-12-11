@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T07:15:30Z",
+"d": "2026-12-11T07:30:30Z",
 "qui": [
 "melenchon"
 ]
@@ -207,6 +207,16 @@
 "d": "2026-12-11T05:20:11Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "EN DIRECT, budget 2027 : « Non, le gouvernement ne négocie pas avec le RN », défend le porte-parole Mathieu Lefèvre, alors que Sébastien Lecornu devrait échapper à la censure ce matin",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html",
+"d": "2026-12-11T04:36:42Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1793,28 +1803,21 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-controversee-du-scrutin-feront-lobjet-de-nouvelles-consultations-annonce-le-gouvernement-7b0fd2b8-f3ad-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-09T10:35:56Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Macron a demandé à Nuñez de \"nouvelles consultations\" sur les dates de l'élection",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
-"d": "2026-12-09T10:32:06Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 9,
 "Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 46,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 36,
 "RFI": 7
 },
-"maj": "2026-12-11T07:15:30Z"
+"maj": "2026-12-11T07:30:30Z"
 }
