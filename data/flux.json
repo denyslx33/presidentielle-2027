@@ -2,12 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Sébastien Lecornu dégaine un nouveau 49.3 ; le RN menace de censurer le budget",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
+"d": "2026-12-11T15:43:50Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard, entre libéralisme décomplexé et prudence",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211",
+"d": "2026-12-11T15:41:49Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T15:25:01Z",
+"d": "2026-12-11T15:38:05Z",
 "qui": [
 "retailleau"
+]
+},
+{
+"t": "Affaire des assistants parlementaires européens du Front national : quelles suites pour Marine Le Pen maintenant que le calendrier judiciaire est précisé ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/11/affaire-des-assistants-parlementaires-europeens-du-front-national-quelles-suites-pour-marine-le-pen-maintenant-que-le-calendrier-judiciaire-est-precise_6820718_3224.html",
+"d": "2026-12-11T15:30:10Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -48,16 +76,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Macron admet un bilan aux Antilles « pas à la hauteur » ; le RN menace de censurer le budget",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
-"d": "2026-12-11T13:25:53Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "À Berlin, Édouard Philippe clame son «amour» pour l’Allemagne… et esquive le sujet Lisnard",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/a-berlin-edouard-philippe-clame-son-amour-pour-l-allemagne-et-esquive-le-sujet-lisnard-20261211",
@@ -74,6 +92,16 @@
 "d": "2026-12-11T12:31:36Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "EN DIRECT, budget 2027 : Sébastien Lecornu a recours au 49.3 sur la partie « recettes » du projet de loi de finances ; les socialistes, les communistes et les écologistes déposeront des motions de censure",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-rejet-des-premieres-motions-de-censure-nouveau-49-3-ce-qu-il-faut-savoir-du-marathon-budgetaire-vendredi-a-13-heures_6819389_823448.html",
+"d": "2026-12-11T12:28:52Z",
+"qui": [],
+"camp": [
+"roussel"
 ]
 },
 {
@@ -535,15 +563,6 @@
 "d": "2026-12-11T05:42:29Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle : David Lisnard, entre libéralisme décomplexé et prudence",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211",
-"d": "2026-12-11T05:41:11Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1801,27 +1820,10 @@
 "u": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
 "d": "2026-12-09T16:55:23Z",
 "qui": []
-},
-{
-"t": "\"Face à la coalition du déclin\": la sénatrice RN Edwige Diaz votera contre le projet de budget 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-face-a-la-coalition-du-declin-la-senatrice-rn-edwige-diaz-votera-contre-le-projet-de-budget-2027_VN-202612090673.html",
-"d": "2026-12-09T16:46:07Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Si elle est élue, Marine Le Pen compte bien vivre à l’Élysée, « seule » avec ses chats",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268971-20261209-presidentielle-2027-si-elue-marine-pen-compte-bien-vivre-elysee-seule-chats?at_medium=display&at_campaign=149",
-"d": "2026-12-09T16:36:39Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 7,
 "franceinfo": 9,
 "Libération": 20,
 "Le Figaro": 6,
@@ -1829,10 +1831,10 @@
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 4,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 24,
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T15:30:30Z"
+"maj": "2026-12-11T15:45:30Z"
 }
