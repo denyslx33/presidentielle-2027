@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-candidats-n-est-pas-la-star-ac_VN-202612110868.html",
+"d": "2026-12-11T21:22:12Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
+"t": "Dominique de Villepin estime que David Lisnard représente “un monde d’inégalités”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-estime-que-david-lisnard-represente-un-monde-d-inegalites_VN-202612110860.html",
+"d": "2026-12-11T21:10:58Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
 "t": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -9,6 +29,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+"d": "2026-12-11T20:59:12Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -123,15 +152,6 @@
 "d": "2026-12-11T20:01:50Z",
 "qui": [
 "lepen",
-"philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T20:01:27Z",
-"qui": [
 "philippe"
 ]
 },
@@ -1826,22 +1846,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-"d": "2026-12-10T10:14:27Z",
-"qui": []
-},
-{
-"t": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/edouard-philippe/bon-courage-les-sympathisants-d-edouard-philippe-profitent-d-une-seance-de-dedicaces-pour-soutenir-leur-candidat_8323209.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T10:06:50Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1852,11 +1856,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 25,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T21:15:34Z"
+"maj": "2026-12-11T21:29:11Z"
 }
