@@ -51,7 +51,7 @@
    ],
    "texte": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
    "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-pose-en-candidat-du-bon-sens-et-antidote-face-aux-extremes-04b18e98-f535-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-pose-en-candidat-du-bon-sens-et-antidote-face-aux-extremes-04b18e98-f535-11f1-b219-3f5f3696a494",
    "auto": true,
    "titre": true
   },
@@ -63,6 +63,53 @@
    "texte": "Édouard Philippe propose des « votations annuelles » pour consulter les Français.",
    "source": "LCP",
    "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "La France insoumise annonce refuser jusqu'à nouvel ordre toute sollicitation de BFM-TV.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "glucksmann",
+    "lisnard"
+   ],
+   "texte": "« Il n'y a pas de Français en période d'essai » : Raphaël Glucksmann répond à la proposition de déchéance de nationalité de David Lisnard.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "tondelier"
+   ],
+   "texte": "Marine Tondelier se rend à Rantigny, dans l'Oise, auprès d'habitants mobilisés contre un projet de datacenter.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-oise-marine-tondelier-aupres-d-habitants-de-rantigny-mobilises-contre-un-projet-de-datacenter_VN-202612110563.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le président du Crédit mutuel critique la proposition de Marine Le Pen sur les frais bancaires « abusifs ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-patron-du-credit-mutuel-critique-la-proposition-de-marine-le-pen-sur-les-frais-bancaires-abusifs-11-12-2026-LX5627MP6JA6ZGXDUBXMTDWSSA.php"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "François Hollande n'apporte toujours pas son soutien à Raphaël Glucksmann.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-hollande-ne-soutient-toujours-pas-glucksmann-bien-au-contraire-20261211_Q6K2TKFODFAMHMLFSYMA3DIJBQ/"
   },
   {
    "date": "2026-12-10",
@@ -526,55 +573,6 @@
    "texte": "Raphaël Glucksmann désigne le « capitalisme algorithmique » comme son « ennemi ».",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "attal",
-    "glucksmann"
-   ],
-   "texte": "Patrick Vignal, conseiller politique de Gabriel Attal, juge que la fin du 49.3 avec Raphaël Glucksmann serait « une erreur ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fin-du-49-3-avec-raphael-glucksmann-c-est-une-erreur-il-doit-exister-estime-patrick-vignal-conseiller-politique-de-gabriel-attal_VN-202612060467.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "polony",
-    "lepen"
-   ],
-   "texte": "« Je ne suis pas à vendre » : Natacha Polony écarte toute entrée dans un gouvernement de Marine Le Pen.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-suis-pas-a-vendre-evoquee-comme-ministre-natacha-polony-ecarte-toute-entree-dans-un-gouvernement-de-marine-le-pen-en-cas-de-victoire-du-rn_AV-202612060399.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Présidentielle : Raphaël Glucksmann réunit 12 000 personnes à Paris pour tenter de relancer sa campagne",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/presidentielle-raphael-glucksmann-reunit-12-000-personnes-a-paris-pour-tenter-de-relancer-sa-campagne_8317482.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "polony"
-   ],
-   "texte": "Natacha Polony dit être « en train d'atteindre les 300 parrainages ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-suis-en-train-d-atteindre-les-300-parrainages-annonce-natacha-polony-candidate-a-la-presidentielle_VN-202612060362.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "polony"
-   ],
-   "texte": "Natacha Polony estime que les candidats de la droite et du centre représentent « 50 nuances de macronisme ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidats-de-la-droite-et-du-centre-a-la-presidentielle-on-a-quand-meme-50-nuances-de-macronisme-lance-natacha-polony-candidate-a-la-presidentielle_VN-202612060360.html"
   }
  ]
 }
