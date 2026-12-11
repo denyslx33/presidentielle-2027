@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T10:00:28Z",
+"d": "2026-12-11T10:15:31Z",
 "qui": [
 "melenchon"
 ]
@@ -14,8 +14,43 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T10:00:28Z",
+"d": "2026-12-11T10:15:31Z",
 "qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Dominique de Villepin souhaite bâtir une « coalition » s’il est élu à l’Élysée",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php",
+"d": "2026-12-11T10:15:31Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T10:10:56Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : quels candidats comptent le plus de macronistes dans leurs équipes de campagne ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/checknews/presidentielle-2027-quels-candidats-comptent-le-plus-de-macronistes-dans-leurs-equipes-de-campagne-20261211_AHVII43FBFBKXBMFTU25QNNCNE/",
+"d": "2026-12-11T10:10:02Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen affecte le calme, ses proches sortent l’artillerie lourde",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html",
+"d": "2026-12-11T10:04:08Z",
+"qui": [
+"lepen",
 "lisnard"
 ]
 },
@@ -26,15 +61,6 @@
 "d": "2026-12-11T09:52:47Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T09:50:22Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -128,6 +154,16 @@
 "qui": [
 "lisnard"
 ],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, budget 2027 : le RN ne censure pas le budget de la « Sécu », mais met le gouvernement en garde pour la suite",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-l-examen-des-motions-de-censure-sur-la-premiere-partie-du-projet-de-budget-de-la-secu-commence_6819389_823448.html",
+"d": "2026-12-11T08:20:56Z",
+"qui": [],
 "camp": [
 "lepen"
 ]
@@ -1781,59 +1817,21 @@
 "melenchon",
 "villepin"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, Teddy Riner, Louise Montangon… qui sont les politiques les plus recherchés sur Google cette année ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-teddy-riner-louise-montangon-qui-sont-les-politiques-les-plus-recherches-sur-google-cette-annee-09-12-2026-DXUIBF3PSJBNTPJAOYUIXAOHPY.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"lisnard",
-"riner"
-]
-},
-{
-"t": "« Ça n’a pas non plus bouleversé ma vie » : l’étonnant cadeau de Sharon Stone à David Lisnard, lorsqu’il était à la tête du Palais des Festivals",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/culture-loisirs/cinema/ca-na-pas-non-plus-bouleverse-ma-vie-letonnant-cadeau-de-sharon-stone-a-david-lisnard-lorsquil-etait-a-la-tete-du-palais-des-festivals-09-12-2026-62DPEPTYIVD2NFFSJPCMAB3TYE.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : les socialistes sont « à nouveau tenus par La France insoumise », estime Gabriel Attal",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-les-socialistes-sont-a-nouveau-tenus-par-la-france-insoumise-estime-gabriel-attal-09-12-2026-UZCDU777IFBFVLUQK2OX5HOMSE.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"attal"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen veut rétablir le septennat, sans trancher sur la limite des mandats",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-retablir-le-septennat-sans-trancher-sur-la-limite-des-mandats-09-12-2026-WCMC3OKSQJFU7HSWPJUYSE4AUY.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 12,
-"Libération": 20,
+"Le Monde": 8,
+"franceinfo": 11,
+"Libération": 21,
 "Le Figaro": 6,
 "Le Parisien": 47,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 3,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 24,
-"LCP": 34,
+"LCP": 33,
 "RFI": 7
 },
-"maj": "2026-12-11T10:00:28Z"
+"maj": "2026-12-11T10:15:31Z"
 }
