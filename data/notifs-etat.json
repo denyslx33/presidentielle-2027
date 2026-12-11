@@ -71,27 +71,47 @@
 "fav": {
 "lepen": {
 "d": "2026-12-11",
-"n": 1,
-"t": "2026-12-11T08:00+01:00",
+"n": 2,
+"t": "2026-12-11T11:00+01:00",
 "w": [
 [
 "avant",
 "couperet",
 "judiciaire",
 "menacee"
+],
+[
+"avril",
+"cassation",
+"debut",
+"fixee",
+"pourrait",
+"pourvoi",
+"proces",
+"selon"
 ]
 ]
 },
 "lisnard": {
 "d": "2026-12-11",
-"n": 1,
-"t": "2026-12-11T08:00+01:00",
+"n": 2,
+"t": "2026-12-11T11:00+01:00",
 "w": [
 [
 "decomplexe",
 "entre",
 "liberalisme",
 "prudence"
+],
+[
+"censure",
+"change",
+"dirigeant",
+"gouvernement",
+"israel",
+"minutes",
+"toute",
+"verite"
 ]
 ]
 },
