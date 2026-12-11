@@ -2,10 +2,118 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
+"d": "2026-12-11T05:45:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Proportionnelle pour les élections législatives: comment la proposition de Raphaël Glucksmann peut-elle être mise en oeuvre?",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/proportionnelle-pour-les-elections-legislatives-comment-la-proposition-de-raphael",
+"d": "2026-12-11T05:45:30Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Nathalie Arthaud",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"arthaud"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-11T05:42:29Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle : David Lisnard, entre libéralisme décomplexé et prudence",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211",
+"d": "2026-12-11T05:41:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T05:25:23Z",
+"d": "2026-12-11T05:38:16Z",
 "qui": [
 "lisnard"
 ]
@@ -455,31 +563,12 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T13:34:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologistes doivent voter jusqu’à dimanche",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
 "d": "2026-12-10T13:29:19Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
-"d": "2026-12-10T13:11:56Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -708,15 +797,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/pas-tabou-quand-tanguy-rn-etait-ouvert-au-debat-sur-labattement-des-retraites-auquel-le-pen-ne-veut-plus-toucher-20261210_P6FEPJ5TJBHGFNDVL3ORXYZOFE/",
 "d": "2026-12-10T11:01:08Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-10T10:55:11Z",
 "qui": [
 "lepen"
 ]
@@ -1008,48 +1088,12 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-10T07:29:03Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Jean-Luc Mélenchon et LFI plaident des \"erreurs\" après des révélations de Mediapart sur des messages antisémites et complotistes partagés sur ses comptes Facebook",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/jean-luc-melenchon-et-lfi-plaident-des-erreurs-apres-des-revelations-de-mediapart-sur-des-messages-antisemites-et-complotistes-partages-sur-son-compte-facebook_AN-202612100205.html",
 "d": "2026-12-10T06:57:18Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-10T06:18:27Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -1757,49 +1801,6 @@
 "u": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
 "d": "2026-12-09T09:00:08Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de « nouvelles consultations » sur les dates de l’élection",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-de-la-securite-sociale-suivez-les-reactions-apres-l-annonce-du-recours-au-49-3-par-sebastien-lecornu-sur-la-premiere-partie-du-texte_6819389_823448.html",
-"d": "2026-12-09T08:55:17Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : à Chartres, les évêques choisissent l’écologie pour lancer leur cycle de réflexion",
-"s": "La Croix",
-"u": "https://www.la-croix.com/religion/presidentielle-2027-a-chartres-les-eveques-choisissent-l-ecologie-pour-lancer-leur-cycle-de-reflexion-20261209",
-"d": "2026-12-09T08:46:53Z",
-"qui": []
-},
-{
-"t": "Mathilde Panot (LFI) : \"C'est le Parti socialiste qui s'isole de la gauche\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261209-mathilde-panot-lfi-c-est-le-parti-socialiste-qui-s-isole-de-la-gauche",
-"d": "2026-12-09T08:46:22Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
-"t": "\"Je ne changerai pas qui je suis\": Édouard Philippe \"assume\" son bilan et ne s'excuse \"pas du tout\" d'avoir été Premier ministre d'Emmanuel Macron",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
-"d": "2026-12-09T08:45:41Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Épisode 4: Jean-Luc Mélenchon",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261209-%C3%A9pisode-4-jean-luc-m%C3%A9lenchon",
-"d": "2026-12-09T08:40:34Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1807,14 +1808,14 @@
 "franceinfo": 11,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 18,
 "France 24": 7,
-"La Croix": 22,
-"LCP": 34,
+"La Croix": 23,
+"LCP": 35,
 "RFI": 8
 },
-"maj": "2026-12-11T05:30:29Z"
+"maj": "2026-12-11T05:45:30Z"
 }
