@@ -5,10 +5,26 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T08:00:31Z",
+"d": "2026-12-11T08:15:29Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T08:00:47Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : la dérive illibérale de la droite en matière de justice",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/11/presidentielle-2027-la-derive-illiberale-de-la-droite-en-matiere-de-justice_6820673_3232.html",
+"d": "2026-12-11T08:00:06Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
@@ -98,15 +114,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/",
 "d": "2026-12-11T06:57:19Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T06:34:56Z",
 "qui": [
 "lisnard"
 ]
@@ -1801,30 +1808,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Qui est vraiment David Lisnard ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/video/actualites/politique/qui-est-vraiment-david-lisnard-09-12-2026-ZMKQOUA3EBFT5JBLLKC5K6NPK4.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 10,
 "Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 46,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 14,
-"France 24": 7,
+"BFMTV": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 23,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-11T08:00:31Z"
+"maj": "2026-12-11T08:15:29Z"
 }
