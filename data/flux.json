@@ -2,13 +2,42 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : Sébastien Lecornu dégaine un nouveau 49.3 ; le RN menace de censurer le budget",
+"t": "Présidentielle 2027 : Lecornu dénonce une « fuite en avant » de candidats sur la censure ; Mélenchon aux Antilles",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
-"d": "2026-12-11T15:43:50Z",
+"d": "2026-12-11T15:59:05Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe… Pourquoi les candidats multiplient les visites dans les Outre-mer",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-marine-le-pen-edouard-philippe-pourquoi-les-candidats-multiplient-les-visites-dans-les-outre-mer-b27c364c-f547-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T15:54:15Z",
+"qui": [
+"lepen",
+"melenchon",
+"philippe"
+]
+},
+{
+"t": "Tensions BFMTV et LFI : invitée ce dimanche, Clémence Guetté se désiste, la chaîne réaffirme vouloir donner la parole à tous les partis",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/tensions-bfmtv-et-lfi-invitee-ce-dimanche-clemence-guette-se-desiste-la-chaine-reaffirme-vouloir-donner-la-parole-a-tous-les-partis-c4f96ca0-f569-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T15:52:58Z",
 "qui": [],
 "camp": [
-"lepen"
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T15:42:55Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -18,15 +47,6 @@
 "d": "2026-12-11T15:41:49Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T15:38:05Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -95,7 +115,7 @@
 ]
 },
 {
-"t": "EN DIRECT, budget 2027 : Sébastien Lecornu a recours au 49.3 sur la partie « recettes » du projet de loi de finances ; les socialistes, les communistes et les écologistes déposeront des motions de censure",
+"t": "EN DIRECT, budget 2027 : Sébastien Lecornu a recours au 49.3 pour la partie recettes du projet de loi de finances ; les socialistes, les communistes et les écologistes déposeront des motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-rejet-des-premieres-motions-de-censure-nouveau-49-3-ce-qu-il-faut-savoir-du-marathon-budgetaire-vendredi-a-13-heures_6819389_823448.html",
 "d": "2026-12-11T12:28:52Z",
@@ -1803,23 +1823,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
 "d": "2026-12-09T17:37:16Z",
 "qui": []
-},
-{
-"t": "A Marseille, militants identitaires et réseau Stérin nourris par la campagne municipale de l’élu RN Franck Allisio",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/a-marseille-militants-identitaires-et-reseau-sterin-nourris-par-la-campagne-municipale-de-lelu-rn-franck-allisio-20261209_IQZ6BQ5SHZF5PBGSVHJF2JNWJU/",
-"d": "2026-12-09T17:26:13Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
-"d": "2026-12-09T16:55:23Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1829,12 +1832,12 @@
 "Le Figaro": 6,
 "Le Parisien": 47,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 2,
 "BFMTV": 4,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 24,
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T15:45:30Z"
+"maj": "2026-12-11T16:00:30Z"
 }
