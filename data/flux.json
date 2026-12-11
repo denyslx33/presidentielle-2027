@@ -2,6 +2,32 @@
 "v": 4,
 "items": [
 {
+"t": "« Un mauvais signal pour les libertés » : David Lisnard pris dans une polémique après le retrait d’une aide de Cannes à un festival LGBT +",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/david-lisnard/un-mauvais-signal-pour-les-libertes-david-lisnard-pris-dans-une-polemique-apres-le-retrait-dune-aide-de-cannes-a-un-festival-lgbt-93253b44-f57f-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T16:54:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "La France insoumise annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html",
+"d": "2026-12-11T16:47:49Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T16:46:56Z",
+"qui": []
+},
+{
 "t": "Budget : Nour Durand-Raucher, conseiller \"Les Écologistes\" de Paris et soutien de Marine Tondelier, déplore \"un accord entre les macronistes et le Rassemblement national\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-budget-nour-durand-raucher-conseiller-les-ecologistes-de-paris-et-soutien-de-marine-tondelier-deplore-un-accord-entre-les-macronistes-et-le-rassemblement-national_VN-202612110652.html",
@@ -81,13 +107,6 @@
 ]
 },
 {
-"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T16:08:50Z",
-"qui": []
-},
-{
 "t": "Comment le RN est devenu incontournable à Mayotte, l’archipel musulman où Le Pen bat des records",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-larchipel-musulman-ou-le-pen-bat-des-records-20261211_C4W3AITMCBAA7ASOMO2V5IBTAE/",
@@ -106,7 +125,7 @@
 ]
 },
 {
-"t": "Édouard Philippe, le syndrome Juppé ou Chirac ? \"On/Off\", épisode 13",
+"t": "Édouard Philippe, le syndrome Juppé ou un destin à la Chirac ? \"On/Off\", épisode 13",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/edouard-philippe-le-syndrome-juppe-ou-chirac-on-off-episode-13_8324883.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-11T15:58:00Z",
@@ -1815,25 +1834,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
-"d": "2026-12-09T22:25:19Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027 : pas de censure du Rassemblement national, pour l’instant",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/budget-2027-pas-de-censure-du-rassemblement-national-pour-l-instant_8322321.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T20:37:35Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1843,12 +1843,12 @@
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 2,
 "BFMTV": 6,
-"France 24": 8,
+"France 24": "erreur: HTTPError",
 "La Croix": 24,
 "LCP": 30,
 "RFI": 6
 },
-"maj": "2026-12-11T16:45:31Z"
+"maj": "2026-12-11T17:00:31Z"
 }
