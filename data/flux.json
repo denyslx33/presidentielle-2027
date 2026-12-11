@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html",
+"d": "2026-12-11T18:03:22Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe voit-il filer sa campagne ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/edouard-philippe-voit-il-filer-sa-campagne_8325681.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T18:00:02Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : Pas de « Grand Oral » pour Clémence Guetté… Les relations entre BFMTV et LFI se tendent à nouveau",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269510-20261211-presidentielle-2027-grand-oral-clemence-guette-relations-entre-bfmtv-lfi-tendent-nouveau?at_medium=display&at_campaign=149",
@@ -373,6 +391,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "« Déchéance de nationalité » pour des délinquants récemment naturalisés : la proposition de David Lisnard est-elle constitutionnelle ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/decheance-de-nationalite-pour-des-delinquants-recemment-naturalises-la-proposition-de-david-lisnard-est-elle-constitutionnelle-11-12-2026-T3KYN7LO5BHV5KESI6ORIBLYGI.php",
+"d": "2026-12-11T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1805,50 +1832,21 @@
 "u": "https://www.la-croix.com/politique/presidentielle-2027-l-ecologie-un-debat-eclipse-dans-la-campagne-20261209",
 "d": "2026-12-10T05:31:16Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : David Lisnard joue-t-il un « double jeu » avec l’extrême droite ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268903-20261210-presidentielle-2027-david-lisnard-joue-double-jeu-extreme-droite?at_medium=display&at_campaign=149",
-"d": "2026-12-10T05:07:36Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027. Accord Ecologistes-LFI : les militants verts s’attendent à un « petit oui » voté sans conviction",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-accord-ecologistes-lfi-les-militants-verts-sattendent-a-un-petit-oui-vote-sans-conviction-b39331a6-f30e-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T05:00:43Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Budget 2027 : Sébastien Lecornu refait ses comptes avant le 49.3, entre compromis et passage en force sous la pression des marchés et du RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/10/budget-2027-sebastien-lecornu-refait-ses-comptes-avant-le-49-3-entre-compromis-et-passage-en-force-sous-la-pression-des-marches-et-du-rn_6820218_823448.html",
-"d": "2026-12-10T05:00:18Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 7,
 "Libération": 19,
 "Le Figaro": 6,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 6,
-"France 24": "erreur: HTTPError",
+"BFMTV": 7,
+"France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T18:00:31Z"
+"maj": "2026-12-11T18:15:31Z"
 }
