@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T13:42:49Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : Macron admet un bilan aux Antilles « pas à la hauteur » ; le RN menace de censurer le budget",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
@@ -28,15 +37,6 @@
 "d": "2026-12-11T12:31:36Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T12:27:46Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1821,18 +1821,18 @@
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 9,
 "Libération": 21,
-"Le Figaro": 7,
+"Le Figaro": 6,
 "Le Parisien": 45,
-"20 Minutes": 13,
+"20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 4,
+"BFMTV": 3,
 "France 24": 7,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T13:30:31Z"
+"maj": "2026-12-11T13:45:29Z"
 }
