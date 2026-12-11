@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T12:30:06Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
@@ -104,15 +113,6 @@
 "d": "2026-12-11T10:22:04Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T10:10:56Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1818,7 +1818,7 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 21,
 "Le Figaro": 6,
 "Le Parisien": 45,
@@ -1830,5 +1830,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-11T12:15:29Z"
+"maj": "2026-12-11T12:30:30Z"
 }
