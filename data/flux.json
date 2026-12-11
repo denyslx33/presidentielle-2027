@@ -14,10 +14,29 @@
 ]
 },
 {
-"t": "EN DIRECT, budget 2027 : La France insoumise, les Ecologistes et les communistes d’une part, ainsi que les socialistes d’autre part, annoncent deux motions de censure après un nouveau 49.3",
+"t": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T16:23:31Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Budget de l'État: \"pas de raison de censurer\", annonce le député Jean-Philippe Tanguy (RN)",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn",
+"d": "2026-12-11T16:20:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, budget 2027 : La France insoumise, les écologistes et les communistes d’une part, les socialistes d’autre part, annoncent deux motions de censure après un nouveau 49.3",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-la-france-insoumise-les-ecologistes-et-les-communistes-d-une-part-ainsi-que-les-socialistes-d-autre-part-annoncent-deux-motions-de-censure-apres-un-nouveau-49-3_6819389_823448.html",
-"d": "2026-12-11T16:19:20Z",
+"d": "2026-12-11T16:19:18Z",
 "qui": [],
 "camp": [
 "melenchon",
@@ -53,7 +72,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, tests pour Lisnard, le récap hebdo",
+"t": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
 "d": "2026-12-11T16:08:54Z",
@@ -130,7 +149,7 @@
 "t": "Affaire des assistants parlementaires européens du Front national : quelles suites pour Marine Le Pen maintenant que le calendrier judiciaire est précisé ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/societe/article/2026/12/11/affaire-des-assistants-parlementaires-europeens-du-front-national-quelles-suites-pour-marine-le-pen-maintenant-que-le-calendrier-judiciaire-est-precise_6820718_3224.html",
-"d": "2026-12-11T15:30:10Z",
+"d": "2026-12-11T15:30:01Z",
 "qui": [
 "lepen"
 ]
@@ -1815,22 +1834,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
-"d": "2026-12-09T20:07:48Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron rouvre le débat sur la date du scrutin… Le résumé de ce mercredi 9 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-130-candidats-programmes-propositions-election-aujourdhui-20261209",
-"d": "2026-12-09T20:03:35Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1842,10 +1845,10 @@
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 6,
-"France 24": "erreur: HTTPError",
+"France 24": 8,
 "La Croix": 24,
-"LCP": 29,
+"LCP": 30,
 "RFI": 6
 },
-"maj": "2026-12-11T16:30:40Z"
+"maj": "2026-12-11T16:45:31Z"
 }
