@@ -133,13 +133,20 @@
 },
 "melenchon": {
 "d": "2026-12-11",
-"n": 1,
-"t": "2026-12-11T08:00+01:00",
+"n": 2,
+"t": "2026-12-11T17:05+01:00",
 "w": [
 [
 "operation",
 "outre",
 "seduction"
+],
+[
+"candidats",
+"multiplient",
+"outre",
+"pourquoi",
+"visites"
 ]
 ]
 },
@@ -239,23 +246,16 @@
 ]
 },
 "philippe": {
-"d": "2026-12-10",
-"n": 2,
-"t": "2026-12-10T13:00+01:00",
+"d": "2026-12-11",
+"n": 1,
+"t": "2026-12-11T17:05+01:00",
 "w": [
 [
-"allemagne",
-"coalition",
-"ecologistes",
-"votent"
-],
-[
-"courage",
-"dedicaces",
-"profitent",
-"seance",
-"soutenir",
-"sympathisants"
+"candidats",
+"multiplient",
+"outre",
+"pourquoi",
+"visites"
 ]
 ]
 },
