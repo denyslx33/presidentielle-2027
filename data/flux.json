@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T09:32:49Z",
+"d": "2026-12-11T09:45:35Z",
 "qui": [
 "melenchon"
 ]
@@ -14,9 +14,37 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T09:32:49Z",
+"d": "2026-12-11T09:45:35Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211",
+"d": "2026-12-11T09:41:19Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Nous ne priverons pas la Sécurité sociale de budget à quelques mois de l'élection présidentielle\", assure Sébastien Chenu, président du groupe RN à l'Assemblée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-nous-ne-priverons-pas-la-securite-sociale-de-budget-a-quelques-mois-de-l-election-presidentielle-assure-sebastien-chenu-president-du-groupe-rn-a-l-assemblee_VN-202612110384.html",
+"d": "2026-12-11T09:33:25Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle: depuis Berlin, Édouard Philippe dénonce \"une forme de germanophobie\" de plusieurs candidats",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-depuis-berlin-edouard-philippe-denonce-une-forme-de-germanophobie-de-plusieurs-candidats_VN-202612110383.html",
+"d": "2026-12-11T09:31:40Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1788,49 +1816,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard promet de « continuer à déranger le petit microcosme politique »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-promet-de-continuer-a-deranger-le-petit-microcosme-politique-09-12-2026-PST4BZ7KVRCNNI54FCWGSSJB3Q.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Les Français trancheront », face à « la percée » de David Lisnard, Édouard Philippe persiste et signe",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-francais-trancheront-face-a-la-percee-de-david-lisnard-edouard-philippe-persiste-et-signe-09-12-2026-QLU7CILKZ5DXTF72XUHDWYCIGQ.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "Hausse du salaire net, suppression du bac, fonds souverain… Natacha Polony dévoile ses mesures phares pour la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/hausse-du-salaire-net-suppression-du-bac-fonds-souverain-natacha-polony-devoile-ses-mesures-phares-pour-la-presidentielle-2027-09-12-2026-PZ5JNCFULFAJBCSNSQG6QDGUV4.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 8,
+"franceinfo": "erreur: HTTPError",
 "Libération": 20,
-"Le Figaro": 5,
+"Le Figaro": 6,
 "Le Parisien": 47,
 "20 Minutes": 14,
-"Ouest-France": 1,
-"BFMTV": 3,
+"Ouest-France": 0,
+"BFMTV": 4,
 "France 24": 7,
 "La Croix": 24,
 "LCP": 34,
 "RFI": 7
 },
-"maj": "2026-12-11T09:32:49Z"
+"maj": "2026-12-11T09:45:35Z"
 }
