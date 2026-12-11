@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "450.000 agents de la fonction publique en moins, « comme sous François Hollande »… Le calcul exagéré de David Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269412-20261211-450-000-agents-fonction-publique-moins-comme-sous-francois-hollande-calcul-exagere-david-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-11T14:12:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027. « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -257,6 +266,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Mélenchon aux Antilles vendredi pour consolider son électorat",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
+"d": "2026-12-11T09:01:40Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT, budget 2027 : le RN ne censure pas le budget de la « Sécu », mais met le gouvernement en garde pour la suite",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-l-examen-des-motions-de-censure-sur-la-premiere-partie-du-projet-de-budget-de-la-secu-commence_6819389_823448.html",
@@ -377,13 +395,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lecornu face aux motions de censure, Lisnard se veut l'« antidote aux extrêmes »...",
+"t": "EN DIRECT Présidentielle : Pas de censure du gouvernement ce vendredi, Lecornu critique la « fuite en avant » des candidats...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
 "d": "2026-12-11T06:09:59Z",
-"qui": [
-"lisnard"
-]
+"qui": []
 },
 {
 "t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
@@ -1801,24 +1817,6 @@
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-09T15:17:21Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268922-20261209-presidentielle-2027-macron-gouvernement-ouvrent-voie-modification-dates-scrutin?at_medium=display&at_campaign=149",
-"d": "2026-12-09T15:13:36Z",
-"qui": []
-},
-{
-"t": "L’ex-LFI Thomas Guénolé lance une formation à la désobéissance civile en cas de victoire du RN à la présidentielle",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/l-ex-lfi-thomas-guenole-lance-une-formation-a-la-desobeissance-civile-en-cas-de-victoire-du-rn-a-la-presidentielle-20261209",
-"d": "2026-12-09T15:01:28Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1827,13 +1825,13 @@
 "Libération": 21,
 "Le Figaro": 6,
 "Le Parisien": 45,
-"20 Minutes": 12,
+"20 Minutes": 13,
 "Ouest-France": 1,
-"BFMTV": 3,
-"France 24": "erreur: HTTPError",
+"BFMTV": 5,
+"France 24": 7,
 "La Croix": 24,
-"LCP": 30,
+"LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T14:00:32Z"
+"maj": "2026-12-11T14:15:30Z"
 }
