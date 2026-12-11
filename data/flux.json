@@ -5,17 +5,56 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T07:48:36Z",
+"d": "2026-12-11T08:00:31Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-pose-en-candidat-du-bon-sens-et-antidote-face-aux-extremes-04b18e98-f535-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T07:54:44Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+"d": "2026-12-11T07:52:43Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Il y a une continuité\" du \"macronisme\": Jean-Philippe Tanguy, député Rassemblement national, réagit à la campagne de David Lisnard, candidat Nouvelle Énergie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-il-y-a-une-continuite-du-macronisme-jean-philippe-tanguy-depute-rassemblement-national-reagit-a-la-campagne-de-david-lisnard-candidat-nouvelle-energie_VN-202612110276.html",
+"d": "2026-12-11T07:47:35Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T07:47:36Z",
+"d": "2026-12-11T07:46:41Z",
 "qui": []
+},
+{
+"t": "\"Marine Le Pen n'est pas traitée comme une justiciable comme les autres\", estime Jean-Philippe Tanguy, député Rassemblement national, alors que son pourvoi en cassation doit être examiné le 4 mars prochain",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-marine-le-pen-n-est-pas-traitee-comme-une-justiciable-comme-les-autres-estime-jean-philippe-tanguy-depute-rassemblement-national-alors-que-son-pourvoi-en-cassation-doit-etre-examine-le-4-mars-prochain_VN-202612110270.html",
+"d": "2026-12-11T07:44:48Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : Longtemps repoussoir, le Rassemblement national est-il devenu le parti favori des retraités ?",
@@ -1771,38 +1810,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
-"d": "2026-12-09T11:53:33Z",
-"qui": []
-},
-{
-"t": "Attal appelle à la démission de Raphaël Arnault",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/attal-appelle-a-la-demission-de-raphael-arnault_8321616.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T11:48:38Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "David Lisnard retire une aide de la ville de Cannes à un festival de cinéma LGBT+",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/culture/cinema/david-lisnard-retire-une-aide-de-la-ville-de-cannes-a-un-festival-de-cinema-lgbt_8321487.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T11:33:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Emmanuel Macron demande de \"nouvelles consultations\" sur les dates de l'élection présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election",
-"d": "2026-12-09T10:40:18Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1812,12 +1819,12 @@
 "Le Figaro": 5,
 "Le Parisien": 46,
 "20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 17,
+"Ouest-France": 1,
+"BFMTV": 14,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 35,
 "RFI": 7
 },
-"maj": "2026-12-11T07:48:36Z"
+"maj": "2026-12-11T08:00:31Z"
 }
