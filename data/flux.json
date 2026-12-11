@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T11:15:29Z",
+"d": "2026-12-11T11:30:30Z",
 "qui": [
 "melenchon"
 ]
@@ -14,7 +14,7 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T11:15:29Z",
+"d": "2026-12-11T11:30:30Z",
 "qui": [
 "lisnard"
 ]
@@ -23,10 +23,17 @@
 "t": "Présidentielle 2027 : Dominique de Villepin souhaite bâtir une « coalition » s’il est élu à l’Élysée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php",
-"d": "2026-12-11T11:15:29Z",
+"d": "2026-12-11T11:30:30Z",
 "qui": [
 "villepin"
 ]
+},
+{
+"t": "Présidentielle 2027 : le patron du Crédit mutuel critique la proposition de Marine Le Pen sur les frais bancaires « abusifs »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-patron-du-credit-mutuel-critique-la-proposition-de-marine-le-pen-sur-les-frais-bancaires-abusifs-11-12-2026-LX5627MP6JA6ZGXDUBXMTDWSSA.php",
+"d": "2026-12-11T11:30:30Z",
+"qui": []
 },
 {
 "t": "Présidentielle : Hollande ne soutient toujours pas Glucksmann, bien au contraire",
@@ -1805,15 +1812,6 @@
 "u": "https://www.20minutes.fr/politique/4268882-20261209-presidentielle-2027-marine-pen-favorable-retour-septennat-non-limitation-nombre-mandats?at_medium=display&at_campaign=149",
 "d": "2026-12-09T12:32:50Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen souhaite imposer \"la gratuité des services bancaires essentiels\": Jean-René Cazeneuve, député Ensemble pour la République, fustige une \"promesse démagogique\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-marine-le-pen-souhaite-imposer-la-gratuite-des-services-bancaires-essentiels-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-fustige-une-promesse-demagogique_VN-202612090486.html",
-"d": "2026-12-09T12:31:58Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1821,7 +1819,7 @@
 "franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 6,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 4,
@@ -1830,5 +1828,5 @@
 "LCP": 32,
 "RFI": 7
 },
-"maj": "2026-12-11T11:15:29Z"
+"maj": "2026-12-11T11:30:30Z"
 }
