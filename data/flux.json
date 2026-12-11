@@ -121,6 +121,16 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : le torchon continue de brûler entre LFI et BFMTV, les Insoumis ne veulent plus répondre aux sollicitations de la chaîne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-torchon-continue-de-bruler-entre-lfi-et-bfmtv-les-insoumis-ne-veulent-plus-repondre-aux-sollicitations-de-la-chaine-11-12-2026-CVEYDY3J7RHYPIKNES5J47V6ZY.php",
+"d": "2026-12-11T12:00:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "\"La nationalité française se mérite\", estime Xavier Melki, maire de Franconville et porte-parole de David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nationalite-francaise-se-merite-estime-xavier-melki-maire-de-franconville-et-porte-parole-de-david-lisnard_VN-202612110492.html",
@@ -1809,16 +1819,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Budget 2027: \"On n'est pas du tout au niveau\", estime Guillaume Roubaud-Quashie (PCF)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-2027-on-n-est-pas-du-tout-au-niveau-estime-guillaume-roubaud-quashie-pcf_VN-202612090662.html",
-"d": "2026-12-09T16:26:47Z",
-"qui": [],
-"camp": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1826,14 +1826,14 @@
 "franceinfo": 9,
 "Libération": 20,
 "Le Figaro": 6,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 4,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 24,
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T15:00:30Z"
+"maj": "2026-12-11T15:15:30Z"
 }
