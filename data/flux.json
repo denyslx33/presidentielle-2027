@@ -36,6 +36,15 @@
 "qui": []
 },
 {
+"t": "\"La nationalité française se mérite\", estime Xavier Melki, maire de Franconville et porte-parole de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nationalite-francaise-se-merite-estime-xavier-melki-maire-de-franconville-et-porte-parole-de-david-lisnard_VN-202612110492.html",
+"d": "2026-12-11T11:58:17Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle : Hollande ne soutient toujours pas Glucksmann, bien au contraire",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-hollande-ne-soutient-toujours-pas-glucksmann-bien-au-contraire-20261211_Q6K2TKFODFAMHMLFSYMA3DIJBQ/",
@@ -231,7 +240,7 @@
 "t": "Présidentielle 2027 : la dérive illibérale de la droite en matière de justice",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/11/presidentielle-2027-la-derive-illiberale-de-la-droite-en-matiere-de-justice_6820673_3232.html",
-"d": "2026-12-11T08:00:06Z",
+"d": "2026-12-11T08:00:05Z",
 "qui": []
 },
 {
@@ -1805,13 +1814,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-09T12:51:07Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen favorable au retour du septennat et à la non-limitation du nombre de mandats",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4268882-20261209-presidentielle-2027-marine-pen-favorable-retour-septennat-non-limitation-nombre-mandats?at_medium=display&at_campaign=149",
-"d": "2026-12-09T12:32:50Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1822,11 +1824,11 @@
 "Le Parisien": 45,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 4,
+"BFMTV": 5,
 "France 24": 7,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-11T12:00:29Z"
+"maj": "2026-12-11T12:15:29Z"
 }
