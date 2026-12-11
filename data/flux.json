@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Deux 49.3 pour le budget, le moment Lisnard, l’après-Nétanyahou en Israël… L’actu de ce vendredi 11 décembre",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/deux-493-pour-le-budget-le-moment-lisnard-lapres-netanyahou-en-israel-lactu-de-ce-vendredi-11-decembre-20261211_W7VJ3NVU4BDFJEQUOUM35WDVCA/",
+"d": "2026-12-11T17:17:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : la jeunesse pèsera-t-elle sur le scrutin ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/videos/video/2026/12/11/presidentielle-2027-la-jeunesse-pesera-t-elle-sur-le-scrutin_6820739_1669088.html",
@@ -330,6 +339,16 @@
 "t": "DIRECT. Budget 2027 : Sébastien Lecornu déclenche un nouveau 49.3, le RN ne devrait pas voter les motions de censure de la gauche",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-budget-le-gouvernement-reuni-en-seminaire-avant-lexamen-des-deux-motions-de-censure-a-lassemblee-11-12-2026-YKERWC2LWZGEFLPK5MT3PPPAFI.php",
+"d": "2026-12-11T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Procès du RN : si le pourvoi de cassation de Marine Le Pen est examiné le 4 mars, quels sont les scénarios pour la candidate à la présidentielle ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-si-le-pourvoi-de-cassation-de-marine-le-pen-est-examine-le-4-mars-quels-sont-les-scenarios-pour-la-candidate-a-la-presidentielle-11-12-2026-RNDP6ZWJ6VDC7GSRIYXHKYQEDE.php",
 "d": "2026-12-11T12:00:00Z",
 "qui": [],
 "camp": [
@@ -1813,39 +1832,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Mediapart » épingle Mélenchon pour le relais de posts Facebook antisémites",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269020-20261210-presidentielle-2027-mediapart-epingle-melenchon-relais-posts-facebook-antisemites?at_medium=display&at_campaign=149",
-"d": "2026-12-10T00:46:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Budget 2027 : Le RN de Marine Le Pen ne votera pas la censure vendredi, offrant un sursis à Lecornu",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269032-20261210-budget-2027-rn-marine-pen-votera-censure-vendredi-offrant-sursis-lecornu?at_medium=display&at_campaign=149",
-"d": "2026-12-10T00:36:45Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 8,
+"Le Monde": 5,
+"franceinfo": 7,
 "Libération": 19,
 "Le Figaro": 6,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 7,
-"France 24": "erreur: HTTPError",
+"France 24": 8,
 "La Croix": 24,
 "LCP": 30,
 "RFI": 6
 },
-"maj": "2026-12-11T17:15:30Z"
+"maj": "2026-12-11T17:30:29Z"
 }
