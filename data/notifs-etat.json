@@ -133,8 +133,8 @@
 },
 "melenchon": {
 "d": "2026-12-11",
-"n": 2,
-"t": "2026-12-11T17:05+01:00",
+"n": 3,
+"t": "2026-12-11T20:16+01:00",
 "w": [
 [
 "operation",
@@ -147,6 +147,17 @@
 "outre",
 "pourquoi",
 "visites"
+],
+[
+"accord",
+"accusations",
+"antisemitisme",
+"apres",
+"desarroi",
+"ecologistes",
+"grand",
+"moment",
+"voter"
 ]
 ]
 },
@@ -303,7 +314,9 @@
 },
 "tvh": {
 "d": "2026-12-11",
-"k": []
+"k": [
+"C'est Canteloup : C'est Canteloup du 14 décembre 2026"
+]
 },
 "tvj": "2026-12-04"
 }
