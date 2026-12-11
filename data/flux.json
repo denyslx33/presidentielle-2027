@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+"d": "2026-12-11T20:59:12Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats\" n'est pas \"la Star Ac'\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-n-est-pas-la-star-ac_VN-202612110850.html",
+"d": "2026-12-11T20:44:46Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Marine Le Pen assume de ne pas parler anglais: \"On n'est pas là pour se demander qui parle le mieux telle ou telle langue étrangère\", assure Édouard Philippe, candidat Horizons à l’élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-marine-le-pen-assume-de-ne-pas-parler-anglais-on-n-est-pas-la-pour-se-demander-qui-parle-le-mieux-telle-ou-telle-langue-etrangere-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110837.html",
@@ -103,15 +122,6 @@
 "d": "2026-12-11T20:01:50Z",
 "qui": [
 "lepen",
-"philippe"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T20:01:27Z",
-"qui": [
 "philippe"
 ]
 },
@@ -1831,15 +1841,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: Robert Ménard n'a \"aucune nouvelle\" de Teddy Riner après avoir conditionné son parrainage à un déplacement en Ukraine",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-robert-menard-n-a-aucune-nouvelle-de-teddy-riner-apres-avoir-conditionne-son-parrainage-a-un-deplacement-en-ukraine_AV-202612100390.html",
-"d": "2026-12-10T10:00:47Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1850,11 +1851,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T20:45:30Z"
+"maj": "2026-12-11T21:00:29Z"
 }
