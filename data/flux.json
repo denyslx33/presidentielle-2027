@@ -5,9 +5,36 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T07:00:32Z",
+"d": "2026-12-11T07:15:30Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "EDITO. Marine Le Pen va-t-elle reconnaître sa culpabilité être sûre de pouvoir se présenter à la présidentielle ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-marine-le-pen-va-t-elle-reconnaitre-sa-culpabilite-etre-sure-de-pouvoir-se-presenter-a-la-presidentielle_8302227.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T07:10:02Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "A suivre Alban Mikoczy : Lisnard : quelle droite veut-il incarner ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/a-suivre-alban-mikoczy-lisnard-quelle-droite-veut-il-incarner_8324691.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T07:08:57Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Toute l’info en 2 minutes : Le gouvernement face à la censure, Lisnard dit ses vérité, Israël change de dirigeant",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/societe/4269322-20261211-toute-info-2-minutes-gouvernement-face-censure-lisnard-dit-verite-israel-change-dirigeant?at_medium=display&at_campaign=149",
+"d": "2026-12-11T07:01:29Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -211,10 +238,10 @@
 ]
 },
 {
-"t": "Emotion chez Les Ecologistes après les révélations de messages antisémites sur le compte Facebook de Jean-Luc Mélenchon",
+"t": "Emotion chez Les Ecologistes après les révélations de messages antisémites sur le compte Facebook de Jean-Luc Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/11/emotion-chez-les-ecologistes-apres-les-revelations-de-messages-antisemites-sur-le-compte-facebook-de-jean-luc-melenchon_6820616_823448.html",
-"d": "2026-12-11T04:00:45Z",
+"d": "2026-12-11T04:00:26Z",
 "qui": [
 "melenchon"
 ]
@@ -283,7 +310,7 @@
 ]
 },
 {
-"t": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+"t": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
 "d": "2026-12-10T21:56:10Z",
@@ -1773,52 +1800,21 @@
 "u": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
 "d": "2026-12-09T10:32:06Z",
 "qui": []
-},
-{
-"t": "Recours au 49.3. pour le budget 2027 : le RN met la pression",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/recours-au-49-3-pour-le-budget-2027-le-rn-met-la-pression_8321430.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T10:29:25Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Unique ou non\", le retour du septennat \"fait partie des réflexions\" de Marine Le Pen en cas d’accession au pouvoir",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/unique-ou-non-le-retour-du-septennat-fait-partie-des-reflexions-de-marine-le-pen-en-cas-d-accession-au-pouvoir_AN-202612090389.html",
-"d": "2026-12-09T10:19:43Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027: Gabriel Attal appelle à \"ne pas faire confiance\" au Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-republique-en-marche/budget-2027-gabriel-attal-appelle-a-ne-pas-faire-confiance-au-rassemblement-national_AD-202612090362.html",
-"d": "2026-12-09T09:46:51Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
-"Libération": 20,
+"franceinfo": 9,
+"Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 46,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 17,
 "France 24": 7,
 "La Croix": 23,
 "LCP": 36,
 "RFI": 7
 },
-"maj": "2026-12-11T07:00:32Z"
+"maj": "2026-12-11T07:15:30Z"
 }
