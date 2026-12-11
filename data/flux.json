@@ -5,9 +5,27 @@
 "t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T05:07:58Z",
+"d": "2026-12-11T05:25:23Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
+"d": "2026-12-11T05:23:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen et Jean-Luc Mélenchon en opération séduction dans les outre-mer",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-marine-le-pen-et-jean-luc-melenchon-en-operation-seduction-dans-les-outre-mer-20261210",
+"d": "2026-12-11T05:20:11Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1782,24 +1800,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Budget, retraites, crise des lycéens, présidentielle... Le \"8h30 franceinfo\" de Gabriel Attal",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-retraites-crise-des-lyceens-presidentielle-le-8h30-franceinfo-de-gabriel-attal_8298537.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-09T08:35:35Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités, le gouvernement maintient son amendement",
-"s": "Libération",
-"u": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
-"d": "2026-12-09T08:35:00Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1810,11 +1810,11 @@
 "Le Parisien": 46,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 14,
 "France 24": 7,
-"La Croix": 21,
+"La Croix": 22,
 "LCP": 34,
-"RFI": 7
+"RFI": 8
 },
-"maj": "2026-12-11T05:15:30Z"
+"maj": "2026-12-11T05:30:29Z"
 }
