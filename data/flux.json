@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T06:45:31Z",
+"d": "2026-12-11T07:00:32Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/",
+"d": "2026-12-11T06:57:19Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1795,23 +1804,14 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "«Honte à Lisnard !» : la mairie de Cannes retire une aide de 2 000 euros à un festival LGBT +",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/honte-a-lisnard-la-mairie-de-cannes-retire-une-aide-de-2-000-euros-a-un-festival-lgbt-20261209_HLFNJ47EGJFQ5N7V4E2J47CQEQ/",
-"d": "2026-12-09T09:19:12Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 9,
+"franceinfo": 8,
 "Libération": 20,
-"Le Figaro": 6,
-"Le Parisien": 47,
+"Le Figaro": 5,
+"Le Parisien": 46,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 18,
@@ -1820,5 +1820,5 @@
 "LCP": 36,
 "RFI": 7
 },
-"maj": "2026-12-11T06:45:31Z"
+"maj": "2026-12-11T07:00:32Z"
 }
