@@ -2,6 +2,72 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-11T20:09:46Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Édouard Philippe juge que les \"propositions\" de Marine Le Pen \"auront pour effet de casser l'Union européenne telle que nous la connaissons\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/edouard-philippe-juge-que-les-propositions-de-marine-le-pen-auront-pour-effet-de-casser-l-union-europeenne-telle-que-nous-la-connaissons_AV-202612110816.html",
+"d": "2026-12-11T20:09:46Z",
+"qui": [
+"lepen",
+"philippe"
+]
+},
+{
+"t": "\"Je continue à être désireux de poser une limite absolue et infranchissable entre l'extrême droite et le rassemblement de la droite et du centre\", affirme Édouard Philippe, candidat Horizons à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-continue-a-etre-desireux-de-poser-une-limite-absolue-et-infranchissable-entre-l-extreme-droite-et-le-rassemblement-de-la-droite-et-du-centre-affirme-edouard-philippe-candidat-horizons-a-la-presidentielle_VN-202612110815.html",
+"d": "2026-12-11T20:05:19Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Mélenchon aux Antilles… Le résumé de ce vendredi 11 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
+"d": "2026-12-11T20:03:28Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Les propositions de Marine Le Pen \"auront mécaniquement pour effet de casser l'UE telle que nous la connaissons\", assure Édouard Philippe, candidat Horizons à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-les-propositions-de-marine-le-pen-auront-mecaniquement-pour-effet-de-casser-l-ue-telle-que-nous-la-connaissons-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110814.html",
+"d": "2026-12-11T20:01:50Z",
+"qui": [
+"lepen",
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: suivez l'entretien d'Édouard Philippe sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+"d": "2026-12-11T20:01:27Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Mélenchon, Le Pen : la bataille de l'Outre-Mer... Les informés du vendredi 11 décembre 2026",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/melenchon-le-pen-la-bataille-de-l-outre-mer-les-informes-du-vendredi-11-decembre-2026_8302218.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T20:00:01Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "\"Les Allemands sont inquiets de la situation financière dans laquelle nous nous trouvons\", alerte Édouard Philippe, candidat Horizons à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-allemands-sont-inquiets-de-la-situation-financiere-dans-laquelle-nous-nous-trouvons-alerte-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110812.html",
@@ -17,15 +83,6 @@
 "d": "2026-12-11T19:53:08Z",
 "qui": [
 "villepin"
-]
-},
-{
-"t": "DIRECT. Présidentielle: suivez l'entretien d'Édouard Philippe sur BFMTV",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T19:52:49Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -334,15 +391,6 @@
 "d": "2026-12-11T16:05:00Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Lecornu dénonce une « fuite en avant » de candidats sur la censure ; Mélenchon aux Antilles",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
-"d": "2026-12-11T16:00:50Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -897,15 +945,6 @@
 "d": "2026-12-11T05:42:29Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1801,51 +1840,11 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook, le candidat à l’élection présidentielle se défend",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/mediapart-accuse-jean-luc-melenchon-davoir-diffuse-des-messages-antisemites-sur-facebook-le-candidat-a-lelection-presidentielle-se-defend-92a411ce-f46f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T09:03:38Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour se prononcer sur l'accord avec La France insoumise",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-se-prononcer-sur-l",
-"d": "2026-12-10T09:00:20Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour valider l'accord avec La France insoumise",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec",
-"d": "2026-12-10T09:00:20Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "Présidentielle 2027: \"On serait complètement à la rue de ne pas se réunir\", insiste Nicolas Metzdorf, soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-on-serait-completement-a-la-rue-de-ne-pas-se-reunir-insiste-nicolas-metzdorf-soutien-de-david-lisnard_VN-202612100334.html",
-"d": "2026-12-10T08:54:33Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 51,
@@ -1857,5 +1856,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T20:00:31Z"
+"maj": "2026-12-11T20:12:21Z"
 }
