@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: \"Le président Poutine aimerait qu'un candidat désireux d'abandonner l'Ukraine accède à l'Élysée\", estime Édouard Philippe, candidat Horizons à l’élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-le-president-poutine-aimerait-qu-un-candidat-desireux-d-abandonner-l-ukraine-accede-a-l-elysee-estime-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110819.html",
+"d": "2026-12-11T20:12:17Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -1830,16 +1839,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : les adhérents écologistes votent entre jeudi et dimanche sur l’accord de coalition avec LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
-"d": "2026-12-10T09:08:25Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1850,11 +1849,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T20:12:21Z"
+"maj": "2026-12-11T20:15:29Z"
 }
