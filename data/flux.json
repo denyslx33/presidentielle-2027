@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T10:15:31Z",
+"d": "2026-12-11T10:30:32Z",
 "qui": [
 "melenchon"
 ]
@@ -14,7 +14,7 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T10:15:31Z",
+"d": "2026-12-11T10:30:32Z",
 "qui": [
 "lisnard"
 ]
@@ -23,9 +23,28 @@
 "t": "Présidentielle 2027 : Dominique de Villepin souhaite bâtir une « coalition » s’il est élu à l’Élysée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php",
-"d": "2026-12-11T10:15:31Z",
+"d": "2026-12-11T10:30:32Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : Macron admet un bilan aux Antilles « pas à la hauteur » ; le RN menace de censurer le budget",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
+"d": "2026-12-11T10:27:37Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027. Pour Jean-Philippe Tanguy, David Lisnard « est le candidat du système, comme Emmanuel Macron en 2017 »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-jean-philippe-tanguy-david-lisnard-est-le-candidat-du-systeme-comme-emmanuel-macron-en-2017-649ffd70-f54a-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T10:22:17Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -45,10 +64,10 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen affecte le calme, ses proches sortent l’artillerie lourde",
+"t": "Face à David Lisnard, Marine Le Pen affecte le calme, ses proches sortent l’artillerie lourde",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html",
-"d": "2026-12-11T10:04:08Z",
+"d": "2026-12-11T10:04:06Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -134,16 +153,6 @@
 "d": "2026-12-11T09:28:02Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron admet un bilan aux Antilles « pas à la hauteur » ; le RN menace de censurer le budget",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
-"d": "2026-12-11T09:21:52Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -234,7 +243,7 @@
 ]
 },
 {
-"t": "EDITO. Marine Le Pen va-t-elle reconnaître sa culpabilité être sûre de pouvoir se présenter à la présidentielle ?",
+"t": "EDITO. Marine Le Pen va-t-elle reconnaître sa culpabilité pour être sûre de pouvoir se présenter à la présidentielle ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-marine-le-pen-va-t-elle-reconnaitre-sa-culpabilite-etre-sure-de-pouvoir-se-presenter-a-la-presidentielle_8302227.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-11T07:10:02Z",
@@ -1807,16 +1816,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Dominique de Villepin «ne pense pas» que Jean-Luc Mélenchon sera au second tour",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-marine-le-pen-fait-monter-les-encheres-apres-le-493-edouard-philippe-publie-un-livre-09-12-2026-YMPEEIQSIZAE5F5OBKT3S7J33Q.php",
-"d": "2026-12-09T12:00:00Z",
-"qui": [
-"melenchon",
-"villepin"
-]
 }
 ],
 "sources": {
@@ -1826,12 +1825,12 @@
 "Le Figaro": 6,
 "Le Parisien": 47,
 "20 Minutes": 14,
-"Ouest-France": 1,
-"BFMTV": 17,
+"Ouest-France": 2,
+"BFMTV": 4,
 "France 24": 7,
 "La Croix": 24,
 "LCP": 33,
 "RFI": 7
 },
-"maj": "2026-12-11T10:15:31Z"
+"maj": "2026-12-11T10:30:32Z"
 }
