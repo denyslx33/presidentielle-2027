@@ -1535,6 +1535,16 @@
 ]
 },
 {
+"t": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
+"d": "2026-12-10T14:11:34Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
@@ -1836,30 +1846,21 @@
 "u": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees",
 "d": "2026-12-10T10:38:11Z",
 "qui": []
-},
-{
-"t": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
-"d": "2026-12-10T10:33:15Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 25,
-"France 24": "erreur: HTTPError",
+"France 24": 8,
 "La Croix": 24,
 "LCP": 31,
-"RFI": "erreur: HTTPError"
+"RFI": 6
 },
-"maj": "2026-12-11T22:00:33Z"
+"maj": "2026-12-11T22:15:36Z"
 }
