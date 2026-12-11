@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T14:28:42Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "450.000 agents de la fonction publique en moins, « comme sous François Hollande »… Le calcul exagéré de David Lisnard",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269412-20261211-450-000-agents-fonction-publique-moins-comme-sous-francois-hollande-calcul-exagere-david-lisnard?at_medium=display&at_campaign=149",
@@ -36,15 +45,6 @@
 "qui": [
 "glucksmann",
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T13:45:09Z",
-"qui": [
-"retailleau"
 ]
 },
 {
@@ -1825,7 +1825,7 @@
 "Le Monde": 5,
 "franceinfo": 9,
 "Libération": 21,
-"Le Figaro": 7,
+"Le Figaro": 6,
 "Le Parisien": 45,
 "20 Minutes": 13,
 "Ouest-France": 1,
@@ -1835,5 +1835,5 @@
 "LCP": 29,
 "RFI": 6
 },
-"maj": "2026-12-11T14:30:30Z"
+"maj": "2026-12-11T14:33:36Z"
 }
