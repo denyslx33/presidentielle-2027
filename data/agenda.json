@@ -924,6 +924,18 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-11",
+   "heure": "21h",
+   "type": "emission",
+   "titre": "C'est Canteloup : C'est Canteloup du 14 décembre 2026",
+   "lieu": null,
+   "chaine": "TF1",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
