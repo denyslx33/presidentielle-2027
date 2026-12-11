@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+"d": "2026-12-11T23:12:39Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Jean-Luc Mélenchon souhaite \"bonne chance\" à Emmanuel Macron pour sa \"tournée d'excuses\" aux Antilles",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses-aux-antilles_VN-202612110918.html",
+"d": "2026-12-11T22:58:42Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -47,15 +65,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T20:59:12Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1839,13 +1848,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: jusqu'à quand les dates de l'élection peuvent-elles être modifiées?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees",
-"d": "2026-12-10T10:38:11Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1856,11 +1858,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T22:30:29Z"
+"maj": "2026-12-11T23:15:29Z"
 }
