@@ -615,6 +615,18 @@
    "dep": "50"
   },
   {
+   "date": "2026-12-11",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Début de la tournée de Jean-Luc Mélenchon aux Antilles (Martinique puis Guadeloupe)",
+   "lieu": "Martinique",
+   "chaine": null,
+   "qui": [
+    "melenchon"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ils-nen-peuvent-plus-de-ne-pas-avoir-deau-jean-luc-melenchon-entame-vendredi-son-etape-antillaise-0f45b98c-f545-11f1-b219-3f5f3696a494"
+  },
+  {
    "date": "2026-12-12",
    "fin": "2026-12-13",
    "heure": null,

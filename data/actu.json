@@ -4,6 +4,49 @@
   {
    "date": "2026-12-11",
    "qui": [
+    "villepin"
+   ],
+   "texte": "Dominique de Villepin dit vouloir bâtir une « coalition » s'il est élu à l'Élysée.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau plaide de nouveau pour « un seul candidat » de la droite à la présidentielle.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "À Berlin, Édouard Philippe s'inquiète d'un « cavalier seul » de l'Allemagne pour se réarmer et dénonce « une forme de germanophobie » chez plusieurs candidats.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-depuis-berlin-edouard-philippe-denonce-une-forme-de-germanophobie-de-plusieurs-candidats_VN-202612110383.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon entame une tournée aux Antilles, en Martinique puis en Guadeloupe.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ils-nen-peuvent-plus-de-ne-pas-avoir-deau-jean-luc-melenchon-entame-vendredi-son-etape-antillaise-0f45b98c-f545-11f1-b219-3f5f3696a494"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [],
+   "texte": "Le Premier ministre Sébastien Lecornu dénonce une « fuite en avant » de candidats à la présidentielle sur la censure du budget.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/gouvernement/budget-2027-sebastien-lecornu-denonce-une-fuite-en-avant-de-candidats-a-la-presidentielle-sur-la-censure_AD-202612110434.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
     "lisnard"
    ],
    "texte": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
@@ -20,6 +63,15 @@
    "texte": "Édouard Philippe propose des « votations annuelles » pour consulter les Français.",
    "source": "LCP",
    "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner assure que sa « priorité » est « de protéger la paix », après les propos de Vladimir Poutine sur la guerre en Ukraine.",
+   "source": "franceinfo",
+   "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html"
   },
   {
    "date": "2026-12-10",
@@ -523,62 +575,6 @@
    "texte": "Natacha Polony estime que les candidats de la droite et du centre représentent « 50 nuances de macronisme ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidats-de-la-droite-et-du-centre-a-la-presidentielle-on-a-quand-meme-50-nuances-de-macronisme-lance-natacha-polony-candidate-a-la-presidentielle_VN-202612060360.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "En meeting à Paris, Raphaël Glucksmann annonce vouloir instaurer la proportionnelle avant de dissoudre l'Assemblée nationale s'il est élu.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann veut proclamer un « état d'urgence industrielle » s'il est élu et dit assumer un « bras de fer avec Pékin ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-assumerai-le-bras-de-fer-avec-pekin-lance-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060318.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann veut proposer un « nouveau pacte » aux partenaires européens dès les premiers jours de sa présidence.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-des-les-premiers-jours-de-ma-presidence-je-proposerai-a-nos-partenaires-europeens-un-nouveau-pacte-detaille-raphael-glucksmann-candidat-ps-place-publique-a-la-presidentielle_VN-202612060319.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann",
-    "melenchon",
-    "lepen"
-   ],
-   "texte": "Raphaël Glucksmann qualifie de « suicidaire » un second tour entre Jean-Luc Mélenchon et Marine Le Pen.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À Rome, après sa rencontre avec Giorgia Meloni, Marine Le Pen promet une « alliance » avec l'Italie et l'Espagne pour « une grande réforme politique » de l'Union européenne.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "En meeting à Avion, Fabien Roussel propose un SMIC à 2 200 euros brut et l'indexation de tous les salaires sur l'inflation.",
-   "source": "ICI",
-   "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
   }
  ]
 }
