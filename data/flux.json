@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "ÉDITO. Marine Le Pen : le dilemme judiciaire",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-le-dilemme-judiciaire_8325210.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T12:31:36Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T12:30:06Z",
+"d": "2026-12-11T12:27:46Z",
 "qui": [
 "retailleau"
 ]
@@ -1807,13 +1816,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Élection présidentielle 2027 : « Nouvelles consultations », arguments, calendrier… Cinq questions sur le débat autour des dates du scrutin",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-09T12:51:07Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1830,5 +1832,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-11T12:30:30Z"
+"maj": "2026-12-11T12:45:29Z"
 }
