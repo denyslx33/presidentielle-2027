@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la jeunesse pèsera-t-elle sur le scrutin ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/videos/video/2026/12/11/presidentielle-2027-la-jeunesse-pesera-t-elle-sur-le-scrutin_6820739_1669088.html",
+"d": "2026-12-11T17:00:13Z",
+"qui": []
+},
+{
+"t": "Déchéance de nationalité pour les délinquants récemment naturalisés voulue par David Lisnard: \"Les Français attendent que nous la mettions en œuvre\", estime Étienne Blanc, porte-parole du candidat Nouvelle Énergie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-voulue-par-david-lisnard-les-francais-attendent-que-nous-la-mettions-en-uvre-estime-etienne-blanc-porte-parole-du-candidat-nouvelle-energie_VN-202612110671.html",
+"d": "2026-12-11T17:00:05Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "« Un mauvais signal pour les libertés » : David Lisnard pris dans une polémique après le retrait d’une aide de Cannes à un festival LGBT +",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/david-lisnard/un-mauvais-signal-pour-les-libertes-david-lisnard-pris-dans-une-polemique-apres-le-retrait-dune-aide-de-cannes-a-un-festival-lgbt-93253b44-f57f-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -59,14 +75,13 @@
 ]
 },
 {
-"t": "EN DIRECT, budget 2027 : La France insoumise, les écologistes et les communistes d’une part, les socialistes d’autre part, annoncent deux motions de censure après un nouveau 49.3",
+"t": "EN DIRECT, budget 2027 : le RN n’a « pas de raison de censurer » le gouvernement, affirme Jean-Philippe Tanguy, ouvrant ainsi la voie à l’adoption définitive des textes budgétaires d’ici à la fin de semaine prochaine",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-la-france-insoumise-les-ecologistes-et-les-communistes-d-une-part-ainsi-que-les-socialistes-d-autre-part-annoncent-deux-motions-de-censure-apres-un-nouveau-49-3_6819389_823448.html",
 "d": "2026-12-11T16:19:18Z",
 "qui": [],
 "camp": [
-"melenchon",
-"roussel"
+"lepen"
 ]
 },
 {
@@ -614,7 +629,7 @@
 ]
 },
 {
-"t": "EN DIRECT Budget 2027: Sébastien Lecornu déclenche un nouveau 49.3, deux motions de censure que le RN ne devrait pas voter...",
+"t": "EN DIRECT Présidentielle 2027 : Le RN va encore s'abstenir de censurer Lecornu, « la perspective d'une crise financière écartée »...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
 "d": "2026-12-11T06:09:59Z",
@@ -1816,39 +1831,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
-"d": "2026-12-09T23:02:19Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html",
-"d": "2026-12-09T22:42:29Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 8,
-"Libération": 20,
+"Libération": 19,
 "Le Figaro": 6,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 2,
-"BFMTV": 6,
+"Ouest-France": 1,
+"BFMTV": 7,
 "France 24": "erreur: HTTPError",
 "La Croix": 24,
 "LCP": 30,
 "RFI": 6
 },
-"maj": "2026-12-11T17:00:31Z"
+"maj": "2026-12-11T17:15:30Z"
 }
