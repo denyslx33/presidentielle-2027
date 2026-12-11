@@ -2,12 +2,13 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T20:59:12Z",
-"qui": [
-"philippe"
+"t": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-11T21:05:02Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -122,6 +123,15 @@
 "d": "2026-12-11T20:01:50Z",
 "qui": [
 "lepen",
+"philippe"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
+"d": "2026-12-11T20:01:27Z",
+"qui": [
 "philippe"
 ]
 },
@@ -1832,30 +1842,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Tout était dans les tuyaux et toc toc, qui c’est qui arrive ? » David Lisnard promet de « continuer à déranger »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-tout-etait-dans-les-tuyaux-et-toc-toc-qui-cest-qui-arrive-david-lisnard-promet-de-continuer-a-deranger-2fcca330-f47f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T10:06:49Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 21,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-11T21:00:29Z"
+"maj": "2026-12-11T21:15:34Z"
 }
