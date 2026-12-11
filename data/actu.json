@@ -4,6 +4,17 @@
   {
    "date": "2026-12-11",
    "qui": [
+    "lisnard"
+   ],
+   "texte": "Présidentielle 2027 : David Lisnard se pose en candidat du « bon sens » et « antidote » face aux extrêmes",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-pose-en-candidat-du-bon-sens-et-antidote-face-aux-extremes-04b18e98-f535-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
     "philippe"
    ],
    "texte": "Édouard Philippe propose des « votations annuelles » pour consulter les Français.",
@@ -568,15 +579,6 @@
    "texte": "En meeting à Avion, Fabien Roussel propose un SMIC à 2 200 euros brut et l'indexation de tous les salaires sur l'inflation.",
    "source": "ICI",
    "url": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/avion/fabien-roussel-a-avion-dans-le-pas-de-calais-pour-son-premier-grand-meeting-de-campagne-5237076"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel propose de produire en France un million de petits véhicules électriques vendus à moins de 10 000 euros.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-presidentielle-nous-proposons-de-produire-en-france-un-million-de-petits-vehicules-electriques-accessibles-a-tous-a-moins-de-10-000-euros-a-l-achat-annonce-fabien-roussel-candidat-pcf_VN-202612060294.html"
   }
  ]
 }
