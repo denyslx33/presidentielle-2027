@@ -191,5 +191,18 @@
 "test": 3,
 "gardien": 1
 }
+},
+"2026-12-12": {
+"abonnes": 9,
+"envois": 0,
+"par_sujet": {
+"majeur": 6,
+"favoris": 7,
+"sondages": 6,
+"tv": 6,
+"tout": 5,
+"test": 3,
+"gardien": 1
+}
 }
 }
