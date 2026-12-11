@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en Outre-mer où ils ont le vent en poupe, Marine Le Pen et Jean-Luc Mélenchon veulent « faire le plein d’électeurs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-outre-mer-ou-ils-ont-le-vent-en-poupe-marine-le-pen-et-jean-luc-melenchon-veulent-faire-le-plein-delecteurs-11-12-2026-E7N62XNRQJEY5HBGHYDD5AHP5Q.php",
-"d": "2026-12-11T11:45:30Z",
+"d": "2026-12-11T12:00:00Z",
 "qui": [
 "melenchon"
 ]
@@ -14,7 +14,7 @@
 "t": "Audiences TV : David Lisnard offre un nouveau record à « L’heure de vérité »... mais est battu par un téléfilm de France 3",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-david-lisnard-offre-un-nouveau-record-a-lheure-de-verite-mais-est-battu-par-un-telefilm-de-france-3-11-12-2026-E7JN6CWYVVCKRPBLPPRBEFNXKA.php",
-"d": "2026-12-11T11:45:30Z",
+"d": "2026-12-11T12:00:00Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : Dominique de Villepin souhaite bâtir une « coalition » s’il est élu à l’Élysée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php",
-"d": "2026-12-11T11:45:30Z",
+"d": "2026-12-11T12:00:00Z",
 "qui": [
 "villepin"
 ]
@@ -32,7 +32,7 @@
 "t": "Présidentielle 2027 : le patron du Crédit mutuel critique la proposition de Marine Le Pen sur les frais bancaires « abusifs »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-patron-du-credit-mutuel-critique-la-proposition-de-marine-le-pen-sur-les-frais-bancaires-abusifs-11-12-2026-LX5627MP6JA6ZGXDUBXMTDWSSA.php",
-"d": "2026-12-11T11:45:30Z",
+"d": "2026-12-11T12:00:00Z",
 "qui": []
 },
 {
@@ -915,16 +915,6 @@
 "d": "2026-12-10T13:29:19Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Budget: \"Il n'y a pas de raison de voter la censure sur le PLFSS\", justifie Edwige Diaz, présidente du groupe RN au Sénat, mais ne promet rien sur le PLF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-il-n-y-a-pas-de-raison-de-voter-la-censure-sur-le-plfss-justifie-edwige-diaz-presidente-du-groupe-rn-au-senat-mais-ne-promet-rien-sur-le-plf_VN-202612100532.html",
-"d": "2026-12-10T13:11:56Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1815,21 +1805,28 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-09T12:51:07Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen favorable au retour du septennat et à la non-limitation du nombre de mandats",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4268882-20261209-presidentielle-2027-marine-pen-favorable-retour-septennat-non-limitation-nombre-mandats?at_medium=display&at_campaign=149",
+"d": "2026-12-09T12:32:50Z",
+"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 11,
+"franceinfo": 10,
 "Libération": 21,
 "Le Figaro": 6,
 "Le Parisien": 45,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 4,
 "France 24": 7,
 "La Croix": 24,
-"LCP": 32,
+"LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-11T11:45:30Z"
+"maj": "2026-12-11T12:00:29Z"
 }
