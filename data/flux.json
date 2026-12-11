@@ -2,10 +2,20 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-11T13:56:07Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T13:42:49Z",
+"d": "2026-12-11T13:45:09Z",
 "qui": [
 "retailleau"
 ]
@@ -1809,15 +1819,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-"d": "2026-12-09T13:28:19Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1827,12 +1828,12 @@
 "Le Figaro": 6,
 "Le Parisien": 45,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 3,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 24,
-"LCP": 31,
+"LCP": 30,
 "RFI": 6
 },
-"maj": "2026-12-11T13:45:29Z"
+"maj": "2026-12-11T14:00:32Z"
 }
