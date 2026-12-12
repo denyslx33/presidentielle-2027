@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle : Édouard Philippe était en Mayenne et Ille-et-Vilaine, le candidat « veut prendre son temps pour parler du fond »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-edouard-philippe-etait-en-mayenne-et-ille-et-vilaine-le-candidat-veut-prendre-son-temps-pour-parler-du-fond-46e66c8e-f648-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T18:36:05Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1831,16 +1840,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Procès des assistants parlementaires du RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T19:54:57Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1850,12 +1849,12 @@
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 16,
 "France 24": 9,
-"La Croix": 25,
+"La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T18:30:30Z"
+"maj": "2026-12-12T18:42:29Z"
 }
