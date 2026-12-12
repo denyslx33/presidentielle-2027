@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T10:00:29Z",
+"d": "2026-12-12T10:15:35Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T10:00:29Z",
+"d": "2026-12-12T10:15:35Z",
 "qui": [
 "melenchon"
 ]
@@ -21,9 +21,36 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T10:00:29Z",
+"d": "2026-12-12T10:15:35Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T10:13:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/12/marine-le-pen-a-mayotte-pour-relancer-le-theme-de-l-immigration_6821153_823448.html",
+"d": "2026-12-12T10:11:13Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle : Teddy Riner en campagne au marché couvert de la halle Saint-Thibault à Épernay",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-en-campagne-au-marche-couvert-de-la-halle-saint-thibault-a-epernay_VN-202612120185.html",
+"d": "2026-12-12T10:10:39Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -47,6 +74,24 @@
 "d": "2026-12-12T09:58:34Z",
 "qui": [
 "zemmour"
+]
+},
+{
+"t": "Tous deux en déplacement en Martinique, Emmanuel Macron et Jean-Luc Mélenchon vont-ils se saluer ?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-tous-deux-en-deplacement-en-martinique-emmanuel-macron-et-jean-luc-melenchon-vont-ils-se-saluer_VN-202612120168.html",
+"d": "2026-12-12T09:32:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen à Mayotte : un déplacement en terrain conquis ?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-un-deplacement-en-terrain-conquis_VN-202612120166.html",
+"d": "2026-12-12T09:25:32Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -143,15 +188,6 @@
 "d": "2026-12-12T06:00:00Z",
 "qui": [],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T05:40:12Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -1795,44 +1831,10 @@
 "qui": [
 "tondelier"
 ]
-},
-{
-"t": "ÉDITO. Présidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-voter-le-2-mai-est-ce-bien-raisonnable-dans-le-climat-de-tension-actuel_8323578.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:53:25Z",
-"qui": []
-},
-{
-"t": "Jean-Luc Mélenchon visé pour des posts antisémites",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/jean-luc-melenchon-vise-pour-des-posts-antisemites_8323572.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:42:58Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"On est contre le fait d'opposer les retraités par rapport aux actifs ou aux inactifs\", lance Julien Cornillet, maire DVD de Montélimar, porte-parole de Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-on-est-contre-le-fait-d-opposer-les-retraites-par-rapport-aux-actifs-ou-aux-inactifs-lance-julien-cornillet-maire-dvd-de-montelimar-porte-parole-de-gabriel-attal_VN-202612100503.html",
-"d": "2026-12-10T12:22:22Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "DIRECT. Budget de l'Etat : Marine Le Pen laisse planer le suspense sur la censure si le gouvernement maintient sa position sur le plafonnement de l'abattement fiscal des retraités",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T12:20:29Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 7,
 "Libération": 21,
 "Le Figaro": 7,
@@ -1845,5 +1847,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T10:00:29Z"
+"maj": "2026-12-12T10:15:35Z"
 }
