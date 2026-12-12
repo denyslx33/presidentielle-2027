@@ -482,16 +482,6 @@
 "qui": []
 },
 {
-"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
-"d": "2026-12-12T06:07:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
@@ -1842,6 +1832,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
+"d": "2026-12-10T19:50:27Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1852,11 +1849,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 18,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T17:45:29Z"
+"maj": "2026-12-12T17:47:14Z"
 }
