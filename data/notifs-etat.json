@@ -102,8 +102,8 @@
 },
 "melenchon": {
 "d": "2026-12-12",
-"n": 1,
-"t": "2026-12-12T08:30+01:00",
+"n": 2,
+"t": "2026-12-12T15:00+01:00",
 "w": [
 [
 "chasse",
@@ -111,6 +111,17 @@
 "emmanuel",
 "macron",
 "martinique"
+],
+[
+"alimentaire",
+"aupres",
+"gestion",
+"insoumis",
+"locaux",
+"martinique",
+"parler",
+"producteurs",
+"souverainete"
 ]
 ]
 },
