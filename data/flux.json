@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T14:38:39Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « Un nouveau Macron… » Jordan Bardella s’en prend David Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269584-20261212-presidentielle-2027-nouveau-macron-jordan-bardella-prend-david-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-12T14:36:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -19,15 +40,6 @@
 "lisnard"
 ],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T13:58:40Z",
-"qui": [
 "lepen"
 ]
 },
@@ -110,6 +122,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : retraite à 65 ans, fonctionnaires, Sécurité sociale… Que propose vraiment David Lisnard ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraite-a-65-ans-fonctionnaires-securite-sociale-que-propose-vraiment-david-lisnard-12-12-2026-ZHA722253NGCJC6TMKYBMWYVFI.php",
+"d": "2026-12-12T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -305,13 +326,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Arrivée mouvementée pour Marine Le Pen à Mayotte, Jordan Bardella tacle David Lisnard…",
+"t": "EN DIRECT Présidentielle 2027 : Des manifestations en cours contre Cnews, Édouard Philippe ne lâche rien en Mayenne…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269547-20261212-direct-presidentielle-2027-lecornu-salue-eloignement-crise-financiere-denonce-fuite-avant-candidats?at_medium=display&at_campaign=149",
 "d": "2026-12-12T07:55:14Z",
 "qui": [
-"lepen",
-"lisnard"
+"philippe"
 ]
 },
 {
@@ -1821,22 +1841,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Budget: Raphaël Glucksmann n'est pas favorable à la censure “en tant que candidat à la présidentielle”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-raphael-glucksmann-n-est-pas-favorable-a-la-censure-en-tant-que-candidat-a-la-presidentielle_VN-202612100748.html",
-"d": "2026-12-10T17:42:45Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html",
-"d": "2026-12-10T17:36:48Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1844,7 +1848,7 @@
 "franceinfo": 8,
 "Libération": 21,
 "Le Figaro": 7,
-"Le Parisien": 52,
+"Le Parisien": 53,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 21,
@@ -1853,5 +1857,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T14:15:33Z"
+"maj": "2026-12-12T14:45:28Z"
 }
