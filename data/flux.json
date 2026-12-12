@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T15:15:00Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "À Mayotte, Marine Le Pen appelle à \"élever la voix à l'égard des Comores\" sur la question de l'immigration",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/a-mayotte-marine-le-pen-appelle-a-elever-la-voix-a-l-egard-des-comores-sur-la-question-de-l-immigration_AD-202612120271.html",
+"d": "2026-12-12T15:15:00Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Mayotte : \"Nous appelons l'ensemble des candidats à la présidence à venir sur notre territoire pour se rendre compte de la situation\", lance Ambdilwahedou Soumaila Maire (LR) de Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mayotte-nous-appelons-l-ensemble-des-candidats-a-la-presidence-a-venir-sur-notre-territoire-pour-se-rendre-compte-de-la-situation-lance-ambdilwahedou-soumaila-maire-lr-de-mayotte_VN-202612120272.html",
+"d": "2026-12-12T15:13:21Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
@@ -375,15 +403,6 @@
 "d": "2026-12-12T06:07:00Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T05:33:34Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1823,28 +1842,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
-"d": "2026-12-10T17:57:02Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
-"d": "2026-12-10T17:56:18Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 8,
 "Libération": 21,
 "Le Figaro": 7,
@@ -1857,5 +1858,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T15:00:31Z"
+"maj": "2026-12-12T15:15:29Z"
 }
