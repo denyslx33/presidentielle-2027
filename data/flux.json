@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-12T14:14:19Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
+"d": "2026-12-12T14:14:19Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T13:58:40Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
@@ -162,15 +192,6 @@
 "u": "https://www.la-croix.com/politique/presidentielle-2027-candidat-ecolo-ou-pas-les-ong-continuent-de-defendre-l-environnement-20261211",
 "d": "2026-12-12T10:15:46Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T10:13:52Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
@@ -424,15 +445,6 @@
 "d": "2026-12-11T22:58:42Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-11T21:37:56Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1825,15 +1837,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html",
 "d": "2026-12-10T17:36:48Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : retrouvez l’essentiel de l’interview de David Lisnard sur France 2",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
-"d": "2026-12-10T17:35:22Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1844,11 +1847,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 21,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T14:10:35Z"
+"maj": "2026-12-12T14:15:33Z"
 }
