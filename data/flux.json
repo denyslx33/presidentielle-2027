@@ -5,8 +5,26 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T07:15:29Z",
+"d": "2026-12-12T07:30:30Z",
 "qui": []
+},
+{
+"t": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T07:19:08Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Aux Antilles, Emmanuel Macron fait son mea culpa, Jean-Luc Mélenchon lui souhaite « bonne chance pour sa tournée d’excuses »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-antilles-emmanuel-macron-fait-son-mea-culpa-jean-luc-melenchon-lui-souhaite-bonne-chance-pour-sa-tournee-dexcuses-7e0c9706-f5f8-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T07:16:40Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Education, justice, Sécurité sociale : les premières pistes brutales de David Lisnard",
@@ -23,16 +41,6 @@
 "u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T06:10:37Z",
 "qui": []
-},
-{
-"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
-"d": "2026-12-12T06:07:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
@@ -54,21 +62,21 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T05:33:34Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
 "d": "2026-12-12T05:30:06Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -526,16 +534,6 @@
 "d": "2026-12-11T16:54:24Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "LFI annonce refuser jusqu’à nouvel ordre toute sollicitation de BFM-TV",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/11/la-france-insoumise-annonce-refuser-jusqu-a-nouvel-ordre-toute-sollicitation-de-bfm-tv_6820734_823448.html",
-"d": "2026-12-11T16:47:45Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1843,18 +1841,18 @@
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 6,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 22,
+"Ouest-France": 1,
+"BFMTV": 23,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T07:15:29Z"
+"maj": "2026-12-12T07:30:30Z"
 }
