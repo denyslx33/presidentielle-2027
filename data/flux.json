@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T10:45:30Z",
+"d": "2026-12-12T11:00:32Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T10:45:30Z",
+"d": "2026-12-12T11:00:32Z",
 "qui": [
 "melenchon"
 ]
@@ -21,9 +21,28 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T10:45:30Z",
+"d": "2026-12-12T11:00:32Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027. Marine Le Pen est arrivée à Mayotte, département très réceptif au discours du Rassemblement national",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-est-arrivee-a-mayotte-departement-tres-receptif-au-discours-du-rassemblement-national-89f566cc-f613-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T10:55:53Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T10:46:15Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -58,6 +77,15 @@
 "d": "2026-12-12T10:10:39Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Dans les coulisses du meeting de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-dans-les-coulisses-du-meeting-de-raphael-glucksmann_VN-202612120189.html",
+"d": "2026-12-12T10:07:53Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -133,15 +161,6 @@
 "d": "2026-12-12T08:49:17Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T08:25:42Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1810,24 +1829,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
-"d": "2026-12-10T13:34:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologistes doivent voter jusqu’à dimanche",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
-"d": "2026-12-10T13:29:19Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1844,5 +1845,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T10:45:30Z"
+"maj": "2026-12-12T11:00:32Z"
 }
