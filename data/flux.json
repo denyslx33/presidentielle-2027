@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+"d": "2026-12-12T18:02:59Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : piques contre David Lisnard et Jean-Luc Mélenchon, premières mesures… Natacha Polony a réalisé son premier meeting",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1832,17 +1842,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
-"d": "2026-12-10T19:50:27Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 21,
 "Le Figaro": 7,
@@ -1855,5 +1858,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T18:00:30Z"
+"maj": "2026-12-12T18:15:29Z"
 }
