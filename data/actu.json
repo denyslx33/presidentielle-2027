@@ -27,6 +27,33 @@
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php"
   },
   {
+   "date": "2026-12-12",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Hervé Novelli, coordinateur du projet présidentiel de David Lisnard, promet sur franceinfo : « Nous allons transformer l'État ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Le président du Rassemblement national, Jordan Bardella, qualifie David Lisnard de « contrebandier du macronisme » et estime que « le système croit avoir trouvé son nouveau Macron ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-le-systeme-croit-avoir-trouve-son-nouveau-macron-estime-jordan-bardella-president-du-rassemblement-national_VN-202612120223.html"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "riner"
+   ],
+   "texte": "En campagne au marché couvert d'Épernay, Teddy Riner annonce un déplacement « sur l'Outre-mer en janvier ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html"
+  },
+  {
    "date": "2026-12-11",
    "qui": [
     "philippe",
@@ -306,6 +333,15 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html"
   },
   {
+   "date": "2026-12-10",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau annule sa venue prévue lundi 14 décembre en Mayenne, à Nuillé-sur-Vicoin.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/nous-sommes-desoles-de-devoir-repousser-bruno-retailleau-candidat-les-republicains-a-la-presidentielle-annule-sa-venue-en-mayenne-9b8719ee-f4b5-11f1-af69-3079f260c458"
+  },
+  {
    "date": "2026-12-09",
    "qui": [
     "lisnard"
@@ -536,42 +572,6 @@
    "texte": "« Il ne faut pas que Jean-Luc Mélenchon dirige la France » : Raphaël Glucksmann met en cause ses positions sur l'Ukraine.",
    "source": "LCP",
    "url": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen veut s'allier à Giorgia Meloni pour constituer une « minorité de blocage » en Europe.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/marine-le-pen-veut-s-allier-a-giorgia-meloni-pour-constituer-une-minorite-de-blocage-en-europe_8317803.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Mettre \"un signe égal entre l'extrême droite et la gauche de rupture\" est \"une faute morale et politique\", dénonce Mathilde Panot après les propos de Raphaël Glucksmann",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/mettre-un-signe-egal-entre-l-extreme-droite-et-la-gauche-de-rupture-est-une-faute-morale-et-politique-denonce-mathilde-panot-apres-les-propos-de-raphael-glucksmann_8317926.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [],
-   "texte": "Huit candidats sont interrogés sur leur rapport à la presse et la liberté d'informer, devant l'Association de la presse présidentielle.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel annonce que les communistes voteront une motion de censure si le gouvernement recourt au 49.3 sur le budget 2027.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-en-raison-de-ponctions-supplementaires-sur-les-retraites-nous-voterons-une-motion-de-censure-affirme-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070261.html"
   }
  ]
 }
