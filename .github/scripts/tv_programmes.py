@@ -83,6 +83,11 @@ def main():
         t = norm(' '.join([titre, sous, desc]))
         qui = [c for c, n in noms.items() if norm(n) in t]
         # « 2027 » seul ne suffit pas (« Miss France 2027 ») : il faut aussi un mot de politique
+        # humour, jeux, sport, fiction : jamais une émission de campagne, même si on y parle des candidats
+        cats = norm(' '.join(c.text or '' for c in p.findall('category')))
+        if re.search(r"divertissement|humour|jeu|sport|film|serie|telefilm|varietes|musique|jeunesse|dessin anime|telerealite", cats) \
+           or re.search(r"humour|humoriste|sketch|imitat|parodi|satiri|canteloup|guignols|bebete|marionnette", t):
+            continue
         tt = norm(titre + ' ' + sous)
         actuel = bool(qui) or bool(re.search(r'\b2027\b', t))
         # le titre parle de la présidentielle, ou le résumé en parle ET la rattache à 2027 ou à un candidat actuel

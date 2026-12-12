@@ -590,18 +590,6 @@
   },
   {
    "date": "2026-12-11",
-   "heure": "21h",
-   "type": "emission",
-   "titre": "C'est Canteloup : C'est Canteloup du 14 décembre 2026",
-   "lieu": null,
-   "chaine": "TF1",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
    "heure": null,
    "type": "evenement",
    "titre": "Déplacement de Gabriel Attal à Gouville-sur-Mer et Coutances",
