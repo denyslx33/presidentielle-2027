@@ -95,6 +95,15 @@
 ]
 },
 {
+"t": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+"d": "2026-12-12T10:55:40Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : la rupture libérale floue et démagogique de David Lisnard",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html",
@@ -1825,15 +1834,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/10/presidentielle-2027-que-les-sciences-sociales-s-invitent-dans-la-discussion-politique-est-une-bonne-chose-mais-leurs-outils-sont-denonces-sans-etre-expliques_6820347_3232.html",
 "d": "2026-12-10T16:00:23Z",
 "qui": []
-},
-{
-"t": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T15:40:35Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1845,10 +1845,10 @@
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 19,
-"France 24": 8,
+"France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T12:00:30Z"
+"maj": "2026-12-12T12:15:28Z"
 }
