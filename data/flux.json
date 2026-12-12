@@ -2,10 +2,28 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T18:24:50Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
+"d": "2026-12-12T18:15:23Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
-"d": "2026-12-12T18:02:59Z",
+"d": "2026-12-12T18:02:56Z",
 "qui": [
 "lisnard",
 "philippe"
@@ -38,15 +56,6 @@
 "d": "2026-12-12T17:14:09Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T16:59:14Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1832,16 +1841,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210",
-"d": "2026-12-10T19:51:18Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1858,5 +1857,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T18:15:29Z"
+"maj": "2026-12-12T18:30:30Z"
 }
