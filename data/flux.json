@@ -2,10 +2,31 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"L'erreur de manipulation est quand même crédible\", analyse Sandrine Rousseau, députée Écologiste et Social",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-l-erreur-de-manipulation-est-quand-meme-credible-analyse-sandrine-rousseau-deputee-ecologiste-et-social_VN-202612120407.html",
+"d": "2026-12-12T22:12:01Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Protocole d'accord entre Les Écologistes et LFI: Sandrine Rousseau, députée de Paris, \"salue le choix\" de Marine Tondelier",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-protocole-d-accord-entre-les-ecologistes-et-lfi-sandrine-rousseau-deputee-de-paris-salue-le-choix-de-marine-tondelier_VN-202612120406.html",
+"d": "2026-12-12T22:11:23Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T21:54:50Z",
+"d": "2026-12-12T22:09:11Z",
 "qui": [
 "polony"
 ]
@@ -1837,24 +1858,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T23:13:54Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Ce qu’il faut retenir de « L’heure de vérité » de David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269304-20261211-presidentielle-2027-faut-retenir-heure-verite-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-10T23:07:38Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1865,11 +1868,11 @@
 "Le Parisien": 50,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 12,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T22:00:33Z"
+"maj": "2026-12-12T22:15:29Z"
 }
