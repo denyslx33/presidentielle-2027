@@ -2,6 +2,60 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T05:40:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme décomplexé sous le costume de l’homme neuf",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
+"d": "2026-12-12T05:30:06Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Martinique: le chassé-croisé d'Emmanuel Macron et de Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-martinique-le-chasse-croise-d-emmanuel-macron-et-de-jean-luc-melenchon_VN-202612120067.html",
@@ -131,16 +185,7 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-11T20:26:15Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "David Lisnard, Marine Le Pen, relation franco-allemande... Ce qu'il faut retenir de l'interview d'Édouard Philippe à BFMTV",
+"t": "David Lisnard, Marine Le Pen, relation franco-allemande... Ce qu'il faut retenir de l'interview d'Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html",
 "d": "2026-12-11T20:26:15Z",
@@ -1088,30 +1133,12 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
 "d": "2026-12-11T05:42:29Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1596,15 +1623,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-10T13:34:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: le président du Crif estime que voter pour le leader LFI relève d'une \"compromission\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/messages-sur-les-comptes-facebook-de-jean-luc-melenchon-le-president-du-crif-estime-que-voter-pour-le-leader-lfi-releve-d-une-compromission_AD-202612100547.html",
@@ -1826,26 +1844,10 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Jean-Yves Le Drian tacle Jean-Luc Mélenchon sur l'Ukraine",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/jean-yves-le-drian-tacle-jean-luc-melenchon-sur-l-ukraine_8323500.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T11:38:26Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir son candidat, les jeunes en tête",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pres-dun-francais-sur-deux-pourrait-utiliser-lia-pour-choisir-leur-candidat-les-jeunes-en-tete-de233a8e-f489-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T11:37:45Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 6,
@@ -1858,5 +1860,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T05:30:30Z"
+"maj": "2026-12-12T05:45:29Z"
 }
