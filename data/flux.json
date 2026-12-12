@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "« Star Academy » : qui sont les candidats qualifiés pour le Star Ac’Tour 2027 ? On vous résume le prime spécial tournée",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T06:10:37Z",
+"qui": []
+},
+{
 "t": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
@@ -80,13 +87,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "« Star Academy » : qui sont les candidats qualifiés pour le Star Ac’Tour 2027 ? On vous résume le prime spécial tournée",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T23:17:34Z",
-"qui": []
 },
 {
 "t": "Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
@@ -1853,12 +1853,12 @@
 "Le Figaro": 6,
 "Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T06:00:29Z"
+"maj": "2026-12-12T06:15:35Z"
 }
