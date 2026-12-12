@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T20:41:51Z",
+"d": "2026-12-12T20:54:01Z",
 "qui": [
 "polony"
 ]
@@ -404,6 +404,15 @@
 "qui": [
 "lisnard",
 "philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : « Elle a peur »… En Martinique, Jean-Luc Mélenchon moque Marine Le Pen et fait le plein « d’énergie »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-elle-a-peur-en-martinique-jean-luc-melenchon-moque-marine-le-pen-et-fait-le-plein-denergie-12-12-2026-OSGLT4B36REKJANG5NWGQCUNKM.php",
+"d": "2026-12-12T12:00:00Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1846,15 +1855,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T22:56:07Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1862,14 +1862,14 @@
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 15,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T20:45:31Z"
+"maj": "2026-12-12T21:00:30Z"
 }
