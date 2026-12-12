@@ -5,9 +5,28 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T20:09:45Z",
+"d": "2026-12-12T20:25:08Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/",
+"d": "2026-12-12T20:22:16Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T20:18:26Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -1836,32 +1855,14 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Une erreur troublante\" : les messages antisémites relayés sur des comptes de Jean-Luc Mélenchon interrogent",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T22:36:31Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/",
-"d": "2026-12-10T22:33:43Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 11,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 50,
+"Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1870,5 +1871,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T20:15:30Z"
+"maj": "2026-12-12T20:30:29Z"
 }
