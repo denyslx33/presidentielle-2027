@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T11:00:32Z",
+"d": "2026-12-12T11:15:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T11:00:32Z",
+"d": "2026-12-12T11:15:29Z",
 "qui": [
 "melenchon"
 ]
@@ -21,7 +21,7 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T11:00:32Z",
+"d": "2026-12-12T11:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -1838,12 +1838,12 @@
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 2,
-"BFMTV": 22,
-"France 24": 8,
+"Ouest-France": 1,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T11:00:32Z"
+"maj": "2026-12-12T11:15:29Z"
 }
