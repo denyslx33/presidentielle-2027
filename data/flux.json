@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Martinique: le chassé-croisé d'Emmanuel Macron et de Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-martinique-le-chasse-croise-d-emmanuel-macron-et-de-jean-luc-melenchon_VN-202612120067.html",
+"d": "2026-12-12T05:06:49Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
@@ -1833,15 +1842,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pres-dun-francais-sur-deux-pourrait-utiliser-lia-pour-choisir-leur-candidat-les-jeunes-en-tete-de233a8e-f489-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-10T11:37:45Z",
 "qui": []
-},
-{
-"t": "«Pas tabou» : quand Tanguy (RN) était «ouvert au débat» sur l’abattement des retraités auquel Le Pen ne veut plus toucher",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/pas-tabou-quand-tanguy-rn-etait-ouvert-au-debat-sur-labattement-des-retraites-auquel-le-pen-ne-veut-plus-toucher-20261210_P6FEPJ5TJBHGFNDVL3ORXYZOFE/",
-"d": "2026-12-10T11:01:08Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1858,5 +1858,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T05:00:30Z"
+"maj": "2026-12-12T05:15:29Z"
 }
