@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T07:32:47Z",
+"d": "2026-12-12T07:45:30Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
+"d": "2026-12-12T07:45:30Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
@@ -1829,18 +1838,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-chirac-sarkozy-hollande-mitterand-quel-etait-le-niveau-danglais-des-anciens-locataires-de-lelysee-10-12-2026-2VPUIYQEFFCMHMGUNIXL5JYZUQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Breton, Montebourg, Lisnard ou encore Borloo… Chenu appelle à un « gouvernement d’union nationale » en cas de victoire du RN",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-breton-montebourg-lisnard-ou-encore-borloo-chenu-appelle-a-un-gouvernement-dunion-nationale-en-cas-de-victoire-du-rn-10-12-2026-W5FNPG5FO5DZBBB4IC4BFZPKDE.php",
-"d": "2026-12-10T12:00:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1857,5 +1854,5 @@
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T07:32:47Z"
+"maj": "2026-12-12T07:45:30Z"
 }
