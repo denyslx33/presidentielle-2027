@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen, candidate RN à la présidentielle, promet plus de moyens pour lutter contre l'immigration illégale à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-rn-a-la-presidentielle-promet-plus-de-moyens-pour-lutter-contre-l-immigration-illegale-a-mayotte_VN-202612120285.html",
+"d": "2026-12-12T15:56:28Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : la bataille des Outre-mer",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1830,18 +1839,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Budget 2027: \"On ne peut pas faire confiance au Rassemblement national\", déclare Gabriel Attal, candidat Renaissance à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-on-ne-peut-pas-faire-confiance-au-rassemblement-national-declare-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202612100772.html",
-"d": "2026-12-10T18:12:28Z",
-"qui": [
-"attal"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1858,5 +1855,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T15:45:30Z"
+"maj": "2026-12-12T16:00:29Z"
 }
