@@ -89,6 +89,12 @@ def main():
            or re.search(r"humour|humoriste|sketch|imitat|parodi|satiri|canteloup|guignols|bebete|marionnette", t):
             continue
         tt = norm(titre + ' ' + sous)
+        # que du politique : l'émission doit être classée information ou politique par la chaîne,
+        # ou son titre lui-même doit parler de la présidentielle, de 2027 ou d'un candidat
+        info = re.search(r"information|politique|debat|actualite|journal|reportage|interview|entretien|magazine d'info", cats)
+        titre_pol = re.search(r"presidentielle|\b2027\b|elysee|debat|grand oral|face a|candidat", tt) or any(norm(noms[c]) in tt for c in qui)
+        if not (info or titre_pol):
+            continue
         actuel = bool(qui) or bool(re.search(r'\b2027\b', t))
         # le titre parle de la présidentielle, ou le résumé en parle ET la rattache à 2027 ou à un candidat actuel
         # (écarte les documentaires d'archive : « Balladur - Chirac »)
