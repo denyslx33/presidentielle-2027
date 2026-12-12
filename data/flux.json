@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T22:15:24Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"L'erreur de manipulation est quand même crédible\", analyse Sandrine Rousseau, députée Écologiste et Social",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-l-erreur-de-manipulation-est-quand-meme-credible-analyse-sandrine-rousseau-deputee-ecologiste-et-social_VN-202612120407.html",
@@ -20,15 +29,6 @@
 ],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T22:09:11Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -1874,5 +1874,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T22:15:29Z"
+"maj": "2026-12-12T22:19:02Z"
 }
