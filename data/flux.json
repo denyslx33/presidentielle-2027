@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T19:10:26Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "David Lisnard : \"C'est la droite de François Fillon qu'il est en train de reconstruire\", assure Carl Meeus, rédacteur en chef du Figaro Magazine",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-c-est-la-droite-de-francois-fillon-qu-il-est-en-train-de-reconstruire-assure-carl-meeus-redacteur-en-chef-du-figaro-magazine_8327004.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T18:57:49Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle : Édouard Philippe était en Mayenne et Ille-et-Vilaine, le candidat « veut prendre son temps pour parler du fond »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-edouard-philippe-etait-en-mayenne-et-ille-et-vilaine-le-candidat-veut-prendre-son-temps-pour-parler-du-fond-46e66c8e-f648-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -46,15 +64,6 @@
 "qui": [
 "lisnard",
 "melenchon",
-"polony"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T17:28:59Z",
-"qui": [
 "polony"
 ]
 },
@@ -1831,20 +1840,11 @@
 "qui": [
 "tondelier"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon accusé d’antisémitisme : LFI se défend, les Écologistes restent « vigilants », les socialistes parlent d’un « naufrage »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/jean-luc-melenchon/jean-luc-melenchon-accuse-dantisemitisme-lfi-se-defend-les-ecologistes-restent-vigilants-les-socialistes-parlent-dun-naufrage-8b81d410-f4a3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T19:57:02Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 50,
@@ -1856,5 +1856,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T19:00:30Z"
+"maj": "2026-12-12T19:15:31Z"
 }
