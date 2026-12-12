@@ -39,7 +39,9 @@
    "lieu": "Paris, Porte de Versailles",
    "chaine": null,
    "qui": [],
-   "url": "https://www.franceinfo.fr/elections/david-lisnard-gabriel-attal-raphael-glucksmann-journee-de-campagne-au-salon-des-maires_8300931.html"
+   "url": "https://www.franceinfo.fr/elections/david-lisnard-gabriel-attal-raphael-glucksmann-journee-de-campagne-au-salon-des-maires_8300931.html",
+   "commune": "Paris",
+   "dep": "75"
   },
   {
    "date": "2026-11-25",
@@ -734,6 +736,18 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-posez-vos-questions-a-marine-tondelier-invitee-du-grand-jury-rtl-avec-ouest-france-ce-dimanche-dea49812-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "source": "Ouest-France",
    "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "heure": null,
+   "type": "vote",
+   "titre": "Résultat du vote des adhérents des Écologistes sur l'alliance avec La France insoumise",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "tondelier"
+   ],
+   "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html"
   },
   {
    "date": "2026-12-13",

@@ -4,6 +4,44 @@
   {
    "date": "2026-12-12",
    "qui": [
+    "polony"
+   ],
+   "texte": "Natacha Polony tient à Paris son premier meeting de campagne et se présente comme « la candidate de cette civilisation à la française ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "À Mayotte, Marine Le Pen appelle à « élever la voix à l'égard des Comores » sur l'immigration et promet plus de moyens contre l'immigration illégale.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/a-mayotte-marine-le-pen-appelle-a-elever-la-voix-a-l-egard-des-comores-sur-la-question-de-l-immigration_AD-202612120271.html"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "En Mayenne, Christelle Morançais, présidente de la région Pays de la Loire, accompagne Édouard Philippe : « Je suis une femme loyale, je soutiens Édouard Philippe ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-suis-une-femme-loyale-je-soutiens-edouard-philippe-christelle-morancais-aux-cotes-du-candidat-en-mayenne-453dc626-f638-11f1-b219-3f5f3696a494"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "tondelier",
+    "melenchon"
+   ],
+   "texte": "Le résultat du vote des adhérents des Écologistes sur l'alliance avec La France insoumise est attendu dimanche 13 décembre au matin.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
     "lepen"
    ],
    "texte": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
@@ -535,44 +573,6 @@
    "source": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia",
    "parti": true
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Devant l'Association de la presse présidentielle, Jean-Luc Mélenchon dit vouloir « démanteler les monopoles » dans la culture et les médias.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-huit-candidats-defilent-face-a-la-presse-lfi-accuse-raphael-glucksmann-d-avoir-commis-une-faute-morale-a4aada23-bd57-4c58-be0a-09a7d4de7f2a"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Jean-Luc Mélenchon assure que « pas un journal ne fermera » s'il est élu.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-principaux-candidats-auditionnes-par-lassociation-de-la-presse-presidentielle-fabien-roussel-attendu-a-la-soiree-fraternite-humaine-07-12-2026-O5YDGXG47FDWNEY4XWDD7QG6G4.php"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "attal"
-   ],
-   "texte": "Gabriel Attal doute de la tenue d'une primaire de la droite et du centre, dénonce une « situation bloquée » et se dit favorable à un débat à quatre le 12 janvier.",
-   "source": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "glucksmann",
-    "melenchon",
-    "lepen"
-   ],
-   "texte": "Raphaël Glucksmann se défend de mettre Jean-Luc Mélenchon et Marine Le Pen « sur un pied d'égalité ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-07-12-2026-UGPLMKBBLNDSJJQ3JU7NXJ4HDM.php"
   }
  ]
 }
