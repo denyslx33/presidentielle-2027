@@ -180,6 +180,16 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : face au « moment Lisnard », les confidences du directeur de campagne d’Édouard Philippe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-au-moment-lisnard-les-confidences-du-directeur-de-campagne-dedouard-philippe-12-12-2026-4P65PSCDE5HUJNDDMK6S2GO2SQ.php",
+"d": "2026-12-12T12:00:00Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Inflation: Karim Bouamrane, maire PS de Saint-Ouen et soutien de Raphaël Glucksmann, propose la création d'une \"carte vitale alimentaire\" pour favoriser le bien-manger",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/video-inflation-karim-bouamrane-maire-ps-de-saint-ouen-et-soutien-de-raphael-glucksmann-propose-la-creation-d-une-carte-vitale-alimentaire-pour-favoriser-le-bien-manger_VN-202612120228.html",
@@ -1827,18 +1837,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Programme économique de David Lisnard: \"Parfois le RN est plus à gauche que nous\", affirme Nicolas Metzdorf, député Ensemble pour la République et soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-programme-economique-de-david-lisnard-parfois-le-rn-est-plus-a-gauche-que-nous-affirme-nicolas-metzdorf-depute-ensemble-pour-la-republique-et-soutien-de-david-lisnard_VN-202612100812.html",
-"d": "2026-12-10T18:51:14Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1855,5 +1853,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T16:00:29Z"
+"maj": "2026-12-12T16:15:29Z"
 }
