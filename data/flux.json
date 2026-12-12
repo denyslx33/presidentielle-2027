@@ -5,18 +5,9 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T22:27:50Z",
+"d": "2026-12-12T22:42:15Z",
 "qui": [
 "polony"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-12T22:25:39Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -245,6 +236,15 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-12T16:41:57Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-12T16:31:59Z",
 "qui": [
 "melenchon"
 ]
@@ -1869,11 +1869,11 @@
 "Le Parisien": 50,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T22:30:32Z"
+"maj": "2026-12-12T22:45:31Z"
 }
