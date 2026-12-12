@@ -2,15 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T13:58:40Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
@@ -171,6 +162,15 @@
 "u": "https://www.la-croix.com/politique/presidentielle-2027-candidat-ecolo-ou-pas-les-ong-continuent-de-defendre-l-environnement-20261211",
 "d": "2026-12-12T10:15:46Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T10:13:52Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
@@ -1844,11 +1844,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T14:00:33Z"
+"maj": "2026-12-12T14:10:35Z"
 }
