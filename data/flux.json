@@ -2,11 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "Education, justice, Sécurité sociale : les premières pistes brutales de David Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/education-justice-securite-sociale-les-premieres-pistes-brutales-de-david-lisnard-20261212_VTQAMZYTDBFN5MCWJBKP3DN354/",
+"d": "2026-12-12T06:22:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "« Star Academy » : qui sont les candidats qualifiés pour le Star Ac’Tour 2027 ? On vous résume le prime spécial tournée",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T06:10:37Z",
 "qui": []
+},
+{
+"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
+"d": "2026-12-12T06:07:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
+"d": "2026-12-12T06:00:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
@@ -18,21 +47,21 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T05:33:34Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme décomplexé sous le costume de l’homme neuf",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
 "d": "2026-12-12T05:30:06Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T05:24:19Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1815,42 +1844,13 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Procès du RN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, juste avant la présidentielle",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-la-presidentielle-10-12-2026-RL765KTRXRHDZC5RUDM23TXUNI.php",
-"d": "2026-12-10T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/",
-"d": "2026-12-10T11:45:13Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : ce que contient l’accord entre LFI et Les Ecologistes",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/10/presidentielle-2027-ce-que-contient-l-accord-entre-lfi-et-les-ecologistes_6820316_823448.html",
-"d": "2026-12-10T11:39:47Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 6,
-"Libération": 20,
-"Le Figaro": 6,
+"Libération": 21,
+"Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 1,
@@ -1860,5 +1860,5 @@
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T06:15:35Z"
+"maj": "2026-12-12T06:30:36Z"
 }
