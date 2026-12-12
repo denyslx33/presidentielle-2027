@@ -5,9 +5,61 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T19:10:26Z",
+"d": "2026-12-12T19:39:00Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-12T19:00:52Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Teddy Riner: \"Il y a une absence totale de récit\", analyse Nour Durand-Raucher, conseiller Les Écologistes de Paris",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-y-a-une-absence-totale-de-recit-analyse-nour-durand-raucher-conseiller-les-ecologistes-de-paris_VN-202612120354.html",
+"d": "2026-12-12T18:59:53Z",
+"qui": [
+"riner"
+],
+"camp": [
+"tondelier"
+]
+},
+{
+"t": "Teddy Riner: \"Il y a un problème de corpus idéologique\", analyse Laurence Sailliet, ancienne députée européenne LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-y-a-un-probleme-de-corpus-ideologique-analyse-laurence-sailliet-ancienne-deputee-europeenne-lr_VN-202612120351.html",
+"d": "2026-12-12T18:59:24Z",
+"qui": [
+"riner"
+],
+"camp": [
+"retailleau"
+]
+},
+{
+"t": "Sur les réseaux sociaux, Emmanuel Macron défend son bilan à la tête de l'État: \"Nous sommes assez critiques envers son bilan\", déclare Romain Marsily, porte-parole de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-sur-les-reseaux-sociaux-emmanuel-macron-defend-son-bilan-a-la-tete-de-l-etat-nous-sommes-assez-critiques-envers-son-bilan-declare-romain-marsily-porte-parole-de-david-lisnard_VN-202612120352.html",
+"d": "2026-12-12T18:58:56Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard veut supprimer la carte scolaire: \"Il souhaite abattre le pilier que constitue l'Éducation nationale\", lance Kadir Mebarek, porte-parole d'Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-veut-supprimer-la-carte-scolaire-il-souhaite-abattre-le-pilier-que-constitue-l-education-nationale-lance-kadir-mebarek-porte-parole-d-edouard-philippe_VN-202612120353.html",
+"d": "2026-12-12T18:58:04Z",
+"qui": [
+"lisnard",
+"philippe"
 ]
 },
 {
@@ -17,6 +69,18 @@
 "d": "2026-12-12T18:57:49Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "\"Une des forces de David Lisnard, c'est précisément d'avoir cette candidature qu'on peut qualifier de fraîche\", explique Stéphanie Von Euw, maire LR de Pontoise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-une-des-forces-de-david-lisnard-c-est-precisement-d-avoir-cette-candidature-qu-on-peut-qualifier-de-fraiche-explique-stephanie-von-euw-maire-lr-de-pontoise_VN-202612120347.html",
+"d": "2026-12-12T18:57:15Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -77,13 +141,15 @@
 ]
 },
 {
-"t": "Emmanuel Macron, Marine Le Pen, Jean-Luc Mélenchon aux Antilles: \"Il n'y a pas de match de l'Outre-Mer\", estime la candidate RN à la présidentielle",
+"t": "Emmanuel Macron et Jean-Luc Mélenchon aux Antilles, Marine Le Pen à Mayotte: \"Il n'y a pas de match de l'Outre-Mer\", estime la candidate RN à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-marine-le-pen-jean-luc-melenchon-aux-antilles-il-n-y-a-pas-de-match-de-l-outre-mer-estime-la-candidate-rn-a-la-presidentielle_VN-202612120307.html",
 "d": "2026-12-12T16:54:17Z",
 "qui": [
-"lepen",
 "melenchon"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -93,6 +159,42 @@
 "d": "2026-12-12T16:41:57Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T16:31:59Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-12T16:31:59Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-12T16:31:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-12T16:31:59Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -130,15 +232,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T15:15:00Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Mayotte : \"Nous appelons l'ensemble des candidats à la présidence à venir sur notre territoire pour se rendre compte de la situation\", lance Ambdilwahedou Soumaila Maire (LR) de Mayotte",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mayotte-nous-appelons-l-ensemble-des-candidats-a-la-presidence-a-venir-sur-notre-territoire-pour-se-rendre-compte-de-la-situation-lance-ambdilwahedou-soumaila-maire-lr-de-mayotte_VN-202612120272.html",
@@ -158,15 +251,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-12T14:14:19Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -534,24 +618,6 @@
 "d": "2026-12-12T05:24:19Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-12T05:24:19Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-12T05:24:19Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1651,15 +1717,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
@@ -1795,51 +1852,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: David Lisnard se prononce pour la déchéance de nationalité pour les délinquants récidivistes récemment naturalisés",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-prononce-pour-la-decheance-de-nationalite-pour-les-delinquants-recidivistes-recemment-naturalises_AD-202612100916.html",
-"d": "2026-12-10T21:45:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon, accusé d’avoir relayé des messages antisémites sur Facebook, évoque des « erreurs de transmission »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/10/jean-luc-melenchon-accuse-d-avoir-relaye-des-messages-antisemites-sur-facebook-evoque-des-erreurs-de-transmission_6820394_823448.html",
-"d": "2026-12-10T21:37:55Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Percée de David Lisnard, polémique à gauche… Une nouvelle semaine de bataille pour l'Élysée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/percee-de-david-lisnard-fureur-et-polemique-a-gauche-une-nouvelle-semaine-de-bataille-pour-l-elysee_8324229.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T21:15:24Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "VIDEO. David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T20:53:01Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : vote sur la candidature de Tondelier… Le résumé de ce jeudi 10 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-"d": "2026-12-10T20:24:21Z",
-"qui": [
-"tondelier"
-]
 }
 ],
 "sources": {
@@ -1850,11 +1862,11 @@
 "Le Parisien": 50,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 15,
+"France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T19:30:29Z"
+"maj": "2026-12-12T19:45:29Z"
 }
