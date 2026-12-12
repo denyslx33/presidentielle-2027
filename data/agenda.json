@@ -952,6 +952,46 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "10h14",
+   "type": "emission",
+   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "12h29",
+   "type": "emission",
+   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "21h52",
+   "type": "emission",
+   "titre": "Un monde en doc : Présidentielle : une campagne plus violente que les précédentes ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
