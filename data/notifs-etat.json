@@ -82,8 +82,8 @@
 },
 "lisnard": {
 "d": "2026-12-12",
-"n": 1,
-"t": "2026-12-12T09:15+01:00",
+"n": 2,
+"t": "2026-12-12T12:15+01:00",
 "w": [
 [
 "costume",
@@ -91,6 +91,12 @@
 "liberalisme",
 "routier",
 "vieux"
+],
+[
+"demagogique",
+"floue",
+"liberale",
+"rupture"
 ]
 ]
 },
