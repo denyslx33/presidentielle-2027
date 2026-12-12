@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T17:13:38Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T16:59:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Emmanuel Macron, Marine Le Pen, Jean-Luc Mélenchon aux Antilles: \"Il n'y a pas de match de l'Outre-Mer\", estime la candidate RN à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-marine-le-pen-jean-luc-melenchon-aux-antilles-il-n-y-a-pas-de-match-de-l-outre-mer-estime-la-candidate-rn-a-la-presidentielle_VN-202612120307.html",
@@ -9,24 +27,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon a-t-il un problème avec la liberté de la presse ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/vrai-ou-fake-l-emission/jean-luc-melenchon-a-t-il-un-probleme-avec-la-liberte-de-la-presse_8326851.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T16:49:25Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T16:45:38Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -460,6 +460,16 @@
 "u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T06:10:37Z",
 "qui": []
+},
+{
+"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
+"d": "2026-12-12T06:07:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
@@ -1828,15 +1838,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Examen du pourvoi en cassation de Marine Le Pen: cela ne change \"rien du tout\" dans la campagne, affirme Laurent Jacobelli, porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-examen-du-pourvoi-en-cassation-de-marine-le-pen-cela-ne-change-rien-du-tout-dans-la-campagne-affirme-laurent-jacobelli-porte-parole-du-rn_VN-202612100844.html",
-"d": "2026-12-10T19:38:28Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1847,11 +1848,11 @@
 "Le Parisien": 52,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 19,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T17:00:28Z"
+"maj": "2026-12-12T17:15:29Z"
 }
