@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-12",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2270,6 +2270,25 @@
     "eco",
     -1
    ]
+  },
+  {
+   "theme": "Social et santé",
+   "q": "Il faut ouvrir l'assurance maladie à la concurrence d'assureurs privés.",
+   "pos": {
+    "lisnard": 1
+   },
+   "src": {
+    "lisnard": "Ouvrir la Sécurité sociale à la concurrence d'assureurs privés"
+   },
+   "id": "q131",
+   "exp": "En France, l'assurance maladie obligatoire est gérée par la Sécurité sociale, sans concurrence. Les mutuelles et assurances privées remboursent seulement une partie des frais, en complément. Dans certains pays, comme les Pays-Bas, des assureurs privés se font concurrence pour la couverture de base, dans un cadre fixé par l'État.",
+   "axe": [
+    "eco",
+    1
+   ],
+   "srcu": {
+    "lisnard": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-thomas-porcher-dans-l-heure-de-verite-la-securite-sociale-mise-en-concurrence_8323794.html"
+   }
   }
  ],
  "axes": [

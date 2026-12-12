@@ -1,6 +1,71 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "items": [
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "En déplacement aux Antilles, Jean-Luc Mélenchon souhaite « bonne chance » à Emmanuel Macron « pour sa tournée d'excuses ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen se rend à Mayotte les 12 et 13 décembre, avant La Réunion du 14 au 16 décembre.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html"
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [],
+   "texte": "Les détournements de contenus politiques par l'intelligence artificielle se multiplient en ligne pendant la campagne présidentielle.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "philippe",
+    "lepen"
+   ],
+   "texte": "Sur BFMTV, Édouard Philippe juge qu'arrêter de soutenir l'Ukraine serait « indigne » de la France et estime que les propositions de Marine Le Pen « auront pour effet de casser l'Union européenne telle que nous la connaissons ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "philippe",
+    "lisnard"
+   ],
+   "texte": "Édouard Philippe se dit « disposé à débattre » avec David Lisnard, tout en répondant qu'« un débat entre des candidats à l'élection présidentielle, ce n'est pas la Star Ac' ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dispose-a-debattre-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-a-l-election-presidentielle-ce-n-est-pas-la-star-ac_VN-202612110835.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "villepin",
+    "lisnard"
+   ],
+   "texte": "Dominique de Villepin estime que David Lisnard « emmène » les Français « dans un monde d'inégalités et d'injustice sociale ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-estime-que-david-lisnard-represente-un-monde-d-inegalites_VN-202612110860.html"
+  },
+  {
+   "date": "2026-12-11",
+   "qui": [
+    "attal",
+    "lisnard"
+   ],
+   "texte": "Interrogée sur un éventuel ralliement de Gabriel Attal à David Lisnard, sa porte-parole Céline Géraud répond : « On n'est pas du tout là-dedans ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-gabriel-attal-pourrait-rejoindre-david-lisnard-on-n-est-pas-du-tout-la-dedans-assure-celine-geraud-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110776.html"
+  },
   {
    "date": "2026-12-11",
    "qui": [
@@ -110,6 +175,15 @@
    "texte": "François Hollande n'apporte toujours pas son soutien à Raphaël Glucksmann.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/presidentielle-hollande-ne-soutient-toujours-pas-glucksmann-bien-au-contraire-20261211_Q6K2TKFODFAMHMLFSYMA3DIJBQ/"
+  },
+  {
+   "date": "2026-12-10",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Dans « L'Heure de vérité » sur France 2, David Lisnard défend la mise en concurrence de la Sécurité sociale.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-thomas-porcher-dans-l-heure-de-verite-la-securite-sociale-mise-en-concurrence_8323794.html"
   },
   {
    "date": "2026-12-10",
@@ -498,81 +572,6 @@
    "texte": "Fabien Roussel annonce que les communistes voteront une motion de censure si le gouvernement recourt au 49.3 sur le budget 2027.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-2027-en-raison-de-ponctions-supplementaires-sur-les-retraites-nous-voterons-une-motion-de-censure-affirme-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612070261.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel s'engage à maintenir les investissements prévus pour de nouvelles centrales nucléaires.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-energie-fabien-roussel-candidat-pcf-a-la-presidentielle-s-engage-a-maintenir-les-investissements-prevus-pour-la-production-de-nouvelles-centrales-nucleaires_VN-202612070258.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Fabien Roussel estime que « la gauche n'est pas assez forte pour pouvoir l'emporter ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-la-gauche-n-est-pas-assez-forte-pour-pouvoir-l-emporter-estime-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612070266.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Visé par les critiques de plusieurs candidats, David Lisnard répond que cela le fait « doucement rire ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-candidats-de-tout-bord-tirent-a-boulets-rouges-sur-david-lisnard-et-cela-le-fait-doucement-rire-e92c1804-f210-11f1-bc2f-c3f38f7e51a5"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Bally Bagayoko, maire LFI de Saint-Denis, qualifie David Lisnard de « terroriste sur le plan social ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-maire-lfi-de-saint-denis-bally-bagayoko-qualifie-david-lisnard-de-terroriste-sur-le-plan-social_VN-202612070273.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Jean-Luc Mélenchon est attendu en Martinique puis en Guadeloupe, où il doit tenir deux meetings.",
-   "source": "Martinique La 1ère",
-   "url": "https://la1ere.franceinfo.fr/martinique/macron-et-melenchon-attendus-en-martinique-une-semaine-politique-particulierement-chargee-1764956.html"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Présidentielle 2027: en meeting dans le Nord, le communiste Fabien Roussel veut se démarquer et aller «jusqu'au bout»",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-en-meeting-dans-le-nord-le-communiste-fabien-roussel-veut-se-d%C3%A9marquer-et-aller-jusqu-au-bout",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann",
-    "melenchon"
-   ],
-   "texte": "La France insoumise s'indigne des propos de Raphaël Glucksmann, qui a parlé de « Poutine contre Poutine » à propos d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/meute-contre-meute-poutine-contre-poutine-les-propos-de-glucksmann-sur-melenchon-provoquent-lindignation-de-lfi-06-12-2026-2DRC2VCKVVBVFBHDPKO23XNYJE.php"
-  },
-  {
-   "date": "2026-12-06",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann désigne le « capitalisme algorithmique » comme son « ennemi ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-notre-ennemi-c-est-le-capitalisme-algorithmique_8317380.html"
   }
  ]
 }

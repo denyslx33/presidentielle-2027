@@ -668,6 +668,46 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-candidat-edouard-philippe-va-tenir-une-reunion-publique-pres-de-rennes-ce-samedi-12-decembre-631adf6e-f3b6-11f1-9da8-b471bf7a4477"
   },
   {
+   "date": "2026-12-12",
+   "heure": "10h14",
+   "type": "emission",
+   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "12h29",
+   "type": "emission",
+   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "heure": "21h52",
+   "type": "emission",
+   "titre": "Un monde en doc : Présidentielle : une campagne plus violente que les précédentes ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-13",
    "heure": null,
    "type": "meeting",
@@ -952,46 +992,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "10h14",
-   "type": "emission",
-   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "glucksmann"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "12h29",
-   "type": "emission",
-   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "glucksmann"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "21h52",
-   "type": "emission",
-   "titre": "Un monde en doc : Présidentielle : une campagne plus violente que les précédentes ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
