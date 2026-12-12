@@ -5,9 +5,19 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T19:39:00Z",
+"d": "2026-12-12T19:54:29Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "DIRECT. Présidentielle: pour Jean-Luc Mélenchon, David Lisnard est \"caricaturalement libéral\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T19:46:55Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -262,15 +272,6 @@
 "lisnard"
 ],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T13:58:40Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1861,12 +1862,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 15,
+"Ouest-France": 0,
+"BFMTV": 16,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T19:45:29Z"
+"maj": "2026-12-12T20:00:29Z"
 }
