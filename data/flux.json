@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T13:58:40Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
+"d": "2026-12-12T13:58:33Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : la bataille des Outre-mer",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -22,15 +41,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-juge-que-les-choses-ne-cessent-de-s-aggraver-sur-l-ile_VN-202612120245.html",
 "d": "2026-12-12T13:25:59Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T13:22:57Z",
 "qui": [
 "lepen"
 ]
@@ -67,6 +77,18 @@
 "d": "2026-12-12T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Le système croit avoir trouvé son nouveau Macron », Jordan Bardella tacle l’emballement autour de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-tacle-lemballement-autour-de-david-lisnard-12-12-2026-DEAFJOIAS5FQZFKFB4YTXEJQA4.php",
+"d": "2026-12-12T12:00:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -313,16 +335,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
-"d": "2026-12-12T06:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1822,15 +1834,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Budget: \"En tant que candidat à la présidentielle\", Raphaël Glucksmann n'est pas favorable à la censure mais comprend qu'une majorité de députés PS l'aient déposée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-en-tant-que-candidat-a-la-presidentielle-raphael-glucksmann-n-est-pas-favorable-a-la-censure-mais-comprend-qu-une-majorite-de-deputes-ps-l-aient-deposee_VN-202612100732.html",
-"d": "2026-12-10T17:29:38Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1847,5 +1850,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T13:45:30Z"
+"maj": "2026-12-12T14:00:33Z"
 }
