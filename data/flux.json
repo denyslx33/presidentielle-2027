@@ -5,16 +5,34 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T08:00:29Z",
+"d": "2026-12-12T08:15:28Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T08:00:29Z",
+"d": "2026-12-12T08:15:28Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
+"d": "2026-12-12T08:15:28Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Derrière Lisnard, un carré de fidèles cannois, des élus locaux et des parlementaires prêts à sauter le pas",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/derriere-lisnard-un-carre-de-fideles-cannois-des-elus-locaux-et-des-parlementaires-prets-a-sauter-le-pas-20261212_LMMWRISP3FFXHLM6VXG35PI3KE/",
+"d": "2026-12-12T08:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1821,23 +1839,6 @@
 "melenchon",
 "tondelier"
 ]
-},
-{
-"t": "Lisnard et Mélenchon dans le top 5, Macron et Hollande au plus bas… Voici les politiques préférés des Français en décembre",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/lisnard-et-melenchon-dans-le-top-5-macron-et-hollande-au-plus-bas-voici-les-politiques-preferes-des-francais-en-decembre-10-12-2026-Q4OIIGT56FC7HIVQTILNMSU5KQ.php",
-"d": "2026-12-10T12:00:00Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Chirac, Sarkozy, Hollande, Mitterrand… Quel était le niveau d’anglais des anciens locataires de l’Élysée ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-chirac-sarkozy-hollande-mitterand-quel-etait-le-niveau-danglais-des-anciens-locataires-de-lelysee-10-12-2026-2VPUIYQEFFCMHMGUNIXL5JYZUQ.php",
-"d": "2026-12-10T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1845,14 +1846,14 @@
 "franceinfo": 6,
 "Libération": 21,
 "Le Figaro": 7,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T08:00:29Z"
+"maj": "2026-12-12T08:15:28Z"
 }
