@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
+"d": "2026-12-12T07:00:36Z",
+"qui": []
+},
+{
 "t": "Education, justice, Sécurité sociale : les premières pistes brutales de David Lisnard",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/education-justice-securite-sociale-les-premieres-pistes-brutales-de-david-lisnard-20261212_VTQAMZYTDBFN5MCWJBKP3DN354/",
@@ -56,7 +63,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme décomplexé sous le costume de l’homme neuf",
+"t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
 "d": "2026-12-12T05:30:06Z",
@@ -1833,17 +1840,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-aujourdhui-je-nai-pas-decide-detre-candidat-mais-francois-hollande-entretient-toujours-le-doute-sur-ses-intentions-10-12-2026-DCMSEXP5LRFV5KT2OVEUNGMTJQ.php",
 "d": "2026-12-10T12:00:00Z",
 "qui": []
-},
-{
-"t": "Une grande partie des Français souhaite éviter un second tour Le Pen-Mélenchon, Lisnard perçu comme le seul capable d’empêcher ce scénario",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-deux-tiers-des-francais-ne-veulent-pas-dun-duel-le-pen-melenchon-selon-un-sondage-10-12-2026-KSBHGUOOSBB4DDSZ2RJPVC5UT4.php",
-"d": "2026-12-10T12:00:00Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1853,12 +1849,12 @@
 "Le Figaro": 7,
 "Le Parisien": 51,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 5
 },
-"maj": "2026-12-12T06:30:36Z"
+"maj": "2026-12-12T07:00:36Z"
 }
