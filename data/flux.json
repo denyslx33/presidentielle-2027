@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T11:45:29Z",
+"d": "2026-12-12T12:00:00Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T11:45:29Z",
+"d": "2026-12-12T12:00:00Z",
 "qui": [
 "melenchon"
 ]
@@ -21,9 +21,18 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T11:45:29Z",
+"d": "2026-12-12T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Inflation: Karim Bouamrane, maire PS de Saint-Ouen et soutien de Raphaël Glucksmann, propose la création d'une \"carte vitale alimentaire\" pour favoriser le bien-manger",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-inflation-karim-bouamrane-maire-ps-de-saint-ouen-et-soutien-de-raphael-glucksmann-propose-la-creation-d-une-carte-vitale-alimentaire-pour-favoriser-le-bien-manger_VN-202612120228.html",
+"d": "2026-12-12T11:49:02Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -67,6 +76,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+"d": "2026-12-12T11:15:08Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027. Marine Le Pen est arrivée à Mayotte, département très réceptif au discours du Rassemblement national",
@@ -1818,37 +1834,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : pourquoi les dates pressenties ont toutes des défauts ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/le-gouvernement-relance-une-concertation-pourquoi-les-dates-pressenties-pour-la-presidentielle-2027-ont-toutes-des-defauts-56334e4c-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-10T15:35:11Z",
-"qui": []
-},
-{
-"t": "Que disent les posts antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/que-disent-les-posts-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323626.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T15:04:34Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 11,
-"Ouest-France": 1,
-"BFMTV": 20,
+"Ouest-France": 0,
+"BFMTV": 19,
 "France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T11:45:29Z"
+"maj": "2026-12-12T12:00:30Z"
 }
