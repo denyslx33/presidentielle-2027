@@ -2,12 +2,12 @@
 "v": 4,
 "items": [
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T15:15:00Z",
+"t": "Présidentielle 2027. « Je suis une femme loyale, je soutiens Édouard Philippe » : Christelle Morançais aux côtés du candidat en Mayenne",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-suis-une-femme-loyale-je-soutiens-edouard-philippe-christelle-morancais-aux-cotes-du-candidat-en-mayenne-453dc626-f638-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T15:17:51Z",
 "qui": [
-"lepen"
+"philippe"
 ]
 },
 {
@@ -27,15 +27,6 @@
 "qui": [],
 "camp": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T14:48:08Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -68,6 +59,15 @@
 "lisnard"
 ],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen appelle à \"élever la voix\" à l'égard \"des Comores\" sur l'immigration à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T13:58:40Z",
+"qui": [
 "lepen"
 ]
 },
@@ -403,6 +403,15 @@
 "d": "2026-12-12T06:07:00Z",
 "qui": [],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-12T05:33:34Z",
+"qui": [
 "lepen"
 ]
 },
@@ -1833,15 +1842,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/",
-"d": "2026-12-10T18:12:07Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1851,12 +1851,12 @@
 "Le Figaro": 7,
 "Le Parisien": 53,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 21,
+"Ouest-France": 1,
+"BFMTV": 20,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T15:15:29Z"
+"maj": "2026-12-12T15:27:23Z"
 }
