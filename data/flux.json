@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T11:15:29Z",
+"d": "2026-12-12T11:30:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T11:15:29Z",
+"d": "2026-12-12T11:30:30Z",
 "qui": [
 "melenchon"
 ]
@@ -21,7 +21,37 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T11:15:29Z",
+"d": "2026-12-12T11:30:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Jordan Bardella qualifie David Lisnard de \"contrebandier du macronisme\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T11:20:02Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle : Teddy Riner annonce un déplacement \"sur l'Outre-mer en janvier\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html",
+"d": "2026-12-12T11:16:44Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli,  coordinateur du projet présidentiel de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T11:16:18Z",
 "qui": [
 "lisnard"
 ]
@@ -33,15 +63,6 @@
 "d": "2026-12-12T10:55:53Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T10:46:15Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1810,40 +1831,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
-"d": "2026-12-10T14:11:34Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
-"d": "2026-12-10T14:07:18Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T11:15:29Z"
+"maj": "2026-12-12T11:30:30Z"
 }
