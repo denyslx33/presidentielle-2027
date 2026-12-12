@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T23:16:44Z",
+"d": "2026-12-12T23:27:31Z",
 "qui": [
 "polony"
 ]
@@ -17,6 +17,28 @@
 "d": "2026-12-12T22:51:39Z",
 "qui": [
 "lepen",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: pour Jean-Luc Mélenchon, David Lisnard est \"caricaturalement libéral\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+"d": "2026-12-12T22:45:36Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Accord entre Les Écologistes et LFI: Sandrine Rousseau députée, \"salue le choix\" de Marine Tondelier",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-sandrine-rousseau-deputee-salue-le-choix-de-marine-tondelier_VN-202612120421.html",
+"d": "2026-12-12T22:38:16Z",
+"qui": [
+"tondelier"
+],
+"camp": [
 "melenchon"
 ]
 },
@@ -38,16 +60,6 @@
 "camp": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Jean-Luc Mélenchon, David Lisnard est \"caricaturalement libéral\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T22:32:27Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -1851,16 +1863,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Budget 2027 : entre Sébastien Lecornu et le RN, itinéraire d’une entente implicite",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-entre-sebastien-lecornu-et-le-rn-itineraire-d-une-entente-implicite_6820643_823448.html",
-"d": "2026-12-11T04:28:31Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1877,5 +1879,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T23:22:05Z"
+"maj": "2026-12-12T23:30:29Z"
 }
