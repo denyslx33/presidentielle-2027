@@ -5,14 +5,14 @@
 "t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T10:30:35Z",
+"d": "2026-12-12T10:45:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Bonne chance pour sa tournée d’excuses ! », duel courtois entre Jean-Luc Mélenchon et Emmanuel Macron aux Antilles",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-bonne-chance-pour-sa-tournee-dexcuses-duel-courtois-entre-jean-luc-melenchon-et-emmanuel-macron-aux-antilles-12-12-2026-DQNQDS63F5HIJGNQVB53HLOUCU.php",
-"d": "2026-12-12T10:30:35Z",
+"d": "2026-12-12T10:45:30Z",
 "qui": [
 "melenchon"
 ]
@@ -21,7 +21,16 @@
 "t": "Présidentielle 2027 : la campagne de David Lisnard est-elle dopée par des bots ? Comment expliquer sa folle progression sur les réseaux sociaux",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-campagne-de-david-lisnard-est-elle-dopee-par-des-bots-ce-qui-se-cache-derriere-sa-folle-progression-sur-les-reseaux-sociaux-12-12-2026-FAU3YT35HBENVDHKJKUBPQGGJA.php",
-"d": "2026-12-12T10:30:35Z",
+"d": "2026-12-12T10:45:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : la rupture libérale floue et démagogique de David Lisnard",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html",
+"d": "2026-12-12T10:30:00Z",
 "qui": [
 "lisnard"
 ]
@@ -179,6 +188,16 @@
 "qui": []
 },
 {
+"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
+"d": "2026-12-12T06:07:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
@@ -222,6 +241,15 @@
 "d": "2026-12-12T05:24:19Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-12T05:24:19Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -347,16 +375,7 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-11T20:26:15Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "David Lisnard, Marine Le Pen, relation franco-allemande... Ce qu'il faut retenir de l'interview d'Édouard Philippe à BFMTV",
+"t": "David Lisnard, Marine Le Pen, relation franco-allemande... Ce qu'il faut retenir de l'interview d'Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html",
 "d": "2026-12-11T20:26:15Z",
@@ -1809,23 +1828,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-10T13:09:27Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Dates de la présidentielle : le difficile arbitrage entre deux mauvais choix",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/dates-de-la-presidentielle-le-difficile-arbitrage-entre-deux-mauvais-choix-20261210_MINMTHAXIZHHNPMT3LPW5X7PLI/",
-"d": "2026-12-10T12:13:08Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1836,11 +1838,11 @@
 "Le Parisien": 52,
 "20 Minutes": 11,
 "Ouest-France": 2,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T10:30:35Z"
+"maj": "2026-12-12T10:45:30Z"
 }
