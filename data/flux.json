@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la bataille des Outre-mer",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-12T15:36:54Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027. « Je suis une femme loyale, je soutiens Édouard Philippe » : Christelle Morançais aux côtés du candidat en Mayenne",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-suis-une-femme-loyale-je-soutiens-edouard-philippe-christelle-morancais-aux-cotes-du-candidat-en-mayenne-453dc626-f638-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -89,13 +96,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : la bataille des Outre-mer",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/presidentielle-2027-la-bataille-des-outre-mer_8326680.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T13:33:41Z",
-"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon en Martinique : le candidat insoumis est auprès de producteurs locaux pour parler souveraineté alimentaire et gestion de l'eau",
@@ -1858,5 +1858,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T15:30:30Z"
+"maj": "2026-12-12T15:45:30Z"
 }
