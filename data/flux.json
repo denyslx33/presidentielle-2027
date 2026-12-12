@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2026 : piques contre David Lisnard et Jean-Luc Mélenchon, premières mesures… Natacha Polony a réalisé son premier meeting",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-12T17:39:08Z",
+"qui": [
+"lisnard",
+"melenchon",
+"polony"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -469,6 +480,16 @@
 "u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T06:10:37Z",
 "qui": []
+},
+{
+"t": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
+"d": "2026-12-12T06:07:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
@@ -1821,22 +1842,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
-"d": "2026-12-10T19:50:27Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « A l’écoute des propos du président russe »… Quand Teddy Riner reparle d’Ukraine",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269292-20261210-presidentielle-2027-ecoute-propos-president-russe-quand-teddy-riner-reparle-ukraine?at_medium=display&at_campaign=149",
-"d": "2026-12-10T19:38:54Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1846,12 +1851,12 @@
 "Le Figaro": 7,
 "Le Parisien": 52,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T17:30:30Z"
+"maj": "2026-12-12T17:45:29Z"
 }
