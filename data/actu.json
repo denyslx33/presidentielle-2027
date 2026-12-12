@@ -4,6 +4,17 @@
   {
    "date": "2026-12-12",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-12",
+   "qui": [
     "melenchon"
    ],
    "texte": "En déplacement aux Antilles, Jean-Luc Mélenchon souhaite « bonne chance » à Emmanuel Macron « pour sa tournée d'excuses ».",
@@ -562,16 +573,6 @@
    "texte": "Raphaël Glucksmann se défend de mettre Jean-Luc Mélenchon et Marine Le Pen « sur un pied d'égalité ».",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-degalite-07-12-2026-UGPLMKBBLNDSJJQ3JU7NXJ4HDM.php"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "glucksmann",
-    "melenchon"
-   ],
-   "texte": "« Il ne faut pas que Jean-Luc Mélenchon dirige la France » : Raphaël Glucksmann met en cause ses positions sur l'Ukraine.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause"
   }
  ]
 }
