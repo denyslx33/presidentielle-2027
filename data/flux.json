@@ -5,9 +5,28 @@
 "t": "DIRECT. Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T19:59:37Z",
+"d": "2026-12-12T20:09:45Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "\"David Lisnard, c'est un cadeau pour nous. Il est caricaturalement libéral, une caricature de bout de course du capitalisme occidental\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-c-est-un-cadeau-pour-nous-il-est-caricaturalement-liberal-une-caricature-de-bout-de-course-du-capitalisme-occidental-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612120373.html",
+"d": "2026-12-12T20:09:12Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/",
+"d": "2026-12-12T20:07:02Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1835,30 +1854,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard veut s’installer dans la présidentielle en candidat du réel et du bon sens",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210",
-"d": "2026-12-10T22:09:35Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
-"d": "2026-12-10T21:56:10Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 11,
-"Libération": 21,
+"Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 10,
@@ -1869,5 +1870,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-12T20:04:22Z"
+"maj": "2026-12-12T20:15:30Z"
 }
