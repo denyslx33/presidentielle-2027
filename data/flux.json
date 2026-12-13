@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T07:45:29Z",
+"d": "2026-12-13T07:59:16Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T07:45:29Z",
+"d": "2026-12-13T07:59:16Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T07:45:29Z",
+"d": "2026-12-13T07:59:16Z",
 "qui": [
 "lisnard"
 ]
@@ -32,7 +32,7 @@
 "t": "DIRECT. Présidentielle 2027 : premier meeting de David Lisnard, Jean-Luc Mélenchon en Martinique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T07:45:29Z",
+"d": "2026-12-13T07:59:16Z",
 "qui": [
 "lisnard",
 "melenchon"
@@ -42,9 +42,27 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T07:43:15Z",
+"d": "2026-12-13T07:54:27Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Marine Le Pen à Mayotte: l'immigration au cœur de son déplacement",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-l-immigration-au-c-ur-de-son-deplacement_VN-202612130140.html",
+"d": "2026-12-13T07:51:50Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : un premier grand meeting à Lyon pour David Lisnard, un nouveau crash test",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T07:43:58Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1838,33 +1856,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "VIDEO. David Lisnard interrogé par Benjamin Duhamel dans \"L'Heure de vérité\". Le choix de la radicalité ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-benjamin-duhamel-dans-l-heure-de-verite-le-choix-de-la-radicalite_8323770.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T09:28:02Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "«C’est quand même un gros beauf» : au RN, malgré le mépris, l’inquiétude Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/cest-quand-meme-un-gros-beauf-au-rn-malgre-le-mepris-linquietude-lisnard-20261211_7I3UWYLSU5D7PI7H6FSMWZH7OE/",
-"d": "2026-12-11T09:12:40Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 13,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 9,
@@ -1875,5 +1872,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T07:45:29Z"
+"maj": "2026-12-13T07:59:16Z"
 }
