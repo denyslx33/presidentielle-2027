@@ -1492,7 +1492,7 @@ function parseCSV(text) {
 function marg(v, n) { if (!n) return null; const q = v / 100; return 1.96 * Math.sqrt(q * (1 - q) / n) * 100; }
 const fmtN = (n) => n ? n.toLocaleString('fr-FR') : '';
 function pollDates(p) { return p.debut && p.debut !== p.date ? `du ${fdate(p.debut)} au ${fdate(p.date)}` : `terminée le ${fdate(p.date)}`; }
-function pollMeta(p) { return `${p.institut} pour ${p.commanditaire}, ${p.n ? fmtN(p.n) + ' personnes interrogées, ' : ''}enquête ${pollDates(p)}`; }
+function pollMeta(p) { const pour = p.commanditaire && p.commanditaire.toLowerCase() !== (p.institut || '').toLowerCase() ? ` pour ${p.commanditaire}` : ''; return `${p.institut}${pour}, ${p.n ? fmtN(p.n) + ' personnes interrogées, ' : ''}enquête ${pollDates(p)}`; }
 function margTxt(list) { const e = list.map((x) => x.e).filter((x) => x != null && !isNaN(x)); if (!e.length) return ''; const a = Math.min(...e), b = Math.max(...e); return Math.abs(b - a) < 0.15 ? `marge d'erreur d'environ ±${fmt(b)} point` + (b >= 2 ? 's' : '') : `marge d'erreur de ±${fmt(a)} à ±${fmt(b)} points selon les scores`; }
 function legalNote() { const p = el('p', 'muted legal'); p.append("Tout sondage est affecté d'une marge d'erreur. Les questions posées et la notice complète de chaque sondage sont consultables sur le site de la "); p.append(link('Commission des sondages', 'https://www.commission-des-sondages.fr/notices/')); p.append('.'); return p; }
 function silence() { const t = Date.now(); return (t >= Date.parse('2027-04-15T22:00:00Z') && t < Date.parse('2027-04-18T18:00:00Z')) || (t >= Date.parse('2027-04-29T22:00:00Z') && t < Date.parse('2027-05-02T18:00:00Z')); }
