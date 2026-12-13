@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T10:00:29Z",
+"d": "2026-12-13T10:15:28Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T10:00:29Z",
+"d": "2026-12-13T10:15:28Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T10:00:29Z",
+"d": "2026-12-13T10:15:28Z",
 "qui": [
 "lisnard"
 ]
@@ -32,9 +32,37 @@
 "t": "DIRECT. Présidentielle 2027 : LFI « salue le choix historique » des Écologistes de rejoindre Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T10:00:29Z",
+"d": "2026-12-13T10:15:28Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "\"Chaque jour qui passe\" rend la primaire de la droite et du centre \"moins probable\", estime David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T10:15:02Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T10:05:47Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T10:01:18Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -53,26 +81,6 @@
 "d": "2026-12-13T09:51:05Z",
 "qui": [
 "polony"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T09:50:41Z",
-"qui": [
-"melenchon",
-"tondelier"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T09:45:59Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -295,7 +303,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+"t": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
 "d": "2026-12-13T06:47:35Z",
@@ -1859,16 +1867,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Procès du RN : si le pourvoi de cassation de Marine Le Pen est examiné le 4 mars, quels sont les scénarios pour la candidate à la présidentielle ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/proces-du-rn-si-le-pourvoi-de-cassation-de-marine-le-pen-est-examine-le-4-mars-quels-sont-les-scenarios-pour-la-candidate-a-la-presidentielle-11-12-2026-RNDP6ZWJ6VDC7GSRIYXHKYQEDE.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1876,14 +1874,14 @@
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 51,
+"Le Parisien": 50,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 24,
 "France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T10:00:29Z"
+"maj": "2026-12-13T10:15:28Z"
 }
