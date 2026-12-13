@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -739,7 +739,7 @@
   },
   {
    "date": "2026-12-13",
-   "heure": null,
+   "heure": "10h",
    "type": "vote",
    "titre": "Résultat du vote des adhérents des Écologistes sur l'alliance avec La France insoumise",
    "lieu": null,
@@ -747,7 +747,7 @@
    "qui": [
     "tondelier"
    ],
-   "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html"
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html"
   },
   {
    "date": "2026-12-13",
