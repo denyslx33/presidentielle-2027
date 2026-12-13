@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+"d": "2026-12-13T21:34:44Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Premier meeting de David Lisnard: \"Tout le discours n'est pas un discours d'apaisement\", analyse Laurence Rossignol, sénatrice et porte-parole de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-le-discours-n-est-pas-un-discours-d-apaisement-analyse-laurence-rossignol-senatrice-et-porte-parole-de-raphael-glucksmann_VN-202612130451.html",
@@ -805,7 +817,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : le candidat Insoumis Jean-Luc Mélenchon attendu dans quelques minutes pour un meeting en Martinique",
+"t": "DIRECT. Présidentielle 2027 : le candidat Insoumis Jean-Luc Mélenchon attendu pour un meeting en Martinique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
 "d": "2026-12-13T12:00:00Z",
@@ -1842,15 +1854,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Tous deux en déplacement en Martinique, Emmanuel Macron et Jean-Luc Mélenchon vont-ils se saluer ?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-tous-deux-en-deplacement-en-martinique-emmanuel-macron-et-jean-luc-melenchon-vont-ils-se-saluer_VN-202612120168.html",
-"d": "2026-12-12T09:32:53Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1861,11 +1864,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 27,
-"France 24": 9,
+"BFMTV": 28,
+"France 24": 10,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T21:15:30Z"
+"maj": "2026-12-13T21:45:31Z"
 }
