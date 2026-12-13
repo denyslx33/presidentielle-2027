@@ -294,9 +294,19 @@
 },
 "maj": {
 "d": "2026-12-13",
-"n": 0,
-"t": "",
-"w": []
+"n": 1,
+"t": "2026-12-13T12:00+01:00",
+"w": [
+[
+"adherents",
+"candidature",
+"choisissent",
+"direct",
+"ecologistes",
+"retire",
+"soutenir"
+]
+]
 },
 "tvh": {
 "d": "2026-12-13",
