@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T13:55:04Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Crise de l'eau à Mayotte: Marine Le Pen promet \"une dotation d'État pour l'eau dans les outre-mer\" avec \"des procédures d'urgence\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-de-l-eau-a-mayotte-marine-le-pen-promet-une-dotation-d-etat-pour-l-eau-dans-les-outre-mer-avec-des-procedures-d-urgence_VN-202612130276.html",
+"d": "2026-12-13T13:54:27Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Mayotte : si le Rassemblement national arrivait au pouvoir en 2027, Marine Le Pen promet \"une tolérance zéro face aux violences\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-mayotte-si-le-rassemblement-national-arrivait-au-pouvoir-en-2027-marine-le-pen-promet-une-tolerance-zero-face-aux-violences_VN-202612130271.html",
+"d": "2026-12-13T13:52:45Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-13T13:50:46Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : Marine Le Pen improvise un meeting à Mayotte, tandis que David Lisnard s’apprête à faire son premier grand discours à Lyon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
@@ -21,13 +58,12 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T13:26:33Z",
+"t": "DIRECT. Présidentielle: Marine Le Pen veut \"reprendre le contrôle\" de l'immigration à Mayotte pour \"éviter que les Mahorais\" n'y soient \"minoritaires\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T13:28:28Z",
 "qui": [
-"lisnard",
-"villepin"
+"lepen"
 ]
 },
 {
@@ -168,16 +204,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T10:58:03Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -572,15 +598,6 @@
 "qui": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-13T05:21:39Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1835,28 +1852,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Budget 2027 : LFI et le PS déposent chacun une nouvelle motion de censure après le recours au 49.3 sur la première partie du projet de loi de finances",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-lfi-et-le-ps-deposent-chacun-une-nouvelle-motion-de-censure-apres-le-recours-au-49-3-sur-la-premiere-partie-du-projet-de-loi-de-finances_VN-202612110628.html",
-"d": "2026-12-11T15:57:14Z",
-"qui": [],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe… Pourquoi les candidats multiplient les visites dans les Outre-mer",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-marine-le-pen-edouard-philippe-pourquoi-les-candidats-multiplient-les-visites-dans-les-outre-mer-b27c364c-f547-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T15:54:15Z",
-"qui": [
-"lepen",
-"melenchon",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1873,5 +1868,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T13:45:29Z"
+"maj": "2026-12-13T14:00:29Z"
 }
