@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+"d": "2026-12-13T18:06:57Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
@@ -11,10 +20,20 @@
 ]
 },
 {
+"t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T17:56:14Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "REPORTAGE. \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T17:47:05Z",
+"d": "2026-12-13T17:55:29Z",
 "qui": [
 "lisnard"
 ]
@@ -24,16 +43,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
 "d": "2026-12-13T17:46:34Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T17:46:00Z",
 "qui": [
 "lisnard",
 "melenchon"
@@ -656,6 +665,13 @@
 "lisnard",
 "villepin"
 ]
+},
+{
+"t": "Présidentielle 2027 : à Mayotte, Marine Le Pen déroule sa campagne, comme si de rien n’était",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-mayotte-marine-le-pen-deroule-sa-campagne-comme-si-de-rien-netait-13-12-2026-6NOLUNHAHNHVTNWLEJH3JBY6G4.php",
+"d": "2026-12-13T12:00:00Z",
+"qui": []
 },
 {
 "t": "Retraites: “Les forces politiques qui proposent de revenir à la retraite à 60 ou 62 ans mentent aux Français”, dénonce François-Xavier Bellamy, soutien de Bruno Retailleau",
@@ -1827,34 +1843,14 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "Dominique de Villepin estime que David Lisnard représente “un monde d’inégalités”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-estime-que-david-lisnard-represente-un-monde-d-inegalites_VN-202612110860.html",
-"d": "2026-12-11T21:10:58Z",
-"qui": [
-"lisnard",
-"villepin"
-]
-},
-{
-"t": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T21:05:02Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 13,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 7,
 "Ouest-France": 1,
 "BFMTV": 29,
@@ -1863,5 +1859,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T18:00:29Z"
+"maj": "2026-12-13T18:15:29Z"
 }
