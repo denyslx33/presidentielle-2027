@@ -918,15 +918,15 @@
    "role": "Journaliste et essayiste, a lancé un mouvement politique en septembre 2026.",
    "annonce": "Candidate depuis le 14 octobre 2026.",
    "mesures": [
-    "Conditionner les visas à l'acceptation des laissez-passer consulaires",
-    "Renationaliser EDF et défendre le nucléaire",
-    "Priorité française dans la commande publique",
-    "+20 à 30 % pour les enseignants",
-    "Référendums réguliers"
+    "+250 € nets par mois jusqu'à 4 500 € bruts",
+    "Un million d'emplois industriels grâce à un fonds souverain",
+    "Référendum d'initiative citoyenne",
+    "Recréer les écoles normales, +20 % pour les enseignants",
+    "Prison ferme dès la première condamnation pour violences ou trafic"
    ],
    "source_mesures": {
-    "nom": "Site de campagne de Natacha Polony, BFMTV",
-    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision"
+    "nom": "Site de campagne de Natacha Polony",
+    "url": "https://www.npolony.fr/projet/mesures"
    },
    "parrainages": {
     "texte": "Dit être « en train d'atteindre les 300 parrainages » (annonce du 6 décembre 2026).",
@@ -935,58 +935,59 @@
    },
    "finances": null,
    "programme": {
-    "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
-    "note": "Pas encore de programme détaillé : ces mesures viennent de ses prises de position publiques.",
+    "url": "https://www.npolony.fr/projet/mesures",
+    "note": "15 premières mesures présentées le 12 décembre 2026 lors de son premier meeting, à Paris.",
     "recap": null,
     "themes": [
      {
       "theme": "Économie",
       "mesures": [
-       "Priorité française dans la commande publique",
-       "Taxe flottante sur les carburants",
-       "État stratège qui planifie les investissements",
-       "Produire en France son énergie et ses médicaments essentiels"
+       "+250 € nets par mois jusqu'à 4 500 € bruts, en basculant des cotisations vers la CSG",
+       "Un million d'emplois industriels grâce à un fonds souverain d'au moins 400 Md€",
+       "Production française d'abord dans la commande publique, puis européenne",
+       "Taxer les gains de l'intelligence artificielle et de la robotisation versés en dividendes"
+      ]
+     },
+     {
+      "theme": "Social et santé",
+      "mesures": [
+       "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
+       "20 000 médecins dans les déserts médicaux, avec trois ans de service obligatoire pour les nouveaux médecins",
+       "Droit à une place de garde dès 6 mois, 200 000 places d'ici 2032"
       ]
      },
      {
       "theme": "Éducation",
       "mesures": [
-       "Loi de programmation sur 10 ans",
-       "+20 à 30 % pour les enseignants",
-       "Fermer les bacs pro tertiaires peu insérants"
+       "Recréer les écoles normales, et au moins +20 % de salaire pour les enseignants",
+       "Certifications nationales anonymes de la 6e à la terminale",
+       "Loi de programmation de l'enseignement supérieur sur 15 ans"
       ]
      },
      {
       "theme": "Sécurité et justice",
       "mesures": [
-       "Centres éducatifs fermés pour les jeunes en décrochage"
+       "Prison ferme dès la première condamnation pour violences ou trafic de drogue",
+       "Crimes sexuels sur mineurs imprescriptibles"
       ]
      },
      {
       "theme": "Immigration",
       "mesures": [
-       "Conditionner les visas à l'acceptation des laissez-passer consulaires"
+       "Regroupement familial après cinq ans de séjour et un revenu de deux SMIC",
+       "Rétablir le délit de séjour irrégulier"
       ]
      },
      {
       "theme": "Écologie et énergie",
       "mesures": [
-       "Renationaliser EDF et défendre le nucléaire",
-       "Redonner à EDF les moyens d'investir et de financer les futurs réacteurs EPR2",
-       "Une électricité abondante, décarbonée, à prix stable et bas"
+       "Plan eau : rénover les canalisations et multiplier par dix la réutilisation des eaux usées"
       ]
      },
      {
       "theme": "Institutions",
       "mesures": [
-       "Plan contre la corruption et les conflits d'intérêts",
-       "Référendums réguliers"
-      ]
-     },
-     {
-      "theme": "Europe et international",
-      "mesures": [
-       "Pression sur la BCE contre la hausse des taux"
+       "Référendum d'initiative citoyenne pour proposer, abroger une loi ou modifier la Constitution"
       ]
      }
     ]

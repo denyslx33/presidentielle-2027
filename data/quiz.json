@@ -233,13 +233,15 @@
     "melenchon": 1,
     "lepen": 1,
     "dupont-aignan": 1,
-    "villepin": 1
+    "villepin": 1,
+    "polony": 1
    },
    "src": {
     "melenchon": "Référendum d'initiative citoyenne",
     "lepen": "Référendum d'initiative citoyenne et proportionnelle",
     "dupont-aignan": "Référendum d'initiative citoyenne",
-    "villepin": "Référendum d'initiative citoyenne préparé par une convention permanente"
+    "villepin": "Référendum d'initiative citoyenne préparé par une convention permanente",
+    "polony": "Référendum d'initiative citoyenne pour proposer, abroger une loi ou modifier la Constitution"
    },
    "id": "q12",
    "exp": "Un référendum que les citoyens déclenchent eux-mêmes en réunissant un nombre de signatures fixé à l'avance, par exemple pour proposer ou abroger une loi."
@@ -257,7 +259,8 @@
     "retailleau": 1,
     "melenchon": -1,
     "arthaud": -1,
-    "glucksmann": -1
+    "glucksmann": -1,
+    "polony": 1
    },
    "src": {
     "attal": "Regroupement familial durci",
@@ -269,7 +272,8 @@
     "retailleau": "Hébergement d'urgence conditionné à la régularité du séjour",
     "melenchon": "Régularisation des travailleurs, étudiants et parents d'élèves sans papiers",
     "arthaud": "Régulariser les sans-papiers, liberté de circulation",
-    "glucksmann": "Abroger la loi immigration de 2024"
+    "glucksmann": "Abroger la loi immigration de 2024",
+    "polony": "Regroupement familial après cinq ans de séjour et un revenu de deux SMIC"
    },
    "id": "q13",
    "axe": [
@@ -363,13 +367,15 @@
     "lepen": 1,
     "lisnard": 1,
     "philippe": 1,
-    "zemmour": 1
+    "zemmour": 1,
+    "polony": 1
    },
    "src": {
     "lepen": "Rétablir les peines planchers",
     "lisnard": "Peines planchers pour les récidivistes",
     "philippe": "Peines planchers pour les violences contre policiers et professeurs",
-    "zemmour": "Rétablir les peines planchers"
+    "zemmour": "Rétablir les peines planchers",
+    "polony": "Prison ferme dès la première condamnation pour violences ou trafic de drogue"
    },
    "id": "q18",
    "exp": "Des peines minimales que le juge doit prononcer, sauf décision motivée, notamment en cas de récidive. Elles ont existé en France de 2007 à 2014.",
@@ -378,7 +384,8 @@
     1
    ],
    "srcu": {
-    "zemmour": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+    "zemmour": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+    "polony": "https://www.npolony.fr/projet/mesures"
    }
   },
   {
@@ -1775,7 +1782,7 @@
     "lepen": "Revaloriser les salaires des enseignants",
     "lisnard": "+20 % pour les enseignants en 5 ans, avec réorganisation du métier",
     "philippe": "+20 % de salaire pour les enseignants",
-    "polony": "+20 à 30 % pour les enseignants",
+    "polony": "Recréer les écoles normales, et au moins +20 % de salaire pour les enseignants",
     "retailleau": "+135 € nets en début de carrière, jusqu'à +300 € en milieu",
     "glucksmann": "Hausse planifiée des salaires enseignants sur 5 ans",
     "villepin": "Au moins +10 % pour les personnels scolaires",
@@ -1784,7 +1791,8 @@
    },
    "exp": "Les enseignants français sont moins payés que dans beaucoup de pays comparables, surtout en début de carrière. Leurs salaires ont été revalorisés en 2023.",
    "srcu": {
-    "roussel": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+    "roussel": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+    "polony": "https://www.npolony.fr/projet/mesures"
    }
   },
   {
@@ -1904,11 +1912,13 @@
    "q": "Les médecins doivent avoir des obligations, comme des gardes ou des jours dans les zones qui en manquent.",
    "pos": {
     "philippe": 1,
-    "zemmour": 1
+    "zemmour": 1,
+    "polony": 1
    },
    "src": {
     "philippe": "« Obligation de solidarité » pour les médecins",
-    "zemmour": "Rétablir la garde obligatoire des médecins"
+    "zemmour": "Rétablir la garde obligatoire des médecins",
+    "polony": "Trois ans de service obligatoire dans les déserts médicaux pour les nouveaux médecins"
    },
    "exp": "Les médecins libéraux choisissent librement où ils s'installent et ne sont plus obligés de participer aux gardes depuis 2002. Certaines régions manquent fortement de médecins.",
    "id": "q118"
@@ -1932,11 +1942,13 @@
    "q": "Il faut augmenter le salaire net en baissant les cotisations sociales prélevées sur la fiche de paie.",
    "pos": {
     "riner": 1,
-    "villepin": 1
+    "villepin": 1,
+    "polony": 1
    },
    "src": {
     "riner": "Augmenter le salaire net en allégeant les charges",
-    "villepin": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle (+200 € nets par mois en moyenne)"
+    "villepin": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle (+200 € nets par mois en moyenne)",
+    "polony": "+250 € nets par mois en basculant des cotisations vers la CSG"
    },
    "exp": "Entre le salaire brut et le salaire net, des cotisations financent la retraite, le chômage et la santé. Les baisser augmente le net, mais il faut trouver un autre financement pour ces dépenses.",
    "axe": [
