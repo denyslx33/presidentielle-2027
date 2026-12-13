@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T10:15:28Z",
+"d": "2026-12-13T10:30:34Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T10:15:28Z",
+"d": "2026-12-13T10:30:34Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T10:15:28Z",
+"d": "2026-12-13T10:30:34Z",
 "qui": [
 "lisnard"
 ]
@@ -32,7 +32,43 @@
 "t": "DIRECT. Présidentielle 2027 : LFI « salue le choix historique » des Écologistes de rejoindre Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T10:15:28Z",
+"d": "2026-12-13T10:30:34Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Ce n'est pas du tout une privatisation de l'école\" que souhaite David Lisnard: un de ses porte-paroles s'exprime avant le meeting du candidat Nouvelle Énergie",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ce-n-est-pas-du-tout-une-privatisation-de-l-ecole-que-souhaite-david-lisnard-un-de-ses-porte-paroles-s-exprime-avant-le-meeting-du-candidat-nouvelle-energie_VN-202612130198.html",
+"d": "2026-12-13T10:23:51Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T10:22:48Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-13T10:16:54Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "La France insoumise salue \"le choix historique\" des Écologistes de rejoindre la candidature de Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/la-france-insoumise-salue-le-choix-historique-des-ecologistes-de-rejoindre-la-candidature-de-jean-luc-melenchon_AN-202612130197.html",
+"d": "2026-12-13T10:16:53Z",
 "qui": [
 "melenchon"
 ]
@@ -44,15 +80,6 @@
 "d": "2026-12-13T10:15:02Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T10:05:47Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -187,6 +214,16 @@
 ]
 },
 {
+"t": "EN DIRECT, présidentielle 2027 : les adhérents des Ecologistes choisissent de soutenir Jean-Luc Mélenchon ; Marine Tondelier retire sa candidature",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+"d": "2026-12-13T09:10:41Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
 "t": "Mayotte: Marine Le Pen désigne l’immigration comme “le problème numéro un” des services publics",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mayotte-marine-le-pen-designe-l-immigration-comme-le-probleme-numero-un-des-services-publics_VN-202612130169.html",
@@ -276,12 +313,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Les écologistes se rallient à Mélenchon après le vote de leurs adhérents...",
+"t": "EN DIRECT Présidentielle 2027 : Tondelier se retire au profit de Mélenchon, LFI salue un « choix historique »…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
 "d": "2026-12-13T07:47:34Z",
 "qui": [
-"melenchon"
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -396,15 +434,6 @@
 "d": "2026-12-13T05:30:14Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-13T05:29:54Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1839,49 +1868,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : le Code du travail français fait-il vraiment 4 000 pages, comme l’affirme David Lisnard ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-code-du-travail-francais-fait-il-vraiment-4-000-pages-comme-laffirme-david-lisnard-11-12-2026-D7H4B4U6WJD43BIC7OLHX3KJKY.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « On ne va pas laisser un enfant pleurer », Marine Tondelier s’interrompt pour son bébé au milieu de sa prise de parole",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-ne-va-pas-laisser-un-enfant-pleurer-marine-tondelier-sinterrompt-pour-son-bebe-au-milieu-de-sa-prise-de-parole-11-12-2026-ZPMLVQGRDBBHPAHCFSMSVNLD24.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [
-"tondelier"
-]
-},
-{
-"t": "DIRECT. Budget 2027 : Sébastien Lecornu déclenche un nouveau 49.3, le RN ne devrait pas voter les motions de censure de la gauche",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/direct-budget-le-gouvernement-reuni-en-seminaire-avant-lexamen-des-deux-motions-de-censure-a-lassemblee-11-12-2026-YKERWC2LWZGEFLPK5MT3PPPAFI.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 50,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 25,
 "France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T10:15:28Z"
+"maj": "2026-12-13T10:30:34Z"
 }
