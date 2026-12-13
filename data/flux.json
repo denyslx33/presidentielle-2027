@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T13:26:33Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T13:21:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : premier meeting ce dimanche, attaques de rivaux… Pour David Lisnard, le plus dur commence",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -16,24 +35,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
 "d": "2026-12-13T13:00:08Z",
 "qui": []
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : «Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui», assure Marine Tondelier",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T12:33:18Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T12:31:10Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
@@ -1870,5 +1871,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T13:15:29Z"
+"maj": "2026-12-13T13:27:35Z"
 }
