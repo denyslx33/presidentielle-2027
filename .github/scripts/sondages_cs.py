@@ -195,7 +195,17 @@ def main():
         etat = json.load(open(ETAT, encoding="utf-8"))
     except FileNotFoundError:
         etat = {}
-    ns = [n for n in notices() if est_iv(n["titre"])]
+    toutes = notices()
+    ns = [n for n in toutes if est_iv(n["titre"])]
+    # Auto-contrôle : si la page ne donne plus aucune notice (le site a changé), on prévient le gardien
+    # une fois par jour, pour qu'une panne silencieuse comme celle de décembre ne puisse plus durer.
+    if len(toutes) < 5:
+        jour = dt.date.today().isoformat()
+        if etat.get("alerte_vide") != jour:
+            alerte("Robot sondages à vérifier", f"La page des notices de la Commission ne donne que {len(toutes)} notice(s) : le site a peut-être changé. Les nouveaux sondages n'arrivent plus seuls.")
+            etat["alerte_vide"] = jour
+            json.dump(etat, open(ETAT, "w", encoding="utf-8"), indent=1)
+        print("page des notices vide ou illisible :", len(toutes)); return
     vus = set(etat.get("vus", []))
     force = os.environ.get("CS_NOTICE")
     if not vus and not force:
