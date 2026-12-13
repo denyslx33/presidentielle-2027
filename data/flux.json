@@ -5,7 +5,16 @@
 "t": "EN DIRECT – Présidentielle 2027 : «Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui», assure Marine Tondelier",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T12:15:09Z",
+"d": "2026-12-13T12:33:18Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T12:31:10Z",
 "qui": [
 "melenchon"
 ]
@@ -1847,15 +1856,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Extension aux crimes et délits les plus graves, «période d’essai» : le projet de déchéance de nationalité de David Lisnard est-il constitutionnel ?",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/extension-aux-crimes-et-delits-les-plus-graves-periode-d-essai-le-projet-de-decheance-de-nationalite-de-david-lisnard-est-il-constitutionnel-20261211",
-"d": "2026-12-11T14:07:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1872,5 +1872,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T12:30:36Z"
+"maj": "2026-12-13T12:45:29Z"
 }
