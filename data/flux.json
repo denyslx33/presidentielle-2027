@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T07:00:30Z",
+"d": "2026-12-13T07:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T07:00:30Z",
+"d": "2026-12-13T07:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -23,18 +23,46 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T07:00:30Z",
+"d": "2026-12-13T07:15:29Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : premier meeting de David Lisnard, Jean-Luc Mélenchon en Martinique",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
+"d": "2026-12-13T07:15:29Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T06:56:12Z",
+"d": "2026-12-13T07:11:10Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marine Le Pen qualifie l'immigration comme \"le problème numéro un de tous les services publics\" à Mayotte",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T07:10:50Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T06:58:01Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -51,6 +79,15 @@
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
 "d": "2026-12-13T06:47:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213",
+"d": "2026-12-13T06:45:00Z",
 "qui": [
 "lisnard"
 ]
@@ -131,15 +168,6 @@
 "d": "2026-12-13T05:55:30Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Marine Le Pen poursuit son déplacement à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T05:40:50Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1831,42 +1859,14 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
-"d": "2026-12-11T09:01:40Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT, budget 2027 : le RN ne censure pas le budget de la « Sécu », mais met le gouvernement en garde pour la suite",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-l-examen-des-motions-de-censure-sur-la-premiere-partie-du-projet-de-budget-de-la-secu-commence_6819389_823448.html",
-"d": "2026-12-11T08:20:56Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "REPLAY. Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T08:00:47Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 12,
-"Libération": 23,
-"Le Figaro": 8,
-"Le Parisien": 51,
+"franceinfo": 13,
+"Libération": 22,
+"Le Figaro": 9,
+"Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 20,
@@ -1875,5 +1875,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T07:00:30Z"
+"maj": "2026-12-13T07:15:29Z"
 }
