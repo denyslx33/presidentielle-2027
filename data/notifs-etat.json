@@ -91,8 +91,8 @@
 },
 "lisnard": {
 "d": "2026-12-13",
-"n": 1,
-"t": "2026-12-13T08:00+01:00",
+"n": 2,
+"t": "2026-12-13T11:00+01:00",
 "w": [
 [
 "apres",
@@ -104,13 +104,16 @@
 "reseaux",
 "rivaux",
 "sociaux"
+],
+[
+"trouble"
 ]
 ]
 },
 "melenchon": {
 "d": "2026-12-13",
-"n": 1,
-"t": "2026-12-13T08:00+01:00",
+"n": 2,
+"t": "2026-12-13T11:00+01:00",
 "w": [
 [
 "caledonie",
@@ -119,6 +122,14 @@
 "independantistes",
 "nouvelle",
 "soutenir"
+],
+[
+"adherents",
+"apres",
+"direct",
+"ecologistes",
+"leurs",
+"rallient"
 ]
 ]
 },
