@@ -2,21 +2,21 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: depuis la Martinique, Jean-Luc Mélenchon salue la décision du ralliement des Écologistes à LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T23:00:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Premier meeting de David Lisnard: \"C'est étonnant qu'il pose une vision d'extrême droite sur la question de la migration\", détaille Flora Ghebali, essayiste et militante écologiste",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-c-est-etonnant-qu-il-pose-une-vision-d-extreme-droite-sur-la-question-de-la-migration-detaille-flora-ghebali-essayiste-et-militante-ecologiste_VN-202612130476.html",
 "d": "2026-12-13T22:46:44Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: depuis la Martinique, Jean-Luc Mélenchon salue la décision du ralliement des Écologistes à LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T22:33:15Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1876,5 +1876,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T23:30:30Z"
+"maj": "2026-12-13T23:45:30Z"
 }
