@@ -2,6 +2,44 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T19:27:09Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-13T19:22:24Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: Yannick Jadot dénonce \"une forme de naufrage politique, moral, de Marine Tondelier\" après le ralliement des Écologistes à LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-yannick-jadot-denonce-une-forme-de-naufrage-politique-moral-de-marine-tondelier-apres-le-ralliement-des-ecologistes-a-lfi_AV-202612130417.html",
+"d": "2026-12-13T19:22:24Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "A Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
+"d": "2026-12-13T19:18:53Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Entre insoumis et écolos, un accord qui ne fait pas taire les doutes",
 "s": "Libération",
 "u": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
@@ -49,16 +87,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T18:36:52Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
 "t": "«Jean-Luc Mélenchon est persuadé que nous sommes des traîtres» : la délicate équation des députés purgés de La France insoumise",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/jean-luc-melenchon-est-persuade-que-nous-sommes-des-traitres-la-delicate-equation-des-deputes-purges-de-la-france-insoumise-20261213",
@@ -86,10 +114,10 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
+"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
-"d": "2026-12-13T18:06:57Z",
+"d": "2026-12-13T18:06:56Z",
 "qui": [
 "melenchon"
 ]
@@ -748,6 +776,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-lyon-la-demonstration-de-force-brouillonne-de-david-lisnard-13-12-2026-2KDI2C5GWFE6HH6DH7GFFKP5WY.php",
+"d": "2026-12-13T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Retraites: “Les forces politiques qui proposent de revenir à la retraite à 60 ou 62 ans mentent aux Français”, dénonce François-Xavier Bellamy, soutien de Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-retraites-les-forces-politiques-qui-proposent-de-revenir-a-la-retraite-a-60-ou-62-ans-mentent-aux-francais-denonce-francois-xavier-bellamy-soutien-de-bruno-retailleau_VN-202612130226.html",
@@ -812,15 +849,6 @@
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
 "d": "2026-12-13T10:21:14Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-13T10:16:54Z",
 "qui": [
 "melenchon"
 ]
@@ -1820,46 +1848,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Aux Antilles, Emmanuel Macron fait son mea culpa, Jean-Luc Mélenchon lui souhaite « bonne chance pour sa tournée d’excuses »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-antilles-emmanuel-macron-fait-son-mea-culpa-jean-luc-melenchon-lui-souhaite-bonne-chance-pour-sa-tournee-dexcuses-7e0c9706-f5f8-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T07:16:40Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Education, justice, Sécurité sociale : les premières pistes brutales de David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/education-justice-securite-sociale-les-premieres-pistes-brutales-de-david-lisnard-20261212_VTQAMZYTDBFN5MCWJBKP3DN354/",
-"d": "2026-12-12T06:22:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "« Star Academy » : qui sont les candidats qualifiés pour le Star Ac’Tour 2027 ? On vous résume le prime spécial tournée",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T06:10:37Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 13,
 "Libération": 24,
-"Le Figaro": 10,
+"Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 29,
+"BFMTV": 28,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T19:15:34Z"
+"maj": "2026-12-13T19:30:29Z"
 }
