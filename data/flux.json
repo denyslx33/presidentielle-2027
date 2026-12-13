@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : «Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui», assure Marine Tondelier",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T12:08:30Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: François-Xavier Bellamy juge qu'une \"convergence\" des candidatures de David Lisnard et Bruno Retailleau \"ne serait pas contre-nature\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-xavier-bellamy-juge-qu-une-convergence-des-candidatures-de-david-lisnard-et-bruno-retailleau-ne-serait-pas-contre-nature_AV-202612130235.html",
@@ -9,18 +18,6 @@
 "qui": [
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : après le vote des Ecologistes en faveur de l’accord avec les insoumis, Marine Tondelier retire sa candidature",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T12:03:33Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -107,9 +104,7 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html",
 "d": "2026-12-13T11:15:20Z",
-"qui": [
-"tondelier"
-]
+"qui": []
 },
 {
 "t": "Présidentielle : la coalition avec LFI est un \"un incroyable reniement\" des Écologistes, affirme François-Xavier Bellamy, vice-président des Républicains",
@@ -156,8 +151,7 @@
 "u": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
 "d": "2026-12-13T10:21:14Z",
 "qui": [
-"melenchon",
-"tondelier"
+"melenchon"
 ]
 },
 {
@@ -194,9 +188,6 @@
 "d": "2026-12-13T09:57:41Z",
 "qui": [
 "melenchon"
-],
-"camp": [
-"tondelier"
 ]
 },
 {
@@ -243,9 +234,7 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-une-coalition-ce-n-est-pas-une-fusion-rappelle-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130182.html",
 "d": "2026-12-13T09:32:33Z",
-"qui": [
-"tondelier"
-],
+"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -274,9 +263,7 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-je-quitte-la-course-a-l-elysee-declare-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130180.html",
 "d": "2026-12-13T09:25:17Z",
-"qui": [
-"tondelier"
-],
+"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -286,9 +273,7 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-des-ecologistes-avec-lfi-nous-avons-des-lignes-rouges-et-elles-demeurent-affirme-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130179.html",
 "d": "2026-12-13T09:20:20Z",
-"qui": [
-"tondelier"
-],
+"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -417,8 +402,7 @@
 "u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
 "d": "2026-12-13T07:47:34Z",
 "qui": [
-"melenchon",
-"tondelier"
+"melenchon"
 ]
 },
 {
@@ -606,8 +590,7 @@
 "u": "https://www.20minutes.fr/politique/4269639-20261213-presidentielle-2027-tondelier-veut-mots-tres-forts-melenchon-contre-antisemitisme?at_medium=display&at_campaign=149",
 "d": "2026-12-13T02:27:22Z",
 "qui": [
-"melenchon",
-"tondelier"
+"melenchon"
 ]
 },
 {
@@ -1878,17 +1861,17 @@
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 11,
+"franceinfo": "erreur: HTTPError",
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 48,
+"Le Parisien": 47,
 "20 Minutes": 8,
-"Ouest-France": 1,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 21,
-"France 24": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 25,
 "LCP": 31,
-"RFI": 8
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-13T12:06:46Z"
+"maj": "2026-12-13T12:15:33Z"
 }
