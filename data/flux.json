@@ -2,19 +2,19 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: en meeting, David Lisnard dénonce \"la longue addiction de toute une classe politique à la dépense publique et à la norme\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T15:57:13Z",
+"t": "EN DIRECT – Présidentielle 2027 : David Lisnard prend la parole à Lyon, «je ne vois ici aucune bulle»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T15:59:56Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : David Lisnard prend la parole à Lyon, «je ne vois ici aucune bulle»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T15:56:08Z",
+"t": "VIDEO. A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T15:55:56Z",
 "qui": [
 "lisnard"
 ]
@@ -70,15 +70,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-denonce-la-longue-addiction-de-toute-une-classe-politique-a-la-depense-publique-et-a-la-norme_VN-202612130322.html",
 "d": "2026-12-13T15:42:23Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "VIDEO. A Lyon, David Lisnard dénonce \"la violence portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T15:38:10Z",
 "qui": [
 "lisnard"
 ]
@@ -158,6 +149,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-fait-son-entree-pour-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612130303.html",
 "d": "2026-12-13T14:48:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le premier grand meeting de David Lisnard va commencer à Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T14:44:27Z",
 "qui": [
 "lisnard"
 ]
@@ -248,7 +248,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, s’en prend à « l’Etatisme, pas l’Etat » : « Qu’on nous laisse faire ce que nous savons faire »",
+"t": "EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, s’en prend à « l’étatisme, pas [à] l’Etat » : « Qu’on nous laisse faire ce que nous savons faire »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
 "d": "2026-12-13T13:39:38Z",
@@ -337,7 +337,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : en cas d’élection, David Lisnard proposera «une consultation sur l’immigration»",
+"t": "DIRECT. Présidentielle 2027 : pour « libérer le travail » David Lisnard veut « sortir du carcan rigide des 35 heures »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
 "d": "2026-12-13T12:00:00Z",
@@ -410,6 +410,16 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-la-coalition-avec-lfi-est-un-un-incroyable-reniement-des-ecologistes-affirme-francois-xavier-bellamy-vice-president-des-republicains_VN-202612130216.html",
 "d": "2026-12-13T11:15:19Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Coalition avec LFI: \"À chaque fois qu'il y aura un écart de LFI, nous le dénoncerons\", assure la porte-parole des Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-avec-lfi-a-chaque-fois-qu-il-y-aura-un-ecart-de-lfi-nous-le-denoncerons-assure-la-porte-parole-des-ecologistes_VN-202612130204.html",
+"d": "2026-12-13T10:49:39Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -504,6 +514,16 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-militants-ecologistes-valident-l-accord-avec-lfi_VN-202612130185.html",
 "d": "2026-12-13T09:42:15Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Accord entre les Écologistes et LFI: \"Une coalition, ce n'est pas une fusion\", rappelle Marine Tondelier, secrétaire nationale Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-une-coalition-ce-n-est-pas-une-fusion-rappelle-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130182.html",
+"d": "2026-12-13T09:32:33Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -686,7 +706,7 @@
 ]
 },
 {
-"t": "Présidentielle : le libéral David Lisnard prône \"l'esprit d'indépendance\" dans une \"France fatiguée\"",
+"t": "En direct : le libéral David Lisnard prône \"l'esprit d'indépendance\" dans une \"France fatiguée\"",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
 "d": "2026-12-13T06:47:35Z",
@@ -1832,24 +1852,6 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "David Lisnard, l’ami des patrons qui se la joue proche du peuple",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/editorial/david-lisnard-lami-des-patrons-qui-se-la-joue-proche-du-peuple-20261211_ZQWSYGE7W5GUHMD44VXZKU76WI/",
-"d": "2026-12-11T18:28:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html",
-"d": "2026-12-11T18:03:22Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1860,11 +1862,11 @@
 "Le Parisien": 47,
 "20 Minutes": 7,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 22,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T16:00:30Z"
+"maj": "2026-12-13T16:15:31Z"
 }
