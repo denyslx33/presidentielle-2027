@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"Que l’État s’occupe moins de ce qui ne le regarde pas, et qu'il s'occupe à nouveau de ce qui est sa mission”, lance David Lisnard, candidat Nouvelle Énergie à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-que-l-etat-s-occupe-moins-de-ce-qui-ne-le-regarde-pas-et-qu-il-s-occupe-a-nouveau-de-ce-qui-est-sa-mission-lance-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130324.html",
+"d": "2026-12-13T15:45:56Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : David Lisnard prend la parole à Lyon, «je ne vois ici aucune bulle»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
@@ -1842,13 +1851,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : la jeunesse pèsera-t-elle sur le scrutin ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/videos/video/2026/12/11/presidentielle-2027-la-jeunesse-pesera-t-elle-sur-le-scrutin_6820739_1669088.html",
-"d": "2026-12-11T17:00:13Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1865,5 +1867,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T15:45:30Z"
+"maj": "2026-12-13T15:49:56Z"
 }
