@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Laurent Nuñez recevra mardi les formations politiques pour une «consultation» sur les dates du scrutin",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T20:47:31Z",
+"qui": []
+},
+{
 "t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
@@ -56,16 +63,6 @@
 "qui": [
 "lisnard",
 "villepin"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T19:37:47Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -1859,11 +1856,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 28,
+"BFMTV": 27,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T20:45:30Z"
+"maj": "2026-12-13T20:58:09Z"
 }
