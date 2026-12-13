@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Premier meeting de David Lisnard: \"Il ne faut pas croire qu'il est le candidat antisystème, ça, c'est une vaste plaisanterie\", observe Henri Guaino, ancien conseiller spécial de Nicolas Sarkozy",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-ne-faut-pas-croire-qu-il-est-le-candidat-antisysteme-ca-c-est-une-vaste-plaisanterie-observe-henri-guaino-ancien-conseiller-special-de-nicolas-sarkozy_VN-202612130461.html",
+"d": "2026-12-13T21:56:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
@@ -11,6 +20,15 @@
 ],
 "camp": [
 "retailleau"
+]
+},
+{
+"t": "Premier meeting de David Lisnard: \"Il s'adresse plutôt à des clientèles relativement aisées\", analyse Jérôme Fourquet, directeur du département Opinion de l'Ifop",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-s-adresse-plutot-a-des-clienteles-relativement-aisees-analyse-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612130456.html",
+"d": "2026-12-13T21:32:18Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1838,22 +1856,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-combien-gagne-un-president-de-la-republique-francaise-ouest-france-vous-repond-1e8565f8-f227-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T10:00:16Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : les politiques ont-ils vraiment besoin de publier un livre pour exister ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/culture/livres/lire-magazine/presidentielle-2027-les-politiques-ont-ils-vraiment-besoin-de-publier-un-livre-pour-exister-69098e52-e8df-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T10:00:13Z",
-"qui": []
-},
-{
-"t": "Éric Zemmour et Sarah Knafo: un tandem à l’épreuve de la campagne",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261212-%C3%A9ric-zemmour-et-sarah-knafo-un-tandem-%C3%A0-l-%C3%A9preuve-de-la-campagne",
-"d": "2026-12-12T09:58:34Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1864,11 +1866,11 @@
 "Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 28,
+"BFMTV": 26,
 "France 24": 10,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T21:45:31Z"
+"maj": "2026-12-13T22:00:34Z"
 }
