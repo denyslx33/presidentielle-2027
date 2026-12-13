@@ -2,6 +2,50 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: le premier grand meeting de David Lisnard va commencer à Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T14:44:27Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 :",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T14:40:20Z",
+"qui": []
+},
+{
+"t": "Meeting de David Lisnard: \"L'idée n'est pas de déverser tout son programme au mois de décembre\", assure Geoffroy Boulard, maire Nouvelle Énergie du XVIIe arrondissement de Paris",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-de-david-lisnard-l-idee-n-est-pas-de-deverser-tout-son-programme-au-mois-de-decembre-assure-geoffroy-boulard-maire-nouvelle-energie-du-xvi-ie-arrondissement-de-paris_VN-202612130300.html",
+"d": "2026-12-13T14:37:10Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Celui qui incarne le mieux ce désir de liberté et d'ordre\", l'ancien ministre Guillaume Kasbarian explique les raisons de son ralliement à David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-celui-qui-incarne-le-mieux-ce-desir-de-liberte-et-d-ordre-l-ancien-ministre-guillaume-kasbarian-explique-les-raisons-de-son-ralliement-a-david-lisnard_VN-202612130295.html",
+"d": "2026-12-13T14:24:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Coalition LFI-Les Écologistes : \"L'intérêt, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/coalition-entre-lfi-et-les-ecologistes-l-interet-dans-une-telle-coalition-c-est-que-chacun-apporte-ce-qu-il-est-releve-le-depute-lfi-eric-coquerel_8327748.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T14:21:38Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "\"C'est le seul aujourd'hui qui n'oppose pas les Français les uns aux autres\", assure Benjamin, présent au meeting de David Lisnard à Lyon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-le-seul-aujourd-hui-qui-n-oppose-pas-les-francais-les-uns-aux-autres-assure-benjamin-present-au-meeting-de-david-lisnard-a-lyon_VN-202612130283.html",
@@ -20,16 +64,6 @@
 ],
 "camp": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T13:58:47Z",
-"qui": [
-"lisnard",
-"villepin"
 ]
 },
 {
@@ -83,15 +117,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-promet-d-organiser-un-grand-referendum-constitutionnel-sur-l-immigration_VN-202612130258.html",
 "d": "2026-12-13T13:31:17Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen veut \"reprendre le contrôle\" de l'immigration à Mayotte pour \"éviter que les Mahorais\" n'y soient \"minoritaires\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T13:28:28Z",
 "qui": [
 "lepen"
 ]
@@ -389,16 +414,6 @@
 ]
 },
 {
-"t": "Accord des Écologistes avec LFI: \"Nous avons des lignes rouges, et elles demeurent\", affirme Marine Tondelier, secrétaire nationale Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-des-ecologistes-avec-lfi-nous-avons-des-lignes-rouges-et-elles-demeurent-affirme-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130179.html",
-"d": "2026-12-13T09:20:20Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle: les militants écologistes votent majoritairement pour le ralliement à la candidature de Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-militants-ecologistes-votent-majoritairement-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon_VN-202612130176.html",
@@ -547,7 +562,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+"t": "En direct : suivez le discours de campagne de David Lisnard, en meeting à Lyon",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
 "d": "2026-12-13T06:47:35Z",
@@ -1840,40 +1855,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Budget 2027 : \"Il n'y a plus de ligne rouge pour le Rassemblement national\", déclare Jean-Philippe Tanguy (RN)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
-"d": "2026-12-11T16:14:57Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T16:11:49Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 11,
+"franceinfo": 12,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 7,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T14:15:29Z"
+"maj": "2026-12-13T14:45:30Z"
 }
