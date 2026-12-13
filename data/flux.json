@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T11:00:04Z",
+"d": "2026-12-13T11:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T11:00:04Z",
+"d": "2026-12-13T11:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -23,17 +23,30 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T11:00:04Z",
+"d": "2026-12-13T11:15:29Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : LFI « salue le choix historique » des Écologistes de rejoindre Jean-Luc Mélenchon",
+"t": "DIRECT. Présidentielle 2027 : Yannick Jadot dénonce « un naufrage total » après l’accord entre les Écologistes et LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T11:00:04Z",
+"d": "2026-12-13T11:15:29Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : après le vote des Ecologistes en faveur de l’accord avec les insoumis, Marine Tondelier retire sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T11:04:25Z",
 "qui": [
+"tondelier"
+],
+"camp": [
 "melenchon"
 ]
 },
@@ -45,15 +58,6 @@
 "qui": [
 "melenchon",
 "tondelier"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T10:53:46Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -113,12 +117,15 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : les Écologistes se rallient à Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : Les Écologistes se rallient à Jean-Luc Mélenchon",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
 "d": "2026-12-13T09:57:41Z",
 "qui": [
 "melenchon"
+],
+"camp": [
+"tondelier"
 ]
 },
 {
@@ -333,7 +340,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Tondelier se retire au profit de Mélenchon, LFI salue un « choix historique »…",
+"t": "EN DIRECT Présidentielle 2027 : Tondelier se retire au profit de Mélenchon, LFI applaudit, la gauche parle de « trahison »…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
 "d": "2026-12-13T07:47:34Z",
@@ -1876,13 +1883,13 @@
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 48,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 26,
-"France 24": "erreur: HTTPError",
+"BFMTV": 25,
+"France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T11:00:04Z"
+"maj": "2026-12-13T11:15:29Z"
 }
