@@ -2,13 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "\"C'est le seul aujourd'hui qui n'oppose pas les Français les uns aux autres\", assure Benjamin, présent au meeting de David Lisnard à Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-le-seul-aujourd-hui-qui-n-oppose-pas-les-francais-les-uns-aux-autres-assure-benjamin-present-au-meeting-de-david-lisnard-a-lyon_VN-202612130283.html",
+"d": "2026-12-13T14:05:17Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du Parti socialiste et misent sur Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html",
+"d": "2026-12-13T14:04:58Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"glucksmann"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T13:55:04Z",
+"d": "2026-12-13T13:58:47Z",
 "qui": [
 "lisnard",
 "villepin"
+]
+},
+{
+"t": "Accord entre les Écologistes et LFI pour la présidentielle: Jean-Luc Mélenchon salue un \"chemin de victoire\" à quelques heures de son meeting en Martinique",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-pour-la-presidentielle-jean-luc-melenchon-salue-un-chemin-de-victoire-a-quelques-heures-de-son-meeting-en-martinique_VN-202612130280.html",
+"d": "2026-12-13T13:58:11Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -138,12 +168,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Mélenchon salue « un formidable encouragement » et un possible « chemin de victoire », après le vote des Écologistes",
+"t": "DIRECT. Présidentielle : premier grand test pour David Lisnard dont le meeting doit débuter près de Lyon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
 "d": "2026-12-13T12:00:00Z",
 "qui": [
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -153,6 +183,16 @@
 "d": "2026-12-13T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Dominique de Villepin estime que « le phénomène Lisnard » est « un malentendu »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-estime-que-le-phenomene-lisnard-est-un-malentendu-13-12-2026-63PM4JTCAFCYDD4TJMC6YRPNUU.php",
+"d": "2026-12-13T12:00:00Z",
+"qui": [
+"lisnard",
+"villepin"
 ]
 },
 {
@@ -477,11 +517,14 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Tondelier se retire au profit de Mélenchon, LFI applaudit, la gauche parle de « trahison »…",
+"t": "EN DIRECT Présidentielle 2027 : Le meeting de Lisnard va commencer, Tondelier se rallie à LFI...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
 "d": "2026-12-13T07:47:34Z",
 "qui": [
+"lisnard"
+],
+"camp": [
 "melenchon"
 ]
 },
@@ -1816,42 +1859,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
-"d": "2026-12-11T16:08:54Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Comment le RN est devenu incontournable à Mayotte, l’archipel musulman où Le Pen bat des records",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-larchipel-musulman-ou-le-pen-bat-des-records-20261211_C4W3AITMCBAA7ASOMO2V5IBTAE/",
-"d": "2026-12-11T16:05:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Comment le RN est devenu incontournable à Mayotte, le département le plus pauvre de France où Le Pen bat des records",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-le-departement-le-plus-pauvre-de-france-ou-le-pen-bat-des-records-20261212_C4W3AITMCBAA7ASOMO2V5IBTAE/",
-"d": "2026-12-11T16:05:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Édouard Philippe, le syndrome Juppé ou un destin à la Chirac ? \"On/Off\", épisode 13",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/edouard-philippe-le-syndrome-juppe-ou-chirac-on-off-episode-13_8324883.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T15:58:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1860,13 +1867,13 @@
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 47,
-"20 Minutes": 8,
+"20 Minutes": 7,
 "Ouest-France": 1,
-"BFMTV": 21,
+"BFMTV": 22,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T14:00:29Z"
+"maj": "2026-12-13T14:15:29Z"
 }
