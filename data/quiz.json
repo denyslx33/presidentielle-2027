@@ -54,20 +54,25 @@
     "philippe": 1,
     "retailleau": 1,
     "riner": 1,
-    "melenchon": -1
+    "melenchon": -1,
+    "lisnard": 1
    },
    "src": {
     "philippe": "Temps de travail fixé par les entreprises, zéro cotisation patronale après la 37e heure",
     "retailleau": "Plus de cotisations sociales au-delà de 1 623 heures travaillées par an",
     "riner": "Permettre de travailler plus sans remettre en cause les 35 heures",
-    "melenchon": "Retour aux 35 heures, 32 heures pour les métiers pénibles"
+    "melenchon": "Retour aux 35 heures, 32 heures pour les métiers pénibles",
+    "lisnard": "Sortir des 35 heures"
    },
    "id": "q3",
    "axe": [
     "eco",
     1
    ],
-   "exp": "La durée légale du travail est de 35 heures par semaine depuis 2000. Au-delà, les heures sont des heures supplémentaires, payées plus cher."
+   "exp": "La durée légale du travail est de 35 heures par semaine depuis 2000. Au-delà, les heures sont des heures supplémentaires, payées plus cher.",
+   "srcu": {
+    "lisnard": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-sortirons-du-carcan-rigide-des-35h-nous-instaurerons-un-contrat-de-travail-unique-declare-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130339.html"
+   }
   },
   {
    "theme": "Économie",
@@ -78,7 +83,8 @@
     "retailleau": 1,
     "philippe": 1,
     "villepin": 1,
-    "riner": 1
+    "riner": 1,
+    "lisnard": 1
    },
    "src": {
     "attal": "Aucune hausse d'impôt sur le quinquennat, 150 Md€ d'économies",
@@ -86,14 +92,18 @@
     "retailleau": "Plan de 197 Md€ d'économies d'ici 2032",
     "philippe": "250 000 postes de fonctionnaires en moins sur le quinquennat",
     "villepin": "Ramener le déficit public à 3 % du PIB",
-    "riner": "Dépenser moins et mieux réinvestir pour réduire la dette"
+    "riner": "Dépenser moins et mieux réinvestir pour réduire la dette",
+    "lisnard": "80 Md€ d'économies sur les dépenses de l'État en 2028"
    },
    "id": "q4",
    "axe": [
     "eco",
     1
    ],
-   "exp": "La dépense publique regroupe ce que dépensent l'État, les collectivités et la Sécurité sociale. En France, elle dépasse 55 % de la richesse produite chaque année, l'un des niveaux les plus élevés d'Europe."
+   "exp": "La dépense publique regroupe ce que dépensent l'État, les collectivités et la Sécurité sociale. En France, elle dépasse 55 % de la richesse produite chaque année, l'un des niveaux les plus élevés d'Europe.",
+   "srcu": {
+    "lisnard": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-annonce-vouloir-80-milliards-d-euros-d-economie-dans-les-depenses-de-l-etat-en-2028_VN-202612130348.html"
+   }
   },
   {
    "theme": "Économie",
@@ -178,13 +188,15 @@
     "philippe": 1,
     "attal": 1,
     "roussel": -1,
-    "zemmour": 1
+    "zemmour": 1,
+    "lisnard": 1
    },
    "src": {
     "philippe": "250 000 postes de fonctionnaires en moins sur le quinquennat",
     "attal": "100 000 postes publics en moins, sans licenciement",
     "roussel": "Créer 500 000 postes de fonctionnaires",
-    "zemmour": "800 000 postes de fonctionnaires en moins en cinq ans, hors enseignants, policiers, militaires et soignants"
+    "zemmour": "800 000 postes de fonctionnaires en moins en cinq ans, hors enseignants, policiers, militaires et soignants",
+    "lisnard": "450 000 postes d'agents publics en moins à la fin du quinquennat"
    },
    "id": "q9",
    "axe": [
@@ -193,7 +205,8 @@
    ],
    "exp": "La France compte environ 5,7 millions d'agents publics, répartis entre l'État, les collectivités locales et les hôpitaux.",
    "srcu": {
-    "zemmour": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+    "zemmour": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+    "lisnard": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-veut-arriver-a-450-000-postes-d-agents-publics-en-moins-a-la-fin-du-quinquennat_VN-202612130349.html"
    }
   },
   {
@@ -2161,6 +2174,28 @@
    ],
    "srcu": {
     "lisnard": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-thomas-porcher-dans-l-heure-de-verite-la-securite-sociale-mise-en-concurrence_8323794.html"
+   }
+  },
+  {
+   "theme": "Immigration",
+   "q": "Il faut organiser un référendum sur l'immigration.",
+   "pos": {
+    "lepen": 1,
+    "lisnard": 1
+   },
+   "src": {
+    "lepen": "Grand référendum constitutionnel sur l'immigration",
+    "lisnard": "Élargir le référendum à l'immigration, à l'organisation territoriale et à la justice pénale des mineurs"
+   },
+   "id": "q132",
+   "exp": "Le référendum permet de soumettre une question directement aux électeurs. L'article 11 de la Constitution limite aujourd'hui son champ à l'organisation des pouvoirs publics, aux réformes économiques, sociales ou environnementales et à la ratification de certains traités. La possibilité d'un référendum sur l'immigration dans ce cadre fait débat entre juristes.",
+   "axe": [
+    "soc",
+    1
+   ],
+   "srcu": {
+    "lepen": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-promet-d-organiser-un-grand-referendum-constitutionnel-sur-l-immigration_VN-202612130258.html",
+    "lisnard": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-elargirons-l-article-11-de-la-constitution-assure-david-lisnard-candidat-nouvelle-energie-qui-veut-consulter-directement-les-francais-sur-l-immigration-l-organisation-territoriale-ou-la-justice-penale-des-mineurs_VN-202612130334.html"
    }
   }
  ],
