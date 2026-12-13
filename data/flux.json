@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T09:15:29Z",
+"d": "2026-12-13T09:30:28Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T09:15:29Z",
+"d": "2026-12-13T09:30:28Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T09:15:29Z",
+"d": "2026-12-13T09:30:28Z",
 "qui": [
 "lisnard"
 ]
@@ -32,9 +32,27 @@
 "t": "DIRECT. Présidentielle 2027 : les militants écologistes valident l’accord de coalition signé avec LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T09:15:29Z",
+"d": "2026-12-13T09:30:28Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle en France: les militants des Écologistes choisissent de se rallier à Jean-Luc Mélenchon",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+"d": "2026-12-13T09:26:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle : les Écologistes se rallient à Jean-Luc Mélenchon",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
+"d": "2026-12-13T09:26:47Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -42,18 +60,79 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:15:19Z",
+"d": "2026-12-13T09:25:56Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Accord entre les Écologistes et LFI: \"Je quitte la course à l'Élysée\", déclare Marine Tondelier, secrétaire nationale Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-je-quitte-la-course-a-l-elysee-declare-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130180.html",
+"d": "2026-12-13T09:25:17Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T09:24:06Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
 "t": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T09:08:12Z",
+"d": "2026-12-13T09:22:22Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "Accord des Écologistes avec LFI: \"Nous avons des lignes rouges, et elles demeurent\", affirme Marine Tondelier, secrétaire nationale Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-des-ecologistes-avec-lfi-nous-avons-des-lignes-rouges-et-elles-demeurent-affirme-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130179.html",
+"d": "2026-12-13T09:20:20Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: les militants écologistes votent majoritairement pour le ralliement à la candidature de Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-militants-ecologistes-votent-majoritairement-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon_VN-202612130176.html",
+"d": "2026-12-13T09:16:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T09:16:01Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
+"d": "2026-12-13T09:12:27Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -81,15 +160,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-tiendra-un-meeting-en-martinique-ce-dimanche_VN-202612130168.html",
 "d": "2026-12-13T08:53:58Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Pour ou contre un ralliement à Jean-Luc Mélenchon en 2027? Le résultat du vote des écologistes imminent",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T08:50:00Z",
 "qui": [
 "melenchon"
 ]
@@ -1795,81 +1865,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Budget 2027: Sébastien Lecornu dénonce une \"fuite en avant\" de candidats à la présidentielle sur la censure",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/budget-2027-sebastien-lecornu-denonce-une-fuite-en-avant-de-candidats-a-la-presidentielle-sur-la-censure_AD-202612110434.html",
-"d": "2026-12-11T10:44:47Z",
-"qui": []
-},
-{
-"t": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211",
-"d": "2026-12-11T10:42:46Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Pour Jean-Philippe Tanguy, David Lisnard « est le candidat du système, comme Emmanuel Macron en 2017 »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-jean-philippe-tanguy-david-lisnard-est-le-candidat-du-systeme-comme-emmanuel-macron-en-2017-649ffd70-f54a-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T10:22:17Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : quels candidats comptent le plus de macronistes dans leurs équipes de campagne ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/checknews/presidentielle-2027-quels-candidats-comptent-le-plus-de-macronistes-dans-leurs-equipes-de-campagne-20261211_AHVII43FBFBKXBMFTU25QNNCNE/",
-"d": "2026-12-11T10:10:02Z",
-"qui": []
-},
-{
-"t": "Face à David Lisnard, Marine Le Pen affecte le calme, ses proches sortent l’artillerie lourde",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-face-a-david-lisnard-marine-le-pen-affecte-le-calme-ses-proches-sortent-l-artillerie-lourde_6820687_823448.html",
-"d": "2026-12-11T10:04:06Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027. « Ils n’en peuvent plus de ne pas avoir d’eau » : Jean-Luc Mélenchon entame vendredi son étape antillaise",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ils-nen-peuvent-plus-de-ne-pas-avoir-deau-jean-luc-melenchon-entame-vendredi-son-etape-antillaise-0f45b98c-f545-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T09:52:47Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "VIDEO. David Lisnard interrogé par Eugénie Bastié dans \"L'Heure de vérité\". Une vision conservatrice de la société ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-eugenie-bastie-dans-l-heure-de-verite-une-vision-conservatrice-de-la-societe_8323800.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T09:36:37Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 11,
+"franceinfo": 12,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 8,
-"La Croix": 24,
+"La Croix": 25,
 "LCP": 31,
-"RFI": 7
+"RFI": 8
 },
-"maj": "2026-12-13T09:15:29Z"
+"maj": "2026-12-13T09:30:28Z"
 }
