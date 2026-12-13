@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T20:07:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -130,15 +139,6 @@
 "d": "2026-12-13T18:30:00Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T18:21:10Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1866,5 +1866,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T20:00:30Z"
+"maj": "2026-12-13T20:15:29Z"
 }
