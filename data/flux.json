@@ -2,11 +2,12 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
-"d": "2026-12-13T18:06:57Z",
+"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T18:26:56Z",
 "qui": [
+"lisnard",
 "melenchon"
 ]
 },
@@ -14,9 +15,27 @@
 "t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T18:00:00Z",
+"d": "2026-12-13T18:21:10Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T18:07:55Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les Ecologistes espèrent ne pas être dilués dans la campagne de LFI",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+"d": "2026-12-13T18:06:57Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -39,16 +58,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T17:46:34Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -67,7 +76,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre écologistes et LFI... retrouvez les dernières informations de la campagne",
+"t": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre les Ecologistes et LFI... retrouvez les dernières informations de la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
 "d": "2026-12-13T17:33:55Z",
@@ -502,7 +511,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du Parti socialiste et misent sur Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du PS et misent sur Jean-Luc Mélenchon",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html",
 "d": "2026-12-13T14:04:58Z",
@@ -1833,16 +1842,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-candidats-n-est-pas-la-star-ac_VN-202612110868.html",
-"d": "2026-12-11T21:22:12Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1852,12 +1851,12 @@
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 7,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 29,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T18:15:29Z"
+"maj": "2026-12-13T18:30:29Z"
 }
