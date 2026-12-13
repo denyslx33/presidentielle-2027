@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : premier meeting ce dimanche, attaques de rivaux… Pour David Lisnard, le plus dur commence",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-13T13:14:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « L’Etat français a été conçu pour être placé au-dessus et en dehors de la société »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
+"d": "2026-12-13T13:00:08Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : «Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui», assure Marine Tondelier",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
@@ -323,7 +339,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Soutien des Ecologistes à Jean-Luc Mélenchon : « LFI avait demandé à Marine Tondelier de faire un choix clair avant d’entamer toute négociation ; la direction a choisi »",
+"t": "EN DIRECT, présidentielle 2027 | Soutien des Ecologistes à Jean-Luc Mélenchon : « Pour LFI, cette coalition a une portée symbolique importante »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
 "d": "2026-12-13T09:10:41Z",
@@ -523,15 +539,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-grand-meeting-de-campagne_VN-202612130089.html",
 "d": "2026-12-13T05:55:30Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : réseaux sociaux qui s’emballent, attaque de rivaux… Après l’euphorie du début, le plus dur commence pour David Lisnard",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-13T05:30:14Z",
 "qui": [
 "lisnard"
 ]
@@ -1847,15 +1854,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "450.000 agents de la fonction publique en moins, « comme sous François Hollande »… Le calcul exagéré de David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269412-20261211-450-000-agents-fonction-publique-moins-comme-sous-francois-hollande-calcul-exagere-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-11T14:12:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1865,12 +1863,12 @@
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T13:00:29Z"
+"maj": "2026-12-13T13:15:29Z"
 }
