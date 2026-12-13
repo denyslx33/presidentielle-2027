@@ -2,6 +2,28 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: François-Xavier Bellamy juge qu'une \"convergence\" des candidatures de David Lisnard et Bruno Retailleau \"ne serait pas contre-nature\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-xavier-bellamy-juge-qu-une-convergence-des-candidatures-de-david-lisnard-et-bruno-retailleau-ne-serait-pas-contre-nature_AV-202612130235.html",
+"d": "2026-12-13T12:04:57Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : après le vote des Ecologistes en faveur de l’accord avec les insoumis, Marine Tondelier retire sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T12:03:33Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
@@ -38,15 +60,12 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : après le vote des Ecologistes en faveur de l’accord avec les insoumis, Marine Tondelier retire sa candidature",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T11:56:47Z",
+"t": "Présidentielle 2027 : David Lisnard se mettra en retrait de l’Association des maires de France en janvier",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-retrait-de-lassociation-des-maires-de-france-en-janvier-13-12-2026-ZL54ECYPHJEZ3LBR37KB2WDZ44.php",
+"d": "2026-12-13T12:00:00Z",
 "qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -84,10 +103,10 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Marine Tondelier annonce le retrait de sa candidature",
+"t": "Vidéo - Présidentielle 2027 : l’annonce par Marine Tondelier du retrait de sa candidature",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html",
-"d": "2026-12-13T11:15:22Z",
+"d": "2026-12-13T11:15:20Z",
 "qui": [
 "tondelier"
 ]
@@ -302,7 +321,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Soutien des écologistes à Jean-Luc Mélenchon : posez vos questions à notre journaliste politique Robin Richardot à partir de 13 heures",
+"t": "EN DIRECT, présidentielle 2027 | Soutien des écologistes à Jean-Luc Mélenchon : posez vos questions à notre journaliste politique Robin Richardot",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
 "d": "2026-12-13T09:10:41Z",
@@ -1855,26 +1874,6 @@
 "qui": [
 "tondelier"
 ]
-},
-{
-"t": "Présidentielle 2027. « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-11T13:56:07Z",
-"qui": [
-"glucksmann",
-"lisnard"
-]
-},
-{
-"t": "À Berlin, Édouard Philippe clame son «amour» pour l’Allemagne… et esquive le sujet Lisnard",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/a-berlin-edouard-philippe-clame-son-amour-pour-l-allemagne-et-esquive-le-sujet-lisnard-20261211",
-"d": "2026-12-11T13:25:53Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1891,5 +1890,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T12:00:29Z"
+"maj": "2026-12-13T12:06:46Z"
 }
