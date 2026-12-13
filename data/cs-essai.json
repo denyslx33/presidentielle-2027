@@ -11525,5 +11525,1051 @@
    ]
   ],
   "quand": "2026-12-07T16:15Z"
+ },
+ {
+  "notice": {
+   "id": 2454,
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+   "titre": "10423 Pres IV IFOP LCI 10 décembre"
+  },
+  "statut": "valide",
+  "problemes": [],
+  "extrait": {
+   "institut": "Ifop",
+   "commanditaire": "LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 18,
+      "Fabien Roussel": 2,
+      "Raphaël Glucksmann": 10,
+      "Gabriel Attal": 3,
+      "Edouard Philippe": 7,
+      "Dominique de Villepin": 1.5,
+      "Bruno Retailleau": 2,
+      "David Lisnard": 17,
+      "Nicolas Dupont-Aignan": 1.5,
+      "Marine Le Pen": 31,
+      "Éric Zemmour": 3,
+      "Natacha Polony": 1,
+      "Teddy Riner": 1.5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 18.5,
+      "Fabien Roussel": 2,
+      "Raphaël Glucksmann": 11,
+      "Gabriel Attal": 3,
+      "Edouard Philippe": 7,
+      "Dominique de Villepin": 2,
+      "Bruno Retailleau": 2,
+      "David Lisnard": 18,
+      "Nicolas Dupont-Aignan": 1,
+      "Marine Le Pen": 32,
+      "Éric Zemmour": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 18.5,
+      "Fabien Roussel": 2,
+      "Raphaël Glucksmann": 12,
+      "Edouard Philippe": 9,
+      "Dominique de Villepin": 3,
+      "David Lisnard": 19,
+      "Nicolas Dupont-Aignan": 1,
+      "Marine Le Pen": 32,
+      "Éric Zemmour": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 1,
+      "Jean-Luc Mélenchon": 20,
+      "Fabien Roussel": 3.5,
+      "Raphaël Glucksmann": 15.5,
+      "Edouard Philippe": 17,
+      "Nicolas Dupont-Aignan": 3,
+      "Marine Le Pen": 35,
+      "Éric Zemmour": 5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Jean-Luc Mélenchon": 21,
+      "Fabien Roussel": 3,
+      "Raphaël Glucksmann": 15,
+      "David Lisnard": 23,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 32,
+      "Éric Zemmour": 3.5
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 33,
+      "Marine Le Pen": 67
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 44,
+      "Marine Le Pen": 56
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Edouard Philippe": 43,
+      "Marine Le Pen": 57
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "David Lisnard": 50,
+      "Marine Le Pen": 50
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    10
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    7
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "",
+    1.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    17
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    31
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Natacha Polony",
+    "",
+    1
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H1",
+    "Teddy Riner",
+    "",
+    1.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    11
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Gabriel Attal",
+    "Renaissance",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Édouard Philippe",
+    "Horizon",
+    7
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Dominique de Villepin",
+    "",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Bruno Retailleau",
+    "Les Républicains",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    18
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Édouard Philippe",
+    "Horizon",
+    9
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Dominique de Villepin",
+    "",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    19
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    20
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    15.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Édouard Philippe",
+    "Horizon",
+    17
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    35
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    21
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    15
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    23
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "1er Tour",
+    "H5",
+    "Éric Zemmour",
+    "Reconquête",
+    3.5
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    33
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    67
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    44
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    56
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_3",
+    "Édouard Philippe",
+    "Horizon",
+    43
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    57
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    50
+   ],
+   [
+    "2026-12-07",
+    "2026-12-09",
+    "IFOP",
+    "LCI et Sud Radio",
+    1884,
+    "2nd Tour",
+    "H2_4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    50
+   ]
+  ],
+  "quand": "2026-12-13T14:27Z"
+ },
+ {
+  "notice": {
+   "id": 2447,
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+   "titre": "10419 Pres IV ODOXA 8 decembre"
+  },
+  "statut": "déjà présent",
+  "institut": "ODOXA",
+  "fin": "2026-12-03",
+  "problemes": [
+   "candidat inconnu ou score anormal : Autres 15",
+   "hypothèse 1er tour rejetée (total 95.5, 11 candidats)",
+   "hypothèse 1er tour rejetée (total 77.5, 11 candidats)"
+  ],
+  "extrait": {
+   "institut": "Odoxa",
+   "commanditaire": "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1202,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Fabien Roussel": 4.5,
+      "Jean-Luc Mélenchon": 8.5,
+      "Marine Tondelier": 0.5,
+      "Raphaël Glucksmann": 5,
+      "Teddy Riner": 0.5,
+      "Edouard Philippe": 23,
+      "David Lisnard": 5,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 28,
+      "Éric Zemmour": 7,
+      "Autres": 15
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Fabien Roussel": 4.5,
+      "Jean-Luc Mélenchon": 8.5,
+      "Marine Tondelier": 0.5,
+      "Raphaël Glucksmann": 5,
+      "Teddy Riner": 0.5,
+      "Edouard Philippe": 24,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 29,
+      "Éric Zemmour": 7,
+      "Autres": 14
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0.5,
+      "Fabien Roussel": 4.5,
+      "Jean-Luc Mélenchon": 8.5,
+      "Marine Tondelier": 0.5,
+      "Raphaël Glucksmann": 5,
+      "Teddy Riner": 0.5,
+      "David Lisnard": 6,
+      "Nicolas Dupont-Aignan": 2,
+      "Marine Le Pen": 29,
+      "Éric Zemmour": 7,
+      "Autres": 14
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Edouard Philippe": 52,
+      "Marine Le Pen": 48
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "David Lisnard": 45,
+      "Marine Le Pen": 55
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 51,
+      "Marine Le Pen": 49
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 53,
+      "Marine Le Pen": 47
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_1",
+    "Édouard Philippe",
+    "Horizon",
+    52
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    48
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_2",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    45
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    55
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    51
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    49
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    53
+   ],
+   [
+    "2026-12-02",
+    "2026-12-03",
+    "ODOXA",
+    "PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS",
+    1202,
+    "2nd Tour",
+    "H2_4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    47
+   ]
+  ],
+  "quand": "2026-12-13T14:27Z"
  }
 ]
