@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T09:45:34Z",
+"d": "2026-12-13T09:47:16Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T09:45:34Z",
+"d": "2026-12-13T09:47:16Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T09:45:34Z",
+"d": "2026-12-13T09:47:16Z",
 "qui": [
 "lisnard"
 ]
@@ -32,10 +32,20 @@
 "t": "DIRECT. Présidentielle 2027 : « Les Écologistes ne disparaissent pas de cette campagne », déclare Marine Tondelier après l’accord avec LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T09:45:34Z",
+"d": "2026-12-13T09:47:16Z",
 "qui": [
 "tondelier"
 ],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T09:44:04Z",
+"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -51,21 +61,54 @@
 ]
 },
 {
+"t": "Présidentielle: les militants écologistes valident l'accord avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-militants-ecologistes-valident-l-accord-avec-lfi_VN-202612130185.html",
+"d": "2026-12-13T09:42:15Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:41:19Z",
+"d": "2026-12-13T09:40:55Z",
 "qui": [
 "polony"
 ]
 },
 {
-"t": "Présidentielle en France: les militants des Écologistes choisissent de se rallier à Jean-Luc Mélenchon",
+"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T09:39:05Z",
+"qui": [
+"melenchon",
+"tondelier"
+]
+},
+{
+"t": "Accord entre les Écologistes et LFI: \"Une coalition, ce n'est pas une fusion\", rappelle Marine Tondelier, secrétaire nationale Les Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-une-coalition-ce-n-est-pas-une-fusion-rappelle-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130182.html",
+"d": "2026-12-13T09:32:33Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
 "d": "2026-12-13T09:26:59Z",
 "qui": [
-"melenchon"
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -85,16 +128,6 @@
 "qui": [
 "tondelier"
 ],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T09:22:22Z",
-"qui": [],
 "camp": [
 "melenchon"
 ]
@@ -162,15 +195,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-tiendra-un-meeting-en-martinique-ce-dimanche_VN-202612130168.html",
 "d": "2026-12-13T08:53:58Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Pour ou contre un ralliement à Jean-Luc Mélenchon en 2027? Le résultat du vote des écologistes imminent",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T08:50:00Z",
 "qui": [
 "melenchon"
 ]
@@ -491,17 +515,6 @@
 "d": "2026-12-12T22:37:10Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Protocole d'accord entre Les Écologistes et LFI: \"On va proposer une sortie graduelle de l'Otan avec à chaque fois, une décision de l'Assemblée nationale\", détaille Sandrine Rousseau, députée de Paris",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-protocole-d-accord-entre-les-ecologistes-et-lfi-on-va-proposer-une-sortie-graduelle-de-l-otan-avec-a-chaque-fois-une-decision-de-l-assemblee-nationale-detaille-sandrine-rousseau-deputee-de-paris_VN-202612120412.html",
-"d": "2026-12-12T22:36:18Z",
-"qui": [],
-"camp": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -1858,15 +1871,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"La nationalité française se mérite\", estime Xavier Melki, maire de Franconville et porte-parole de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-nationalite-francaise-se-merite-estime-xavier-melki-maire-de-franconville-et-porte-parole-de-david-lisnard_VN-202612110492.html",
-"d": "2026-12-11T11:58:17Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1883,5 +1887,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T09:45:34Z"
+"maj": "2026-12-13T09:47:16Z"
 }
