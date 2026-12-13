@@ -33,9 +33,10 @@ def get(url, data=None, headers=None):
 def notices():
     html = get(BASE + "/notices/").decode("utf-8", "replace")
     out = []
-    for m in re.finditer(r'href="([^"]*/notices/medias/fichiers/add/(\d+))"[^>]*>(.*?)</a>', html, re.S):
+    for m in re.finditer(r'href="([^"]*/medias/fichiers/add/(\d+))"[^>]*>(.*?)</a>', html, re.S):
         titre = re.sub(r"<[^>]+>|\s+", " ", m.group(3)).strip()
-        out.append({"id": int(m.group(2)), "url": m.group(1) if m.group(1).startswith("http") else BASE + m.group(1), "titre": titre})
+        # le site a changé ses liens (« /medias/… » au lieu de « /notices/medias/… ») : on accepte les deux
+        out.append({"id": int(m.group(2)), "url": m.group(1) if m.group(1).startswith("http") else BASE + ("" if m.group(1).startswith("/") else "/") + m.group(1), "titre": titre})
     return out
 
 
