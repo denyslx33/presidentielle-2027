@@ -12571,5 +12571,812 @@
    ]
   ],
   "quand": "2026-12-13T14:27Z"
+ },
+ {
+  "notice": {
+   "id": 2459,
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2459",
+   "titre": "10430 Pres Les Français et l&#039;élection présidentielle ELABE 12 décembre"
+  },
+  "statut": "valide",
+  "problemes": [],
+  "extrait": {
+   "institut": "ELABE",
+   "commanditaire": "ELABE",
+   "debut": "2026-12-10",
+   "fin": "2026-12-11",
+   "echantillon": 1420,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie ARTHAUD": 1,
+      "Fabien ROUSSEL": 1.5,
+      "Jean-Luc MÉLENCHON": 17,
+      "Marine TONDELIER": 1.5,
+      "Raphaël GLUCKSMANN": 11.5,
+      "Natacha POLONY": 1.5,
+      "Teddy RINER": 1.5,
+      "Dominique de VILLEPIN": 2,
+      "Gabriel ATTAL": 3,
+      "Édouard PHILIPPE": 6.5,
+      "Bruno RETAILLEAU": 2.5,
+      "David LISNARD": 14.5,
+      "Nicolas DUPONT-AIGNAN": 3,
+      "Marine LE PEN": 30,
+      "Éric ZEMMOUR": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie ARTHAUD": 1.5,
+      "Fabien ROUSSEL": 2,
+      "Jean-Luc MÉLENCHON": 18.5,
+      "Raphaël GLUCKSMANN": 13,
+      "Édouard PHILIPPE": 9.5,
+      "David LISNARD": 18,
+      "Nicolas DUPONT-AIGNAN": 3,
+      "Marine LE PEN": 31,
+      "Éric ZEMMOUR": 3.5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie ARTHAUD": 1,
+      "Fabien ROUSSEL": 3,
+      "Jean-Luc MÉLENCHON": 20,
+      "François HOLLANDE": 8,
+      "Édouard PHILIPPE": 10.5,
+      "David LISNARD": 19.5,
+      "Nicolas DUPONT-AIGNAN": 3,
+      "Marine LE PEN": 32,
+      "Éric ZEMMOUR": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie ARTHAUD": 1,
+      "Fabien ROUSSEL": 2.5,
+      "Jean-Luc MÉLENCHON": 19,
+      "Raphaël GLUCKSMANN": 17,
+      "David LISNARD": 21,
+      "Nicolas DUPONT-AIGNAN": 3.5,
+      "Marine LE PEN": 33,
+      "Éric ZEMMOUR": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie ARTHAUD": 1,
+      "Fabien ROUSSEL": 3,
+      "Jean-Luc MÉLENCHON": 19,
+      "Raphaël GLUCKSMANN": 15.5,
+      "Édouard PHILIPPE": 15.5,
+      "Nicolas DUPONT-AIGNAN": 3.5,
+      "Marine LE PEN": 38.5,
+      "Éric ZEMMOUR": 4
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc MÉLENCHON": 32.5,
+      "Marine LE PEN": 67.5
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël GLUCKSMANN": 44,
+      "Marine LE PEN": 56
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard PHILIPPE": 44,
+      "Marine LE PEN": 56
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "David LISNARD": 50.5,
+      "Marine LE PEN": 49.5
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    1.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    17
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    1.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    11.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Natacha Polony",
+    "",
+    1.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Teddy Riner",
+    "",
+    1.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "",
+    2
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    6.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    2.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    14.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    30
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    18.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    13
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Édouard Philippe",
+    "Horizon",
+    9.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    18
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    31
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    3.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    20
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "François Hollande",
+    "Parti Socialiste",
+    8
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Édouard Philippe",
+    "Horizon",
+    10.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    19.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    2.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    19
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    17
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    21
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    19
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    15.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Édouard Philippe",
+    "Horizon",
+    15.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Marine Le Pen",
+    "Rassemblement National",
+    38.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "1er Tour",
+    "H5",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    32.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    67.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    44
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    56
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_3",
+    "Édouard Philippe",
+    "Horizon",
+    44
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    56
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    50.5
+   ],
+   [
+    "2026-12-10",
+    "2026-12-11",
+    "ELABE",
+    "ELABE",
+    1420,
+    "2nd Tour",
+    "H2_4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    49.5
+   ]
+  ],
+  "quand": "2026-12-13T14:28Z"
  }
 ]
