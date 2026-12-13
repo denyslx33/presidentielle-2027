@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T01:27:25Z",
+"d": "2026-12-13T01:42:36Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle : les écologistes dans l’attente des résultats de la consultation sur le ralliement à Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+"d": "2026-12-13T01:27:36Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1854,19 +1863,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, dans « L’Heure de vérité », se projette en président du « bon sens » et défend la déchéance de nationalité pour les délinquants récemment naturalisés",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-dans-l-heure-de-verite-david-lisnard-se-projette-en-president-du-bon-sens-et-defend-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises_6820646_823448.html",
-"d": "2026-12-11T04:30:08Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 7,
@@ -1879,5 +1879,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-13T01:30:36Z"
+"maj": "2026-12-13T01:45:29Z"
 }
