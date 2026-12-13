@@ -2,10 +2,21 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T20:07:30Z",
+"t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+"d": "2026-12-13T20:41:52Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible l'extrême gauche",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
+"d": "2026-12-13T20:37:04Z",
 "qui": [
 "lisnard"
 ]
@@ -139,6 +150,15 @@
 "d": "2026-12-13T18:30:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T18:21:10Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1829,24 +1849,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
 "d": "2026-12-12T09:00:21Z",
 "qui": []
-},
-{
-"t": "Présidentielle : Marine Le Pen est arrivée à Mayotte",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-est-arrivee-a-mayotte_VN-202612120155.html",
-"d": "2026-12-12T08:51:43Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T08:49:17Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1863,5 +1865,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T20:30:31Z"
+"maj": "2026-12-13T20:45:30Z"
 }
