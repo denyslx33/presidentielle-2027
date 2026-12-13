@@ -43,7 +43,9 @@ def notices():
 def est_iv(titre):
     """Notice d'intentions de vote présidentielle (pas un duel isolé, un baromètre ou une popularité)."""
     t = norm(titre)
-    return t.split(" ", 1)[-1].startswith("pres iv") or "intentions de vote" in t
+    # Elabe titre ses notices « Les Français et l'élection présidentielle » : on les tente aussi,
+    # l'extraction ne garde que des hypothèses complètes dont le total fait 100
+    return t.split(" ", 1)[-1].startswith("pres iv") or "intentions de vote" in t or ("election presidentielle" in t and "elabe" in t)
 
 
 def ia(system, prompt, maxi=2500):
