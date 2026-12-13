@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T04:04:37Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+"d": "2026-12-13T04:00:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle en France: depuis Mayotte, le combat à distance de Marine Le Pen contre Jean-Luc Mélenchon",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-depuis-mayotte-le-combat-%C3%A0-distance-de-marine-le-pen-contre-jean-luc-m%C3%A9lenchon",
@@ -9,15 +27,6 @@
 "qui": [
 "lepen",
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T03:59:04Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -1855,15 +1864,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"arthaud"
-]
 }
 ],
 "sources": {
@@ -1880,5 +1880,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T04:00:29Z"
+"maj": "2026-12-13T04:04:47Z"
 }
