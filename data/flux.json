@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T05:45:34Z",
+"d": "2026-12-13T06:00:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,23 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T05:45:34Z",
+"d": "2026-12-13T06:00:32Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : quelles sont les règles concernant les 500 parrainages à obtenir avant de se présenter à l’élection ? On vous répond",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-quelles-sont-les-regles-concernant-les-500-parrainages-a-obtenir-avant-de-se-presenter-a-lelection-on-vous-repond-345faaba-f2e9-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-13T06:00:28Z",
+"qui": []
+},
+{
+"t": "L'ÉDITO POLITIQUE - Présidentielle 2027: David Lisnard attendu à Lyon pour son premier grand meeting de campagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-grand-meeting-de-campagne_VN-202612130089.html",
+"d": "2026-12-13T05:55:30Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +39,7 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T05:42:46Z",
+"d": "2026-12-13T05:52:56Z",
 "qui": [
 "polony"
 ]
@@ -1849,24 +1865,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Toute l’info en 2 minutes : Le gouvernement face à la censure, Lisnard dit ses vérités, Israël change de dirigeant",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/societe/4269322-20261211-toute-info-2-minutes-gouvernement-face-censure-lisnard-dit-verite-israel-change-dirigeant?at_medium=display&at_campaign=149",
-"d": "2026-12-11T07:01:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Le «bon sens» de David Lisnard : le danger d’un populisme libéral et sécuritaire",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/le-bon-sens-de-david-lisnard-le-danger-dun-populisme-liberal-et-securitaire-20261211_CO6XCSGHFFFGDIUZHRUI4YS2HE/",
-"d": "2026-12-11T06:57:19Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1876,12 +1874,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 18,
+"Ouest-France": 2,
+"BFMTV": 19,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T05:45:34Z"
+"maj": "2026-12-13T06:00:32Z"
 }
