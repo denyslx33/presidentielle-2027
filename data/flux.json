@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte?at_medium=display&at_campaign=149",
+"d": "2026-12-13T18:54:13Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force?at_medium=display&at_campaign=149",
+"d": "2026-12-13T18:44:25Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
@@ -692,6 +710,15 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : depuis les Antilles, Jean-Luc Mélenchon veut chasser les mauvais nuages de sa campagne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-depuis-les-antilles-jean-luc-melenchon-veut-chasser-les-mauvais-nuages-de-sa-campagne-13-12-2026-P3EJCRMFYVGITKOJHK3CZCF5Z4.php",
+"d": "2026-12-13T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Retraites: “Les forces politiques qui proposent de revenir à la retraite à 60 ou 62 ans mentent aux Français”, dénonce François-Xavier Bellamy, soutien de Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-retraites-les-forces-politiques-qui-proposent-de-revenir-a-la-retraite-a-60-ou-62-ans-mentent-aux-francais-denonce-francois-xavier-bellamy-soutien-de-bruno-retailleau_VN-202612130226.html",
@@ -965,7 +992,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard veut « augmenter le salaire des actifs » et « plafonner les aides »...",
+"t": "EN DIRECT Présidentielle 2027 : « Le phénomène Lisnard » est « un malentendu », tacle Villepin...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
 "d": "2026-12-13T07:47:34Z",
@@ -1814,34 +1841,6 @@
 "u": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
 "d": "2026-12-12T04:00:22Z",
 "qui": []
-},
-{
-"t": "Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html",
-"d": "2026-12-12T04:00:10Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-"d": "2026-12-11T23:12:39Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Jean-Luc Mélenchon souhaite \"bonne chance\" à Emmanuel Macron pour sa \"tournée d'excuses\" aux Antilles",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses-aux-antilles_VN-202612110918.html",
-"d": "2026-12-11T22:58:42Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1850,13 +1849,13 @@
 "Libération": 23,
 "Le Figaro": 10,
 "Le Parisien": 48,
-"20 Minutes": 7,
+"20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 29,
+"BFMTV": 28,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T18:45:29Z"
+"maj": "2026-12-13T19:00:33Z"
 }
