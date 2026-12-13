@@ -2,12 +2,96 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : réseaux sociaux qui s’emballent, attaque de rivaux… Après l’euphorie du début, le plus dur commence pour David Lisnard",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-13T05:30:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T05:11:25Z",
+"d": "2026-12-13T05:24:20Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-13T05:21:39Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: David Lisnard attendu à Lyon pour son premier meeting, le résultat du vote des Écologistes sur l'accord avec LFI attendu dans la matinée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T05:10:00Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -125,15 +209,6 @@
 "d": "2026-12-12T22:25:39Z",
 "qui": [
 "lisnard",
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-12T22:25:39Z",
-"qui": [
 "melenchon"
 ]
 },
@@ -335,33 +410,6 @@
 "d": "2026-12-12T16:41:57Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-12T16:31:59Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-12T16:31:59Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-12T16:31:59Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -776,15 +824,6 @@
 "d": "2026-12-12T05:30:06Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-12T05:24:19Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1828,42 +1867,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
-"d": "2026-12-11T05:45:32Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Proportionnelle pour les élections législatives: comment la proposition de Raphaël Glucksmann peut-elle être mise en oeuvre?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/proportionnelle-pour-les-elections-legislatives-comment-la-proposition-de-raphael",
-"d": "2026-12-11T05:45:30Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1873,12 +1876,12 @@
 "Le Figaro": 7,
 "Le Parisien": 50,
 "20 Minutes": 9,
-"Ouest-France": 0,
-"BFMTV": 15,
+"Ouest-France": 1,
+"BFMTV": 17,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T05:15:29Z"
+"maj": "2026-12-13T05:30:30Z"
 }
