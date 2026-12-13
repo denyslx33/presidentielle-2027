@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Premier meeting de David Lisnard: \"Tout le discours n'est pas un discours d'apaisement\", analyse Laurence Rossignol, sénatrice et porte-parole de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-le-discours-n-est-pas-un-discours-d-apaisement-analyse-laurence-rossignol-senatrice-et-porte-parole-de-raphael-glucksmann_VN-202612130451.html",
+"d": "2026-12-13T21:04:24Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
+"t": "Premier meeting de David Lisnard: \"Il y a un succès du moment\", analyse Richard Ramos, député Modem",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-y-a-un-succes-du-moment-analyse-richard-ramos-depute-modem_VN-202612130452.html",
+"d": "2026-12-13T21:04:06Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Premier meeting de David Lisnard: \"Il reste concentré sur un objectif\", déclare Alexandra Ardisson, soutien du candidat Nouvelle Énergie à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-reste-concentre-sur-un-objectif-declare-alexandra-ardisson-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130450.html",
+"d": "2026-12-13T21:03:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : Laurent Nuñez recevra mardi les formations politiques pour une «consultation» sur les dates du scrutin",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
@@ -777,11 +805,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez recevra mardi les formations politiques pour les consulter sur les dates du scrutin",
+"t": "DIRECT. Présidentielle 2027 : le candidat Insoumis Jean-Luc Mélenchon attendu dans quelques minutes pour un meeting en Martinique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
 "d": "2026-12-13T12:00:00Z",
-"qui": []
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : David Lisnard se mettra en retrait de l’Association des maires de France en janvier",
@@ -1821,31 +1851,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Marine Le Pen à Mayotte : un déplacement en terrain conquis ?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-un-deplacement-en-terrain-conquis_VN-202612120166.html",
-"d": "2026-12-12T09:25:32Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Sur le plateau de Millevaches, à la recherche des «camps d’entraînement terroristes» fantasmés par David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/sur-le-plateau-de-millevaches-a-la-recherche-des-camps-dentrainement-terroristes-fantasmes-par-david-lisnard-20261212_3LUNI6IFZZCIVG3OCSXC3AOEJM/",
-"d": "2026-12-12T09:09:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
-"d": "2026-12-12T09:00:21Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1862,5 +1867,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T20:58:09Z"
+"maj": "2026-12-13T21:15:30Z"
 }
