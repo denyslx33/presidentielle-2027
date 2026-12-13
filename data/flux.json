@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Entre insoumis et écolos, un accord qui ne fait pas taire les doutes",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
+"d": "2026-12-13T19:10:40Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html",
+"d": "2026-12-13T19:04:27Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
+"d": "2026-12-13T18:54:32Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte?at_medium=display&at_campaign=149",
@@ -1816,46 +1845,21 @@
 "u": "https://programmetv.ouest-france.fr/divers/telerealite/star-academy-m95770998/star-academy-qui-sont-les-candidats-qualifies-pour-le-star-actour-2027-on-vous-resume-le-prime-special-tournee-230f8622-f3ed-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-12T06:10:37Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
-"d": "2026-12-12T05:30:06Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Martinique: le chassé-croisé d'Emmanuel Macron et de Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-martinique-le-chasse-croise-d-emmanuel-macron-et-de-jean-luc-melenchon_VN-202612120067.html",
-"d": "2026-12-12T05:06:49Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
-"d": "2026-12-12T04:00:22Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 13,
-"Libération": 23,
+"Libération": 24,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 28,
+"BFMTV": 29,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T19:00:33Z"
+"maj": "2026-12-13T19:15:34Z"
 }
