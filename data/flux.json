@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T04:57:48Z",
+"d": "2026-12-13T05:11:25Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des Ecologistes bientôt dévoilé",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html",
+"d": "2026-12-13T05:04:15Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1855,15 +1864,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-11T05:42:29Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1880,5 +1880,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T05:00:29Z"
+"maj": "2026-12-13T05:15:29Z"
 }
