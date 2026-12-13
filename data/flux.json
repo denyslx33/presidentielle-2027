@@ -5,9 +5,18 @@
 "t": "EN DIRECT – Présidentielle 2027 : «Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui», assure Marine Tondelier",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T12:08:30Z",
+"d": "2026-12-13T12:15:09Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html",
+"d": "2026-12-13T12:11:19Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -254,8 +263,7 @@
 "u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
 "d": "2026-12-13T09:26:59Z",
 "qui": [
-"melenchon",
-"tondelier"
+"melenchon"
 ]
 },
 {
@@ -306,7 +314,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Soutien des écologistes à Jean-Luc Mélenchon : posez vos questions à notre journaliste politique Robin Richardot",
+"t": "EN DIRECT, présidentielle 2027 | Soutien des Ecologistes à Jean-Luc Mélenchon : « Ce n’est pas la première fois que le parti s’efface au profit d’un autre candidat à la présidentielle »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
 "d": "2026-12-13T09:10:41Z",
@@ -1848,30 +1856,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Oise: Marine Tondelier auprès d'habitants de Rantigny mobilisés contre un projet de datacenter",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-oise-marine-tondelier-aupres-d-habitants-de-rantigny-mobilises-contre-un-projet-de-datacenter_VN-202612110563.html",
-"d": "2026-12-11T14:03:03Z",
-"qui": [
-"tondelier"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 8,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 1,
 "BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 25,
 "LCP": 31,
-"RFI": "erreur: HTTPError"
+"RFI": 8
 },
-"maj": "2026-12-13T12:15:33Z"
+"maj": "2026-12-13T12:30:36Z"
 }
