@@ -2,6 +2,65 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-13T17:43:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Travail, immigration, référendums... Pour son premier grand meeting, David Lisnard veut replacer le \"bon sens\" au coeur du pays",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
+"d": "2026-12-13T17:43:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T17:36:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre écologistes et LFI... retrouvez les dernières informations de la campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
+"d": "2026-12-13T17:33:55Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T17:29:41Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: \"Peut-être que la bonne nouvelle de ce scrutin, ce serait un second tour Raphaël Glucksmann et David Lisnard\", assure Yannick Jadot, soutien de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-peut-etre-que-la-bonne-nouvelle-de-ce-scrutin-ce-serait-un-second-tour-raphael-glucksmann-et-david-lisnard-assure-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130372.html",
+"d": "2026-12-13T17:28:48Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
 "t": "Meeting de David Lisnard: \"C'est un mélange de Javier Milei et sa tronçonneuse et de Donald Trump\", réagit Yannick Jadot, soutien de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-meeting-de-david-lisnard-c-est-un-melange-de-javier-milei-et-sa-tronconneuse-et-de-donald-trump-reagit-yannick-jadot-soutien-de-raphael-glucksmann_VN-202612130371.html",
@@ -9,16 +68,6 @@
 "qui": [
 "glucksmann",
 "lisnard"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T17:20:33Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -35,15 +84,6 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-nous-avons-quatre-mois-pour-convaincre-pour-son-premier-meeting-david-lisnard-a-endosse-le-costume-de-presidentiable-49d60286-f58c-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-13T17:18:33Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T17:16:48Z",
 "qui": [
 "lisnard"
 ]
@@ -68,6 +108,15 @@
 ],
 "camp": [
 "retailleau"
+]
+},
+{
+"t": "Le premier meeting de David Lisnard, candidat Nouvelle Énergie à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-premier-meeting-de-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130376.html",
+"d": "2026-12-13T17:10:42Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -178,15 +227,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-il-faut-liberer-le-logement-pour-les-classes-moyennes-et-reserver-le-logement-social-aux-plus-modestes_VN-202612130347.html",
 "d": "2026-12-13T16:37:41Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-13T16:35:12Z",
 "qui": [
 "lisnard"
 ]
@@ -1808,46 +1848,6 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "Marine Le Pen assume de ne pas parler anglais: \"On n'est pas là pour se demander qui parle le mieux telle ou telle langue étrangère\", assure Édouard Philippe, candidat Horizons à l’élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-marine-le-pen-assume-de-ne-pas-parler-anglais-on-n-est-pas-la-pour-se-demander-qui-parle-le-mieux-telle-ou-telle-langue-etrangere-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110837.html",
-"d": "2026-12-11T20:36:59Z",
-"qui": [
-"lepen",
-"philippe"
-]
-},
-{
-"t": "\"Disposé à débattre\", Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats à l'élection présidentielle, ce n'est pas la Star Ac'\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dispose-a-debattre-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-a-l-election-presidentielle-ce-n-est-pas-la-star-ac_VN-202612110835.html",
-"d": "2026-12-11T20:33:28Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "David Lisnard, Marine Le Pen, relation franco-allemande... Ce qu'il faut retenir de l'interview d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html",
-"d": "2026-12-11T20:26:15Z",
-"qui": [
-"lepen",
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "Budget: \"Je ne crois pas qu'une crise politique liée à une censure du gouvernement n'apporterait quoi que ce soit\", observe Édouard Philippe, candidat Horizons à l’élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-je-ne-crois-pas-qu-une-crise-politique-liee-a-une-censure-du-gouvernement-n-apporterait-quoi-que-ce-soit-observe-edouard-philippe-candidat-horizons-a-l-election-presidentielle_VN-202612110827.html",
-"d": "2026-12-11T20:20:23Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1864,5 +1864,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T17:30:30Z"
+"maj": "2026-12-13T17:45:35Z"
 }
