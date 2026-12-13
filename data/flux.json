@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T18:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "REPORTAGE. \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T17:47:05Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T17:46:34Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -30,15 +58,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T17:36:14Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre écologistes et LFI... retrouvez les dernières informations de la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
@@ -47,16 +66,6 @@
 "lisnard"
 ],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T17:29:41Z",
-"qui": [
-"lisnard",
 "melenchon"
 ]
 },
@@ -1838,21 +1847,11 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats\" n'est pas \"la Star Ac'\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-n-est-pas-la-star-ac_VN-202612110850.html",
-"d": "2026-12-11T20:44:46Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 12,
+"franceinfo": 13,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 47,
@@ -1864,5 +1863,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T17:49:40Z"
+"maj": "2026-12-13T18:00:29Z"
 }
