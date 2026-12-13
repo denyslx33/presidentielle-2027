@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "items": [
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-12",
    "qui": [
@@ -563,16 +574,6 @@
    "texte": "Marine Le Pen laisse entendre que le RN ne censurera pas le gouvernement sur le budget 2027 : « Il vaut mieux un mauvais budget ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/front-national/il-vaut-mieux-un-mauvais-budget-marine-le-pen-laisse-entendre-que-le-rn-ne-censurera-pas-le-gouvernement_AD-202612070450.html"
-  },
-  {
-   "date": "2026-12-07",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Nouvelle Énergie, le parti de David Lisnard, est accusé d'avoir inventé des militants à l'aide de l'intelligence artificielle, rapporte 20 Minutes.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia",
-   "parti": true
   }
  ]
 }
