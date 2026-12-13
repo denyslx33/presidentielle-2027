@@ -5,7 +5,7 @@
 "t": "EN DIRECT – Présidentielle 2027 : «J’envisage d’être devant Jean-Luc Mélenchon au premier tour», a lancé David Lisnard à Lyon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T19:27:09Z",
+"d": "2026-12-13T19:37:47Z",
 "qui": [
 "lisnard",
 "melenchon"
@@ -50,16 +50,6 @@
 ]
 },
 {
-"t": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html",
-"d": "2026-12-13T19:04:27Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
@@ -93,15 +83,6 @@
 "d": "2026-12-13T18:30:00Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T18:21:10Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -155,6 +136,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
 "d": "2026-12-13T17:43:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T17:36:14Z",
 "qui": [
 "lisnard"
 ]
@@ -732,12 +722,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «Vive la grande France», lance David Lisnard pour conclure près de deux heures de meeting",
+"t": "DIRECT. Présidentielle 2027 : Yannick Jadot regrette « un naufrage politique et moral de Marine Tondelier » après son alliance avec LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
 "d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -779,6 +770,15 @@
 "t": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-lyon-la-demonstration-de-force-brouillonne-de-david-lisnard-13-12-2026-2KDI2C5GWFE6HH6DH7GFFKP5WY.php",
+"d": "2026-12-13T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Après ce meeting, une décrue brutale de David Lisnard semble impossible », l’analyse de Roland Cayrol",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-ce-meeting-une-decrue-brutale-de-david-lisnard-semble-impossible-lanalyse-de-roland-cayrol-13-12-2026-QVSJ2P3C2RBIBBNSOK5DG6SN7U.php",
 "d": "2026-12-13T12:00:00Z",
 "qui": [
 "lisnard"
@@ -1855,14 +1855,14 @@
 "franceinfo": 13,
 "Libération": 24,
 "Le Figaro": 9,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 28,
+"BFMTV": 29,
 "France 24": 9,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T19:30:29Z"
+"maj": "2026-12-13T19:45:29Z"
 }
