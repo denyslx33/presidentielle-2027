@@ -6,6 +6,73 @@
    "qui": [
     "melenchon"
    ],
+   "texte": "Marine Tondelier retire sa candidature à la présidentielle et déclare « quitter la course à l'Élysée » pour soutenir Jean-Luc Mélenchon.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Les adhérents des Écologistes approuvent à 67 % l'accord de coalition avec La France insoumise et le soutien à la candidature de Jean-Luc Mélenchon.",
+   "source": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+   "parti": "Les Écologistes"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon salue « un formidable encouragement » et un possible « chemin de victoire » après le ralliement des Écologistes.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "La France insoumise salue « le choix historique » des Écologistes de rejoindre la candidature de Jean-Luc Mélenchon.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/la-france-insoumise-salue-le-choix-historique-des-ecologistes-de-rejoindre-la-candidature-de-jean-luc-melenchon_AN-202612130197.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard se mettra en retrait de l'Association des maires de France en janvier.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-retrait-de-lassociation-des-maires-de-france-en-janvier-13-12-2026-ZL54ECYPHJEZ3LBR37KB2WDZ44.php"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard estime que « chaque jour qui passe » rend une primaire de la droite et du centre « moins probable ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard",
+    "retailleau"
+   ],
+   "texte": "François-Xavier Bellamy, vice-président des Républicains et soutien de Bruno Retailleau, juge qu'une « convergence » des candidatures de David Lisnard et Bruno Retailleau « ne serait pas contre-nature ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-xavier-bellamy-juge-qu-une-convergence-des-candidatures-de-david-lisnard-et-bruno-retailleau-ne-serait-pas-contre-nature_AV-202612130235.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon"
+   ],
    "texte": "En Nouvelle-Calédonie, les indépendantistes du FLNKS confirment leur soutien à Jean-Luc Mélenchon pour la présidentielle.",
    "source": "RFI",
    "url": "https://www.rfi.fr/fr/france/20261213-nouvelle-cal%C3%A9donie-les-ind%C3%A9pendantistes-du-flnks-confirment-soutenir-jean-luc-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle"
@@ -515,67 +582,6 @@
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-changerai-pas-qui-je-suis-edouard-philippe-assume-son-bilan-et-ne-s-excuse-pas-du-tout-d-avoir-ete-premier-ministre-d-emmanuel-macron_AV-202612090314.html",
    "auto": true,
    "titre": true
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Budget 2027 : Marine Le Pen dénonce un «racket fiscal» des retraités et fait monter les enchères",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/economie/budget-2027-marine-le-pen-denonce-un-racket-fiscal-des-retraites-et-fait-monter-les-encheres-20261209_N7WJOP6XIRGEXKZWDJJGGKMFQY/",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [],
-   "texte": "Emmanuel Macron demande au ministre de l'Intérieur, Laurent Nuñez, de nouvelles consultations sur les dates de la présidentielle, dont le second tour est prévu au lendemain du 1er-Mai.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [],
-   "texte": "Le ministre de l'Intérieur annonce que les dates de l'élection seront fixées « au plus tard » fin janvier ou début février.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html"
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Arthur Delaporte, porte-parole du groupe socialiste à l'Assemblée, se dit favorable, avec Raphaël Glucksmann, à l'idée d'avancer l'élection.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html"
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen veut rétablir le septennat, sans trancher sur la limitation du nombre de mandats.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-retablir-le-septennat-sans-trancher-sur-la-limite-des-mandats-09-12-2026-WCMC3OKSQJFU7HSWPJUYSE4AUY.php"
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen souhaite imposer la gratuité des services bancaires essentiels.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-marine-le-pen-souhaite-imposer-la-gratuite-des-services-bancaires-essentiels-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-fustige-une-promesse-demagogique_VN-202612090486.html"
-  },
-  {
-   "date": "2026-12-09",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann tiendra son deuxième meeting de campagne à Toulouse le dimanche 31 janvier.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-presidentielle-2027-raphael-glucksmann-tiendra-son-deuxieme-meeting-de-campagne-a-toulouse-dimanche-31-janvier_6819389_823448.html"
   }
  ]
 }

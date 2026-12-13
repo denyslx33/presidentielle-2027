@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "principaux": [
   {
    "id": "arthaud",
@@ -570,7 +570,7 @@
    "id": "lisnard",
    "nom": "David Lisnard",
    "parti": "Nouvelle Énergie",
-   "role": "Maire de Cannes, président de l'Association des maires de France (réélu le 25 novembre 2026 pour un troisième mandat). A quitté LR le 31 mars 2026.",
+   "role": "Maire de Cannes, président de l'Association des maires de France (réélu le 25 novembre 2026 pour un troisième mandat), dont il se mettra en retrait en janvier 2027. A quitté LR le 31 mars 2026.",
    "annonce": "Candidat déclaré en 2026.",
    "mesures": [
     "Supprimer la C3S et la CVAE (11,5 Md€ d'impôts de production en moins)",
@@ -682,7 +682,7 @@
   {
    "id": "melenchon",
    "nom": "Jean-Luc Mélenchon",
-   "parti": "La France insoumise",
+   "parti": "La France insoumise (soutenu par Les Écologistes)",
    "role": "Fondateur de La France insoumise, candidat en 2012, 2017 et 2022.",
    "annonce": "Candidat depuis début mai 2026.",
    "mesures": [
@@ -1252,111 +1252,6 @@
    }
   },
   {
-   "id": "tondelier",
-   "nom": "Marine Tondelier",
-   "parti": "Les Écologistes",
-   "role": "Secrétaire nationale des Écologistes.",
-   "annonce": "Candidate désignée. A annoncé le 30 novembre 2026 un accord de coalition avec LFI et dit vouloir faire campagne pour Jean-Luc Mélenchon. L'accord est soumis au vote des adhérents.",
-   "mesures": [
-    "SMIC à 2 000 € brut dès 2027",
-    "7 Md€ par an pour l'adaptation au changement climatique",
-    "2 000 centres de santé d'ici 2030",
-    "9 000 magistrats de plus en dix ans"
-   ],
-   "source_mesures": {
-    "nom": "Les Écologistes",
-    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027"
-   },
-   "parrainages": {
-    "texte": "Dépend du vote des adhérents de décembre.",
-    "source": "LCP",
-    "url": null
-   },
-   "finances": null,
-   "programme": {
-    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-    "note": "Projet 2027 des Écologistes, environ 290 mesures, ici un aperçu.",
-    "recap": null,
-    "themes": [
-     {
-      "theme": "Économie",
-      "mesures": [
-       "SMIC à 2 000 € brut dès 2027",
-       "Encadrement des loyers généralisé",
-       "Rétablir l'impôt sur la grande fortune",
-       "Prêts à taux zéro pour décarboner PME et ETI"
-      ]
-     },
-     {
-      "theme": "Social et santé",
-      "mesures": [
-       "2 000 centres de santé d'ici 2030",
-       "Interdire PFAS et perturbateurs endocriniens",
-       "Plus de produits ultra-transformés à la cantine",
-       "AAH augmentée de 250 €",
-       "Congé climatique payé de 5 jours par an en cas d'alerte rouge canicule",
-       "Réguler l'installation des médecins dans les zones déjà bien dotées"
-      ]
-     },
-     {
-      "theme": "Éducation",
-      "mesures": [
-       "19 élèves par classe en 2032, 12 en éducation prioritaire",
-       "+15 % pour les enseignants en 5 ans",
-       "Remplacer Parcoursup et MonMaster"
-      ]
-     },
-     {
-      "theme": "Sécurité et justice",
-      "mesures": [
-       "Police nationale de proximité",
-       "9 000 magistrats de plus en dix ans",
-       "Fin des contrôles d'identité aléatoires",
-       "Légaliser et encadrer le cannabis"
-      ]
-     },
-     {
-      "theme": "Immigration",
-      "mesures": [
-       "Droit du sol sans condition",
-       "Respect du droit d'asile, fin des refoulements illégaux",
-       "Accès aux soins et à l'école pour les exilés"
-      ]
-     },
-     {
-      "theme": "Écologie et énergie",
-      "mesures": [
-       "7 Md€ par an pour l'adaptation au climat",
-       "Moratoire sur les mégabassines",
-       "110 km/h sur autoroute",
-       "25 % de bio en 2032"
-      ]
-     },
-     {
-      "theme": "Institutions",
-      "mesures": [
-       "Proportionnelle intégrale aux législatives",
-       "Loi intégrale contre les violences sexistes et sexuelles (3 Md€)"
-      ]
-     },
-     {
-      "theme": "Europe et international",
-      "mesures": [
-       "Soutien politique et militaire à l'Ukraine",
-       "Arrêt des importations de gaz, uranium et engrais russes",
-       "Budget européen porté à 2 % du PIB en 2035"
-      ]
-     }
-    ]
-   },
-   "bloc": "g",
-   "liens": {
-    "instagram": "https://www.instagram.com/marinetondelier/",
-    "x": "https://x.com/marinetondelier",
-    "site": "https://marinetondelier.fr/"
-   }
-  },
-  {
    "id": "villepin",
    "nom": "Dominique de Villepin",
    "parti": "La France humaniste",
@@ -1582,6 +1477,12 @@
   "et plusieurs autres candidatures moins connues"
  ],
  "retraits": [
+  {
+   "nom": "Marine Tondelier (Les Écologistes)",
+   "texte": "A retiré sa candidature le 13 décembre 2026, après l'approbation par 67 % des adhérents des Écologistes de l'accord de coalition avec LFI, et soutient Jean-Luc Mélenchon.",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+   "id": "tondelier"
+  },
   {
    "nom": "Karim Bouamrane (Parti socialiste)",
    "texte": "A retiré sa candidature le 3 décembre 2026 et soutient désormais Raphaël Glucksmann.",

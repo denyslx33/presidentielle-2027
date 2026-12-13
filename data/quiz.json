@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -33,13 +33,11 @@
    "pos": {
     "arthaud": 1,
     "glucksmann": 1,
-    "tondelier": 1,
     "roussel": 1
    },
    "src": {
     "arthaud": "SMIC à 2 200 € et indexation des salaires et pensions sur les prix",
     "glucksmann": "SMIC à 1 600 € net en deux ans",
-    "tondelier": "SMIC à 2 000 € brut dès 2027",
     "roussel": "Augmentation généralisée des salaires, à commencer par le SMIC"
    },
    "id": "q2",
@@ -121,11 +119,9 @@
    "theme": "Économie",
    "q": "Il faut rétablir un impôt sur la fortune.",
    "pos": {
-    "tondelier": 1,
     "villepin": 1
    },
    "src": {
-    "tondelier": "Rétablir l'impôt sur la grande fortune",
     "villepin": "Impôt sur le patrimoine des 1 % les plus aisés"
    },
    "id": "q6",
@@ -220,13 +216,11 @@
    "pos": {
     "glucksmann": 1,
     "melenchon": 1,
-    "tondelier": 1,
     "lepen": 1
    },
    "src": {
     "glucksmann": "Instaurer la proportionnelle",
     "melenchon": "Proportionnelle à l'Assemblée",
-    "tondelier": "Proportionnelle intégrale aux législatives",
     "lepen": "Référendum d'initiative citoyenne et proportionnelle"
    },
    "id": "q11",
@@ -263,7 +257,6 @@
     "retailleau": 1,
     "melenchon": -1,
     "arthaud": -1,
-    "tondelier": -1,
     "glucksmann": -1
    },
    "src": {
@@ -276,7 +269,6 @@
     "retailleau": "Hébergement d'urgence conditionné à la régularité du séjour",
     "melenchon": "Régularisation des travailleurs, étudiants et parents d'élèves sans papiers",
     "arthaud": "Régulariser les sans-papiers, liberté de circulation",
-    "tondelier": "Respect du droit d'asile, fin des refoulements illégaux",
     "glucksmann": "Abroger la loi immigration de 2024"
    },
    "id": "q13",
@@ -291,13 +283,11 @@
    "q": "Le droit du sol doit être maintenu.",
    "pos": {
     "melenchon": 1,
-    "tondelier": 1,
     "lepen": -1,
     "lisnard": -1
    },
    "src": {
     "melenchon": "Droit du sol intégral et naturalisation facilitée",
-    "tondelier": "Droit du sol sans condition",
     "lepen": "Supprimer le droit du sol",
     "lisnard": "Fin de l'automaticité du droit du sol"
    },
@@ -353,13 +343,11 @@
    "q": "Il faut légaliser ou dépénaliser le cannabis.",
    "pos": {
     "arthaud": 1,
-    "melenchon": 1,
-    "tondelier": 1
+    "melenchon": 1
    },
    "src": {
     "arthaud": "Dépénaliser le cannabis",
-    "melenchon": "Cannabis légalisé sous monopole d'État",
-    "tondelier": "Légaliser et encadrer le cannabis"
+    "melenchon": "Cannabis légalisé sous monopole d'État"
    },
    "id": "q17",
    "exp": "Légaliser, c'est autoriser et encadrer la vente. Dépénaliser, c'est ne plus punir l'usage par la prison ou une amende pénale, sans forcément autoriser la vente.",
@@ -477,7 +465,6 @@
    "pos": {
     "attal": 1,
     "glucksmann": 1,
-    "tondelier": 1,
     "philippe": 1,
     "villepin": -1,
     "zemmour": -1,
@@ -487,7 +474,6 @@
    "src": {
     "attal": "Référendum européen pour des « États-Unis d'Europe »",
     "glucksmann": "Vote à la majorité qualifiée au Conseil européen",
-    "tondelier": "Budget européen porté à 2 % du PIB en 2035",
     "philippe": "Achever le marché unique",
     "villepin": "Pause dans l'intégration européenne",
     "zemmour": "Remplacer la Commission par un secrétariat du Conseil",
@@ -506,14 +492,12 @@
    "q": "Il faut renforcer l'aide militaire à l'Ukraine.",
    "pos": {
     "glucksmann": 1,
-    "tondelier": 1,
     "dupont-aignan": -1,
     "lepen": -1,
     "riner": -1
    },
    "src": {
     "glucksmann": "Aide militaire renforcée à l'Ukraine",
-    "tondelier": "Soutien politique et militaire à l'Ukraine",
     "dupont-aignan": "Paix en Ukraine et partenariat avec la Russie",
     "lepen": "Pas d'engagement financier pour l'Ukraine au-delà de ceux déjà pris",
     "riner": "Cesser de donner à l'Ukraine « de l'argent que nous n'avons pas »"
@@ -540,22 +524,6 @@
     -1
    ],
    "exp": "Une entreprise peut aujourd'hui licencier pour motif économique, en respectant des règles et des indemnités. Interdire les licenciements l'en empêcherait, au moins quand elle fait des bénéfices."
-  },
-  {
-   "theme": "Économie",
-   "q": "Il faut encadrer les loyers partout en France.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "Encadrement des loyers généralisé"
-   },
-   "id": "q25",
-   "axe": [
-    "eco",
-    -1
-   ],
-   "exp": "L'encadrement des loyers fixe un plafond que le loyer ne peut pas dépasser. Il s'applique aujourd'hui dans certaines villes volontaires, comme Paris, Lille, Lyon ou Bordeaux."
   },
   {
    "theme": "Économie",
@@ -794,12 +762,10 @@
    "q": "L'État doit ouvrir des centres ou maisons de santé là où il manque des médecins.",
    "pos": {
     "zemmour": 1,
-    "tondelier": 1,
     "lisnard": 1
    },
    "src": {
     "zemmour": "1 000 médecins salariés par l'État pour les déserts médicaux",
-    "tondelier": "2 000 centres de santé d'ici 2030",
     "lisnard": "Une maison de santé par canton"
    },
    "id": "q41",
@@ -849,26 +815,12 @@
   },
   {
    "theme": "Social et santé",
-   "q": "Il faut interdire les PFAS et les perturbateurs endocriniens.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "Interdire PFAS et perturbateurs endocriniens"
-   },
-   "id": "q45",
-   "exp": "Les PFAS, appelés polluants éternels, sont des substances chimiques très résistantes présentes dans de nombreux produits, qui s'accumulent dans l'environnement. Les perturbateurs endocriniens sont des substances qui agissent sur les hormones."
-  },
-  {
-   "theme": "Social et santé",
    "q": "L'allocation adulte handicapé (AAH) doit être augmentée ou mieux calculée.",
    "pos": {
-    "lepen": 1,
-    "tondelier": 1
+    "lepen": 1
    },
    "src": {
-    "lepen": "AAH revalorisée et calculée sans les revenus du conjoint",
-    "tondelier": "AAH augmentée de 250 €"
+    "lepen": "AAH revalorisée et calculée sans les revenus du conjoint"
    },
    "id": "q46",
    "exp": "L'allocation aux adultes handicapés (AAH) est un revenu minimum versé aux personnes handicapées. Depuis octobre 2023, elle ne dépend plus des revenus du conjoint."
@@ -893,14 +845,12 @@
    "pos": {
     "attal": 1,
     "melenchon": 1,
-    "tondelier": 1,
     "glucksmann": 1,
     "philippe": 1
    },
    "src": {
     "attal": "Moins de 20 élèves par classe",
     "melenchon": "Moins de 19 élèves par classe en moyenne",
-    "tondelier": "19 élèves par classe en 2032, 12 en éducation prioritaire",
     "glucksmann": "Moins d'élèves par enseignant en primaire",
     "philippe": "Moins d'élèves par classe en maternelle et primaire"
    },
@@ -935,13 +885,11 @@
    "q": "Il faut supprimer ou refondre Parcoursup.",
    "pos": {
     "melenchon": 1,
-    "tondelier": 1,
     "glucksmann": 1,
     "retailleau": 1
    },
    "src": {
     "melenchon": "Fin de Parcoursup",
-    "tondelier": "Remplacer Parcoursup et MonMaster",
     "glucksmann": "Refonte de Parcoursup",
     "retailleau": "Supprimer Parcoursup"
    },
@@ -1171,33 +1119,15 @@
    "pos": {
     "melenchon": 1,
     "glucksmann": 1,
-    "tondelier": 1,
     "roussel": 1
    },
    "src": {
     "melenchon": "Rétablir la police de proximité, dissoudre BAC et BRAV-M",
     "glucksmann": "Police de proximité",
-    "tondelier": "Police nationale de proximité",
     "roussel": "60 000 policiers, gendarmes et douaniers de proximité contre le narcotrafic"
    },
    "id": "q64",
    "exp": "La police de proximité, créée en 1998, plaçait des policiers dans les quartiers pour le contact avec les habitants. Elle a été supprimée en 2003."
-  },
-  {
-   "theme": "Sécurité et justice",
-   "q": "Il faut mettre fin aux contrôles d'identité au hasard.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "Fin des contrôles d'identité aléatoires"
-   },
-   "id": "q65",
-   "axe": [
-    "soc",
-    -1
-   ],
-   "exp": "La police peut aujourd'hui contrôler l'identité d'une personne dans certains cas prévus par la loi, parfois sans soupçon précis. Ces contrôles sont critiqués quand ils visent toujours les mêmes personnes."
   },
   {
    "theme": "Sécurité et justice",
@@ -1214,18 +1144,6 @@
     1
    ],
    "exp": "Les policiers municipaux dépendent du maire. C'est aujourd'hui le maire qui décide s'ils portent une arme à feu."
-  },
-  {
-   "theme": "Sécurité et justice",
-   "q": "Il faut recruter des milliers de magistrats en plus.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "9 000 magistrats de plus en dix ans"
-   },
-   "id": "q67",
-   "exp": "La France compte environ 9 000 magistrats (juges et procureurs), moins que la moyenne européenne par habitant. Les délais de justice sont souvent longs."
   },
   {
    "theme": "Sécurité et justice",
@@ -1402,22 +1320,6 @@
   },
   {
    "theme": "Écologie et énergie",
-   "q": "La vitesse sur autoroute doit passer à 110 km/h.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "110 km/h sur autoroute"
-   },
-   "id": "q78",
-   "axe": [
-    "eco2",
-    -1
-   ],
-   "exp": "La vitesse maximale sur autoroute est de 130 km/h, et de 110 km/h par temps de pluie."
-  },
-  {
-   "theme": "Écologie et énergie",
    "q": "Les voitures thermiques doivent rester autorisées après 2035.",
    "pos": {
     "zemmour": 1
@@ -1461,22 +1363,6 @@
    },
    "id": "q81",
    "exp": "Les bus et tramways sont déjà gratuits dans une quarantaine de villes, comme Dunkerque ou Montpellier. Le reste est payé par les usagers et les collectivités."
-  },
-  {
-   "theme": "Écologie et énergie",
-   "q": "Il faut un moratoire sur les mégabassines.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "Moratoire sur les mégabassines"
-   },
-   "id": "q82",
-   "exp": "Les mégabassines sont de grandes réserves d'eau à ciel ouvert, remplies en hiver en pompant dans les nappes, pour irriguer les cultures en été. Leurs défenseurs y voient une sécurité pour les agriculteurs, leurs opposants un accaparement de l'eau.",
-   "axe": [
-    "eco2",
-    -1
-   ]
   },
   {
    "theme": "Écologie et énergie",
@@ -1560,11 +1446,9 @@
    "theme": "Écologie et énergie",
    "q": "Il faut investir massivement d'argent public dans l'écologie et le climat.",
    "pos": {
-    "tondelier": 1,
     "glucksmann": 1
    },
    "src": {
-    "tondelier": "7 Md€ par an pour l'adaptation au changement climatique",
     "glucksmann": "200 Md€ d'investissement public pour l'écologie sur le quinquennat"
    },
    "id": "q88",
@@ -1730,14 +1614,12 @@
     "dupont-aignan": 1,
     "attal": -1,
     "glucksmann": -1,
-    "tondelier": -1,
     "melenchon": -1
    },
    "src": {
     "dupont-aignan": "Sortie de l'Union européenne",
     "attal": "Référendum européen pour des « États-Unis d'Europe »",
     "glucksmann": "Vote à la majorité qualifiée au Conseil européen",
-    "tondelier": "Budget européen porté à 2 % du PIB en 2035",
     "melenchon": "Pas de sortie de l'Union européenne"
    },
    "id": "q100",
@@ -1860,18 +1742,6 @@
   },
   {
    "theme": "Europe et international",
-   "q": "Il faut arrêter d'importer du gaz, de l'uranium et des engrais russes.",
-   "pos": {
-    "tondelier": 1
-   },
-   "src": {
-    "tondelier": "Arrêt des importations de gaz, uranium et engrais russes"
-   },
-   "id": "q108",
-   "exp": "Depuis la guerre en Ukraine, l'Europe a réduit ses achats d'énergie russe, mais elle importe encore du gaz liquéfié, de l'uranium et des engrais russes."
-  },
-  {
-   "theme": "Europe et international",
    "q": "Il faut harmoniser l'impôt sur les sociétés avec l'Allemagne.",
    "pos": {
     "villepin": 1
@@ -1896,7 +1766,6 @@
     "philippe": 1,
     "polony": 1,
     "retailleau": 1,
-    "tondelier": 1,
     "glucksmann": 1,
     "villepin": 1,
     "attal": 1,
@@ -1908,7 +1777,6 @@
     "philippe": "+20 % de salaire pour les enseignants",
     "polony": "+20 à 30 % pour les enseignants",
     "retailleau": "+135 € nets en début de carrière, jusqu'à +300 € en milieu",
-    "tondelier": "+15 % pour les enseignants en 5 ans",
     "glucksmann": "Hausse planifiée des salaires enseignants sur 5 ans",
     "villepin": "Au moins +10 % pour les personnels scolaires",
     "attal": "Mieux payer les enseignants",
@@ -2018,13 +1886,11 @@
    "q": "La France doit verser moins d'argent au budget de l'Union européenne.",
    "pos": {
     "lepen": 1,
-    "zemmour": 1,
-    "tondelier": -1
+    "zemmour": 1
    },
    "src": {
     "lepen": "Baisser la contribution française à l'UE",
-    "zemmour": "Baisser de 20 % la contribution française au budget de l'UE",
-    "tondelier": "Budget européen porté à 2 % du PIB en 2035"
+    "zemmour": "Baisser de 20 % la contribution française au budget de l'UE"
    },
    "exp": "Chaque pays verse une contribution au budget de l'Union européenne. La France donne plus qu'elle ne reçoit, de l'ordre de 10 milliards d'euros par an de différence.",
    "axe": [
@@ -2038,19 +1904,14 @@
    "q": "Les médecins doivent avoir des obligations, comme des gardes ou des jours dans les zones qui en manquent.",
    "pos": {
     "philippe": 1,
-    "zemmour": 1,
-    "tondelier": 1
+    "zemmour": 1
    },
    "src": {
     "philippe": "« Obligation de solidarité » pour les médecins",
-    "zemmour": "Rétablir la garde obligatoire des médecins",
-    "tondelier": "Réguler l'installation des médecins dans les zones déjà bien dotées"
+    "zemmour": "Rétablir la garde obligatoire des médecins"
    },
    "exp": "Les médecins libéraux choisissent librement où ils s'installent et ne sont plus obligés de participer aux gardes depuis 2002. Certaines régions manquent fortement de médecins.",
-   "id": "q118",
-   "srcu": {
-    "tondelier": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
-   }
+   "id": "q118"
   },
   {
    "theme": "Sécurité et justice",
