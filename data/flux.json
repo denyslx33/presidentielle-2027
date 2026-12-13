@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T09:00:31Z",
+"d": "2026-12-13T09:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T09:00:31Z",
+"d": "2026-12-13T09:15:29Z",
 "qui": [
 "lisnard"
 ]
@@ -23,16 +23,16 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T09:00:31Z",
+"d": "2026-12-13T09:15:29Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : les militants écologistes appelés à se prononcer sur l’alliance avec LFI, suivez le résultat du vote",
+"t": "DIRECT. Présidentielle 2027 : les militants écologistes valident l’accord de coalition signé avec LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T09:00:31Z",
+"d": "2026-12-13T09:15:29Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -42,9 +42,19 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:00:22Z",
+"d": "2026-12-13T09:15:19Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Les Ecologistes approuvent l’accord de coalition avec les insoumis",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T09:08:12Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -72,16 +82,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-tiendra-un-meeting-en-martinique-ce-dimanche_VN-202612130168.html",
 "d": "2026-12-13T08:53:58Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : le résultat sur l’accord entre Les Ecologistes et les insoumis bientôt dévoilé",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T08:53:25Z",
-"qui": [],
-"camp": [
 "melenchon"
 ]
 },
@@ -1858,18 +1858,18 @@
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 8,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T09:00:31Z"
+"maj": "2026-12-13T09:15:29Z"
 }
