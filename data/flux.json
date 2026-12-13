@@ -5,9 +5,19 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T02:14:27Z",
+"d": "2026-12-13T02:27:51Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027 : Tondelier veut des « mots très forts » de Mélenchon contre l’antisémitisme",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269639-20261213-presidentielle-2027-tondelier-veut-mots-tres-forts-melenchon-contre-antisemitisme?at_medium=display&at_campaign=149",
+"d": "2026-12-13T02:27:22Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -1853,16 +1863,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT, budget 2027 : « Non, le gouvernement ne négocie pas avec le RN », défend le porte-parole Mathieu Lefèvre, alors que Sébastien Lecornu devrait échapper à la censure ce matin",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html",
-"d": "2026-12-11T04:36:42Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1879,5 +1879,5 @@
 "LCP": 31,
 "RFI": 6
 },
-"maj": "2026-12-13T02:15:34Z"
+"maj": "2026-12-13T02:30:34Z"
 }
