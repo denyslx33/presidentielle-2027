@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T09:30:28Z",
+"d": "2026-12-13T09:45:34Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T09:30:28Z",
+"d": "2026-12-13T09:45:34Z",
 "qui": [
 "lisnard"
 ]
@@ -23,19 +23,40 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T09:30:28Z",
+"d": "2026-12-13T09:45:34Z",
 "qui": [
 "lisnard"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : les militants écologistes valident l’accord de coalition signé avec LFI",
+"t": "DIRECT. Présidentielle 2027 : « Les Écologistes ne disparaissent pas de cette campagne », déclare Marine Tondelier après l’accord avec LFI",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T09:30:28Z",
+"d": "2026-12-13T09:45:34Z",
+"qui": [
+"tondelier"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : l’accord entre la France insoumise et les Écologistes est largement validé, avec une forte participation des Verts",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-laccord-entre-la-france-insoumise-et-les-ecologistes-est-largement-valide-avec-une-forte-participation-des-verts-2d899690-f6c9-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-13T09:42:38Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T09:41:19Z",
+"qui": [
+"polony"
 ]
 },
 {
@@ -57,15 +78,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:25:56Z",
-"qui": [
-"polony"
-]
-},
-{
 "t": "Accord entre les Écologistes et LFI: \"Je quitte la course à l'Élysée\", déclare Marine Tondelier, secrétaire nationale Les Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-je-quitte-la-course-a-l-elysee-declare-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130180.html",
@@ -75,16 +87,6 @@
 ],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T09:24:06Z",
-"qui": [
-"melenchon",
-"tondelier"
 ]
 },
 {
@@ -165,6 +167,15 @@
 ]
 },
 {
+"t": "DIRECT. Pour ou contre un ralliement à Jean-Luc Mélenchon en 2027? Le résultat du vote des écologistes imminent",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T08:50:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -223,6 +234,15 @@
 "d": "2026-12-13T07:51:50Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Les écologistes se rallient à Mélenchon après le vote de leurs adhérents...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
+"d": "2026-12-13T07:47:34Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1847,24 +1867,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle : Hollande ne soutient toujours pas Glucksmann, bien au contraire",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-hollande-ne-soutient-toujours-pas-glucksmann-bien-au-contraire-20261211_Q6K2TKFODFAMHMLFSYMA3DIJBQ/",
-"d": "2026-12-11T10:57:29Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "«L’Heure de vérité» : David Lisnard cartonne à la télé dans l’indifférence feinte de ses rivaux de droite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/david-lisnard-cartonne-a-la-tele-dans-lindifference-feinte-de-ses-rivaux-de-droite-20261211_3UBMHTXO25CKDFMUDP3B4VSKGI/",
-"d": "2026-12-11T10:47:53Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1874,12 +1876,12 @@
 "Le Figaro": 9,
 "Le Parisien": 51,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 24,
 "France 24": 8,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T09:30:28Z"
+"maj": "2026-12-13T09:45:34Z"
 }
