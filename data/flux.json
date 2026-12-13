@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T10:45:29Z",
+"d": "2026-12-13T11:00:04Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T10:45:29Z",
+"d": "2026-12-13T11:00:04Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T10:45:29Z",
+"d": "2026-12-13T11:00:04Z",
 "qui": [
 "lisnard"
 ]
@@ -32,16 +32,7 @@
 "t": "DIRECT. Présidentielle 2027 : LFI « salue le choix historique » des Écologistes de rejoindre Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T10:45:29Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T10:42:42Z",
+"d": "2026-12-13T11:00:04Z",
 "qui": [
 "melenchon"
 ]
@@ -50,10 +41,29 @@
 "t": "DIRECT. Présidentielle: Marine Tondelier confirme \"quitter la course à l'Élysée\" après que les militants écologistes ont voté pour un ralliement à Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T10:41:45Z",
+"d": "2026-12-13T10:58:03Z",
 "qui": [
 "melenchon",
 "tondelier"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+"d": "2026-12-13T10:53:46Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Coalition avec LFI: \"À chaque fois qu'il y aura un écart de LFI, nous le dénoncerons\", assure la porte-parole des Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-avec-lfi-a-chaque-fois-qu-il-y-aura-un-ecart-de-lfi-nous-le-denoncerons-assure-la-porte-parole-des-ecologistes_VN-202612130204.html",
+"d": "2026-12-13T10:49:39Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -63,6 +73,16 @@
 "d": "2026-12-13T10:23:51Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
+"d": "2026-12-13T10:21:14Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -93,7 +113,7 @@
 ]
 },
 {
-"t": "Présidentielle : les Écologistes se rallient à Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : les Écologistes se rallient à Jean-Luc Mélenchon",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
 "d": "2026-12-13T09:57:41Z",
@@ -1848,26 +1868,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-patron-du-credit-mutuel-critique-la-proposition-de-marine-le-pen-sur-les-frais-bancaires-abusifs-11-12-2026-LX5627MP6JA6ZGXDUBXMTDWSSA.php",
 "d": "2026-12-11T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : avant le vote de l’accord avec LFI, les révélations de Mediapart mettent des Écologistes dans l’embarras",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avant-le-vote-de-laccord-avec-lfi-les-revelations-de-mediapart-mettent-les-ecologistes-dans-lembarras-11-12-2026-JCFBJOBMOJBWHGYQ7P3RZFOXDA.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : le torchon continue de brûler entre LFI et BFMTV, les Insoumis ne veulent plus répondre aux sollicitations de la chaîne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-torchon-continue-de-bruler-entre-lfi-et-bfmtv-les-insoumis-ne-veulent-plus-repondre-aux-sollicitations-de-la-chaine-11-12-2026-CVEYDY3J7RHYPIKNES5J47V6ZY.php",
-"d": "2026-12-11T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1875,14 +1875,14 @@
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 25,
-"France 24": 8,
+"BFMTV": 26,
+"France 24": "erreur: HTTPError",
 "La Croix": 25,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T10:45:29Z"
+"maj": "2026-12-13T11:00:04Z"
 }
