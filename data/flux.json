@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: depuis la Martinique, Jean-Luc Mélenchon salue la décision du ralliement des Écologistes à LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T22:33:15Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Premier meeting de David Lisnard: \"Sur le contrat unique, il n'a rien inventé\", explique Cyrielle Chatelain, présidente du groupe Écologiste et Social à l'Assemblée nationale",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-sur-le-contrat-unique-il-n-a-rien-invente-explique-cyrielle-chatelain-presidente-du-groupe-ecologiste-et-social-a-l-assemblee-nationale_VN-202612130468.html",
+"d": "2026-12-13T22:31:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Premier meeting de David Lisnard: \"Tout ça est quand même très flou\", observe Prisca Thévenot, soutien de Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-ca-est-quand-meme-tres-flou-observe-prisca-thevenot-soutien-de-gabriel-attal_VN-202612130467.html",
+"d": "2026-12-13T22:29:02Z",
+"qui": [
+"attal",
+"lisnard"
+]
+},
+{
+"t": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T22:25:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Premier meeting de David Lisnard: \"Il ne faut pas croire qu'il est le candidat antisystème, ça, c'est une vaste plaisanterie\", observe Henri Guaino, ancien conseiller spécial de Nicolas Sarkozy",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-ne-faut-pas-croire-qu-il-est-le-candidat-antisysteme-ca-c-est-une-vaste-plaisanterie-observe-henri-guaino-ancien-conseiller-special-de-nicolas-sarkozy_VN-202612130461.html",
@@ -82,15 +119,6 @@
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
 "d": "2026-12-13T20:37:04Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T19:47:27Z",
 "qui": [
 "lisnard"
 ]
@@ -205,15 +233,6 @@
 "d": "2026-12-13T18:30:00Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: invité du Grand Oral, Yannick Jadot voit dans David Lisnard \"un mélange de Javier Milei\" et \"de Donald Trump\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T18:21:10Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1840,22 +1859,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Dans les coulisses du meeting de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-dans-les-coulisses-du-meeting-de-raphael-glucksmann_VN-202612120189.html",
-"d": "2026-12-12T10:07:53Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : combien gagne un président de la République française ? Ouest-France vous répond",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-combien-gagne-un-president-de-la-republique-francaise-ouest-france-vous-repond-1e8565f8-f227-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T10:00:16Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1872,5 +1875,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T22:00:34Z"
+"maj": "2026-12-13T22:45:29Z"
 }
