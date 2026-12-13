@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T06:04:46Z",
+"d": "2026-12-13T06:15:33Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,16 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T06:04:46Z",
+"d": "2026-12-13T06:15:33Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
+"d": "2026-12-13T06:15:33Z",
 "qui": [
 "lisnard"
 ]
@@ -23,9 +32,27 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T06:01:48Z",
+"d": "2026-12-13T06:13:30Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027: 10.000 personnes attendues à Lyon pour le lancement de la campagne de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-10-000-personnes-attendues-a-lyon-pour-le-lancement-de-la-campagne-de-david-lisnard_VN-202612130096.html",
+"d": "2026-12-13T06:03:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T06:02:42Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -1835,42 +1862,14 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Marine Le Pen n'est pas traitée comme une justiciable comme les autres\", estime Jean-Philippe Tanguy, député Rassemblement national, alors que son pourvoi en cassation doit être examiné le 4 mars prochain",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-marine-le-pen-n-est-pas-traitee-comme-une-justiciable-comme-les-autres-estime-jean-philippe-tanguy-depute-rassemblement-national-alors-que-son-pourvoi-en-cassation-doit-etre-examine-le-4-mars-prochain_VN-202612110270.html",
-"d": "2026-12-11T07:44:48Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Longtemps repoussoir, le Rassemblement national est-il devenu le parti favori des retraités ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269128-20261211-presidentielle-2027-longtemps-repoussoir-rassemblement-national-devenu-parti-favori-retraites?at_medium=display&at_campaign=149",
-"d": "2026-12-11T07:30:10Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "EDITO. Marine Le Pen va-t-elle reconnaître sa culpabilité pour être sûre de pouvoir se présenter à la présidentielle ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-marine-le-pen-va-t-elle-reconnaitre-sa-culpabilite-etre-sure-de-pouvoir-se-presenter-a-la-presidentielle_8302227.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-11T07:10:02Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 11,
+"franceinfo": 12,
 "Libération": 23,
 "Le Figaro": 7,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 2,
 "BFMTV": 19,
@@ -1879,5 +1878,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T06:04:46Z"
+"maj": "2026-12-13T06:15:33Z"
 }
