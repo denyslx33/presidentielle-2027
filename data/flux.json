@@ -2,6 +2,45 @@
 "v": 4,
 "items": [
 {
+"t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
+"d": "2026-12-13T05:45:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard, le trouble-fête",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
+"d": "2026-12-13T05:45:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T05:42:46Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: David Lisnard attendu à Lyon pour son premier meeting, le résultat du vote des Écologistes sur l'accord avec LFI attendu dans la matinée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
+"d": "2026-12-13T05:40:50Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : réseaux sociaux qui s’emballent, attaque de rivaux… Après l’euphorie du début, le plus dur commence pour David Lisnard",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -11,21 +50,22 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T05:24:20Z",
-"qui": [
-"polony"
-]
-},
-{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-13T05:21:39Z",
+"d": "2026-12-13T05:29:54Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle: Marine Tondelier estime que Jean-Luc Mélenchon \"ne pourra pas s'exonérer\" de \"mots très forts\" sur l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-marine-tondelier-estime-que-jean-luc-melenchon-ne-pourra-pas-s-exonerer-de-mots-tres-forts-sur-l-antisemitisme_AD-202612130075.html",
+"d": "2026-12-13T05:29:54Z",
+"qui": [
+"melenchon",
+"tondelier"
 ]
 },
 {
@@ -83,18 +123,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: David Lisnard attendu à Lyon pour son premier meeting, le résultat du vote des Écologistes sur l'accord avec LFI attendu dans la matinée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
-"d": "2026-12-13T05:10:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des Ecologistes bientôt dévoilé",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html",
@@ -107,7 +135,7 @@
 "t": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
-"d": "2026-12-13T04:00:21Z",
+"d": "2026-12-13T04:00:09Z",
 "qui": [
 "lisnard"
 ]
@@ -1839,34 +1867,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "L'examen du pourvoi en cassation de Marine Le Pen \"devrait se tenir\" le 4 mars prochain",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain_VN-202612110168.html",
-"d": "2026-12-11T06:29:21Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Le RN va encore s'abstenir de censurer Lecornu, « la perspective d'une crise financière écartée »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
-"d": "2026-12-11T06:09:59Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
-"d": "2026-12-11T06:05:12Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1877,11 +1877,11 @@
 "Le Parisien": 50,
 "20 Minutes": 9,
 "Ouest-France": 1,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 24,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T05:30:30Z"
+"maj": "2026-12-13T05:45:34Z"
 }
