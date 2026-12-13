@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-13T17:46:00Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -129,16 +139,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T17:07:46Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -1864,5 +1864,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T17:45:35Z"
+"maj": "2026-12-13T17:49:40Z"
 }
