@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : Marine Le Pen improvise un meeting à Mayotte, tandis que David Lisnard s’apprête à faire son premier grand discours à Lyon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
+"d": "2026-12-13T13:39:38Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "En déplacement à Mayotte, Marine Le Pen promet \"d'organiser un grand référendum constitutionnel sur l'immigration\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-promet-d-organiser-un-grand-referendum-constitutionnel-sur-l-immigration_VN-202612130258.html",
+"d": "2026-12-13T13:31:17Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est un «malentendu»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
@@ -217,11 +236,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Les Écologistes se rallient à Jean-Luc Mélenchon",
+"t": "Présidentielle 2027 : Les Écologistes approuvent la coalition avec La France Insoumise",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
 "d": "2026-12-13T09:57:41Z",
-"qui": [
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -1837,24 +1857,6 @@
 "melenchon",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, entre libéralisme décomplexé et prudence",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-david-lisnard-entre-liberalisme-decomplexe-et-prudence-20261211",
-"d": "2026-12-11T15:41:49Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Affaire des assistants parlementaires européens du Front national : quelles suites pour Marine Le Pen maintenant que le calendrier judiciaire est précisé ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/11/affaire-des-assistants-parlementaires-europeens-du-front-national-quelles-suites-pour-marine-le-pen-maintenant-que-le-calendrier-judiciaire-est-precise_6820718_3224.html",
-"d": "2026-12-11T15:30:01Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1871,5 +1873,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-13T13:27:35Z"
+"maj": "2026-12-13T13:45:29Z"
 }
