@@ -5,7 +5,7 @@
 "t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T06:15:33Z",
+"d": "2026-12-13T06:30:29Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "David Lisnard, le trouble-fête",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T06:15:33Z",
+"d": "2026-12-13T06:30:29Z",
 "qui": [
 "lisnard"
 ]
@@ -23,7 +23,7 @@
 "t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T06:15:33Z",
+"d": "2026-12-13T06:30:29Z",
 "qui": [
 "lisnard"
 ]
@@ -32,9 +32,27 @@
 "t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T06:13:30Z",
+"d": "2026-12-13T06:28:32Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
+"d": "2026-12-13T06:23:31Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Nouvelle-Calédonie: les indépendantistes du FLNKS confirment soutenir Jean-Luc Mélenchon pour la présidentielle",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261213-nouvelle-cal%C3%A9donie-les-ind%C3%A9pendantistes-du-flnks-confirment-soutenir-jean-luc-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle",
+"d": "2026-12-13T06:15:51Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -70,6 +88,16 @@
 "qui": []
 },
 {
+"t": "«Vous êtes des apprentis résistants» : nous avons suivi la formation en ligne de Thomas Guénolé pour lutter contre le RN «en cas de victoire» en 2027",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/vous-etes-des-apprentis-resistants-nous-avons-suivi-la-formation-en-ligne-de-thomas-guenole-pour-lutter-contre-le-rn-en-cas-de-victoire-en-2027-20261213",
+"d": "2026-12-13T06:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "L'ÉDITO POLITIQUE - Présidentielle 2027: David Lisnard attendu à Lyon pour son premier grand meeting de campagne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-grand-meeting-de-campagne_VN-202612130089.html",
@@ -79,15 +107,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: David Lisnard attendu à Lyon pour son premier meeting, le résultat du vote des Écologistes sur l'accord avec LFI attendu dans la matinée",
+"t": "DIRECT. Présidentielle 2027: Marine Le Pen poursuit son déplacement à Mayotte",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
 "d": "2026-12-13T05:40:50Z",
 "qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
+"lepen"
 ]
 },
 {
@@ -428,15 +453,6 @@
 "d": "2026-12-12T18:24:50Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
-"d": "2026-12-12T18:15:23Z",
-"qui": [
-"polony"
 ]
 },
 {
@@ -1841,34 +1857,13 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
-"d": "2026-12-11T07:52:43Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Il y a une continuité\" du \"macronisme\": Jean-Philippe Tanguy, député Rassemblement national, réagit à la campagne de David Lisnard, candidat Nouvelle Énergie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-il-y-a-une-continuite-du-macronisme-jean-philippe-tanguy-depute-rassemblement-national-reagit-a-la-campagne-de-david-lisnard-candidat-nouvelle-energie_VN-202612110276.html",
-"d": "2026-12-11T07:47:35Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 12,
 "Libération": 23,
-"Le Figaro": 7,
+"Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 2,
@@ -1878,5 +1873,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T06:15:33Z"
+"maj": "2026-12-13T06:30:29Z"
 }
