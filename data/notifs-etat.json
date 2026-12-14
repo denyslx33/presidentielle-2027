@@ -73,16 +73,26 @@
 "fav": {
 "lepen": {
 "d": "2026-12-14",
-"n": 1,
-"t": "2026-12-14T08:01+01:00",
+"n": 2,
+"t": "2026-12-14T11:10+01:00",
 "w": [
-[]
+[],
+[
+"cauchemar",
+"echappe",
+"entre",
+"espere",
+"maire",
+"meaux",
+"notre",
+"second"
+]
 ]
 },
 "lisnard": {
 "d": "2026-12-14",
-"n": 1,
-"t": "2026-12-14T08:01+01:00",
+"n": 2,
+"t": "2026-12-14T11:10+01:00",
 "w": [
 [
 "croire",
@@ -90,13 +100,19 @@
 "droite",
 "encore",
 "rassemble"
+],
+[
+"contrat",
+"remplacer",
+"travail",
+"unique"
 ]
 ]
 },
 "melenchon": {
 "d": "2026-12-14",
-"n": 1,
-"t": "2026-12-14T08:01+01:00",
+"n": 2,
+"t": "2026-12-14T11:10+01:00",
 "w": [
 [
 "charge",
@@ -104,6 +120,11 @@
 "martinique",
 "meeting",
 "rival"
+],
+[
+"ecologistes",
+"election",
+"rallient"
 ]
 ]
 },
