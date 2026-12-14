@@ -5,10 +5,17 @@
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T10:30:29Z",
+"d": "2026-12-14T10:45:30Z",
 "qui": [
 "villepin"
 ]
+},
+{
+"t": "Présidentielle 2027 : motion de censure rejetée ; Bayrou espère de « nouveaux candidats » au centre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T10:32:11Z",
+"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -26,16 +33,6 @@
 "d": "2026-12-14T10:05:54Z",
 "qui": [],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Bayrou espère un candidat au centre ; Mélenchon met « 0 sur 20 » à Lisnard",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T09:58:31Z",
-"qui": [
-"lisnard",
 "melenchon"
 ]
 },
@@ -470,7 +467,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Pas fan de Lisnard, Bayrou espère voir surgir un nouveau candidat au centre...",
+"t": "EN DIRECT Présidentielle 2027 :  Lisnard en prend pour son grade, Lecornu dénonce un « bal des faux-culs » sur le budget...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
@@ -724,7 +721,7 @@
 ]
 },
 {
-"t": "À Mayotte, Marine Le Pen multiplie les promesses et met un coup de pression à Macron",
+"t": "À Mayotte, Marine Le Pen multiplie les promesses et met un coup de pression à Emmanuel Macron",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-%C3%A0-mayotte-marine-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-%C3%A0-macron",
 "d": "2026-12-13T18:47:40Z",
@@ -1851,18 +1848,18 @@
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 12,
 "Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 13,
 "France 24": 12,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T10:30:29Z"
+"maj": "2026-12-14T10:45:30Z"
 }
