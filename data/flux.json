@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html",
+"d": "2026-12-14T21:20:22Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T21:18:22Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
 "t": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
@@ -27,6 +46,15 @@
 "qui": [
 "melenchon",
 "roussel"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T21:11:56Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -144,15 +172,6 @@
 "qui": [
 "lepen",
 "roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T20:16:39Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -443,15 +462,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T14:12:51Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
@@ -709,17 +719,6 @@
 "d": "2026-12-14T11:16:36Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "\"L'heure est venue de rendre des comptes\": la députée LFI Clémence Guetté défend la nouvelle motion de censure déposée par LFI, les Écologistes et les communistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-heure-est-venue-de-rendre-des-comptes-la-deputee-lfi-clemence-guette-defend-la-nouvelle-motion-de-censure-deposee-par-lfi-les-ecologistes-et-les-communistes_VN-202612140430.html",
-"d": "2026-12-14T11:14:54Z",
-"qui": [],
-"camp": [
-"melenchon",
-"roussel"
 ]
 },
 {
@@ -1857,11 +1856,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 26,
 "France 24": 14,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T21:39:35Z"
+"maj": "2026-12-14T21:45:29Z"
 }
