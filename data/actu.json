@@ -1,6 +1,97 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "items": [
+  {
+   "date": "2026-12-14",
+   "qui": [],
+   "texte": "Le ministre de l'Intérieur, Laurent Nuñez, reçoit les formations politiques mardi 15 décembre pour une consultation sur les dates du scrutin.",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-laurent-nunez-recoit-les-partis-ce-mardi-pour-reparler-des-dates-du"
+  },
+  {
+   "date": "2026-12-14",
+   "qui": [
+    "lisnard",
+    "villepin"
+   ],
+   "texte": "Dominique de Villepin estime que le programme de David Lisnard « ne tient absolument pas le choc ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php"
+  },
+  {
+   "date": "2026-12-14",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "François Bayrou répond à David Lisnard : « On ne peut pas confier au privé la Sécurité sociale ou l'Éducation nationale ».",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/"
+  },
+  {
+   "date": "2026-12-14",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Après Mayotte, Marine Le Pen poursuit son déplacement dans l'océan Indien à La Réunion.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-la-reunion-le-rn-veut-croire-a-un-cyclone-marine_6821530_823448.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon",
+    "lisnard"
+   ],
+   "texte": "En meeting en Martinique, Jean-Luc Mélenchon attribue « 0 sur 20 » à David Lisnard, qu'il accuse d'avoir « décidé de tout détruire autour de lui ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html",
+   "parti": "Les Écologistes"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Yannick Jadot, soutien de Raphaël Glucksmann, dénonce « une forme de naufrage politique, moral » de Marine Tondelier après le ralliement des Écologistes à La France insoumise.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-yannick-jadot-denonce-une-forme-de-naufrage-politique-moral-de-marine-tondelier-apres-le-ralliement-des-ecologistes-a-lfi_AV-202612130417.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Au meeting de Lyon, l'ancien ministre Guillaume Kasbarian explique son ralliement à David Lisnard.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-celui-qui-incarne-le-mieux-ce-desir-de-liberte-et-d-ordre-l-ancien-ministre-guillaume-kasbarian-explique-les-raisons-de-son-ralliement-a-david-lisnard_VN-202612130295.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard dit vouloir nommer « un gouvernement commando » pour les 200 premiers jours du quinquennat et faire du renouveau civique une grande cause nationale.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-faut-prendre-acte-de-la-faillite-de-l-etat-providence-lance-david-lisnard-candidat-nouvelle-energie-qui-assure-qu-il-nommera-un-gouvernement-commando-pour-les-200-premiers-jours-du-quinquennat_VN-202612130330.html"
+  },
+  {
+   "date": "2026-12-13",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "À Mayotte, Marine Le Pen promet « une tolérance zéro face aux violences » si le Rassemblement national arrive au pouvoir.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-mayotte-si-le-rassemblement-national-arrivait-au-pouvoir-en-2027-marine-le-pen-promet-une-tolerance-zero-face-aux-violences_VN-202612130271.html"
+  },
   {
    "date": "2026-12-13",
    "qui": [
@@ -467,108 +558,6 @@
    "texte": "Dans « L'Heure de vérité » sur France 2, David Lisnard défend la mise en concurrence de la Sécurité sociale.",
    "source": "franceinfo",
    "url": "https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-thomas-porcher-dans-l-heure-de-verite-la-securite-sociale-mise-en-concurrence_8323794.html"
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Teddy Riner assure que sa « priorité » est « de protéger la paix », après les propos de Vladimir Poutine sur la guerre en Ukraine.",
-   "source": "franceinfo",
-   "url": "https://franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html"
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-robert-menard-dit-navoir-aucune-nouvelle-de-teddy-riner-quil-a-invite-en-ukraine-apres-ses-propos-polemiques-10-12-2026-ZGIBNXFWJFHMZGHWWIOURZK4NI.php",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Invité de «l’Heure de vérité», David Lisnard attendu au tournant par le camp Philippe",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/invite-de-lheure-de-verite-david-lisnard-attendu-au-tournant-par-le-camp-philippe-20261210_SELIXSXBGVDI7PJWFMIKSKHAZ4/",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Budget 2027 : Le RN de Marine Le Pen ne votera pas la censure vendredi, offrant un sursis à Lecornu",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4269032-20261210-budget-2027-rn-marine-pen-votera-censure-vendredi-offrant-sursis-lecornu?at_medium=display&at_campaign=149",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "tondelier"
-   ],
-   "texte": "Les adhérents des Écologistes votent du 10 au 13 décembre sur l'accord de coalition avec La France insoumise.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-debut-de-trois-jours-de-votes-pour-les-ecologistes-appeles-a-se-prononcer-sur-l-accord-de-coalition-avec-lfi_AD-202612100140.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe se rend en Allemagne, où il doit rencontrer le chancelier Friedrich Merz.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-en-deplacement-en-allemagne-et-va-rencontrer-le-chancelier-merz_AD-202612100247.html"
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "melenchon",
-    "lepen"
-   ],
-   "texte": "Jean-Luc Mélenchon et Marine Le Pen sont en déplacement dans les Outre-mer.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-jean-luc-melenchon-et-marine-le-pen-en-deplacement-dans-les-outre-mer-edouard-philippe-en-allemagne_LN-202612100160.html"
-  },
-  {
-   "date": "2026-12-10",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Invité de « L'Heure de vérité » sur France 2, David Lisnard se prononce pour la déchéance de nationalité des délinquants récemment naturalisés.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html"
   }
  ]
 }
