@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard, lors de son grand meeting en Martinique",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-melenchon-adresse-un-0-20-a-lisnard-lors-de-son-grand-meeting-en-martinique-35ee2186-f744-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T01:25:57Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon en Martinique, David Lisnard à Lyon… Retrouvez les dernières informations de la campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-jean-luc-melenchon-en-martinique-david-lisnard-a-lyon-retrouvez-les-dernieres-informations-de-la-campagne_6821351_823448.html",
+"d": "2026-12-14T01:20:40Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle: depuis la Martinique, Jean-Luc Mélenchon salue la décision du ralliement des Écologistes à LFI",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html",
@@ -1845,22 +1865,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : candidat écolo ou pas, les ONG continuent de défendre l’environnement",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-candidat-ecolo-ou-pas-les-ong-continuent-de-defendre-l-environnement-20261211",
-"d": "2026-12-12T10:15:46Z",
-"qui": []
-},
-{
-"t": "Marine Le Pen à Mayotte pour relancer le thème de l’immigration",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/12/marine-le-pen-a-mayotte-pour-relancer-le-theme-de-l-immigration_6821153_823448.html",
-"d": "2026-12-12T10:11:12Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1870,12 +1874,12 @@
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 26,
 "France 24": 10,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T00:45:32Z"
+"maj": "2026-12-14T01:30:30Z"
 }
