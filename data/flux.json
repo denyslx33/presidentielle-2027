@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Alliance avec LFI: \"Marine Tondelier a enterré l'âme des écologistes\", estime Karim Bouamrane, maire PS de Saint-Ouen, soutien de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alliance-avec-lfi-marine-tondelier-a-enterre-l-ame-des-ecologistes-estime-karim-bouamrane-maire-ps-de-saint-ouen-soutien-de-raphael-glucksmann_VN-202612140824.html",
+"d": "2026-12-14T20:00:56Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T20:00:46Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "David Lisnard, le trouble-fête ?",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
@@ -16,15 +37,6 @@
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
 "d": "2026-12-14T19:42:29Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T19:37:37Z",
-"qui": [
-"attal"
-]
 },
 {
 "t": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
@@ -1825,15 +1837,6 @@
 "lisnard",
 "retailleau"
 ]
-},
-{
-"t": "« Il nous asphyxie » : David Lisnard, le dynamiteur de la campagne présidentielle",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/il-nous-asphyxie-david-lisnard-le-dynamiteur-de-la-campagne-presidentielle-13-12-2026-ZZ7ZVFCNVNHYJGQEDVZKWLT3HM.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1844,11 +1847,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 14,
+"BFMTV": 20,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T20:00:30Z"
+"maj": "2026-12-14T20:15:29Z"
 }
