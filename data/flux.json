@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle en France: «Il y a un peu tromperie sur la marchandise avec Lisnard», estime le député RN Philippe Ballard",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261214-pr%C3%A9sidentielle-en-france-il-y-a-un-peu-tromperie-sur-la-marchandise-avec-lisnard-estime-le-d%C3%A9put%C3%A9-rn-philippe-ballard",
+"d": "2026-12-14T16:10:04Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Mélenchon réplique à Tondelier ; motions de censure rejetées",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T16:08:58Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : bras de fer entre les candidats en Outre-mer",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-bras-de-fer-entre-les-candidats-en-outre-mer",
@@ -59,15 +80,6 @@
 "d": "2026-12-14T14:51:28Z",
 "qui": [
 "philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T14:38:04Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1822,15 +1834,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:51:05Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1845,7 +1848,7 @@
 "France 24": 14,
 "La Croix": 26,
 "LCP": 33,
-"RFI": 8
+"RFI": 9
 },
-"maj": "2026-12-14T16:06:59Z"
+"maj": "2026-12-14T16:15:30Z"
 }
