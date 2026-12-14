@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir « scellé un pacte » avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T09:30:29Z",
+"d": "2026-12-14T09:45:37Z",
 "qui": [],
 "camp": [
 "lepen",
@@ -16,9 +16,26 @@
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T09:30:29Z",
+"d": "2026-12-14T09:45:37Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T09:43:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Bayrou espère un candidat au centre ; Mélenchon met « 0 sur 20 » à Lisnard",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T09:36:52Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -60,15 +77,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T09:01:22Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Présidentielle 2027: François Bayrou \"pense qu'il y aura des candidats nouveaux\" et se dit \"persuadé qu'il y aura une candidature\" du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
@@ -103,6 +111,15 @@
 "qui": [
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T08:03:40Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -245,16 +262,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : motions de censure en série ; Mélenchon met « 0 sur 20 » à Lisnard",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T07:25:46Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -1843,15 +1850,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"L'erreur de manipulation est quand même crédible\", analyse Sandrine Rousseau, députée Écologiste et Social",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-l-erreur-de-manipulation-est-quand-meme-credible-analyse-sandrine-rousseau-deputee-ecologiste-et-social_VN-202612120407.html",
-"d": "2026-12-12T22:12:01Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1862,11 +1860,11 @@
 "Le Parisien": 48,
 "20 Minutes": 11,
 "Ouest-France": 2,
-"BFMTV": 20,
-"France 24": "erreur: HTTPError",
+"BFMTV": 21,
+"France 24": 11,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T09:30:29Z"
+"maj": "2026-12-14T09:45:37Z"
 }
