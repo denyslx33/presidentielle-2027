@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "« La politique a pourri toutes les soirées de novembre » : des enfants « insoumis » en mission pour convaincre leurs parents de voter LFI",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/14/la-politique-a-pourri-toutes-les-soirees-de-novembre-des-enfants-insoumis-en-mission-pour-convaincre-leurs-parents-de-voter-lfi_6821509_6205049.html",
+"d": "2026-12-14T04:50:10Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Le dessin de Chaunu : le soutien des Écologistes à Jean-Luc Mélenchon et David Lisnard en « candidat du bon sens »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-le-soutien-des-ecologistes-a-jean-luc-melenchon-et-david-lisnard-en-candidat-du-bon-sens-0f964f5e-f730-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1856,17 +1866,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
-"d": "2026-12-12T11:15:08Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 13,
 "Libération": 24,
 "Le Figaro": 9,
@@ -1879,5 +1882,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T04:45:28Z"
+"maj": "2026-12-14T05:00:29Z"
 }
