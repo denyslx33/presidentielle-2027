@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T14:52:24Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : un élu des Hauts-de-Seine frappé pendant qu’il colle des affiches d’Édouard Philippe, un suspect interpellé",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-un-elu-des-hauts-de-seine-frappe-pendant-quil-colle-des-affiches-dedouard-philippe-un-suspect-interpelle-508e516c-f7cd-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T14:51:28Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
@@ -17,16 +36,6 @@
 "d": "2026-12-14T14:28:50Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T14:28:11Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1830,15 +1839,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T09:16:01Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1848,12 +1848,12 @@
 "Le Figaro": 9,
 "Le Parisien": 46,
 "20 Minutes": 13,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 13,
 "France 24": 13,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T14:45:31Z"
+"maj": "2026-12-14T15:00:31Z"
 }
