@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Le dessin de Chaunu : le soutien des Écologistes à Jean-Luc Mélenchon et David Lisnard en « candidat du bon sens »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-le-soutien-des-ecologistes-a-jean-luc-melenchon-et-david-lisnard-en-candidat-du-bon-sens-0f964f5e-f730-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T04:45:03Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : à Lyon, la « vague » David Lisnard a déferlé avec un discours de droite affirmé",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html",
@@ -1853,16 +1863,6 @@
 "u": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
 "d": "2026-12-12T11:15:08Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027. Marine Le Pen est arrivée à Mayotte, département très réceptif au discours du Rassemblement national",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-est-arrivee-a-mayotte-departement-tres-receptif-au-discours-du-rassemblement-national-89f566cc-f613-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T10:55:53Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1872,12 +1872,12 @@
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 26,
 "France 24": 10,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T04:15:29Z"
+"maj": "2026-12-14T04:45:28Z"
 }
