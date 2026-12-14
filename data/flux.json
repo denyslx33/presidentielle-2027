@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T17:43:03Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
@@ -14,7 +23,7 @@
 "t": "EN DIRECT, présidentielle 2027 : Gabriel Attal prend acte que la primaire n’aura « pas lieu » et maintient sa candidature",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
-"d": "2026-12-14T17:36:54Z",
+"d": "2026-12-14T17:36:52Z",
 "qui": [
 "attal"
 ]
@@ -514,15 +523,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
 "d": "2026-12-14T09:09:31Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T09:01:22Z",
 "qui": [
 "lisnard"
 ]
@@ -1842,11 +1842,11 @@
 "Le Parisien": 47,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 14,
+"BFMTV": 15,
 "France 24": 13,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-14T17:43:31Z"
+"maj": "2026-12-14T17:45:29Z"
 }
