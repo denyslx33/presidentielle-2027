@@ -249,6 +249,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027: après l’accord Mélenchon-Tondelier, plusieurs dizaines d’élus écologistes claquent la porte",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-laccord-melenchon-tondelier-plusieurs-dizaines-delus-ecologistes-claquent-la-porte-14-12-2026-HRXE5TNM3ZHWRAM25EAOZ3AAUE.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
@@ -1822,20 +1831,10 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Présidentielle: les adhérents écologistes ont approuvé l'accord avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-adherents-ecologistes-ont-approuve-l-accord-avec-lfi_VN-202612130186.html",
-"d": "2026-12-13T09:43:55Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 10,
 "Libération": 28,
 "Le Figaro": 9,
@@ -1848,5 +1847,5 @@
 "LCP": 33,
 "RFI": 8
 },
-"maj": "2026-12-14T15:45:30Z"
+"maj": "2026-12-14T16:00:34Z"
 }
