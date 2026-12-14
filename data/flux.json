@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : à Lyon, la « vague » David Lisnard a déferlé avec un discours de droite affirmé",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html",
+"d": "2026-12-14T04:00:16Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : Nuñez va consulter les formations politiques sur les dates du scrutin",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269740-20261214-presidentielle-2027-nunez-va-consulter-formations-politiques-dates-scrutin?at_medium=display&at_campaign=149",
@@ -1854,19 +1863,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
-"d": "2026-12-12T10:55:40Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 13,
 "Libération": 24,
 "Le Figaro": 9,
@@ -1879,5 +1879,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T03:45:33Z"
+"maj": "2026-12-14T04:15:29Z"
 }
