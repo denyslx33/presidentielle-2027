@@ -5,9 +5,37 @@
 "t": "DIRECT. Présidentielle 2027 : Lecornu affronte quatre motions de censure, Mélenchon et Le Pen toujours en déplacement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T07:00:34Z",
+"d": "2026-12-14T07:15:30Z",
 "qui": [
 "lepen",
+"melenchon"
+]
+},
+{
+"t": "EDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8306283.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T07:10:02Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "«Ces règlements de comptes ont occupé trop de temps» : Jean-Luc Mélenchon, en meeting en Martinique, tout droit sur Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/ces-reglements-de-comptes-ont-occupe-beaucoup-trop-de-temps-jean-luc-melenchon-en-meeting-en-martinique-devant-partisans-et-curieux-20261214_N2PP467FAFDXVN4FPTSSJNZ7SA/",
+"d": "2026-12-14T06:59:14Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T06:55:59Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -403,7 +431,7 @@
 ]
 },
 {
-"t": "Présidentielle : à Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute",
+"t": "Présidentielle : à Lyon, David Lisnard réussit sa démonstration de force et chasse à droite toute",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
 "d": "2026-12-13T19:18:53Z",
@@ -1836,42 +1864,14 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
-"d": "2026-12-12T13:58:33Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon en Martinique : le candidat insoumis est auprès de producteurs locaux pour parler souveraineté alimentaire et gestion de l'eau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-en-martinique-le-candidat-insoumis-est-aupres-de-producteurs-locaux-pour-parler-souverainete-alimentaire-et-gestion-de-l-eau_VN-202612120248.html",
-"d": "2026-12-12T13:32:01Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "En déplacement à Mayotte, Marine Le Pen juge que \"les choses ne cessent de s'aggraver\" sur l'île",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-juge-que-les-choses-ne-cessent-de-s-aggraver-sur-l-ile_VN-202612120245.html",
-"d": "2026-12-12T13:25:59Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 12,
-"Libération": 25,
+"franceinfo": 13,
+"Libération": 26,
 "Le Figaro": 9,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 21,
@@ -1880,5 +1880,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T07:00:34Z"
+"maj": "2026-12-14T07:15:30Z"
 }
