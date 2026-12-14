@@ -11,16 +11,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T21:18:22Z",
-"qui": [
-"melenchon",
-"roussel"
-]
-},
-{
 "t": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
@@ -46,15 +36,6 @@
 "qui": [
 "melenchon",
 "roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T21:11:56Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -92,6 +73,16 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html",
 "d": "2026-12-14T20:53:07Z",
 "qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T20:46:10Z",
+"qui": [
+"melenchon",
 "roussel"
 ]
 },
@@ -144,6 +135,15 @@
 "d": "2026-12-14T20:28:23Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T20:22:17Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1123,11 +1123,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 :  « L'erreur est humaine », se défend Mélenchon en réponse à Tondelier et aux critiques...",
+"t": "Présidentielle 2027 : Mélenchon répond à Tondelier et aux critiques, Attal maintient sa candidature",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
 "qui": [
+"attal",
 "melenchon"
 ]
 },
@@ -1856,11 +1857,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 26,
+"BFMTV": 24,
 "France 24": 14,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T21:45:29Z"
+"maj": "2026-12-14T22:00:30Z"
 }
