@@ -2,12 +2,28 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
+"d": "2026-12-14T19:42:29Z",
+"qui": []
+},
+{
 "t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T19:29:00Z",
+"d": "2026-12-14T19:37:37Z",
 "qui": [
 "attal"
+]
+},
+{
+"t": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T19:37:19Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -289,15 +305,6 @@
 ]
 },
 {
-"t": "\"Il n'y a plus le droit à l'erreur\": Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts, justes et sincères\" contre l'antisémitisme",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes-et-sinceres-contre-l-antisemitisme_AD-202612140552.html",
-"d": "2026-12-14T14:12:51Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
@@ -438,6 +445,16 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-a-ce-moment-la-que-les-gens-peuvent-figer-leurs-votes-les-candidats-sinvitent-a-la-table-du-reveillon-de-noel-14-12-2026-7OTURC7D2NAVTA3IVKI4PHFLAQ.php",
 "d": "2026-12-14T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Cet homme a décidé de tout détruire autour de lui », Jean-Luc Mélenchon intensifie l’offensive sur David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cet-homme-a-decide-de-tout-detruire-autour-de-lui-jean-luc-melenchon-intensifie-loffensive-sur-david-lisnard-14-12-2026-ECFOTHH6QBGHHO4HP77HULL4X4.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
@@ -1817,30 +1834,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : la « croissance subite » de la start-up Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-croissance-subite-de-la-start-up-lisnard-13-12-2026-5OAI7K3GEREHBFG6ZOU3VPIB7E.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Il s’est trompé d’époque », Mélenchon a ciblé Lisnard depuis la Martinique",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-premier-meeting-de-david-lisnard-jean-luc-melenchon-en-martinique-13-12-2026-SBX773APRZBMBNEUCKEMUQV5FI.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 49,
@@ -1852,5 +1850,5 @@
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T19:30:32Z"
+"maj": "2026-12-14T19:45:31Z"
 }
