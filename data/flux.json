@@ -5,7 +5,34 @@
 "t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T17:19:33Z",
+"d": "2026-12-14T17:40:43Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : Gabriel Attal prend acte que la primaire n’aura « pas lieu » et maintient sa candidature",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
+"d": "2026-12-14T17:36:54Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "INFO OUEST-FRANCE. Présidentielle 2027 : il affirme être le représentant de Gabriel Attal aux États-Unis… mais l’équipe du candidat dément",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/info-ouest-france-presidentielle-2027-il-affirme-etre-le-representant-de-gabriel-attal-aux-etats-unis-mais-lequipe-du-candidat-dement-f3be169e-f7ad-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T17:32:01Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T17:30:07Z",
 "qui": [
 "attal"
 ]
@@ -76,11 +103,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
+"t": "Présidentielle 2027 : la primaire « n’aura pas lieu » constate Attal ; Tondelier met en garde Mélenchon",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
 "d": "2026-12-14T16:08:58Z",
 "qui": [
+"attal",
 "melenchon"
 ]
 },
@@ -223,15 +251,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle : «Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T13:33:23Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027: après son grand meeting à Eurexpo, David Lisnard en dédicace près de Lyon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-apres-son-grand-meeting-a-eurexpo-david-lisnard-en-dedicace-pres-de-lyon_VN-202612140518.html",
@@ -309,6 +328,15 @@
 "d": "2026-12-14T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : à quoi pourrait ressembler le « contrat de travail unique » que David Lisnard souhaite mettre en place ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-quoi-pourrait-ressembler-le-contrat-de-travail-unique-que-david-lisnard-souhaite-mettre-en-place-14-12-2026-KRRKFPAI5JA4ZESSLZD6QFEEMA.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1804,47 +1832,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Coalition avec LFI : Jean-Luc Mélenchon a \"le programme le plus dangereux pour l'environnement\" avec \"la fermeture des centrales nucléaires\", affirme François-Xavier Bellamy, vice-président des Républicains",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-avec-lfi-jean-luc-melenchon-a-le-programme-le-plus-dangereux-pour-l-environnement-avec-la-fermeture-des-centrales-nucleaires-affirme-francois-xavier-bellamy-vice-president-des-republicains_VN-202612130217.html",
-"d": "2026-12-13T11:19:13Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Vidéo - Présidentielle 2027 : l’annonce par Marine Tondelier du retrait de sa candidature",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html",
-"d": "2026-12-13T11:15:20Z",
-"qui": []
-},
-{
-"t": "Présidentielle : la coalition avec LFI est un \"un incroyable reniement\" des Écologistes, affirme François-Xavier Bellamy, vice-président des Républicains",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-la-coalition-avec-lfi-est-un-un-incroyable-reniement-des-ecologistes-affirme-francois-xavier-bellamy-vice-president-des-republicains_VN-202612130216.html",
-"d": "2026-12-13T11:15:19Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 13,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-14T17:30:30Z"
+"maj": "2026-12-14T17:43:31Z"
 }
