@@ -5,7 +5,27 @@
 "t": "DIRECT. Présidentielle 2027 : le programme de David Lisnard « ne tient absolument pas le choc », selon Dominique de Villepin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T08:15:29Z",
+"d": "2026-12-14T08:30:36Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Présidentielle 2027. Depuis la Martinique, Jean-Luc Mélenchon adresse un « 0/20 » à David Lisnard",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-depuis-la-martinique-jean-luc-melenchon-adresse-un-0-20-a-david-lisnard-a355a802-f794-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T08:22:55Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : «David Lisnard est avec la France Trocadéro», cingle Dominique de Villepin",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T08:15:41Z",
 "qui": [
 "lisnard",
 "villepin"
@@ -160,15 +180,6 @@
 "qui": [
 "lisnard",
 "melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle : «On ne peut pas confier au privé la Sécurité sociale ou l’Education nationale», lance Bayrou à Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T07:13:43Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1850,33 +1861,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Une des forces de David Lisnard, c'est précisément d'avoir cette candidature qu'on peut qualifier de fraîche\", explique Stéphanie Von Euw, maire LR de Pontoise",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-une-des-forces-de-david-lisnard-c-est-precisement-d-avoir-cette-candidature-qu-on-peut-qualifier-de-fraiche-explique-stephanie-von-euw-maire-lr-de-pontoise_VN-202612120347.html",
-"d": "2026-12-12T18:57:15Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 11,
+"Le Monde": 10,
 "franceinfo": 13,
 "Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 21,
-"France 24": 11,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T08:15:29Z"
+"maj": "2026-12-14T08:30:36Z"
 }
