@@ -2,6 +2,32 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T17:10:32Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "40 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
+"d": "2026-12-14T17:00:06Z",
+"qui": []
+},
+{
+"t": "L'EFFET GRABLY - David Lisnard nie que Quentin Deranque était \"néonazi\" et alimente la polémique au lendemain de son meeting",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/extreme-droite/video-l-effet-grably-david-lisnard-nie-que-quentin-deranque-etait-neonazi-et-alimente-la-polemique-au-lendemain-de-son-meeting_VN-202612140665.html",
+"d": "2026-12-14T16:59:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Non, Quentin Deranque n’a pas été « pernicieusement » qualifié de néonazi, contrairement à ce que dit David Lisnard",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270017-20261214-non-quentin-deranque-pernicieusement-qualifie-neonazi-contrairement-dit-david-lisnard?at_medium=display&at_campaign=149",
@@ -36,16 +62,6 @@
 "d": "2026-12-14T16:22:19Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T16:16:07Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -289,7 +305,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027: après l’accord Mélenchon-Tondelier, plusieurs dizaines d’élus écologistes claquent la porte",
+"t": "Présidentielle 2027 : après l’accord Mélenchon-Tondelier, plusieurs dizaines d’élus écologistes claquent la porte",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-laccord-melenchon-tondelier-plusieurs-dizaines-delus-ecologistes-claquent-la-porte-14-12-2026-HRXE5TNM3ZHWRAM25EAOZ3AAUE.php",
 "d": "2026-12-14T12:00:00Z",
@@ -1816,30 +1832,12 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "\"Ce n'est pas du tout une privatisation de l'école\" que souhaite David Lisnard: un de ses porte-paroles s'exprime avant le meeting du candidat Nouvelle Énergie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ce-n-est-pas-du-tout-une-privatisation-de-l-ecole-que-souhaite-david-lisnard-un-de-ses-porte-paroles-s-exprime-avant-le-meeting-du-candidat-nouvelle-energie_VN-202612130198.html",
-"d": "2026-12-13T10:23:51Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
-"d": "2026-12-13T10:21:14Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 28,
+"Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 12,
@@ -1850,5 +1848,5 @@
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-14T17:00:30Z"
+"maj": "2026-12-14T17:15:36Z"
 }
