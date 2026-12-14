@@ -1852,17 +1852,17 @@
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": "erreur: HTTPError",
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 25,
-"France 24": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 34,
-"RFI": 9
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-14T22:15:34Z"
+"maj": "2026-12-14T22:30:35Z"
 }
