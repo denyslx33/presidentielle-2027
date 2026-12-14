@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T21:18:22Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
+"t": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
+"d": "2026-12-14T21:14:42Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -49,16 +68,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T21:01:56Z",
-"qui": [
-"melenchon",
-"roussel"
-]
-},
-{
 "t": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-tour-de-l-election-presidentielle-ceux-qui-veulent-voter-pour-jean-luc-melenchon-sont-deja-partis-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140853.html",
@@ -99,12 +108,12 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
+"t": "Applaudissements à Quentin Deranque : le clan Lisnard assure que le candidat voulait «dénoncer la violence extrême»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
 "d": "2026-12-14T20:36:01Z",
 "qui": [
-"attal"
+"lisnard"
 ]
 },
 {
@@ -593,6 +602,18 @@
 "qui": [
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "« Je l’ai découvert sur les images » : Fabien Roussel réagit à la présence de son fils au comité anti-RN à Mayotte",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/je-lai-decouvert-sur-les-images-fabien-roussel-reagit-a-la-presence-de-son-fils-au-comite-anti-rn-a-mayotte-14-12-2026-G5AQCOCJKRDTZAZSVNVVQ565EI.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1825,27 +1846,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"C'est le seul aujourd'hui qui n'oppose pas les Français les uns aux autres\", assure Benjamin, présent au meeting de David Lisnard à Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-le-seul-aujourd-hui-qui-n-oppose-pas-les-francais-les-uns-aux-autres-assure-benjamin-present-au-meeting-de-david-lisnard-a-lyon_VN-202612130283.html",
-"d": "2026-12-13T14:05:17Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : en Nouvelle-Calédonie, les indépendantistes tournent la page du PS et misent sur Jean-Luc Mélenchon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-en-nouvelle-caledonie-les-independantistes-tournent-la-page-du-parti-socialiste-et-misent-sur-jean-luc-melenchon_6821390_823448.html",
-"d": "2026-12-13T14:04:58Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1862,5 +1862,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T21:15:29Z"
+"maj": "2026-12-14T21:30:29Z"
 }
