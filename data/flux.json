@@ -22,15 +22,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T18:08:42Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
@@ -73,15 +64,6 @@
 "d": "2026-12-14T17:49:44Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T17:43:03Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -180,6 +162,16 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-lantisemitisme-il-ny-a-plus-de-droit-a-lerreur-lance-marine-tondelier-a-jean-luc-melenchon-0de0ecae-f7d1-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T15:30:55Z",
 "qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T15:23:11Z",
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -405,6 +397,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : « C’est à ce moment-là que les gens peuvent figer leurs votes »… Les candidats s’invitent à la table du réveillon de Noël",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-a-ce-moment-la-que-les-gens-peuvent-figer-leurs-votes-les-candidats-sinvitent-a-la-table-du-reveillon-de-noel-14-12-2026-7OTURC7D2NAVTA3IVKI4PHFLAQ.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
@@ -579,6 +578,15 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
 "d": "2026-12-14T09:09:31Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T09:01:22Z",
 "qui": [
 "lisnard"
 ]
@@ -1827,15 +1835,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-mayotte-marine-le-pen-deroule-sa-campagne-comme-si-de-rien-netait-13-12-2026-6NOLUNHAHNHVTNWLEJH3JBY6G4.php",
 "d": "2026-12-13T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : depuis les Antilles, Jean-Luc Mélenchon veut chasser les mauvais nuages de sa campagne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-depuis-les-antilles-jean-luc-melenchon-veut-chasser-les-mauvais-nuages-de-sa-campagne-13-12-2026-P3EJCRMFYVGITKOJHK3CZCF5Z4.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1843,14 +1842,14 @@
 "franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 14,
 "France 24": 13,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T18:30:32Z"
+"maj": "2026-12-14T18:45:30Z"
 }
