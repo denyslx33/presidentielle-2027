@@ -5,11 +5,21 @@
 "t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir «scellé un pacte» avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T08:45:30Z",
+"d": "2026-12-14T09:00:30Z",
 "qui": [],
 "camp": [
 "lepen",
 "glucksmann"
+]
+},
+{
+"t": "LFI/Écologistes: \"C'est un accord révoltant\", estime Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-lfi-ecologistes-c-est-un-accord-revoltant-estime-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140323.html",
+"d": "2026-12-14T08:58:07Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -20,6 +30,16 @@
 "qui": [
 "lisnard",
 "villepin"
+]
+},
+{
+"t": "Présidentielle: Jean-Luc Mélenchon répond aux propositions de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-repond-aux-propositions-de-david-lisnard_VN-202612140307.html",
+"d": "2026-12-14T08:34:17Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -36,6 +56,15 @@
 "t": "Présidentielle 2027: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-francois-cope-ne-sait-pas-encore-dire-si-david-lisnard-est-un-candidat-populiste_AV-202612140272.html",
+"d": "2026-12-14T08:03:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
 "d": "2026-12-14T08:03:40Z",
 "qui": [
 "lisnard"
@@ -297,6 +326,24 @@
 ]
 },
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T05:56:39Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-14T05:56:39Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/",
@@ -314,24 +361,6 @@
 "d": "2026-12-14T05:26:46Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T05:22:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T05:22:29Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -559,15 +588,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-13T19:39:57Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "\"Ça ne correspond pas à ce que les Français souhaitent\": pour Dominique de Villepin, \"le phénomène David Lisnard\" est \"un malentendu\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/ca-ne-correspond-pas-a-ce-que-les-francais-souhaitent-pour-dominique-de-villepin-le-phenomene-david-lisnard-est-un-malentendu_AD-202612130425.html",
@@ -601,16 +621,6 @@
 "s": "Libération",
 "u": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
 "d": "2026-12-13T19:10:40Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html",
-"d": "2026-12-13T19:04:27Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -1854,15 +1864,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Sur les réseaux sociaux, Emmanuel Macron défend son bilan à la tête de l'État: \"Nous sommes assez critiques envers son bilan\", déclare Romain Marsily, porte-parole de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-sur-les-reseaux-sociaux-emmanuel-macron-defend-son-bilan-a-la-tete-de-l-etat-nous-sommes-assez-critiques-envers-son-bilan-declare-romain-marsily-porte-parole-de-david-lisnard_VN-202612120352.html",
-"d": "2026-12-12T18:58:56Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1873,11 +1874,11 @@
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 25,
+"BFMTV": 21,
 "France 24": 11,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T08:45:30Z"
+"maj": "2026-12-14T09:00:30Z"
 }
