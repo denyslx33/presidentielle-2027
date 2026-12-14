@@ -2,10 +2,37 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T14:12:51Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Il n'y a plus le droit à l'erreur\": Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts, justes et sincères\" contre l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes-et-sinceres-contre-l-antisemitisme_AD-202612140552.html",
+"d": "2026-12-14T14:12:51Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
 "d": "2026-12-14T13:59:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/",
+"d": "2026-12-14T13:58:53Z",
 "qui": [
 "melenchon"
 ]
@@ -24,6 +51,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-2027-marine-tondelier-fait-campagne-pour-jean-luc-melenchon-pour-l-ecologie-et-pour-l-union_VN-202612140531.html",
 "d": "2026-12-14T13:43:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Antisémitisme : « Il n’y a plus le droit à l’erreur », lance Marine Tondelier à Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-sebastien-lecornu-declenche-un-nouveau-49-3-sur-la-partie-depenses-du-budget-de-l-etat_6821351_823448.html",
+"d": "2026-12-14T13:34:56Z",
 "qui": [
 "melenchon"
 ]
@@ -173,15 +209,6 @@
 "d": "2026-12-14T11:36:22Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T11:36:19Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1813,39 +1840,12 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: David Lisnard estime que \"chaque jour qui passe\" rend une primaire \"moins probable\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-estime-que-chaque-jour-qui-passe-rend-une-primaire-moins-probable_AD-202612130162.html",
-"d": "2026-12-13T08:45:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Marine Le Pen à Mayotte: l'immigration au cœur de son déplacement",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-l-immigration-au-c-ur-de-son-deplacement_VN-202612130140.html",
-"d": "2026-12-13T07:51:50Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : « Le phénomène Lisnard » est « un malentendu », tacle Villepin… Réunion mardi sur les dates de l’élection",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
-"d": "2026-12-13T07:47:34Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 9,
-"Libération": 29,
+"Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 13,
@@ -1856,5 +1856,5 @@
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T14:00:31Z"
+"maj": "2026-12-14T14:15:30Z"
 }
