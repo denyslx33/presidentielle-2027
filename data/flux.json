@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard, le trouble-fête ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
+"d": "2026-12-14T19:58:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
@@ -1825,15 +1834,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard, le trouble-fête",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/david-lisnard-le-trouble-fete-13-12-2026-C5TJML6F4BEIZFC6MVE3GCOG4E.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1845,10 +1845,10 @@
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 19,
-"France 24": 13,
+"France 24": 14,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T19:45:31Z"
+"maj": "2026-12-14T20:00:30Z"
 }
