@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
+"d": "2026-12-14T22:53:41Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"glucksmann"
+]
+},
+{
 "t": "Primaire de la droite et du centre: Bruno Retailleau est \"celui qui pose le moins de conditions\", assure Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-bruno-retailleau-est-celui-qui-pose-le-moins-de-conditions-assure-jonas-haddad-vice-president-les-republicains-de-la-region-normandie-et-soutien-de-bruno-retailleau_VN-202612140940.html",
@@ -1841,15 +1853,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Demain chaque Français sera capital\", assure David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-demain-chaque-francais-sera-capital-assure-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612130304.html",
-"d": "2026-12-13T15:01:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1866,5 +1869,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T22:45:29Z"
+"maj": "2026-12-14T23:00:30Z"
 }
