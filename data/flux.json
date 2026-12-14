@@ -2,6 +2,63 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T21:11:56Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-14T21:11:56Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "\"C'est leur choix\": Fabien Roussel \"respecte\" la décision des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-leur-choix-fabien-roussel-respecte-la-decision-des-ecologistes-de-se-rallier-a-jean-luc-melenchon_AV-202612140867.html",
+"d": "2026-12-14T21:11:56Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
+"t": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\" à \"la France des allocations\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-prefere-la-france-du-travail-a-la-france-des-allocations_VN-202612140862.html",
+"d": "2026-12-14T21:05:24Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "David Lisnard: \"Je crains que cette purge sur les dépenses publiques conduise à une mise en panne de l'économie\", estime Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-je-crains-que-cette-purge-sur-les-depenses-publiques-conduise-a-une-mise-en-panne-de-l-economie-estime-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140861.html",
+"d": "2026-12-14T21:03:28Z",
+"qui": [
+"lisnard",
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T21:01:56Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
 "t": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-tour-de-l-election-presidentielle-ceux-qui-veulent-voter-pour-jean-luc-melenchon-sont-deja-partis-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140853.html",
@@ -17,16 +74,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html",
 "d": "2026-12-14T20:53:07Z",
 "qui": [
-"roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T20:46:10Z",
-"qui": [
-"melenchon",
 "roussel"
 ]
 },
@@ -79,15 +126,6 @@
 "d": "2026-12-14T20:28:23Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T20:22:17Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1000,15 +1038,6 @@
 ]
 },
 {
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"roussel"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -1817,33 +1846,6 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Accord entre les Écologistes et LFI pour la présidentielle: Jean-Luc Mélenchon salue un \"chemin de victoire\" à quelques heures de son meeting en Martinique",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-pour-la-presidentielle-jean-luc-melenchon-salue-un-chemin-de-victoire-a-quelques-heures-de-son-meeting-en-martinique_VN-202612130280.html",
-"d": "2026-12-13T13:58:11Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Crise de l'eau à Mayotte: Marine Le Pen promet \"une dotation d'État pour l'eau dans les outre-mer\" avec \"des procédures d'urgence\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-crise-de-l-eau-a-mayotte-marine-le-pen-promet-une-dotation-d-etat-pour-l-eau-dans-les-outre-mer-avec-des-procedures-d-urgence_VN-202612130276.html",
-"d": "2026-12-13T13:54:27Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Mayotte : si le Rassemblement national arrivait au pouvoir en 2027, Marine Le Pen promet \"une tolérance zéro face aux violences\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-mayotte-si-le-rassemblement-national-arrivait-au-pouvoir-en-2027-marine-le-pen-promet-une-tolerance-zero-face-aux-violences_VN-202612130271.html",
-"d": "2026-12-13T13:52:45Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1854,11 +1856,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 25,
 "France 24": 14,
 "La Croix": 26,
 "LCP": 34,
-"RFI": 10
+"RFI": 9
 },
-"maj": "2026-12-14T21:00:30Z"
+"maj": "2026-12-14T21:15:29Z"
 }
