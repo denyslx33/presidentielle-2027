@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: \"On nous explique que la modernité de David Lisnard, c'est de détruire la Sécurité sociale? Moi je ne suis pas d'accord avec ça\", déclare François Kalfon, eurodéputé PS-Place publique et soutien de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-on-nous-explique-que-la-modernite-de-david-lisnard-c-est-de-detruire-la-securite-sociale-moi-je-ne-suis-pas-d-accord-avec-ca-declare-francois-kalfon-eurodepute-ps-place-publique-et-soutien-de-raphael-glucksmann_VN-202612140633.html",
+"d": "2026-12-14T16:26:15Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: \"C'était une sacrée performance\", estime le streamer \"Sardoche\" après le meeting de David Lisnard près de Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-c-etait-une-sacree-performance-estime-le-streamer-sardoche-apres-le-meeting-de-david-lisnard-pres-de-lyon_VN-202612140631.html",
+"d": "2026-12-14T16:22:19Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T16:16:07Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle en France: «Il y a un peu tromperie sur la marchandise avec Lisnard», estime le député RN Philippe Ballard",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261214-pr%C3%A9sidentielle-en-france-il-y-a-un-peu-tromperie-sur-la-marchandise-avec-lisnard-estime-le-d%C3%A9put%C3%A9-rn-philippe-ballard",
@@ -14,7 +43,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Mélenchon réplique à Tondelier ; motions de censure rejetées",
+"t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
 "d": "2026-12-14T16:08:58Z",
@@ -35,16 +64,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-lantisemitisme-il-ny-a-plus-de-droit-a-lerreur-lance-marine-tondelier-a-jean-luc-melenchon-0de0ecae-f7d1-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T15:30:55Z",
 "qui": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T15:23:11Z",
-"qui": [],
-"camp": [
 "melenchon"
 ]
 },
@@ -1815,25 +1834,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Chaque jour qui passe\" rend la primaire de la droite et du centre \"moins probable\", estime David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T10:15:02Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Les Écologistes approuvent la coalition avec La France Insoumise",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
-"d": "2026-12-13T09:57:41Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1850,5 +1850,5 @@
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-14T16:15:30Z"
+"maj": "2026-12-14T16:30:30Z"
 }
