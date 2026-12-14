@@ -2,6 +2,52 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T20:23:42Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T20:22:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"L'erreur est humaine\": Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/l-erreur-est-humaine-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_AD-202612140833.html",
+"d": "2026-12-14T20:22:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : la primaire « n’aura pas lieu » dit Attal… Le résumé de ce lundi 14 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T20:20:55Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Son fils dans un comité d'accueil anti-Le Pen: \"Il ne m'a même pas prévenu\", raconte Fabien Roussel, candidat du Parti communiste français à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-son-fils-dans-un-comite-d-accueil-anti-le-pen-il-ne-m-a-meme-pas-prevenu-raconte-fabien-roussel-candidat-du-parti-communiste-francais-a-l-election-presidentielle_VN-202612140831.html",
+"d": "2026-12-14T20:17:16Z",
+"qui": [
+"lepen",
+"roussel"
+]
+},
+{
 "t": "Alliance avec LFI: \"Marine Tondelier a enterré l'âme des écologistes\", estime Karim Bouamrane, maire PS de Saint-Ouen, soutien de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alliance-avec-lfi-marine-tondelier-a-enterre-l-ame-des-ecologistes-estime-karim-bouamrane-maire-ps-de-saint-ouen-soutien-de-raphael-glucksmann_VN-202612140824.html",
@@ -11,15 +57,6 @@
 ],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T20:00:46Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -91,16 +128,6 @@
 "d": "2026-12-14T18:27:41Z",
 "qui": [
 "lisnard",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : la primaire « n’aura pas lieu » constate Attal ; Tondelier met en garde Mélenchon",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T18:24:34Z",
-"qui": [
-"attal",
 "melenchon"
 ]
 },
@@ -314,15 +341,6 @@
 "d": "2026-12-14T14:21:48Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T14:12:51Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1818,25 +1836,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
 "d": "2026-12-13T13:00:05Z",
 "qui": []
-},
-{
-"t": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-francois-xavier-bellamy-lr-maintient-son-soutien-a-bruno-retailleau_VN-202612130240.html",
-"d": "2026-12-13T12:11:19Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027: François-Xavier Bellamy juge qu'une \"convergence\" des candidatures de David Lisnard et Bruno Retailleau \"ne serait pas contre-nature\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-xavier-bellamy-juge-qu-une-convergence-des-candidatures-de-david-lisnard-et-bruno-retailleau-ne-serait-pas-contre-nature_AV-202612130235.html",
-"d": "2026-12-13T12:04:57Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1847,11 +1846,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T20:15:29Z"
+"maj": "2026-12-14T20:25:17Z"
 }
