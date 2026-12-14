@@ -5,9 +5,28 @@
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T10:10:05Z",
+"d": "2026-12-14T10:15:31Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T10:05:54Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: la candidate Delphine Batho fustige le vote d'un accord \"révoltant\" entre Les Écologistes et la France insoumise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-delphine-batho-fustige-le-vote-d-un-accord-revoltant-entre-les-ecologistes-et-la-france-insoumise_AV-202612140378.html",
+"d": "2026-12-14T10:05:54Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -77,6 +96,15 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T09:01:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: François Bayrou \"pense qu'il y aura des candidats nouveaux\" et se dit \"persuadé qu'il y aura une candidature\" du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
@@ -114,22 +142,13 @@
 ]
 },
 {
-"t": "EN DIRECT, budget 2027 : le RN et l’UDR ne voteront pas les motions de censure sur le budget de la Sécu, mais « ce ne sont pas les raisons de fond qui manquent »",
+"t": "EN DIRECT, budget 2027 : le RN et l’UDR ne voteront pas les motions de censure sur le budget de la « Sécu », mais « ce ne sont pas les raisons de fond qui manquent »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
 "d": "2026-12-14T08:16:13Z",
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T08:03:40Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -393,15 +412,6 @@
 "d": "2026-12-14T05:56:39Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -709,6 +719,15 @@
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte?at_medium=display&at_campaign=149",
 "d": "2026-12-13T18:54:13Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "À Mayotte, Marine Le Pen multiplie les promesses et met un coup de pression à Macron",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261213-%C3%A0-mayotte-marine-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-%C3%A0-macron",
+"d": "2026-12-13T18:47:40Z",
 "qui": [
 "lepen"
 ]
@@ -1829,42 +1848,21 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Accord entre Les Écologistes et LFI: Sandrine Rousseau députée, \"salue le choix\" de Marine Tondelier",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-sandrine-rousseau-deputee-salue-le-choix-de-marine-tondelier_VN-202612120421.html",
-"d": "2026-12-12T22:38:16Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"Raphaël Glucksmann a fait toute sa campagne de primaire sur un anti-mélenchonisme qui est une impasse\", déclare Sandrine Rousseau, députée Écologiste et Social de Paris",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-a-fait-toute-sa-campagne-de-primaire-sur-un-anti-melenchonisme-qui-est-une-impasse-declare-sandrine-rousseau-deputee-ecologiste-et-social-de-paris_VN-202612120413.html",
-"d": "2026-12-12T22:37:10Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 13,
+"franceinfo": 12,
 "Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"BFMTV": 15,
+"France 24": 12,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T10:10:05Z"
+"maj": "2026-12-14T10:15:31Z"
 }
