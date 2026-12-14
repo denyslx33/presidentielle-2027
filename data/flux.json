@@ -5,9 +5,45 @@
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T11:00:29Z",
+"d": "2026-12-14T11:30:32Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : motions de censure rejetées… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T11:22:25Z",
+"qui": []
+},
+{
+"t": "Quand l’ancienne porte-parole de Ségolène Royal se pointe au meeting de Jean-Luc Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/quand-lancienne-porte-parole-de-segolene-royal-se-pointe-au-meeting-de-jean-luc-melenchon-20261214_RUPZP4L56BH2FMUNBRQTNV5MKQ/",
+"d": "2026-12-14T11:16:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"L'heure est venue de rendre des comptes\": la députée LFI Clémence Guetté défend la nouvelle motion de censure déposée par LFI, les Écologistes et les communistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-heure-est-venue-de-rendre-des-comptes-la-deputee-lfi-clemence-guette-defend-la-nouvelle-motion-de-censure-deposee-par-lfi-les-ecologistes-et-les-communistes_VN-202612140430.html",
+"d": "2026-12-14T11:14:54Z",
+"qui": [],
+"camp": [
+"melenchon",
+"roussel"
+]
+},
+{
+"t": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213",
+"d": "2026-12-14T10:57:56Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -20,11 +56,13 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : motions de censure rejetées ; Bayrou espère de « nouveaux candidats »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T10:32:11Z",
-"qui": []
+"t": "Présidentielle 2027 : Morin, Galzi, Pauget… Quels politiques ont assisté au meeting de David Lisnard à Lyon ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269905-20261214-presidentielle-2027-morin-galzi-pauget-politiques-assiste-meeting-david-lisnard-lyon?at_medium=display&at_campaign=149",
+"d": "2026-12-14T10:35:33Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -476,13 +514,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 :  Lisnard en prend pour son grade, Lecornu dénonce un « bal des faux-culs » sur le budget...",
+"t": "EN DIRECT Présidentielle 2027 :  Lecornu dénonce un « bal des faux-culs » sur le budget et dégaine un nouveau 49.3...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
-"qui": [
-"lisnard"
-]
+"qui": []
 },
 {
 "t": "« La politique a pourri toutes les soirées de novembre » : des enfants « insoumis » en mission pour convaincre leurs parents de voter LFI",
@@ -1135,15 +1171,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-estime-abominable-de-cynisme-que-les-bourreaux-de-quentin-deranque-l-aient-presente-comme-un-neonazi_VN-202612130316.html",
 "d": "2026-12-13T15:24:25Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213",
-"d": "2026-12-13T15:23:13Z",
 "qui": [
 "lisnard"
 ]
@@ -1815,50 +1842,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
-"d": "2026-12-13T01:27:36Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen et Jean-Luc Mélenchon à la conquête des électeurs ultramarins",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T22:51:39Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: pour Jean-Luc Mélenchon, David Lisnard est \"caricaturalement libéral\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-"d": "2026-12-12T22:45:36Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 10,
-"Libération": 28,
+"Libération": 29,
 "Le Figaro": 9,
 "Le Parisien": 46,
-"20 Minutes": 11,
+"20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 13,
-"France 24": 12,
+"BFMTV": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T11:00:29Z"
+"maj": "2026-12-14T11:30:32Z"
 }
