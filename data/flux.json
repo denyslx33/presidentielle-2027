@@ -2,14 +2,42 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir «scellé un pacte» avec le RN",
+"t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir « scellé un pacte » avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T09:15:30Z",
+"d": "2026-12-14T09:30:29Z",
 "qui": [],
 "camp": [
 "lepen",
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
+"d": "2026-12-14T09:30:29Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "Delphine Batho, candidate Génération Écologie, réagit au ralliement des Écologistes à LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-delphine-batho-candidate-generation-ecologie-reagit-au-ralliement-des-ecologistes-a-lfi_VN-202612140347.html",
+"d": "2026-12-14T09:23:28Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027. Les écologistes se rallient à Jean-Luc Mélenchon, « un crève-cœur » pour certains militants écologistes",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-se-rallient-a-jean-luc-melenchon-un-creve-cur-pour-certains-militants-ecologistes-afa27042-f797-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T09:15:04Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1824,41 +1852,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Protocole d'accord entre Les Écologistes et LFI: Sandrine Rousseau, députée de Paris, \"salue le choix\" de Marine Tondelier",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-protocole-d-accord-entre-les-ecologistes-et-lfi-sandrine-rousseau-deputee-de-paris-salue-le-choix-de-marine-tondelier_VN-202612120406.html",
-"d": "2026-12-12T22:11:23Z",
-"qui": [
-"tondelier"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/",
-"d": "2026-12-12T20:22:16Z",
-"qui": [
-"polony"
-]
-},
-{
-"t": "\"David Lisnard, c'est un cadeau pour nous. Il est caricaturalement libéral, une caricature de bout de course du capitalisme occidental\", déclare Jean-Luc Mélenchon, candidat LFI à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-c-est-un-cadeau-pour-nous-il-est-caricaturalement-liberal-une-caricature-de-bout-de-course-du-capitalisme-occidental-declare-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612120373.html",
-"d": "2026-12-12T20:09:12Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 13,
 "Libération": 28,
 "Le Figaro": 9,
@@ -1871,5 +1868,5 @@
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T09:15:30Z"
+"maj": "2026-12-14T09:30:29Z"
 }
