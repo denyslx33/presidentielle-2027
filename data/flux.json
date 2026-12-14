@@ -124,12 +124,13 @@
 ]
 },
 {
-"t": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible l'extrême gauche",
+"t": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
 "d": "2026-12-13T20:37:04Z",
 "qui": [
-"lisnard"
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -1876,5 +1877,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-13T23:45:30Z"
+"maj": "2026-12-14T00:15:29Z"
 }
