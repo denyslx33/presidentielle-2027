@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T18:08:42Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
@@ -17,6 +26,15 @@
 "d": "2026-12-14T17:57:47Z",
 "qui": [
 "attal"
+]
+},
+{
+"t": "\"Le 20.27\" - Marine Le Pen à La Réunion pour en découdre avec ses opposants à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-le-20-27-marine-le-pen-a-la-reunion-pour-en-decoudre-avec-ses-opposants-a-l-election-presidentielle_VN-202612140732.html",
+"d": "2026-12-14T17:57:41Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -44,15 +62,6 @@
 "d": "2026-12-14T17:43:03Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T17:40:43Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -340,7 +349,7 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Gabriel Attal maintient sa candidature et prend acte que la primaire n’aura «pas lieu»",
+"t": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et prend acte que la primaire n’aura «pas lieu»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
 "d": "2026-12-14T12:00:00Z",
@@ -1825,15 +1834,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Retraites: “Les forces politiques qui proposent de revenir à la retraite à 60 ou 62 ans mentent aux Français”, dénonce François-Xavier Bellamy, soutien de Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-retraites-les-forces-politiques-qui-proposent-de-revenir-a-la-retraite-a-60-ou-62-ans-mentent-aux-francais-denonce-francois-xavier-bellamy-soutien-de-bruno-retailleau_VN-202612130226.html",
-"d": "2026-12-13T11:47:30Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1844,11 +1844,11 @@
 "Le Parisien": 47,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"BFMTV": 18,
+"France 24": 13,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T18:00:29Z"
+"maj": "2026-12-14T18:15:29Z"
 }
