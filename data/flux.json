@@ -2,6 +2,59 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard rassemble une droite décomplexée qui veut encore y croire",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/david-lisnard-rassemble-une-droite-decomplexee-qui-veut-encore-y-croire-20261214",
+"d": "2026-12-14T05:26:46Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T05:22:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T05:22:29Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: Jean-Luc Mélenchon adresse un \"0/20\" à David Lisnard, accusé de vouloir \"tout détruire autour de lui\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-adresse-un-0-20-a-david-lisnard-accuse-de-vouloir-tout-detruire-autour-de-lui_AD-202612140060.html",
+"d": "2026-12-14T05:22:29Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
+"d": "2026-12-14T05:20:05Z",
+"qui": []
+},
+{
+"t": "David Lisnard a tenu ce dimanche son premier grand meeting de campagne à Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-a-tenu-ce-dimanche-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612140058.html",
+"d": "2026-12-14T05:17:41Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "« La politique a pourri toutes les soirées de novembre » : des enfants « insoumis » en mission pour convaincre leurs parents de voter LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/14/la-politique-a-pourri-toutes-les-soirees-de-novembre-des-enfants-insoumis-en-mission-pour-convaincre-leurs-parents-de-voter-lfi_6821509_6205049.html",
@@ -190,15 +243,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-13T19:39:57Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -215,15 +259,6 @@
 "qui": [
 "lisnard",
 "villepin"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-13T19:22:24Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1827,60 +1862,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Inflation: Karim Bouamrane, maire PS de Saint-Ouen et soutien de Raphaël Glucksmann, propose la création d'une \"carte vitale alimentaire\" pour favoriser le bien-manger",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-inflation-karim-bouamrane-maire-ps-de-saint-ouen-et-soutien-de-raphael-glucksmann-propose-la-creation-d-une-carte-vitale-alimentaire-pour-favoriser-le-bien-manger_VN-202612120228.html",
-"d": "2026-12-12T11:49:02Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Candidature de David Lisnard : \"Le système croit avoir trouvé son nouveau Macron\", estime Jordan Bardella, président du Rassemblement national",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-le-systeme-croit-avoir-trouve-son-nouveau-macron-estime-jordan-bardella-president-du-rassemblement-national_VN-202612120223.html",
-"d": "2026-12-12T11:34:36Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle : Teddy Riner annonce un déplacement \"sur l'Outre-mer en janvier\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html",
-"d": "2026-12-12T11:16:44Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli,  coordinateur du projet présidentiel de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T11:16:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 13,
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 26,
+"BFMTV": 25,
 "France 24": 10,
 "La Croix": 25,
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T05:15:30Z"
+"maj": "2026-12-14T05:30:28Z"
 }

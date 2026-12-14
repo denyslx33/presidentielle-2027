@@ -845,6 +845,20 @@
    "dep": "971"
   },
   {
+   "date": "2026-12-20",
+   "heure": null,
+   "type": "meeting",
+   "titre": "David Lisnard a tenu ce dimanche son premier grand meeting de campagne à Lyon",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.bfmtv.com/politique/video-david-lisnard-a-tenu-ce-dimanche-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612140058.html",
+   "source": "BFMTV",
+   "auto": true
+  },
+  {
    "date": "2026-12-21",
    "heure": null,
    "type": "meeting",
