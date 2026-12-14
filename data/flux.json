@@ -5,13 +5,22 @@
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T10:45:30Z",
+"d": "2026-12-14T11:00:29Z",
 "qui": [
 "villepin"
 ]
 },
 {
-"t": "Présidentielle 2027 : motion de censure rejetée ; Bayrou espère de « nouveaux candidats » au centre",
+"t": "David Lisnard, le candidat extrême limite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/david-lisnard-le-candidat-extreme-limite-20261214_KD7U4NS3EBDPDBEUX57A2VRAVI/",
+"d": "2026-12-14T10:50:31Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : motions de censure rejetées ; Bayrou espère de « nouveaux candidats »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
 "d": "2026-12-14T10:32:11Z",
@@ -74,7 +83,7 @@
 ]
 },
 {
-"t": "Des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes : Lisnard choisit ses victimes",
+"t": "David Lisnard choisit ses victimes : des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
 "d": "2026-12-14T09:09:31Z",
@@ -1210,16 +1219,6 @@
 ]
 },
 {
-"t": "\"L'intérêt de la coalition entre LFI et Les Écologistes, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/coalition-entre-lfi-et-les-ecologistes-l-interet-dans-une-telle-coalition-c-est-que-chacun-apporte-ce-qu-il-est-releve-le-depute-lfi-eric-coquerel_8327748.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T14:21:38Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "\"C'est le seul aujourd'hui qui n'oppose pas les Français les uns aux autres\", assure Benjamin, présent au meeting de David Lisnard à Lyon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-le-seul-aujourd-hui-qui-n-oppose-pas-les-francais-les-uns-aux-autres-assure-benjamin-present-au-meeting-de-david-lisnard-a-lyon_VN-202612130283.html",
@@ -1556,7 +1555,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+"t": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
 "d": "2026-12-13T09:32:30Z",
@@ -1849,17 +1848,17 @@
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
-"Libération": 27,
+"franceinfo": 10,
+"Libération": 28,
 "Le Figaro": 9,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 13,
 "France 24": 12,
 "La Croix": 26,
-"LCP": 32,
+"LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T10:45:30Z"
+"maj": "2026-12-14T11:00:29Z"
 }
