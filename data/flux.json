@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard ou la fin programmée de l’Ecole de la République",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/tribunes/david-lisnard-ou-la-fin-programmee-de-lecole-de-la-republique-20261214_OAJKQL7TTBB6PM5IO4LOI3ERZA/",
+"d": "2026-12-14T13:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "ÉDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8328783.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T12:58:08Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Mélenchon/Lisnard : le duel est lancé",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/melenchon-lisnard-le-duel-est-lance_8328729.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -439,15 +457,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "EDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8306283.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T07:10:02Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1830,19 +1839,10 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Nouvelle-Calédonie: les indépendantistes du FLNKS confirment soutenir Jean-Luc Mélenchon pour la présidentielle",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261213-nouvelle-cal%C3%A9donie-les-ind%C3%A9pendantistes-du-flnks-confirment-soutenir-jean-luc-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle",
-"d": "2026-12-13T06:15:51Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 9,
 "Libération": 28,
 "Le Figaro": 9,
@@ -1850,10 +1850,10 @@
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"France 24": 12,
 "La Croix": 26,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T13:00:33Z"
+"maj": "2026-12-14T13:15:33Z"
 }
