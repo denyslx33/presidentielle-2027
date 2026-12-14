@@ -2,17 +2,16 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T17:10:32Z",
-"qui": [],
-"camp": [
-"melenchon"
+"d": "2026-12-14T17:19:33Z",
+"qui": [
+"attal"
 ]
 },
 {
-"t": "40 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
+"t": "101 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
 "d": "2026-12-14T17:00:06Z",
@@ -286,13 +285,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Tondelier participera au meeting des Insoumis mardi à Lille, « j’y prononcerai des paroles fortes »",
+"t": "DIRECT. Présidentielle 2027 : Gabriel Attal maintient sa candidature et prend acte que la primaire n’aura «pas lieu»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
 "d": "2026-12-14T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
+"qui": [
+"attal"
 ]
 },
 {
@@ -1848,5 +1846,5 @@
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-14T17:15:36Z"
+"maj": "2026-12-14T17:30:30Z"
 }
