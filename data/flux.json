@@ -5,10 +5,29 @@
 "t": "DIRECT. Présidentielle 2027 : Lecornu affronte quatre motions de censure, Mélenchon et Le Pen toujours en déplacement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T07:15:30Z",
+"d": "2026-12-14T07:30:32Z",
 "qui": [
 "lepen",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : motions de censure en série ; Mélenchon met « 0 sur 20 » à Lisnard",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T07:25:46Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : «On ne peut pas confier au privé la Sécurité sociale ou l’Education nationale», lance Bayrou à Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T07:13:43Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -21,7 +40,7 @@
 ]
 },
 {
-"t": "«Ces règlements de comptes ont occupé trop de temps» : Jean-Luc Mélenchon, en meeting en Martinique, tout droit sur Lisnard",
+"t": "«Ces règlements de comptes ont occupé trop de temps» : Mélenchon, en meeting en Martinique, tout droit sur Lisnard",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/ces-reglements-de-comptes-ont-occupe-beaucoup-trop-de-temps-jean-luc-melenchon-en-meeting-en-martinique-devant-partisans-et-curieux-20261214_N2PP467FAFDXVN4FPTSSJNZ7SA/",
 "d": "2026-12-14T06:59:14Z",
@@ -1840,45 +1859,21 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Un nouveau Macron… » Jordan Bardella s’en prend David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269584-20261212-presidentielle-2027-nouveau-macron-jordan-bardella-prend-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-12T14:36:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "\"Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
-"d": "2026-12-12T14:14:19Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
 "franceinfo": 13,
-"Libération": 26,
+"Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": 10,
-"La Croix": 25,
+"La Croix": 26,
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T07:15:30Z"
+"maj": "2026-12-14T07:30:32Z"
 }
