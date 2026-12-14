@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/",
+"d": "2026-12-14T05:40:00Z",
+"qui": [],
+"camp": [
+"lepen",
+"glucksmann"
+]
+},
+{
+"t": "INFOGRAPHIE. Présidentielle 2027 : gauche, droite… Sous la Ve République, l’union au premier tour est-elle un gage de victoire ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/infographie-presidentielle-2027-gauche-droite-sous-la-ve-republique-lunion-au-premier-tour-est-elle-un-gage-de-victoire-0ecd2e06-efc6-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T05:30:56Z",
+"qui": []
+},
+{
 "t": "David Lisnard rassemble une droite décomplexée qui veut encore y croire",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/david-lisnard-rassemble-une-droite-decomplexee-qui-veut-encore-y-croire-20261214",
@@ -1843,31 +1861,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : face au « moment Lisnard », les confidences du directeur de campagne d’Édouard Philippe",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-au-moment-lisnard-les-confidences-du-directeur-de-campagne-dedouard-philippe-12-12-2026-4P65PSCDE5HUJNDDMK6S2GO2SQ.php",
-"d": "2026-12-12T12:00:00Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : « Elle a peur »… En Martinique, Jean-Luc Mélenchon moque Marine Le Pen et fait le plein « d’énergie »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-elle-a-peur-en-martinique-jean-luc-melenchon-moque-marine-le-pen-et-fait-le-plein-denergie-12-12-2026-OSGLT4B36REKJANG5NWGQCUNKM.php",
-"d": "2026-12-12T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 13,
-"Libération": 24,
+"franceinfo": 12,
+"Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 10,
@@ -1878,5 +1877,5 @@
 "LCP": 31,
 "RFI": 7
 },
-"maj": "2026-12-14T05:30:28Z"
+"maj": "2026-12-14T05:45:30Z"
 }
