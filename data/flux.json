@@ -2,21 +2,21 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T19:29:00Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-14T18:58:15Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T18:57:12Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1852,5 +1852,5 @@
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T19:03:58Z"
+"maj": "2026-12-14T19:30:32Z"
 }
