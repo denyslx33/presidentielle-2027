@@ -5,10 +5,20 @@
 "t": "DIRECT. Présidentielle 2027 : Lecornu affronte quatre motions de censure, Mélenchon et Le Pen toujours en déplacement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T06:45:28Z",
+"d": "2026-12-14T07:00:34Z",
 "qui": [
 "lepen",
 "melenchon"
+]
+},
+{
+"t": "Budget 2027 : Grâce à la « clémence » du RN, Lecornu va passer la semaine à slalomer entre les motions de censure",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269890-20261214-budget-2027-grace-clemence-rn-lecornu-va-passer-semaine-slalomer-entre-motions-censure?at_medium=display&at_campaign=149",
+"d": "2026-12-14T06:48:32Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -172,6 +182,16 @@
 "d": "2026-12-14T05:17:41Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-14T05:04:32Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -1844,22 +1864,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Immigration à Mayotte : pour Marine Le Pen, candidate RN à la présidentielle, il faut \"élever la voix à l'égard des Comores\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-immigration-a-mayotte-pour-marine-le-pen-candidate-rn-a-la-presidentielle-il-faut-elever-la-voix-a-l-egard-des-comores_VN-202612120240.html",
-"d": "2026-12-12T13:16:35Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : comment les détournements politiques IA affolent la Toile… et la campagne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php",
-"d": "2026-12-12T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1868,7 +1872,7 @@
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 49,
-"20 Minutes": 10,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 21,
 "France 24": 10,
@@ -1876,5 +1880,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T06:45:28Z"
+"maj": "2026-12-14T07:00:34Z"
 }
