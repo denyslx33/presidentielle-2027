@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-14T17:57:48Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027: Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et entend \"maintenir\" sa candidature",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-entend-maintenir-sa-candidature_AD-202612140730.html",
+"d": "2026-12-14T17:57:47Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+"d": "2026-12-14T17:51:26Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T17:49:44Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -33,15 +69,6 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/info-ouest-france-presidentielle-2027-il-affirme-etre-le-representant-de-gabriel-attal-aux-etats-unis-mais-lequipe-du-candidat-dement-f3be169e-f7ad-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T17:32:01Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T17:30:07Z",
 "qui": [
 "attal"
 ]
@@ -775,15 +802,6 @@
 ]
 },
 {
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
@@ -875,7 +893,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 :  « Plus de droit à l'erreur » sur l'antisémitisme, l'avertissement de Tondelier à Mélenchon...",
+"t": "EN DIRECT Présidentielle 2027 :  « L'erreur est humaine », se défend Mélenchon en réponse à Tondelier et aux critiques...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
@@ -1816,37 +1834,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "TÉMOIGNAGES. « Si tu m’aimes, tu ne parleras pas de politique à Noël » : dans les familles, la présidentielle va-t-elle gâcher la fête ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/temoignages-si-tu-maimes-tu-ne-parleras-pas-de-politique-a-noel-dans-les-familles-la-presidentielle-va-t-elle-gacher-la-fete-ac34cc0c-f30f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-13T11:41:29Z",
-"qui": []
-},
-{
-"t": "Présidentielle: \"La ligne de David Lisnard est celle que nous espérons voir réussir\", assure François-Xavier Bellamy, vice-président des Républicains",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-la-ligne-de-david-lisnard-est-celle-que-nous-esperons-voir-reussir-assure-francois-xavier-bellamy-vice-president-des-republicains_VN-202612130223.html",
-"d": "2026-12-13T11:33:54Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 9,
+"franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 15,
-"France 24": 13,
+"BFMTV": 17,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
-"LCP": 33,
+"LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T17:45:29Z"
+"maj": "2026-12-14T18:00:29Z"
 }
