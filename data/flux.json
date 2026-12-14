@@ -2,22 +2,59 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : Lecornu affronte quatre motions de censure, Mélenchon et Le Pen toujours en déplacement",
+"t": "DIRECT. Présidentielle 2027 : le programme de David Lisnard « ne tient absolument pas le choc », selon Dominique de Villepin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T07:45:29Z",
+"d": "2026-12-14T08:00:28Z",
 "qui": [
-"lepen",
-"melenchon"
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "Candidat pour la droite à l'élection présidentielle: \"On n'a pas de général de Gaulle en stock donc on fait avec ce qu'on a\", déclare Jean-François Copé, maire LR de Meaux",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-candidat-pour-la-droite-a-l-election-presidentielle-on-n-a-pas-de-general-de-gaulle-en-stock-donc-on-fait-avec-ce-qu-on-a-declare-jean-francois-cope-maire-lr-de-meaux_VN-202612140263.html",
+"d": "2026-12-14T07:56:28Z",
+"qui": [],
+"camp": [
+"retailleau"
 ]
 },
 {
 "t": "DIRECT. Présidentielle: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T07:42:26Z",
+"d": "2026-12-14T07:55:47Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "INFOGRAPHIE. Présidentielle 2027 : gauche, droite… Sous la Ve République, l’union au premier tour est-elle un gage de victoire ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/infographie-presidentielle-2027-gauche-droite-sous-la-ve-republique-lunion-au-premier-tour-est-elle-un-gage-de-victoire-0ecd2e06-efc6-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-14T07:52:45Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
+"d": "2026-12-14T07:50:50Z",
+"qui": []
+},
+{
+"t": "\"Je veux que notre pays échappe au cauchemar\" d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon, espère Jean-François Copé, maire LR de Meaux",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-je-veux-que-notre-pays-echappe-au-cauchemar-d-un-second-tour-entre-marine-le-pen-et-jean-luc-melenchon-espere-jean-francois-cope-maire-lr-de-meaux_VN-202612140253.html",
+"d": "2026-12-14T07:48:38Z",
+"qui": [
+"lepen",
+"melenchon"
+],
+"camp": [
+"retailleau"
 ]
 },
 {
@@ -242,13 +279,6 @@
 "lepen",
 "glucksmann"
 ]
-},
-{
-"t": "INFOGRAPHIE. Présidentielle 2027 : gauche, droite… Sous la Ve République, l’union au premier tour est-elle un gage de victoire ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/infographie-presidentielle-2027-gauche-droite-sous-la-ve-republique-lunion-au-premier-tour-est-elle-un-gage-de-victoire-0ecd2e06-efc6-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T05:30:56Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : David Lisnard rassemble une droite décomplexée qui veut encore y croire",
@@ -1828,38 +1858,6 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : piques contre David Lisnard et Jean-Luc Mélenchon, premières mesures… Natacha Polony a réalisé son premier meeting",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-12T17:53:48Z",
-"qui": [
-"lisnard",
-"melenchon",
-"polony"
-]
-},
-{
-"t": "Présidentielle 2027 : Une étude révèle comment David Lisnard a explosé sur les réseaux sociaux",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/high-tech/by-the-web/4269600-20261212-presidentielle-2027-etude-revele-comment-david-lisnard-explose-reseaux-sociaux?at_medium=display&at_campaign=149",
-"d": "2026-12-12T17:14:09Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Emmanuel Macron et Jean-Luc Mélenchon aux Antilles, Marine Le Pen à Mayotte: \"Il n'y a pas de match de l'Outre-Mer\", estime la candidate RN à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-marine-le-pen-jean-luc-melenchon-aux-antilles-il-n-y-a-pas-de-match-de-l-outre-mer-estime-la-candidate-rn-a-la-presidentielle_VN-202612120307.html",
-"d": "2026-12-12T16:54:17Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1869,12 +1867,12 @@
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 12,
-"Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 10,
+"Ouest-France": 1,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T07:45:29Z"
+"maj": "2026-12-14T08:00:28Z"
 }
