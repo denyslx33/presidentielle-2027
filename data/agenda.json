@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -815,6 +815,20 @@
     "lisnard"
    ],
    "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-et-dedicaces-saint-jean-le-blanc-2026-12-14/"
+  },
+  {
+   "date": "2026-12-15",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Présidentielle 2027 : « Le phénomène Lisnard » est « un malentendu », tacle Villepin… Réunion mardi sur les dates de l’élection",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "lisnard"
+   ],
+   "url": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "auto": true
   },
   {
    "date": "2026-12-17",
