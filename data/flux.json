@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T14:38:04Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/david-lisnard-gagne-en-popularite-grace-aux-reseaux-sociaux_8328903.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T14:28:50Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T14:28:11Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: après Mayotte, Marine Le Pen arrive à La Réunion",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-apres-mayotte-marine-le-pen-arrive-a-la-reunion_VN-202612140558.html",
@@ -90,15 +118,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T13:34:51Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "EN DIRECT – Présidentielle : «Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
@@ -161,11 +180,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Il n’y a plus le droit à l’erreur » sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
+"t": "DIRECT. Présidentielle 2027 : Marine Tondelier participera au meeting des Insoumis mardi à Lille, « j’y prononcerai des paroles fortes »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
 "d": "2026-12-14T12:00:00Z",
-"qui": [
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -453,15 +473,6 @@
 "qui": [],
 "camp": [
 "retailleau"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T07:55:47Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1828,19 +1839,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Soutien des Ecologistes à Jean-Luc Mélenchon : « Pour LFI, cette coalition a une portée symbolique importante »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
-"d": "2026-12-13T09:10:41Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 9,
 "Libération": 28,
 "Le Figaro": 9,
@@ -1853,5 +1855,5 @@
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T14:30:30Z"
+"maj": "2026-12-14T14:45:31Z"
 }
