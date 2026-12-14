@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+"d": "2026-12-14T13:59:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+"d": "2026-12-14T13:53:25Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "2027: Marine Tondelier fait campagne pour Jean-Luc Mélenchon, \"pour l'écologie et pour l'union\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-2027-marine-tondelier-fait-campagne-pour-jean-luc-melenchon-pour-l-ecologie-et-pour-l-union_VN-202612140531.html",
+"d": "2026-12-14T13:43:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Tondelier met en garde Mélenchon ; motions de censure rejetées",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
@@ -635,7 +662,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 :  « Plus de droit à l'erreur sur l'antisémitisme », l'ultimatum de Tondelier à Mélenchon...",
+"t": "EN DIRECT Présidentielle 2027 :  « Plus de droit à l'erreur » sur l'antisémitisme, l'ultimatum de Tondelier à Mélenchon...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
@@ -1813,33 +1840,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T06:58:01Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Nos propositions sont excellentes, mais on doit savoir rassurer\": David Lisnard joue très gros pour son tout premier grand meeting de campagne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/nos-propositions-sont-excellentes-mais-on-doit-savoir-rassurer-david-lisnard-joue-tres-gros-pour-son-tout-premier-grand-meeting-de-campagne_AV-202612130041.html",
-"d": "2026-12-13T06:53:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle : le libéral David Lisnard prône \"un vent de liberté\" contre le \"gâchis français\"",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
-"d": "2026-12-13T06:47:35Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1853,8 +1853,8 @@
 "BFMTV": 13,
 "France 24": 13,
 "La Croix": 26,
-"LCP": 31,
+"LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T13:45:31Z"
+"maj": "2026-12-14T14:00:31Z"
 }
