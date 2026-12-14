@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "SIGNÉ CONSIGNY - \"Je crois aussi que David Lisnard peut être mobilisateur pour Jean-Luc Mélenchon\", estime l'avocat et essayiste",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-signe-consigny-je-crois-aussi-que-david-lisnard-peut-etre-mobilisateur-pour-jean-luc-melenchon-estime-l-avocat-et-essayiste_VN-202612140756.html",
+"d": "2026-12-14T18:27:41Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : la primaire « n’aura pas lieu » constate Attal ; Tondelier met en garde Mélenchon",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T18:24:34Z",
+"qui": [
+"attal",
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
@@ -145,16 +165,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : la primaire « n’aura pas lieu » constate Attal ; Tondelier met en garde Mélenchon",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T16:08:58Z",
-"qui": [
-"attal",
-"melenchon"
 ]
 },
 {
@@ -382,6 +392,16 @@
 "d": "2026-12-14T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Tondelier appelle Mélenchon à une « clarification » sur l’antisémitisme, la « première station d’un chemin de croix », selon l’équipe Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/tondelier-appelle-melenchon-a-une-clarification-sur-lantisemitisme-la-premiere-station-dun-chemin-de-croix-selon-lequipe-glucksmann-14-12-2026-53I7GAQVZNCIRKXXY6PFXPQQOE.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"glucksmann",
+"melenchon"
 ]
 },
 {
@@ -1816,24 +1836,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : à Lyon, la démonstration de force brouillonne de David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-lyon-la-demonstration-de-force-brouillonne-de-david-lisnard-13-12-2026-2KDI2C5GWFE6HH6DH7GFFKP5WY.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Après ce meeting, une décrue brutale de David Lisnard semble impossible », l’analyse de Roland Cayrol",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-ce-meeting-une-decrue-brutale-de-david-lisnard-semble-impossible-lanalyse-de-roland-cayrol-13-12-2026-QVSJ2P3C2RBIBBNSOK5DG6SN7U.php",
-"d": "2026-12-13T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1841,14 +1843,14 @@
 "franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 18,
 "France 24": 13,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T18:15:29Z"
+"maj": "2026-12-14T18:30:32Z"
 }
