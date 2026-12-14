@@ -2,10 +2,21 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : le programme de David Lisnard « ne tient absolument pas le choc », selon Dominique de Villepin",
+"t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir «scellé un pacte» avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T08:30:36Z",
+"d": "2026-12-14T08:45:30Z",
+"qui": [],
+"camp": [
+"lepen",
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : «David Lisnard est avec la France Trocadéro», cingle Dominique de Villepin",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T08:37:17Z",
 "qui": [
 "lisnard",
 "villepin"
@@ -19,25 +30,6 @@
 "qui": [
 "lisnard",
 "melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle : «David Lisnard est avec la France Trocadéro», cingle Dominique de Villepin",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T08:15:41Z",
-"qui": [
-"lisnard",
-"villepin"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T08:03:40Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -125,6 +117,16 @@
 ],
 "camp": [
 "retailleau"
+]
+},
+{
+"t": "Budget 2027 : \"Si le gouvernement tombe, ce très mauvais budget s'appliquerait pendant un an sans pouvoir être modifié\", pointe le député RN Julien Odoul",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-14-decembre-2026_8299176.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T07:42:39Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -295,24 +297,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/",
@@ -330,6 +314,24 @@
 "d": "2026-12-14T05:26:46Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T05:22:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T05:22:29Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -557,6 +559,15 @@
 ]
 },
 {
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-13T19:39:57Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "\"Ça ne correspond pas à ce que les Français souhaitent\": pour Dominique de Villepin, \"le phénomène David Lisnard\" est \"un malentendu\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/ca-ne-correspond-pas-a-ce-que-les-francais-souhaitent-pour-dominique-de-villepin-le-phenomene-david-lisnard-est-un-malentendu_AD-202612130425.html",
@@ -596,7 +607,17 @@
 ]
 },
 {
-"t": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Marine Le Pen mise tout sur l’immigration",
+"t": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html",
+"d": "2026-12-13T19:04:27Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
 "d": "2026-12-13T18:54:32Z",
@@ -1842,40 +1863,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard veut supprimer la carte scolaire: \"Il souhaite abattre le pilier que constitue l'Éducation nationale\", lance Kadir Mebarek, porte-parole d'Édouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-veut-supprimer-la-carte-scolaire-il-souhaite-abattre-le-pilier-que-constitue-l-education-nationale-lance-kadir-mebarek-porte-parole-d-edouard-philippe_VN-202612120353.html",
-"d": "2026-12-12T18:58:04Z",
-"qui": [
-"lisnard",
-"philippe"
-]
-},
-{
-"t": "David Lisnard : \"C'est la droite de François Fillon qu'il est en train de reconstruire\", assure Carl Meeus, rédacteur en chef du Figaro Magazine",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-c-est-la-droite-de-francois-fillon-qu-il-est-en-train-de-reconstruire-assure-carl-meeus-redacteur-en-chef-du-figaro-magazine_8327004.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-12T18:57:49Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 13,
+"franceinfo": 14,
 "Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 2,
-"BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"BFMTV": 25,
+"France 24": 11,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T08:30:36Z"
+"maj": "2026-12-14T08:45:30Z"
 }
