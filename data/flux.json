@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
+"d": "2026-12-14T10:00:31Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : Bayrou espère un candidat au centre ; Mélenchon met « 0 sur 20 » à Lisnard",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
+"d": "2026-12-14T09:58:31Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir « scellé un pacte » avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
@@ -13,30 +32,11 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
-"d": "2026-12-14T09:45:37Z",
-"qui": [
-"villepin"
-]
-},
-{
 "t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T09:43:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Bayrou espère un candidat au centre ; Mélenchon met « 0 sur 20 » à Lisnard",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-125-candidats-programmes-propositions-election-aujourdhui-20261214",
-"d": "2026-12-14T09:36:52Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 },
 {
 "t": "Delphine Batho, candidate Génération Écologie, réagit au ralliement des Écologistes à LFI",
@@ -77,6 +77,15 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T09:01:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: François Bayrou \"pense qu'il y aura des candidats nouveaux\" et se dit \"persuadé qu'il y aura une candidature\" du centre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
@@ -114,12 +123,13 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T08:03:40Z",
-"qui": [
-"lisnard"
+"t": "EN DIRECT, budget 2027 : le RN et l’UDR ne voteront pas les motions de censure sur le budget de la Sécu, mais « ce ne sont pas les raisons de fond qui manquent »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
+"d": "2026-12-14T08:16:13Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1840,31 +1850,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "\"Il est caricaturalement libéral\": Jean-Luc Mélenchon n'est \"pas sûr que David Lisnard maîtrise bien ce qu'il raconte\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/il-est-caricaturalement-liberal-jean-luc-melenchon-n-est-pas-sur-que-david-lisnard-maitrise-bien-ce-qu-il-raconte_AV-202612120409.html",
-"d": "2026-12-12T22:25:39Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 13,
-"Libération": 28,
+"Libération": 27,
 "Le Figaro": 9,
-"Le Parisien": 48,
+"Le Parisien": 47,
 "20 Minutes": 11,
-"Ouest-France": 2,
-"BFMTV": 21,
+"Ouest-France": 1,
+"BFMTV": 16,
 "France 24": 11,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T09:45:37Z"
+"maj": "2026-12-14T10:00:31Z"
 }
