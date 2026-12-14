@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Primaire de la droite et du centre: Bruno Retailleau est \"celui qui pose le moins de conditions\", assure Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-bruno-retailleau-est-celui-qui-pose-le-moins-de-conditions-assure-jonas-haddad-vice-president-les-republicains-de-la-region-normandie-et-soutien-de-bruno-retailleau_VN-202612140940.html",
+"d": "2026-12-14T22:33:41Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Budget: \"Ça va nous coûter cher la stabilité du gouvernement\", explique Olga Givernet, députée Renaissance",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/video-budget-ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-olga-givernet-deputee-renaissance_VN-202612140912.html",
@@ -633,6 +642,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "« Il fait sa campagne, nous, on fait du judo » : Stéphane Nomis explique gérer sa fédération comme si Teddy Riner « ne combattait plus »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/sports/il-fait-sa-campagne-nous-on-fait-du-judo-stephane-nomis-explique-gerer-sa-federation-comme-si-teddy-riner-ne-combattait-plus-14-12-2026-A6XGMQYYNFA4HD4CLBEK4IXC3E.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1832,37 +1850,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027. Histoire, élus habilités, date butoir : comment fonctionne le système des 500 parrainages ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-histoire-elus-habilites-date-butoir-comment-fonctionne-le-systeme-des-500-parrainages-e4e657f8-ecc2-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-13T15:00:14Z",
-"qui": []
-},
-{
-"t": "David Lisnard fait son entrée pour son premier grand meeting de campagne à Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-fait-son-entree-pour-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612130303.html",
-"d": "2026-12-13T14:48:22Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 25,
-"France 24": "erreur: HTTPError",
+"France 24": 14,
 "La Croix": 26,
 "LCP": 34,
-"RFI": "erreur: HTTPError"
+"RFI": 9
 },
-"maj": "2026-12-14T22:30:35Z"
+"maj": "2026-12-14T22:45:29Z"
 }
