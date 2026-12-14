@@ -5,12 +5,47 @@
 "t": "DIRECT. Présidentielle 2027 : les motions de censure discutées à l’Assemblée nationale, le PS accuse Lecornu d’avoir «scellé un pacte» avec le RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T09:00:30Z",
+"d": "2026-12-14T09:15:30Z",
 "qui": [],
 "camp": [
 "lepen",
 "glucksmann"
 ]
+},
+{
+"t": "Des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes : Lisnard choisit ses victimes",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
+"d": "2026-12-14T09:09:31Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : «David Lisnard est avec la France Trocadéro», cingle Dominique de Villepin",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T09:03:37Z",
+"qui": [
+"lisnard",
+"villepin"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-14T09:01:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: François Bayrou \"pense qu'il y aura des candidats nouveaux\" et se dit \"persuadé qu'il y aura une candidature\" du centre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
+"d": "2026-12-14T09:01:21Z",
+"qui": []
 },
 {
 "t": "LFI/Écologistes: \"C'est un accord révoltant\", estime Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
@@ -20,16 +55,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle : «David Lisnard est avec la France Trocadéro», cingle Dominique de Villepin",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T08:37:17Z",
-"qui": [
-"lisnard",
-"villepin"
 ]
 },
 {
@@ -56,15 +81,6 @@
 "t": "Présidentielle 2027: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-francois-cope-ne-sait-pas-encore-dire-si-david-lisnard-est-un-candidat-populiste_AV-202612140272.html",
-"d": "2026-12-14T08:03:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
 "d": "2026-12-14T08:03:40Z",
 "qui": [
 "lisnard"
@@ -220,6 +236,15 @@
 "d": "2026-12-14T07:10:02Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Toute l’info en 2 minutes : Un G20 chez Trump, gros meeting de Lisnard et bataille du budget",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/societe/4269891-20261214-toute-info-2-minutes-g20-chez-trump-gros-meeting-lisnard-bataille-budget?at_medium=display&at_campaign=149",
+"d": "2026-12-14T06:59:18Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -390,13 +415,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard…",
+"t": "EN DIRECT Présidentielle 2027 : Pas fan de Lisnard, Bayrou espère voir surgir un nouveau candidat au centre...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-14T05:04:32Z",
 "qui": [
-"lisnard",
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -1831,54 +1855,21 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/",
-"d": "2026-12-12T20:07:02Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Teddy Riner: \"Il y a une absence totale de récit\", analyse Nour Durand-Raucher, conseiller Les Écologistes de Paris",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-y-a-une-absence-totale-de-recit-analyse-nour-durand-raucher-conseiller-les-ecologistes-de-paris_VN-202612120354.html",
-"d": "2026-12-12T18:59:53Z",
-"qui": [
-"riner"
-],
-"camp": [
-"tondelier"
-]
-},
-{
-"t": "Teddy Riner: \"Il y a un problème de corpus idéologique\", analyse Laurence Sailliet, ancienne députée européenne LR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-y-a-un-probleme-de-corpus-ideologique-analyse-laurence-sailliet-ancienne-deputee-europeenne-lr_VN-202612120351.html",
-"d": "2026-12-12T18:59:24Z",
-"qui": [
-"riner"
-],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
-"franceinfo": 14,
-"Libération": 27,
+"Le Monde": 9,
+"franceinfo": 13,
+"Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 48,
-"20 Minutes": 12,
+"20 Minutes": 11,
 "Ouest-France": 2,
-"BFMTV": 21,
-"France 24": 11,
+"BFMTV": 20,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 32,
 "RFI": 8
 },
-"maj": "2026-12-14T09:00:30Z"
+"maj": "2026-12-14T09:15:30Z"
 }
