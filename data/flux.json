@@ -2,13 +2,41 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"t": "Premier tour de l'élection présidentielle: \"Ceux qui veulent voter pour Jean-Luc Mélenchon sont déjà partis\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T20:39:36Z",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-tour-de-l-election-presidentielle-ceux-qui-veulent-voter-pour-jean-luc-melenchon-sont-deja-partis-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140853.html",
+"d": "2026-12-14T20:57:31Z",
 "qui": [
 "melenchon",
 "roussel"
+]
+},
+{
+"t": "\"Nous condamnons l'antisémitisme, d'où qu'il vienne\", assure Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html",
+"d": "2026-12-14T20:53:07Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T20:46:10Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
+"t": "\"David Lisnard n'est pas d'extrême droite\" : Rémi Godeau, directeur de la rédaction de L'Opinion",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T20:41:48Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1816,48 +1844,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | David Lisnard, lors de son meeting à Lyon, redit sa volonté de supprimer 450 000 postes dans la fonction publique en cinq ans",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
-"d": "2026-12-13T13:39:38Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "En déplacement à Mayotte, Marine Le Pen promet \"d'organiser un grand référendum constitutionnel sur l'immigration\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-promet-d-organiser-un-grand-referendum-constitutionnel-sur-l-immigration_VN-202612130258.html",
-"d": "2026-12-13T13:31:17Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T13:21:36Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 14,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T20:45:30Z"
+"maj": "2026-12-14T21:00:30Z"
 }
