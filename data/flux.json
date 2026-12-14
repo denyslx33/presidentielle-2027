@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Mélenchon/Lisnard : le duel est lancé",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/melenchon-lisnard-le-duel-est-lance_8328729.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T12:07:36Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Dominique de Villepin refuse de « mettre sur le même plan » l’extrême gauche et l’extrême droite",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php",
@@ -9,6 +19,13 @@
 "qui": [
 "villepin"
 ]
+},
+{
+"t": "Présidentielle 2027 : « Il y aura des candidats nouveaux » dans les prochaines semaines, estime François Bayrou",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-des-candidats-nouveaux-dans-les-prochaines-semaines-estime-francois-bayrou-14-12-2026-6XI3GAUBWJCCBBBUW4OR2EETCI.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
@@ -1822,30 +1839,12 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: 10.000 personnes attendues à Lyon pour le lancement de la campagne de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-10-000-personnes-attendues-a-lyon-pour-le-lancement-de-la-campagne-de-david-lisnard_VN-202612130096.html",
-"d": "2026-12-13T06:03:24Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T06:02:42Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 9,
-"Libération": 29,
+"Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 46,
 "20 Minutes": 13,
@@ -1856,5 +1855,5 @@
 "LCP": 31,
 "RFI": 8
 },
-"maj": "2026-12-14T12:09:23Z"
+"maj": "2026-12-14T12:15:30Z"
 }
