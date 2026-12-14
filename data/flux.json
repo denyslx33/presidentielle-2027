@@ -2,12 +2,55 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Gabriel Attal acte que la primaire n'aura \"pas lieu\" et affirme avoir \"toutes les raisons de poursuivre sa campagne\"",
+"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T20:23:42Z",
+"d": "2026-12-14T20:39:36Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
+"t": "Élus PCF qui ont rejoint la campagne de LFI: \"C'est leur choix et je le regrette\", explique Fabien Roussel, candidat du Parti communiste français à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-elus-pcf-qui-ont-rejoint-la-campagne-de-lfi-c-est-leur-choix-et-je-le-regrette-explique-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140838.html",
+"d": "2026-12-14T20:37:50Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+"d": "2026-12-14T20:36:01Z",
 "qui": [
 "attal"
+]
+},
+{
+"t": "Coalition Les Écologistes / LFI: \"Pour moi, tout ça c'est de la tambouille, mais je respecte le choix des adhérents\", lance Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-pour-moi-tout-ca-c-est-de-la-tambouille-mais-je-respecte-le-choix-des-adherents-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140835.html",
+"d": "2026-12-14T20:31:37Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Je préfère la France du travail plutôt que la France des allocations\", lance Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-prefere-la-france-du-travail-plutot-que-la-france-des-allocations-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140834.html",
+"d": "2026-12-14T20:28:23Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -113,15 +156,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle : Attal assure que la primaire à droite n’aura «pas lieu» et maintient sa candidature",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T18:36:36Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "SIGNÉ CONSIGNY - \"Je crois aussi que David Lisnard peut être mobilisateur pour Jean-Luc Mélenchon\", estime l'avocat et essayiste",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-signe-consigny-je-crois-aussi-que-david-lisnard-peut-etre-mobilisateur-pour-jean-luc-melenchon-estime-l-avocat-et-essayiste_VN-202612140756.html",
@@ -177,7 +211,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon depuis la Martinique",
+"t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
 "d": "2026-12-14T17:36:52Z",
@@ -589,17 +623,6 @@
 "d": "2026-12-14T11:16:36Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "\"L'heure est venue de rendre des comptes\": la députée LFI Clémence Guetté défend la nouvelle motion de censure déposée par LFI, les Écologistes et les communistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-heure-est-venue-de-rendre-des-comptes-la-deputee-lfi-clemence-guette-defend-la-nouvelle-motion-de-censure-deposee-par-lfi-les-ecologistes-et-les-communistes_VN-202612140430.html",
-"d": "2026-12-14T11:14:54Z",
-"qui": [],
-"camp": [
-"melenchon",
-"roussel"
 ]
 },
 {
@@ -1820,22 +1843,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : premier meeting ce dimanche, attaques de rivaux… Pour David Lisnard, le plus dur commence",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-reseaux-sociaux-qui-semballent-attaque-de-rivaux-apres-leuphorie-du-debut-le-plus-dur-commence-pour-david-lisnard-b75cb6da-efb8-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-13T13:14:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « L’Etat français a été conçu pour être placé au-dessus et en dehors de la société »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/13/presidentielle-2027-l-etat-francais-a-ete-concu-pour-etre-place-au-dessus-et-en-dehors-de-la-societe_6821383_3232.html",
-"d": "2026-12-13T13:00:05Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1846,11 +1853,11 @@
 "Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 14,
 "La Croix": 26,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-14T20:30:29Z"
+"maj": "2026-12-14T20:45:30Z"
 }
