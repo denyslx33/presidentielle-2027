@@ -243,8 +243,8 @@
 },
 "attal": {
 "d": "2026-12-14",
-"n": 1,
-"t": "2026-12-14T18:43+01:00",
+"n": 2,
+"t": "2026-12-14T21:45+01:00",
 "w": [
 [
 "affirme",
@@ -254,6 +254,12 @@
 "france",
 "ouest",
 "representant"
+],
+[
+"candidature",
+"maintient",
+"prend",
+"primaire"
 ]
 ]
 },
