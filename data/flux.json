@@ -5,10 +5,35 @@
 "t": "DIRECT. Présidentielle: Marine Tondelier fera son premier meeting avec les Insoumis mardi à Lille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T14:52:24Z",
+"d": "2026-12-14T15:23:11Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: \"Son programme, on l'a découvert un peu hier et il faut qu'on continue de le découvrir\", confient les soutiens de David Lisnard après sa séance de dédicaces près de Lyon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-son-programme-on-l-a-decouvert-un-peu-hier-et-il-faut-qu-on-continue-de-le-decouvrir-confient-les-soutiens-de-david-lisnard-apres-sa-seance-de-dedicaces-pres-de-lyon_VN-202612140591.html",
+"d": "2026-12-14T15:18:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+"d": "2026-12-14T15:18:09Z",
+"qui": []
+},
+{
+"t": "La file d'attente pour la signature du livre de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/la-file-d-attente-pour-la-signature-du-livre-de-david-lisnard_8328978.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-14T15:16:13Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1811,49 +1836,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-"d": "2026-12-13T09:26:59Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Accord entre les Écologistes et LFI: \"Je quitte la course à l'Élysée\", déclare Marine Tondelier, secrétaire nationale Les Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-accord-entre-les-ecologistes-et-lfi-je-quitte-la-course-a-l-elysee-declare-marine-tondelier-secretaire-nationale-les-ecologistes_VN-202612130180.html",
-"d": "2026-12-13T09:25:17Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: les militants écologistes votent majoritairement pour le ralliement à la candidature de Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-les-militants-ecologistes-votent-majoritairement-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon_VN-202612130176.html",
-"d": "2026-12-13T09:16:36Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 46,
 "20 Minutes": 12,
-"Ouest-France": 1,
-"BFMTV": 13,
+"Ouest-France": 0,
+"BFMTV": 14,
 "France 24": 13,
 "La Croix": 26,
-"LCP": 32,
+"LCP": 33,
 "RFI": 8
 },
-"maj": "2026-12-14T15:15:30Z"
+"maj": "2026-12-14T15:30:30Z"
 }
