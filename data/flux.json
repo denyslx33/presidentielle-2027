@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html",
+"d": "2026-12-15T13:53:17Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -1818,20 +1827,11 @@
 "glucksmann",
 "lisnard"
 ]
-},
-{
-"t": "Premier meeting de David Lisnard: \"Il y a un succès du moment\", analyse Richard Ramos, député Modem",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-y-a-un-succes-du-moment-analyse-richard-ramos-depute-modem_VN-202612130452.html",
-"d": "2026-12-13T21:04:06Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
-"franceinfo": 6,
+"Le Monde": 8,
+"franceinfo": 5,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
@@ -1843,5 +1843,5 @@
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T13:45:35Z"
+"maj": "2026-12-15T14:00:36Z"
 }
