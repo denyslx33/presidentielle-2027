@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-comprends-qu-il-dise-ca-edouard-philippe-revient-sur-les-declarations-de-gabriel-attal-qui-a-acte-l-echec-de-la-primaire-du-centre-et-de-la-droite_VN-202612150786.html",
+"d": "2026-12-15T18:47:05Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
 "t": "DIRECT. Primaire, campagne... Suivez l'interview d'Édouard Philippe sur BFMTV",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
@@ -41,7 +51,7 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle : au premier meeting de Tondelier avec LFI, «face au risque de la victoire de l’extrême droite, on ne transige pas»",
+"t": "EN DIRECT – Présidentielle : au premier meeting de Tondelier avec LFI, «face au risque de la victoire de l’extrême droite, on ne transige pas»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
 "d": "2026-12-15T18:11:17Z",
@@ -286,12 +296,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «Le RN aura des représentants» à l’hommage national de Ginette Kolinka, insiste Marine Le Pen depuis la Réunion",
+"t": "DIRECT. Présidentielle 2027 : « Les électeurs choisiront le candidat le mieux placé » affirme Edouard Philippe qui rejette de nouveau la primaire",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
 "d": "2026-12-15T12:00:00Z",
 "qui": [
-"lepen"
+"philippe"
 ]
 },
 {
@@ -1812,16 +1822,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Lors de son meeting, Jean-Luc Mélenchon, candidat LFI à la présidentielle, a répondu aux propositions de David Lisnard, candidat Nouvelle Énergie",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-lors-de-son-meeting-jean-luc-melenchon-candidat-de-lfi-a-la-presidentielle-a-repondu-aux-critiques-de-david-lisnard-candidat-de-nouvelle-energie_VN-202612140104.html",
-"d": "2026-12-14T05:58:27Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1832,11 +1832,11 @@
 "Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T18:45:30Z"
+"maj": "2026-12-15T18:58:09Z"
 }
