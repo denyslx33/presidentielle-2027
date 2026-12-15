@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : les Écologistes vont prêter de l’argent aux Insoumis pour financer la campagne de Jean-Luc Mélenchon",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-vont-preter-de-largent-aux-insoumis-pour-financer-la-campagne-de-jean-luc-melenchon-4fd04c96-f88e-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T17:47:39Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Jusqu'à présent, il a fui le débat\": Louis Aliot (RN) appelle David Lisnard à \"discuter du fond\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/sondages/video-jusqu-a-present-il-a-fui-le-debat-louis-aliot-rn-appelle-david-lisnard-a-discuter-du-fond_VN-202612150734.html",
+"d": "2026-12-15T17:41:12Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard: quelles sont ses principales propositions?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-quelles-sont-ses-principales-propositions_VN-202612150714.html",
+"d": "2026-12-15T17:30:06Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
@@ -15,7 +45,7 @@
 "t": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html",
-"d": "2026-12-15T17:12:48Z",
+"d": "2026-12-15T17:12:45Z",
 "qui": [
 "lepen"
 ]
@@ -82,7 +112,7 @@
 "t": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html",
-"d": "2026-12-15T15:52:11Z",
+"d": "2026-12-15T15:52:10Z",
 "qui": [
 "lisnard"
 ]
@@ -1795,35 +1825,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
 "d": "2026-12-14T05:20:03Z",
 "qui": []
-},
-{
-"t": "David Lisnard a tenu ce dimanche son premier grand meeting de campagne à Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-a-tenu-ce-dimanche-son-premier-grand-meeting-de-campagne-a-lyon_VN-202612140058.html",
-"d": "2026-12-14T05:17:41Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Mélenchon répond à Tondelier et aux critiques, Attal maintient sa candidature",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-14T05:04:32Z",
-"qui": [
-"attal",
-"melenchon"
-]
-},
-{
-"t": "Le dessin de Chaunu : le soutien des Écologistes à Jean-Luc Mélenchon et David Lisnard en « candidat du bon sens »",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-le-soutien-des-ecologistes-a-jean-luc-melenchon-et-david-lisnard-en-candidat-du-bon-sens-0f964f5e-f730-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T04:45:03Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1833,12 +1834,12 @@
 "Le Figaro": 11,
 "Le Parisien": 49,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T17:30:30Z"
+"maj": "2026-12-15T17:49:06Z"
 }
