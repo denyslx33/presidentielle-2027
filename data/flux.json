@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T17:13:58Z",
+"d": "2026-12-15T17:20:14Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -1835,10 +1835,10 @@
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 16,
-"France 24": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T17:15:30Z"
+"maj": "2026-12-15T17:30:30Z"
 }
