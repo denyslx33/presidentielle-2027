@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le RN ira à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+"d": "2026-12-15T13:29:04Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Pays réel » contre « pays légal », quand Lisnard reprend l’image favorite de l’extrême droite",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite?at_medium=display&at_campaign=149",
+"d": "2026-12-15T13:23:33Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
@@ -106,21 +126,21 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : LFI n’a d’« injonction » à recevoir de personne sur l’antisémitisme, assure Clémence Guetté",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-na-d-injonction-a-recevoir-de-personne-sur-lantisemitisme-assure-clemence-guette-15-12-2026-FNQZBPXWFRFBDORNSMU2VR3RLQ.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T10:46:04Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Gabriel Attal",
@@ -309,16 +329,6 @@
 "d": "2026-12-15T09:12:27Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027. « LFI n’a d’injonction à recevoir de personne sur l’antisémitisme », répond Clémence Guetté à Marine Tondelier",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lfi-na-dinjonction-a-recevoir-de-personne-sur-lantisemitisme-repond-clemence-guette-a-marine-tondelier-b3648c08-f85d-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T09:10:37Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -520,7 +530,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen cible David Lisnard et dénonce sa « radicalité »…",
+"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen cible pour la première fois David Lisnard et dénonce sa « radicalité »…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine?at_medium=display&at_campaign=149",
 "d": "2026-12-15T05:18:53Z",
@@ -1814,17 +1824,6 @@
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
 "d": "2026-12-13T20:47:31Z",
 "qui": []
-},
-{
-"t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
-"d": "2026-12-13T20:41:52Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1832,14 +1831,14 @@
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 19,
 "France 24": 15,
-"La Croix": 27,
+"La Croix": 26,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T13:15:29Z"
+"maj": "2026-12-15T13:30:31Z"
 }
