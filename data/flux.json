@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
+"d": "2026-12-15T00:25:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
@@ -323,15 +332,6 @@
 "d": "2026-12-14T17:43:03Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
-"d": "2026-12-14T17:36:52Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1869,5 +1869,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-14T23:30:35Z"
+"maj": "2026-12-15T00:30:35Z"
 }
