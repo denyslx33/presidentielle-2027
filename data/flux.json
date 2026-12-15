@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T11:30:31Z",
+"d": "2026-12-15T11:45:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T11:30:31Z",
+"d": "2026-12-15T11:45:30Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard défend une «couverture universelle» de la Sécu sans la «bureaucratie»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T11:30:31Z",
+"d": "2026-12-15T11:45:30Z",
 "qui": [
 "lisnard"
 ]
@@ -28,16 +28,25 @@
 "t": "Présidentielle 2027 : « absolument rien ne peut m’empêcher » d’être candidate, assure Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-absolument-rien-ne-peut-mempecher-detre-candidate-assure-marine-le-pen-15-12-2026-IDWA6ACLNRCEFOLWVM67AN4M7Q.php",
-"d": "2026-12-15T11:30:31Z",
+"d": "2026-12-15T11:45:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage, volonté des puissants », lance Jean-Luc Mélenchon depuis la Martinique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-le-peuple-francais-na-voulu-lesclavage-volonte-des-puissants-lance-jean-luc-melenchon-depuis-la-martinique-15-12-2026-32CKRMWH5BECBJR72VDOI5MK2I.php",
-"d": "2026-12-15T11:30:31Z",
+"d": "2026-12-15T11:45:30Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T11:39:15Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -135,15 +144,6 @@
 "d": "2026-12-15T10:16:12Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T10:12:07Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -304,6 +304,15 @@
 ]
 },
 {
+"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T08:56:40Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Proposition de David Lisnard de privatiser partiellement la Sécurité sociale: Marine Le Pen pointe \"une forme de négation de ce qu'est notre pays\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-proposition-de-david-lisnard-de-privatiser-partiellement-la-securite-sociale-marine-le-pen-pointe-une-forme-de-negation-de-ce-qu-est-notre-pays_VN-202612150316.html",
@@ -367,15 +376,6 @@
 "lisnard"
 ],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T08:14:49Z",
-"qui": [
 "lepen"
 ]
 },
@@ -1844,5 +1844,5 @@
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T11:30:31Z"
+"maj": "2026-12-15T11:45:30Z"
 }
