@@ -2,6 +2,45 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Le RN s’impose à l’hommage à Ginette Kolinka : «Il ne me viendrait pas à l’idée de m’imposer à un enterrement», commente Edouard Philippe",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T20:54:40Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: en meeting avec LFI à Lille, Marine Tondelier affirme que Jean-Luc Mélenchon \"sera au deuxième tour face à l'extrême droite\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/extreme-droite/video-presidentielle-2027-en-meeting-avec-lfi-a-lille-marine-tondelier-affirme-que-jean-luc-melenchon-sera-au-deuxieme-tour-face-a-l-extreme-droite_VN-202612150888.html",
+"d": "2026-12-15T20:53:51Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Article de Mediapart sur les partages sur des comptes de Jean-Luc Mélenchon: \"Il y a une surinterprétation de ce qui s'est passé\", estime Sandrine Rousseau (Les Écologistes)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-article-de-mediapart-sur-les-partages-sur-des-comptes-de-jean-luc-melenchon-il-y-a-une-surinterpretation-de-ce-qui-s-est-passe-estime-sandrine-rousseau-les-ecologistes_VN-202612150884.html",
+"d": "2026-12-15T20:49:05Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Ne perdez plus de temps à essayer de me convaincre; je vais voter pour moi\": David Lisnard décroche le Grand prix de l'humour politique",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-decroche-le-grand-prix-de-l-humour-politique_VN-202612150881.html",
+"d": "2026-12-15T20:43:09Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Messages sur les comptes Facebook de Jean-Luc Mélenchon: \"Qui peut imaginer qu'il est très heureux de cette séquence? Personne\", lance Sandrine Rousseau, députée Les Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-messages-sur-les-comptes-facebook-de-jean-luc-melenchon-qui-peut-imaginer-qu-il-est-tres-heureux-de-cette-sequence-personne-lance-sandrine-rousseau-deputee-les-ecologistes_VN-202612150877.html",
@@ -140,18 +179,6 @@
 "qui": [],
 "camp": [
 "attal"
-]
-},
-{
-"t": "EN DIRECT – Le RN s’impose à l’hommage à Ginette Kolinka : «Il ne me viendrait pas à l’idée de m’imposer à un enterrement», commente Edouard Philippe",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T18:11:17Z",
-"qui": [
-"philippe"
-],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1793,36 +1820,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/infographie-presidentielle-2027-gauche-droite-sous-la-ve-republique-lunion-au-premier-tour-est-elle-un-gage-de-victoire-0ecd2e06-efc6-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T07:52:45Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
-"d": "2026-12-14T07:50:50Z",
-"qui": []
-},
-{
-"t": "\"Je veux que notre pays échappe au cauchemar\" d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon, espère Jean-François Copé, maire LR de Meaux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-je-veux-que-notre-pays-echappe-au-cauchemar-d-un-second-tour-entre-marine-le-pen-et-jean-luc-melenchon-espere-jean-francois-cope-maire-lr-de-meaux_VN-202612140253.html",
-"d": "2026-12-14T07:48:38Z",
-"qui": [
-"lepen",
-"melenchon"
-],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "Budget 2027 : \"Si le gouvernement tombe, ce très mauvais budget s'appliquerait pendant un an sans pouvoir être modifié\", pointe le député RN Julien Odoul",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-14-decembre-2026_8299176.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T07:42:39Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1833,11 +1830,11 @@
 "Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 17,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T20:45:32Z"
+"maj": "2026-12-15T21:00:34Z"
 }
