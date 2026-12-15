@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : l’exécutif consulte sur un possible changement des dates de l’élection",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-l-executif-consulte-sur-un-possible-changement-des-dates-de-lelection-20261214",
+"d": "2026-12-15T05:00:16Z",
+"qui": []
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
@@ -1844,15 +1851,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Je proposerai que le renouveau civique figure comme grande cause nationale\", assure David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-proposerai-que-le-renouveau-civique-figure-comme-grande-cause-nationale-assure-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612130307.html",
-"d": "2026-12-13T15:05:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1865,9 +1863,9 @@
 "Ouest-France": 0,
 "BFMTV": 25,
 "France 24": 14,
-"La Croix": 26,
+"La Croix": 27,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T04:30:29Z"
+"maj": "2026-12-15T05:00:39Z"
 }
