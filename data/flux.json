@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "\"Il est radical\": en visite à La Réunion, Marine Le Pen s'en prend frontalement à David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-il-est-radical-en-visite-a-la-reunion-marine-le-pen-s-en-prend-frontalement-a-david-lisnard_VN-202612150462.html",
+"d": "2026-12-15T12:06:35Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-15T12:00:21Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
@@ -41,12 +60,13 @@
 ]
 },
 {
-"t": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
+"t": "EN DIRECT – Présidentielle : depuis la Réunion, Le Pen attaque Lisnard et sa «radicalité»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
 "d": "2026-12-15T11:39:15Z",
 "qui": [
-"lepen"
+"lepen",
+"lisnard"
 ]
 },
 {
@@ -171,15 +191,6 @@
 "d": "2026-12-15T09:53:24Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-15T09:51:45Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -473,13 +484,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Sur l’antisémitisme, LFI n’a pas « d’injonction à recevoir » de Tondelier, réunion sur les dates du scrutin…",
+"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen cible David Lisnard et dénonce sa « radicalité »…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine?at_medium=display&at_campaign=149",
 "d": "2026-12-15T05:18:53Z",
-"qui": [],
-"camp": [
-"melenchon"
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1818,31 +1828,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Entre insoumis et écolos, un accord qui ne fait pas taire les doutes",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
-"d": "2026-12-13T19:10:40Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 18,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T12:00:37Z"
+"maj": "2026-12-15T12:15:31Z"
 }
