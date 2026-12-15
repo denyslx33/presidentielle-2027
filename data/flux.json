@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T05:23:20Z",
+"d": "2026-12-15T05:30:29Z",
 "qui": []
+},
+{
+"t": "Des propos d'Étienne Blanc, porte-parole de David Lisnard, sur les décrets du maréchal Pétain concernant les Juifs refont surface",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-des-propos-d-etienne-blanc-porte-parole-de-david-lisnard-sur-les-decrets-du-marechal-petain-concernant-les-juifs-refont-surface_VN-202612150078.html",
+"d": "2026-12-15T05:22:41Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Présidentielle 2027 : « David Lisnard, en développant un discours simpliste mais positif autour de la baisse des normes, bouscule le jeu politique »",
@@ -1838,15 +1847,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, dénonce \"la longue addiction de toute une classe politique à la dépense publique et à la norme\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-denonce-la-longue-addiction-de-toute-une-classe-politique-a-la-depense-publique-et-a-la-norme_VN-202612130322.html",
-"d": "2026-12-13T15:42:23Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1857,11 +1857,11 @@
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 25,
+"BFMTV": 26,
 "France 24": 14,
 "La Croix": 27,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T05:23:20Z"
+"maj": "2026-12-15T05:30:29Z"
 }
