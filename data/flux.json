@@ -5,31 +5,40 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T07:30:29Z",
+"d": "2026-12-15T07:45:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T07:30:29Z",
+"d": "2026-12-15T07:45:30Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Nuñez consulte sur les dates du scrutin, Marine Tondelier en meeting à Lille avec LFI ce mardi soir",
+"t": "DIRECT. Présidentielle 2027 : David Lisnard assure que Bruno Retailleau et lui «ont vocation à gouverner ensemble»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T07:30:29Z",
-"qui": [],
-"camp": [
-"melenchon"
+"d": "2026-12-15T07:45:30Z",
+"qui": [
+"lisnard",
+"retailleau"
 ]
 },
 {
 "t": "DIRECT. Présidentielle 2027: Gabriel Attal confirme maintenir sa candidature à la présidentielle après l'échec de la primaire",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T07:08:38Z",
+"d": "2026-12-15T07:44:51Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : «les autres candidats ont tout fait pour torpiller» la primaire de la droite, déplore Gabriel Attal",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T07:25:20Z",
 "qui": [
 "attal"
 ]
@@ -51,13 +60,6 @@
 "qui": []
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : les dates de l’élection discutées ce mardi au ministère de l’Intérieur",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T06:10:11Z",
-"qui": []
-},
-{
 "t": "Eurovision 2027 : des pays pas sûrs de participer, trois candidats annoncés, la scène dévoilée… Les dernières infos à cinq mois de la finale",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/divers/divertissement/eurovision/eurovision-2027-des-pays-pas-surs-de-participer-trois-candidats-annonces-la-scene-devoilee-les-dernieres-infos-a-cinq-mois-de-la-finale-4b1b550e-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -65,7 +67,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie son maintien",
+"t": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie le maintien de sa candidature",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-gabriel-attal-enterre-sa-primaire-et-justifie-son-maintien_6821787_6205049.html",
 "d": "2026-12-15T05:33:26Z",
@@ -1850,12 +1852,12 @@
 "Le Figaro": 10,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 25,
 "France 24": 14,
 "La Croix": 27,
-"LCP": 34,
+"LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-15T07:30:29Z"
+"maj": "2026-12-15T07:45:30Z"
 }
