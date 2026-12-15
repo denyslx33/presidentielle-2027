@@ -5,24 +5,40 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T07:45:30Z",
+"d": "2026-12-15T08:00:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T07:45:30Z",
+"d": "2026-12-15T08:00:31Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard assure que Bruno Retailleau et lui «ont vocation à gouverner ensemble»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T07:45:30Z",
+"d": "2026-12-15T08:00:31Z",
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Élection présidentielle 2027 : consultations ce mardi, arguments, calendrier… Cinq questions sur le débat autour des dates du scrutin",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T07:55:16Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027. Recours judiciaires de Marine Le Pen : les différents scénarios d’ici le scrutin",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-recours-judiciaires-de-marine-le-pen-les-differents-scenarios-dici-le-scrutin-c10b4e50-f858-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T07:54:34Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -38,7 +54,7 @@
 "t": "EN DIRECT – Présidentielle 2027 : «les autres candidats ont tout fait pour torpiller» la primaire de la droite, déplore Gabriel Attal",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T07:25:20Z",
+"d": "2026-12-15T07:41:13Z",
 "qui": [
 "attal"
 ]
@@ -363,7 +379,7 @@
 ]
 },
 {
-"t": "David Lisnard, le trouble-fête ?",
+"t": "Présidentielle 2027 : David Lisnard, le trouble-fête ?",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
 "d": "2026-12-14T19:58:11Z",
@@ -1825,24 +1841,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "“Nous sortirons du carcan rigide des 35h, nous instaurerons un contrat de travail unique”, déclare David Lisnard, candidat Nouvelle Énergie à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-sortirons-du-carcan-rigide-des-35h-nous-instaurerons-un-contrat-de-travail-unique-declare-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130339.html",
-"d": "2026-12-13T16:24:20Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "“Nous augmenterons le salaire net de chaque actif”, déclare David Lisnard, candidat Nouvelle Énergie à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-augmenterons-le-salaire-net-de-chaque-actif-declare-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130337.html",
-"d": "2026-12-13T16:18:56Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1852,12 +1850,12 @@
 "Le Figaro": 10,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 0,
-"BFMTV": 25,
+"Ouest-France": 2,
+"BFMTV": 23,
 "France 24": 14,
 "La Croix": 27,
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-15T07:45:30Z"
+"maj": "2026-12-15T08:00:31Z"
 }
