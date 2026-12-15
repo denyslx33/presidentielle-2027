@@ -5,24 +5,35 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T09:15:29Z",
+"d": "2026-12-15T09:25:41Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T09:15:29Z",
+"d": "2026-12-15T09:25:41Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard assure que Bruno Retailleau et lui «ont vocation à gouverner ensemble»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T09:15:29Z",
+"d": "2026-12-15T09:25:41Z",
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : LFI refuse les « injonctions » ; le RN veut participer à l’hommage à Kolinka",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+"d": "2026-12-15T09:16:46Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -142,17 +153,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-pourquoi-l-organisation-de-l-election-va-couter-plus-cher-que-prevu_6821801_823448.html",
 "d": "2026-12-15T08:45:09Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : LFI refuse les « injonctions » ; le RN veut participer à l’hommage à Kolinka",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T08:40:57Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : « Je l’ai découvert »… Le fils de Roussel dans le comité d’accueil hostile à Le Pen à Mayotte",
@@ -1850,10 +1850,10 @@
 "20 Minutes": 13,
 "Ouest-France": 2,
 "BFMTV": 24,
-"France 24": "erreur: HTTPError",
+"France 24": 14,
 "La Croix": 27,
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-15T09:15:29Z"
+"maj": "2026-12-15T09:25:41Z"
 }
