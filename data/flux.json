@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+"d": "2026-12-15T16:00:14Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html",
+"d": "2026-12-15T15:52:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle en France: «Il n'y a pas de ''droit à l'erreur'' sur l'antisémitisme», martèle Jérémie Iordanoff, député écologiste",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
@@ -59,17 +79,6 @@
 "d": "2026-12-15T13:35:35Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T13:35:04Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
 ]
 },
 {
@@ -171,12 +180,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : David Lisnard défend une «couverture universelle» de la Sécu sans la «bureaucratie»",
+"t": "DIRECT. Présidentielle 2027 : «Le RN aura des représentants» à l’hommage national de Ginette Kolinka, insiste Marine Le Pen depuis la Réunion",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
 "d": "2026-12-15T12:00:00Z",
 "qui": [
-"lisnard"
+"lepen"
 ]
 },
 {
@@ -1810,15 +1819,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Premier meeting de David Lisnard: \"C'est étonnant qu'il pose une vision d'extrême droite sur la question de la migration\", détaille Flora Ghebali, essayiste et militante écologiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-c-est-etonnant-qu-il-pose-une-vision-d-extreme-droite-sur-la-question-de-la-migration-detaille-flora-ghebali-essayiste-et-militante-ecologiste_VN-202612130476.html",
-"d": "2026-12-13T22:46:44Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1828,12 +1828,12 @@
 "Le Figaro": 11,
 "Le Parisien": 50,
 "20 Minutes": 12,
-"Ouest-France": 1,
-"BFMTV": 16,
+"Ouest-France": 0,
+"BFMTV": 18,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T15:45:30Z"
+"maj": "2026-12-15T16:00:35Z"
 }
