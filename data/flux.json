@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T10:45:32Z",
+"d": "2026-12-15T11:00:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T10:45:32Z",
+"d": "2026-12-15T11:00:31Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard défend une «couverture universelle» de la Sécu sans la «bureaucratie»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T10:45:32Z",
+"d": "2026-12-15T11:00:31Z",
 "qui": [
 "lisnard"
 ]
@@ -28,8 +28,34 @@
 "t": "Présidentielle 2027 : « absolument rien ne peut m’empêcher » d’être candidate, assure Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-absolument-rien-ne-peut-mempecher-detre-candidate-assure-marine-le-pen-15-12-2026-IDWA6ACLNRCEFOLWVM67AN4M7Q.php",
-"d": "2026-12-15T10:45:32Z",
+"d": "2026-12-15T11:00:31Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage, volonté des puissants », lance Jean-Luc Mélenchon depuis la Martinique",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-le-peuple-francais-na-voulu-lesclavage-volonte-des-puissants-lance-jean-luc-melenchon-depuis-la-martinique-15-12-2026-32CKRMWH5BECBJR72VDOI5MK2I.php",
+"d": "2026-12-15T11:00:31Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T10:46:35Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+"d": "2026-12-15T10:46:04Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Gabriel Attal",
@@ -74,18 +100,6 @@
 "d": "2026-12-15T10:37:21Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka ; Retailleau dénonce la « nicotine numérique »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T10:33:25Z",
-"qui": [
-"retailleau"
-],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1814,24 +1828,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
-"d": "2026-12-13T18:54:32Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269707-20261213-presidentielle-2027-promesse-marine-pen-marine-tondelier-range-veste-verte?at_medium=display&at_campaign=149",
-"d": "2026-12-13T18:54:13Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1839,14 +1835,14 @@
 "franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 13,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-15T10:45:32Z"
+"maj": "2026-12-15T11:00:31Z"
 }
