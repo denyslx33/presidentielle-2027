@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: de 32 à 36 heures, chaque candidat a sa proposition sur le temps de travail",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-de-32-a-36-heures-chaque-candidat-a-sa-proposition-sur-le-temps-de-travail_VN-202612150912.html",
+"d": "2026-12-15T21:31:27Z",
+"qui": []
+},
+{
+"t": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_VN-202612150911.html",
+"d": "2026-12-15T21:29:22Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
@@ -31,6 +50,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Tondelier assure que Jean-Luc Mélenchon sera \"au deuxième tour face à l'extrême droite\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T20:58:53Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -89,15 +117,12 @@
 ]
 },
 {
-"t": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
+"t": "Edouard Philippe",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/horizons/il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_AV-202612150862.html",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
 "d": "2026-12-15T20:09:13Z",
 "qui": [
 "philippe"
-],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -242,6 +267,15 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-15T17:04:23Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
@@ -266,16 +300,6 @@
 "d": "2026-12-15T16:21:41Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T16:00:15Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -540,24 +564,6 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Bruno Retailleau",
@@ -1809,18 +1815,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Jean-François Copé, maire LR de Meaux, assure \"ne pas savoir encore dire\" si David Lisnard est un candidat populiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-jean-francois-cope-maire-lr-de-meaux-assure-ne-pas-savoir-encore-dire-si-david-lisnard-est-un-candidat-populiste_VN-202612140273.html",
-"d": "2026-12-14T08:01:15Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1831,11 +1825,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 20,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T21:34:49Z"
+"maj": "2026-12-15T21:45:30Z"
 }
