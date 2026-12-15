@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard, Marine Le Pen ou encore Ségolène Royal… Les lauréats du prix de l’humour politique",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html",
+"d": "2026-12-15T19:13:50Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-comprends-qu-il-dise-ca-edouard-philippe-revient-sur-les-declarations-de-gabriel-attal-qui-a-acte-l-echec-de-la-primaire-du-centre-et-de-la-droite_VN-202612150786.html",
@@ -1812,20 +1821,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle en France: en meeting en Martinique, Jean-Luc Mélenchon charge son rival David Lisnard",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-en-meeting-en-martinique-jean-luc-m%C3%A9lenchon-charge-son-rival-david-lisnard",
-"d": "2026-12-14T06:38:39Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 4,
 "Libération": 26,
 "Le Figaro": 11,
@@ -1838,5 +1837,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T18:58:09Z"
+"maj": "2026-12-15T19:15:29Z"
 }
