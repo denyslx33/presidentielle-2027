@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T07:15:35Z",
+"d": "2026-12-15T07:30:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T07:15:35Z",
+"d": "2026-12-15T07:30:29Z",
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Nuñez consulte les formations politiques sur les dates du scrutin, Marine Tondelier en meeting à Lille avec LFI ce mardi soir",
+"t": "DIRECT. Présidentielle 2027 : Nuñez consulte sur les dates du scrutin, Marine Tondelier en meeting à Lille avec LFI ce mardi soir",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T07:15:35Z",
+"d": "2026-12-15T07:30:29Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -74,7 +74,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Gabriel Attal et David Lisnard dans les matinales, Marine Le Pen est à la Réunion et Jean-Luc Mélenchon, arrive en Guadeloupe",
+"t": "EN DIRECT, présidentielle 2027 : Gabriel Attal et David Lisnard dans les matinales ; Marine Le Pen est à la Réunion et Jean-Luc Mélenchon arrive en Guadeloupe",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html",
 "d": "2026-12-15T05:30:28Z",
@@ -92,6 +92,15 @@
 "d": "2026-12-15T05:22:41Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Sur l’antisémitisme, Mélenchon répond à Tondelier, réunion sur les dates du scrutin...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine?at_medium=display&at_campaign=149",
+"d": "2026-12-15T05:18:53Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1832,15 +1841,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Nous élargirons l'article 11 de la Constitution\", assure David Lisnard, candidat Nouvelle Énergie, qui veut \"consulter directement les Français sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-elargirons-l-article-11-de-la-constitution-assure-david-lisnard-candidat-nouvelle-energie-qui-veut-consulter-directement-les-francais-sur-l-immigration-l-organisation-territoriale-ou-la-justice-penale-des-mineurs_VN-202612130334.html",
-"d": "2026-12-13T16:07:15Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1857,5 +1857,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T07:15:35Z"
+"maj": "2026-12-15T07:30:29Z"
 }
