@@ -5,31 +5,43 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T08:15:29Z",
+"d": "2026-12-15T08:30:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T08:15:29Z",
+"d": "2026-12-15T08:30:30Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard assure que Bruno Retailleau et lui «ont vocation à gouverner ensemble»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T08:15:29Z",
+"d": "2026-12-15T08:30:30Z",
 "qui": [
 "lisnard",
 "retailleau"
 ]
 },
 {
+"t": "Polémique sur la présence du RN à l'hommage à Ginette Kolinka, budget, David Lisnard... Le \"8h30 franceinfo\" de Sébastien Chenu",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-15T08:16:43Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T08:14:08Z",
+"d": "2026-12-15T08:14:49Z",
 "qui": [
 "lepen"
 ]
@@ -131,11 +143,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Sur l’antisémitisme, Mélenchon répond à Tondelier, réunion sur les dates du scrutin...",
+"t": "EN DIRECT Présidentielle 2027 : Sur l’antisémitisme, LFI n’a pas « d’injonction à recevoir » de Tondelier, réunion sur les dates du scrutin…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine?at_medium=display&at_campaign=149",
 "d": "2026-12-15T05:18:53Z",
-"qui": [
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -1832,15 +1845,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : les écolos se rallient massivement à Mélenchon, mais pas en totale sérénité",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
-"d": "2026-12-13T16:31:08Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1852,10 +1856,10 @@
 "20 Minutes": 12,
 "Ouest-France": 2,
 "BFMTV": 24,
-"France 24": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 33,
 "RFI": 9
 },
-"maj": "2026-12-15T08:15:29Z"
+"maj": "2026-12-15T08:30:30Z"
 }
