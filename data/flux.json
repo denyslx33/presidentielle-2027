@@ -2,22 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T22:48:36Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+"d": "2026-12-15T22:44:19Z",
+"qui": []
+},
+{
 "t": "Propos sur Pétain dans le camp de David Lisnard: \"Pour moi il n'y a pas de sujet\", estime Frank Tapiro, soutien du candidat Nouvelle Énergie à la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-sur-petain-dans-le-camp-de-david-lisnard-pour-moi-il-n-y-a-pas-de-sujet-estime-frank-tapiro-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612150931.html",
 "d": "2026-12-15T22:16:25Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T22:01:19Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1807,30 +1814,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: Jean-François Copé \"ne sait pas encore dire\" si David Lisnard est un candidat populiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-francois-cope-ne-sait-pas-encore-dire-si-david-lisnard-est-un-candidat-populiste_AV-202612140272.html",
-"d": "2026-12-14T08:03:40Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 2,
 "Libération": 28,
 "Le Figaro": 11,
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 18,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T22:30:29Z"
+"maj": "2026-12-15T22:50:43Z"
 }
