@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -831,6 +831,18 @@
    "auto": true
   },
   {
+   "date": "2026-12-15",
+   "heure": "21h03",
+   "type": "emission",
+   "titre": "Objectif Elysée 2027",
+   "lieu": null,
+   "chaine": "CNews",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-17",
    "heure": null,
    "type": "meeting",
@@ -911,6 +923,20 @@
    "qui": [],
    "url": "https://www.eventbrite.fr/e/le-grand-oral-de-la-jeunesse-tickets-2005571143278",
    "image": "https://www.eventbrite.fr/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198830660%252F3022498313286%252F1%252Foriginal.20261128-162605%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D0a106c3a9f49b543691b2c7353cad390&w=940&q=75"
+  },
+  {
+   "date": "2027-01-16",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Marine Le Pen tiendra son premier grand meeting présidentiel de 2027 à Vannes le 16 janvier",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "lepen"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+   "source": "BFMTV",
+   "auto": true
   },
   {
    "date": "2027-01-24",
@@ -1034,18 +1060,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-15",
-   "heure": "21h03",
-   "type": "emission",
-   "titre": "Objectif Elysée 2027",
-   "lieu": null,
-   "chaine": "CNews",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

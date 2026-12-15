@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Marine Le Pen tiendra son premier grand meeting présidentiel de 2027 à Vannes le 16 janvier",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T14:54:14Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : Eric Coquerel fustige un budget qui « fait payer les plus défavorisés pour ne pas toucher les plus fortunés »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-eric-coquerel-fustige-un-budget-qui-fait-payer-les-plus-defavorises-pour-ne-pas-toucher-les-plus-fortunes_6821351_823448.html",
@@ -177,6 +186,24 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : pourquoi Gabriel Attal passe en mode franc-tireur",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-gabriel-attal-passe-en-mode-franc-tireur-15-12-2026-K3OOZ7CU4RAR5HMNAETXZ27IUE.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et accuse ses rivaux d’avoir « torpillé » la primaire",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-maintient-sa-candidature-et-accuse-ses-rivaux-davoir-torpille-la-primaire-15-12-2026-JVMRA7EZMBG33J3T7RVIX7YSR4.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"attal"
 ]
 },
 {
@@ -411,15 +438,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T08:56:40Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1803,27 +1821,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
-"d": "2026-12-13T21:34:44Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "Premier meeting de David Lisnard: \"Il s'adresse plutôt à des clientèles relativement aisées\", analyse Jérôme Fourquet, directeur du département Opinion de l'Ifop",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-s-adresse-plutot-a-des-clienteles-relativement-aisees-analyse-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612130456.html",
-"d": "2026-12-13T21:32:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1831,14 +1828,14 @@
 "franceinfo": 4,
 "Libération": 25,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 49,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 16,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T14:38:45Z"
+"maj": "2026-12-15T15:00:33Z"
 }
