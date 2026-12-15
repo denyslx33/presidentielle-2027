@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T16:11:15Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
@@ -47,21 +57,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T14:54:14Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Eric Coquerel fustige un budget qui « fait payer les plus défavorisés pour ne pas toucher les plus fortunés »",
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard se mettra en retrait de la gouvernance de l’AMF à partir du 15 janvier",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-eric-coquerel-fustige-un-budget-qui-fait-payer-les-plus-defavorises-pour-ne-pas-toucher-les-plus-fortunes_6821351_823448.html",
 "d": "2026-12-15T14:20:01Z",
-"qui": []
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
@@ -1829,11 +1831,11 @@
 "Le Parisien": 50,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T16:00:35Z"
+"maj": "2026-12-15T16:15:29Z"
 }
