@@ -5,23 +5,87 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T10:15:30Z",
+"d": "2026-12-15T10:30:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T10:15:30Z",
+"d": "2026-12-15T10:30:30Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : «Rien ne peut m’empêcher» d’être candidate, affirme Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T10:15:30Z",
+"d": "2026-12-15T10:30:30Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/",
+"d": "2026-12-15T10:19:05Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-15T10:16:12Z",
+"qui": [
+"zemmour"
 ]
 },
 {
@@ -144,6 +208,15 @@
 "d": "2026-12-15T09:27:09Z",
 "qui": [],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
+"d": "2026-12-15T09:23:40Z",
+"qui": [
 "lepen"
 ]
 },
@@ -684,15 +757,6 @@
 ]
 },
 {
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-14T17:57:48Z",
-"qui": [
-"attal"
-]
-},
-{
 "t": "Présidentielle 2027: Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et entend \"maintenir\" sa candidature",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-entend-maintenir-sa-candidature_AD-202612140730.html",
@@ -717,15 +781,6 @@
 "d": "2026-12-14T17:51:26Z",
 "qui": [
 "attal"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-14T17:43:03Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1457,42 +1512,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"zemmour"
-]
-},
-{
 "t": "Nathalie Arthaud",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
@@ -1818,39 +1837,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "«Jean-Luc Mélenchon est persuadé que nous sommes des traîtres» : la délicate équation des députés purgés de La France insoumise",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/jean-luc-melenchon-est-persuade-que-nous-sommes-des-traitres-la-delicate-equation-des-deputes-purges-de-la-france-insoumise-20261213",
-"d": "2026-12-13T18:30:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Pierre Hurmic annonce son départ des Écologistes, en désaccord avec leur alliance avec Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/pierre-hurmic-annonce-son-depart-des-ecologistes-en-desaccord-avec-leur-alliance-avec-jean-luc-melenchon_8327979.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T18:07:55Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
-"Le Parisien": 48,
+"Le Parisien": 46,
 "20 Minutes": 13,
-"Ouest-France": 1,
-"BFMTV": 22,
+"Ouest-France": 0,
+"BFMTV": 20,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 34,
 "RFI": 10
 },
-"maj": "2026-12-15T10:15:30Z"
+"maj": "2026-12-15T10:30:30Z"
 }
