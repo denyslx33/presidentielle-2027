@@ -2,13 +2,41 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : le RN ira à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-15T13:35:35Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T13:29:04Z",
+"d": "2026-12-15T13:35:04Z",
 "qui": [],
 "camp": [
 "lepen",
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_VN-202612150520.html",
+"d": "2026-12-15T13:31:50Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l’antisémitisme",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme?at_medium=display&at_campaign=149",
+"d": "2026-12-15T13:26:30Z",
+"qui": [],
+"camp": [
 "melenchon"
 ]
 },
@@ -1604,15 +1632,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/",
@@ -1808,37 +1827,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Premier meeting de David Lisnard: \"Il reste concentré sur un objectif\", déclare Alexandra Ardisson, soutien du candidat Nouvelle Énergie à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-il-reste-concentre-sur-un-objectif-declare-alexandra-ardisson-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130450.html",
-"d": "2026-12-13T21:03:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Laurent Nuñez recevra mardi les formations politiques pour une «consultation» sur les dates du scrutin",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
-"d": "2026-12-13T20:47:31Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 18,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T13:30:31Z"
+"maj": "2026-12-15T13:45:35Z"
 }
