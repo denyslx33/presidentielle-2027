@@ -5,23 +5,96 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T09:45:30Z",
+"d": "2026-12-15T10:00:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T09:45:30Z",
+"d": "2026-12-15T10:00:30Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : «Rien ne peut m’empêcher» d’être candidate, affirme Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T09:45:30Z",
+"d": "2026-12-15T10:00:30Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T09:58:30Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Alain Madelin, ancien ministre de l'Économie, loue la capacité de David Lisnard à \"bousculer des choses que l'on croyait figées\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alain-madelin-ancien-ministre-de-l-economie-loue-la-capacite-de-david-lisnard-a-bousculer-des-choses-que-l-on-croyait-figees_VN-202612150376.html",
+"d": "2026-12-15T09:54:25Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle en France: en déplacement à La Réunion, Marine Le Pen prône «l'emploi régional»",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261215-pr%C3%A9sidentielle-en-france-en-d%C3%A9placement-%C3%A0-la-r%C3%A9union-marine-le-pen-pr%C3%B4ne-l-emploi-r%C3%A9gional",
+"d": "2026-12-15T09:54:24Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : David Lisnard veut faire de la « lutte contre l’incivisme » une cause nationale",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-veut-faire-de-la-lutte-contre-l-incivisme-une-cause-nationale_6821351_823448.html",
+"d": "2026-12-15T09:53:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-15T09:51:45Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : les départements d’outre-mer méritent mieux qu’un défilé de démagogues",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-les-departements-d-outre-mer-meritent-mieux-qu-un-defile-de-demagogues_6821813_3232.html",
+"d": "2026-12-15T09:45:08Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T09:44:46Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Face au duel Le Pen-Mélenchon, la mode Lisnard, les boulets macronistes et le doute Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/face-au-duel-le-pen-melenchon-la-mode-lisnard-les-boulets-macronistes-et-le-doute-glucksmann-20261215_MUEHIIQTWNGHLGP7ZKERPH4DII/",
+"d": "2026-12-15T09:40:31Z",
+"qui": [
+"glucksmann",
+"lepen",
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -40,15 +113,6 @@
 "d": "2026-12-15T09:34:06Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T09:32:20Z",
-"qui": [
 "lepen"
 ]
 },
@@ -161,15 +225,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-quelle-que-soit-la-decision-qu-ils-vont-prendre-il-faut-la-prendre-souligne-marine-le-pen_VN-202612150314.html",
 "d": "2026-12-15T08:53:44Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT – Hommage à Ginette Kolinka : le RN «ne peut être exclu» estime Le Pen, Genevard appelle à «respecter les défunts»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T08:52:25Z",
 "qui": [
 "lepen"
 ]
@@ -433,15 +488,6 @@
 "qui": [
 "melenchon",
 "roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-14T21:11:56Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1789,70 +1835,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
-"d": "2026-12-13T18:06:56Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T17:56:14Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "REPORTAGE. \"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T17:55:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Travail, immigration, référendums... Pour son premier grand meeting, David Lisnard veut replacer le \"bon sens\" au coeur du pays",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
-"d": "2026-12-13T17:43:21Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Meeting de David Lisnard à Lyon, accord entre les Ecologistes et LFI... retrouvez les dernières informations de la campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-meeting-de-david-lisnard-a-lyon-accord-entre-ecologistes-et-lfi-retrouvez-les-dernieres-informations-politiques_6821351_823448.html",
-"d": "2026-12-13T17:33:55Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 13,
-"Ouest-France": 2,
-"BFMTV": 24,
-"France 24": 15,
+"Ouest-France": 1,
+"BFMTV": 23,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 34,
-"RFI": 9
+"RFI": 10
 },
-"maj": "2026-12-15T09:45:30Z"
+"maj": "2026-12-15T10:00:30Z"
 }
