@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Propos sur Pétain dans le camp de David Lisnard: \"Pour moi il n'y a pas de sujet\", estime Frank Tapiro, soutien du candidat Nouvelle Énergie à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-sur-petain-dans-le-camp-de-david-lisnard-pour-moi-il-n-y-a-pas-de-sujet-estime-frank-tapiro-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612150931.html",
+"d": "2026-12-15T22:16:25Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
@@ -1807,15 +1816,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T08:02:42Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1832,5 +1832,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T22:15:30Z"
+"maj": "2026-12-15T22:30:29Z"
 }
