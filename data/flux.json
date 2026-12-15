@@ -34,15 +34,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Marine Tondelier assure que Jean-Luc Mélenchon sera \"au deuxième tour face à l'extrême droite\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T20:58:53Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027: en meeting avec LFI à Lille, Marine Tondelier affirme que Jean-Luc Mélenchon \"sera au deuxième tour face à l'extrême droite\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/extreme-droite/video-presidentielle-2027-en-meeting-avec-lfi-a-lille-marine-tondelier-affirme-que-jean-luc-melenchon-sera-au-deuxieme-tour-face-a-l-extreme-droite_VN-202612150888.html",
@@ -95,15 +86,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T20:09:13Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -260,15 +242,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-15T17:04:23Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
@@ -293,6 +266,16 @@
 "d": "2026-12-15T16:21:41Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T16:00:15Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -557,6 +540,24 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-15T10:37:21Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-15T10:37:21Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Bruno Retailleau",
@@ -1830,11 +1831,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T21:30:35Z"
+"maj": "2026-12-15T21:34:49Z"
 }
