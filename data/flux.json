@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-15T20:09:13Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/horizons/il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_AV-202612150862.html",
+"d": "2026-12-15T20:09:13Z",
+"qui": [
+"philippe"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "\"À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme\" : Caroline De Haas, militante de gauche",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -454,15 +475,6 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"philippe"
-]
 },
 {
 "t": "Bruno Retailleau",
@@ -1812,13 +1824,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: Laurent Nunez reçoit les partis ce mardi pour reparler des dates du scrutin",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-laurent-nunez-recoit-les-partis-ce-mardi-pour-reparler-des-dates-du",
-"d": "2026-12-14T07:32:21Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1829,11 +1834,11 @@
 "Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T20:15:31Z"
+"maj": "2026-12-15T20:19:30Z"
 }
