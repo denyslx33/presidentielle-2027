@@ -5,21 +5,21 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T11:15:33Z",
+"d": "2026-12-15T11:30:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T11:15:33Z",
+"d": "2026-12-15T11:30:31Z",
 "qui": []
 },
 {
 "t": "DIRECT. Présidentielle 2027 : David Lisnard défend une «couverture universelle» de la Sécu sans la «bureaucratie»",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T11:15:33Z",
+"d": "2026-12-15T11:30:31Z",
 "qui": [
 "lisnard"
 ]
@@ -28,14 +28,14 @@
 "t": "Présidentielle 2027 : « absolument rien ne peut m’empêcher » d’être candidate, assure Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-absolument-rien-ne-peut-mempecher-detre-candidate-assure-marine-le-pen-15-12-2026-IDWA6ACLNRCEFOLWVM67AN4M7Q.php",
-"d": "2026-12-15T11:15:33Z",
+"d": "2026-12-15T11:30:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage, volonté des puissants », lance Jean-Luc Mélenchon depuis la Martinique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-le-peuple-francais-na-voulu-lesclavage-volonte-des-puissants-lance-jean-luc-melenchon-depuis-la-martinique-15-12-2026-32CKRMWH5BECBJR72VDOI5MK2I.php",
-"d": "2026-12-15T11:15:33Z",
+"d": "2026-12-15T11:30:31Z",
 "qui": [
 "melenchon"
 ]
@@ -147,15 +147,6 @@
 ]
 },
 {
-"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T09:58:30Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Alain Madelin, ancien ministre de l'Économie, loue la capacité de David Lisnard à \"bousculer des choses que l'on croyait figées\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alain-madelin-ancien-ministre-de-l-economie-loue-la-capacite-de-david-lisnard-a-bousculer-des-choses-que-l-on-croyait-figees_VN-202612150376.html",
@@ -180,15 +171,6 @@
 "d": "2026-12-15T09:53:24Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-15T09:51:45Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -249,7 +231,7 @@
 ]
 },
 {
-"t": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
+"t": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
 "d": "2026-12-15T09:23:40Z",
@@ -385,6 +367,15 @@
 "lisnard"
 ],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Hommage à Ginette Kolinka: Marine Le Pen estime que la cérémonie ne peut pas se faire en \"excluant\" le RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T08:14:49Z",
+"qui": [
 "lepen"
 ]
 },
@@ -555,6 +546,16 @@
 ]
 },
 {
+"t": "Budget: \"Ça va nous coûter cher la stabilité du gouvernement\", explique Olga Givernet, députée Renaissance",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/video-budget-ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-olga-givernet-deputee-renaissance_VN-202612140912.html",
+"d": "2026-12-14T21:55:34Z",
+"qui": [],
+"camp": [
+"attal"
+]
+},
+{
 "t": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html",
@@ -570,6 +571,15 @@
 "d": "2026-12-14T21:14:42Z",
 "qui": [
 "roussel"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-14T21:11:56Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1818,16 +1828,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Entre insoumis et écolos, un accord qui ne fait pas taire les doutes",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
-"d": "2026-12-13T19:10:40Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1837,12 +1837,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 13,
-"Ouest-France": 1,
-"BFMTV": 20,
+"Ouest-France": 0,
+"BFMTV": 24,
 "France 24": 15,
 "La Croix": 27,
-"LCP": 34,
+"LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T11:15:33Z"
+"maj": "2026-12-15T11:30:31Z"
 }
