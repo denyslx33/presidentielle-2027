@@ -34,6 +34,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Marine Tondelier assure que Jean-Luc Mélenchon sera \"au deuxième tour face à l'extrême droite\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T20:58:53Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: en meeting avec LFI à Lille, Marine Tondelier affirme que Jean-Luc Mélenchon \"sera au deuxième tour face à l'extrême droite\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/extreme-droite/video-presidentielle-2027-en-meeting-avec-lfi-a-lille-marine-tondelier-affirme-que-jean-luc-melenchon-sera-au-deuxieme-tour-face-a-l-extreme-droite_VN-202612150888.html",
@@ -170,15 +179,6 @@
 "d": "2026-12-15T18:47:05Z",
 "qui": [
 "attal",
-"philippe"
-]
-},
-{
-"t": "DIRECT. Primaire, campagne... Suivez l'interview d'Édouard Philippe sur BFMTV",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T18:42:39Z",
-"qui": [
 "philippe"
 ]
 },
@@ -532,6 +532,24 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-vote-t-on-au-printemps-15-12-2026-QEYFUWRPPFAT7CLY7HJTC5IG2Y.php",
 "d": "2026-12-15T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Ne perdez plus de temps à me convaincre, je vais voter pour moi » : David Lisnard récompensé pour un tweet",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/ne-perdez-plus-de-temps-a-me-convaincre-je-vais-voter-pour-moi-david-lisnard-recompense-pour-un-tweet-15-12-2026-DO4WIHZZGJFGBPY4OWIBXMV5IE.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "« Je ne renonce pas à mes convictions » : à Lille, Marine Tondelier lance la campagne des écolos pour Jean-Luc Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-ne-renonce-pas-a-mes-convictions-a-lille-marine-tondelier-lance-la-campagne-des-ecolos-pour-jean-luc-melenchon-15-12-2026-GT2FAYPQWNG65DF4LHRMQKH4YE.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
@@ -1802,27 +1820,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Les Écologistes se rallient à LFI pour la présidentielle: \"C'est une arnaque depuis toujours\", estime Jean-François Copé, maire LR de Meaux, qui juge que \"les Verts\" sont \"pour beaucoup d'essence d'extrême gauche\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-les-ecologistes-se-rallient-a-lfi-pour-la-presidentielle-c-est-une-arnaque-depuis-toujours-estime-jean-francois-cope-maire-lr-de-meaux-qui-juge-que-les-verts-sont-pour-beaucoup-d-essence-d-extreme-gauche_VN-202612140270.html",
-"d": "2026-12-14T07:59:24Z",
-"qui": [],
-"camp": [
-"melenchon",
-"retailleau"
-]
-},
-{
-"t": "Candidat pour la droite à l'élection présidentielle: \"On n'a pas de général de Gaulle en stock donc on fait avec ce qu'on a\", déclare Jean-François Copé, maire LR de Meaux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-candidat-pour-la-droite-a-l-election-presidentielle-on-n-a-pas-de-general-de-gaulle-en-stock-donc-on-fait-avec-ce-qu-on-a-declare-jean-francois-cope-maire-lr-de-meaux_VN-202612140263.html",
-"d": "2026-12-14T07:56:28Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1830,14 +1827,14 @@
 "franceinfo": 2,
 "Libération": 28,
 "Le Figaro": 11,
-"Le Parisien": 49,
+"Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T21:15:30Z"
+"maj": "2026-12-15T21:30:35Z"
 }
