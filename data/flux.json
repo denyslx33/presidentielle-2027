@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
+"d": "2026-12-15T23:15:38Z",
+"qui": []
+},
+{
 "t": "\"Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi\": David Lisnard remporte le prix de l'Humour politique 2026",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-prix-de-l-humour-politique-2026_AD-202612150959.html",
@@ -24,7 +31,7 @@
 "t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
-"d": "2026-12-15T22:44:19Z",
+"d": "2026-12-15T22:44:18Z",
 "qui": []
 },
 {
@@ -188,13 +195,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html",
-"d": "2026-12-15T19:13:48Z",
-"qui": []
 },
 {
 "t": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite",
@@ -1830,5 +1830,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T23:15:33Z"
+"maj": "2026-12-15T23:30:29Z"
 }
