@@ -12,15 +12,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-15T12:00:21Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
@@ -191,6 +182,15 @@
 "d": "2026-12-15T09:53:24Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-15T09:51:45Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1838,11 +1838,11 @@
 "Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 20,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T12:15:31Z"
+"maj": "2026-12-15T12:30:33Z"
 }
