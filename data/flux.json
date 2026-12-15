@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle : depuis la Réunion, Le Pen attaque Lisnard et sa «radicalité»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T12:41:08Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Accusations d'antisémitisme contre Jean-Luc Mélenchon: \"Le sujet mérite une vraie clarification\" du leader des insoumis, estime Pierre Hurmic, ancien maire écologiste de Bordeaux",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-accusations-d-antisemitisme-contre-jean-luc-melenchon-le-sujet-merite-une-vraie-clarification-du-leader-des-insoumis-estime-pierre-hurmic-ancien-maire-ecologiste-de-bordeaux_VN-202612150478.html",
+"d": "2026-12-15T12:29:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Pierre Hurmic, ancien maire écologiste de Bordeaux: \"L'écologie n'est pas soluble dans le caporalisme qu'incarnent Jean-Luc Mélenchon et son parti\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-pierre-hurmic-ancien-maire-ecologiste-de-bordeaux-l-ecologie-n-est-pas-soluble-dans-le-caporalisme-qu-incarnent-jean-luc-melenchon-et-son-parti_VN-202612150476.html",
+"d": "2026-12-15T12:26:49Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "\"Il est radical\": en visite à La Réunion, Marine Le Pen s'en prend frontalement à David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-il-est-radical-en-visite-a-la-reunion-marine-le-pen-s-en-prend-frontalement-a-david-lisnard_VN-202612150462.html",
@@ -9,6 +37,15 @@
 "qui": [
 "lepen",
 "lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-15T12:00:21Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -51,12 +88,11 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle : depuis la Réunion, Le Pen attaque Lisnard et sa «radicalité»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T11:39:15Z",
+"t": "Présidentielle 2027 : David Lisnard dénonce une « inversion victimaire » après ses propos sur Quentin Deranque",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-denonce-une-inversion-victimaire-apres-ses-propos-sur-quentin-deranque-15-12-2026-N7S6HYON2FBCVHP5PPL7PGD5WY.php",
+"d": "2026-12-15T12:00:00Z",
 "qui": [
-"lepen",
 "lisnard"
 ]
 },
@@ -182,15 +218,6 @@
 "d": "2026-12-15T09:53:24Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-15T09:51:45Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1799,50 +1826,21 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "\"Ça ne correspond pas à ce que les Français souhaitent\": pour Dominique de Villepin, \"le phénomène David Lisnard\" est \"un malentendu\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/ca-ne-correspond-pas-a-ce-que-les-francais-souhaitent-pour-dominique-de-villepin-le-phenomene-david-lisnard-est-un-malentendu_AD-202612130425.html",
-"d": "2026-12-13T19:39:57Z",
-"qui": [
-"lisnard",
-"villepin"
-]
-},
-{
-"t": "Présidentielle: Yannick Jadot dénonce \"une forme de naufrage politique, moral, de Marine Tondelier\" après le ralliement des Écologistes à LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-yannick-jadot-denonce-une-forme-de-naufrage-politique-moral-de-marine-tondelier-apres-le-ralliement-des-ecologistes-a-lfi_AV-202612130417.html",
-"d": "2026-12-13T19:22:24Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle : à Lyon, David Lisnard réussit sa démonstration de force et chasse à droite toute",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
-"d": "2026-12-13T19:18:53Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 15,
+"BFMTV": 19,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T12:30:33Z"
+"maj": "2026-12-15T12:45:30Z"
 }
