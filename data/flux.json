@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Mort de Quentin Deranque: \"Rien ne justifie le lynchage\", assure Édouard Philippe, candidat Horizons à l'élection présidentielle, même s'il ne partage \"aucune de ses thèses\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/horizons/video-mort-de-quentin-deranque-rien-ne-justifie-le-lynchage-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle-meme-s-il-ne-partage-aucune-de-ses-theses_VN-202612150839.html",
+"d": "2026-12-15T19:34:40Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Obsèques de Ginette Kolinka : le RN s’invite aux Invalides contre la volonté de la famille",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU/",
@@ -1812,15 +1821,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Toute l’info en 2 minutes : Un G20 chez Trump, gros meeting de Lisnard et bataille du budget",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/societe/4269891-20261214-toute-info-2-minutes-g20-chez-trump-gros-meeting-lisnard-bataille-budget?at_medium=display&at_campaign=149",
-"d": "2026-12-14T06:59:18Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1837,5 +1837,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T19:30:30Z"
+"maj": "2026-12-15T19:45:31Z"
 }
