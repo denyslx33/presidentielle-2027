@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
+"d": "2026-12-15T16:53:42Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T16:49:42Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
@@ -19,26 +38,6 @@
 "d": "2026-12-15T16:21:41Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T16:15:31Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T16:03:04Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -270,6 +269,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard se mettra en réserve de la présidence de l’Association des maires France le 15 janvier",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-lassociation-des-maires-france-le-15-janvier-15-12-2026-H37UMSRP4VHLLLZFRCHDV7KU2Q.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1812,31 +1820,21 @@
 "u": "https://www.20minutes.fr/politique/4269740-20261214-presidentielle-2027-nunez-va-consulter-formations-politiques-dates-scrutin?at_medium=display&at_campaign=149",
 "d": "2026-12-14T03:39:37Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard, lors de son grand meeting en Martinique",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-melenchon-adresse-un-0-20-a-lisnard-lors-de-son-grand-meeting-en-martinique-35ee2186-f744-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T01:25:57Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 4,
 "Libération": 25,
 "Le Figaro": 11,
 "Le Parisien": 49,
 "20 Minutes": 12,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T16:45:31Z"
+"maj": "2026-12-15T17:00:30Z"
 }
