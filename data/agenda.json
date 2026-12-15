@@ -1034,6 +1034,18 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-15",
+   "heure": "21h03",
+   "type": "emission",
+   "titre": "Objectif Elysée 2027",
+   "lieu": null,
+   "chaine": "CNews",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
