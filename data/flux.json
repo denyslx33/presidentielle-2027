@@ -2,11 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
+"d": "2026-12-15T05:15:30Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : « David Lisnard, en développant un discours simpliste mais positif autour de la baisse des normes, bouscule le jeu politique »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-en-developpant-un-discours-simpliste-mais-positif-autour-de-la-baisse-des-normes-bouscule-le-jeu-politique_6821781_3232.html",
+"d": "2026-12-15T05:05:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-15T05:02:06Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : l’exécutif consulte sur un possible changement des dates de l’élection",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-l-executif-consulte-sur-un-possible-changement-des-dates-de-lelection-20261214",
 "d": "2026-12-15T05:00:16Z",
 "qui": []
+},
+{
+"t": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
+"d": "2026-12-15T05:00:00Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
@@ -1815,49 +1847,13 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Ils ne m'ont pas vu venir parce qu'ils ne vous voient pas\", lance David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, en meeting à Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ils-ne-m-ont-pas-vu-venir-parce-qu-ils-ne-vous-voient-pas-lance-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-en-meeting-a-lyon_VN-202612130320.html",
-"d": "2026-12-13T15:37:54Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, estime \"abominable de cynisme\" que \"les bourreaux\" de Quentin Deranque l'aient \"présenté comme un néonazi\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-estime-abominable-de-cynisme-que-les-bourreaux-de-quentin-deranque-l-aient-presente-comme-un-neonazi_VN-202612130316.html",
-"d": "2026-12-13T15:24:25Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Pour David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, en meeting à Lyon, \"il faut des élites régénérées\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-en-meeting-a-lyon-il-faut-des-elites-regenerees_VN-202612130313.html",
-"d": "2026-12-13T15:14:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Je n'aperçois ici aucun robot, aucun algorithme, aucune bulle”, lance David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-n-apercois-ici-aucun-robot-aucun-algorithme-aucune-bulle-lance-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612130309.html",
-"d": "2026-12-13T15:06:56Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 27,
-"Le Figaro": 9,
+"Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
@@ -1867,5 +1863,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T05:00:39Z"
+"maj": "2026-12-15T05:15:30Z"
 }
