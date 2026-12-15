@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T22:01:19Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: de 32 à 36 heures, chaque candidat a sa proposition sur le temps de travail",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-de-32-a-36-heures-chaque-candidat-a-sa-proposition-sur-le-temps-de-travail_VN-202612150912.html",
@@ -50,15 +60,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Tondelier assure que Jean-Luc Mélenchon sera \"au deuxième tour face à l'extrême droite\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T20:58:53Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1831,5 +1832,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T21:45:30Z"
+"maj": "2026-12-15T22:15:30Z"
 }
