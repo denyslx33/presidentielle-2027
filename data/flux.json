@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
+"d": "2026-12-15T13:14:41Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle : depuis la Réunion, Le Pen attaque Lisnard et sa «radicalité»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T12:41:08Z",
+"d": "2026-12-15T13:03:39Z",
 "qui": [
 "lepen",
 "lisnard"
@@ -1816,16 +1825,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
-"d": "2026-12-13T20:37:04Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1842,5 +1841,5 @@
 "LCP": 33,
 "RFI": 10
 },
-"maj": "2026-12-15T12:52:01Z"
+"maj": "2026-12-15T13:15:29Z"
 }
