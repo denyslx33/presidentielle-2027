@@ -11,6 +11,16 @@
 ]
 },
 {
+"t": "Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+"d": "2026-12-14T23:21:51Z",
+"qui": [
+"melenchon",
+"roussel"
+]
+},
+{
 "t": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
@@ -47,16 +57,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html",
 "d": "2026-12-14T21:20:22Z",
 "qui": [
-"roussel"
-]
-},
-{
-"t": "DIRECT. Présidentielle: le candidat PCF Fabien Roussel \"respecte\" le choix des Écologistes de se rallier à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-"d": "2026-12-14T21:18:22Z",
-"qui": [
-"melenchon",
 "roussel"
 ]
 },
@@ -1869,5 +1869,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T03:42:50Z"
+"maj": "2026-12-15T03:45:29Z"
 }
