@@ -5,14 +5,37 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T06:00:29Z",
+"d": "2026-12-15T06:15:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T06:00:29Z",
+"d": "2026-12-15T06:15:30Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : les dates discutées ce mardi au ministère de l’Intérieur",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+"d": "2026-12-15T06:10:11Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marine Tondelier estime que Jean-Luc Mélenchon n'a \"plus le droit à l'erreur\" sur l'antisémitisme",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T06:03:44Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Eurovision 2027 : des pays pas sûrs de participer, trois candidats annoncés, la scène dévoilée… Les dernières infos à cinq mois de la finale",
+"s": "Ouest-France",
+"u": "https://programmetv.ouest-france.fr/divers/divertissement/eurovision/eurovision-2027-des-pays-pas-surs-de-participer-trois-candidats-annonces-la-scene-devoilee-les-dernieres-infos-a-cinq-mois-de-la-finale-4b1b550e-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T06:00:32Z",
 "qui": []
 },
 {
@@ -25,7 +48,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel",
+"t": "EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit les partis politiques pour une « consultation » sur les dates du scrutin",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html",
 "d": "2026-12-15T05:30:28Z",
@@ -1814,49 +1837,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "“Oui, l'extrême gauche met du poison dans la tête de trop de jeunes”, déclare David Lisnard, candidat Nouvelle Énergie à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-oui-l-extreme-gauche-met-du-poison-dans-la-tete-de-trop-de-jeunes-declare-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130329.html",
-"d": "2026-12-13T15:53:36Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle, estime que le RN et le bloc central \"s'acharnent\" et l'attaquent \"plus qu'ils n'attaquent la gauche et l'extrême gauche\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle-estime-que-le-rn-et-le-bloc-central-s-acharnent-et-l-attaquent-plus-qu-ils-n-attaquent-la-gauche-et-l-extreme-gauche_VN-202612130328.html",
-"d": "2026-12-13T15:52:29Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : pas encore officiellement candidat, le Nordiste Xavier Bertrand ronge son frein et continue de se préparer",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-pas-encore-officiellement-candidat-le-nordiste-xavier-bertrand-ronge-son-frein-et-continue-de-se-preparer-b2d9585c-f6f7-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-13T15:50:40Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 9,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 25,
 "France 24": 14,
 "La Croix": 27,
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T06:00:29Z"
+"maj": "2026-12-15T06:15:30Z"
 }
