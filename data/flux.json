@@ -2,6 +2,36 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T18:07:50Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Prix Press Club Humour et Politique 2026: Édouard Philippe, David Lisnard, Ségolène Royal... qui sera le grand élu de la soirée?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-prix-press-club-humour-et-politique-2026-edouard-philippe-david-lisnard-segolene-royal-qui-sera-le-grand-elu-de-la-soiree_VN-202612150757.html",
+"d": "2026-12-15T18:06:58Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
+"t": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-15T17:59:11Z",
+"qui": [],
+"camp": [
+"attal"
+]
+},
+{
 "t": "Présidentielle 2027 : les Écologistes vont prêter de l’argent aux Insoumis pour financer la campagne de Jean-Luc Mélenchon",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-vont-preter-de-largent-aux-insoumis-pour-financer-la-campagne-de-jean-luc-melenchon-4fd04c96-f88e-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -29,16 +59,6 @@
 "d": "2026-12-15T17:30:06Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T17:20:14Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -86,6 +106,15 @@
 "d": "2026-12-15T16:53:42Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Le vote Le Pen est-il encore un vote de colère?",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
+"d": "2026-12-15T16:49:20Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -338,6 +367,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : pourquoi vote-t-on au printemps ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-vote-t-on-au-printemps-15-12-2026-QEYFUWRPPFAT7CLY7HJTC5IG2Y.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
@@ -1788,43 +1824,6 @@
 "qui": [
 "arthaud"
 ]
-},
-{
-"t": "Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/",
-"d": "2026-12-14T05:40:00Z",
-"qui": [],
-"camp": [
-"lepen",
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard rassemble une droite décomplexée qui veut encore y croire",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/david-lisnard-rassemble-une-droite-decomplexee-qui-veut-encore-y-croire-20261214",
-"d": "2026-12-14T05:26:46Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: Jean-Luc Mélenchon adresse un \"0/20\" à David Lisnard, accusé de vouloir \"tout détruire autour de lui\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-jean-luc-melenchon-adresse-un-0-20-a-david-lisnard-accuse-de-vouloir-tout-detruire-autour-de-lui_AD-202612140060.html",
-"d": "2026-12-14T05:22:29Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
-"d": "2026-12-14T05:20:03Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1835,11 +1834,11 @@
 "Le Parisien": 49,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
-"RFI": 11
+"RFI": 12
 },
-"maj": "2026-12-15T18:00:32Z"
+"maj": "2026-12-15T18:15:30Z"
 }
