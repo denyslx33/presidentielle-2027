@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Primaire, campagne... Suivez l'interview d'Édouard Philippe sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T18:42:39Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka: \"Dans cette affaire on ne parle pas de madame Kolinka\", fustige Guillaume Lacroix (PRG) à propos de la participation de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-hommage-national-a-ginette-kolinka-dans-cette-affaire-on-ne-parle-pas-de-madame-kolinka-fustige-guillaume-lacroix-prg-a-propos-de-la-participation-de-marine-le-pen_VN-202612150781.html",
+"d": "2026-12-15T18:37:58Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
@@ -13,13 +31,22 @@
 ]
 },
 {
-"t": "EN DIRECT – Présence du RN à l’hommage national rendu à Ginette Kolinka : LFI n’ira pas si la famille boycotte la cérémonie",
+"t": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-15T18:26:37Z",
+"qui": [],
+"camp": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle : au premier meeting de Tondelier avec LFI, «face au risque de la victoire de l’extrême droite, on ne transige pas»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
 "d": "2026-12-15T18:11:17Z",
 "qui": [],
 "camp": [
-"lepen",
 "melenchon"
 ]
 },
@@ -31,16 +58,6 @@
 "qui": [
 "lisnard",
 "philippe"
-]
-},
-{
-"t": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T17:59:11Z",
-"qui": [],
-"camp": [
-"attal"
 ]
 },
 {
@@ -92,6 +109,15 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-15T17:04:23Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
@@ -116,16 +142,6 @@
 "d": "2026-12-15T16:21:41Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T16:15:31Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -372,15 +388,6 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Edouard Philippe",
@@ -1815,15 +1822,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-14T05:56:39Z",
-"qui": [
-"arthaud"
-]
 }
 ],
 "sources": {
@@ -1833,12 +1831,12 @@
 "Le Figaro": 11,
 "Le Parisien": 49,
 "20 Minutes": 11,
-"Ouest-France": 1,
-"BFMTV": 15,
+"Ouest-France": 0,
+"BFMTV": 16,
 "France 24": 15,
 "La Croix": 26,
-"LCP": 33,
+"LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-15T18:30:30Z"
+"maj": "2026-12-15T18:45:30Z"
 }
