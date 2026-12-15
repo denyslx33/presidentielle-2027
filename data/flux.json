@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+"d": "2026-12-15T16:41:37Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
@@ -28,17 +39,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka ; LFI refuse toute « injonction »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T16:00:14Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
 ]
 },
 {
@@ -1829,7 +1829,7 @@
 "franceinfo": 4,
 "Libération": 25,
 "Le Figaro": 11,
-"Le Parisien": 51,
+"Le Parisien": 49,
 "20 Minutes": 12,
 "Ouest-France": 1,
 "BFMTV": 15,
@@ -1838,5 +1838,5 @@
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T16:30:33Z"
+"maj": "2026-12-15T16:45:31Z"
 }
