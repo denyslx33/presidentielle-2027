@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "items": [
+  {
+   "date": "2026-12-15",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-14",
    "qui": [
@@ -542,15 +553,6 @@
    "texte": "Interrogée sur un éventuel ralliement de Gabriel Attal à David Lisnard, sa porte-parole Céline Géraud répond : « On n'est pas du tout là-dedans ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-gabriel-attal-pourrait-rejoindre-david-lisnard-on-n-est-pas-du-tout-la-dedans-assure-celine-geraud-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110776.html"
-  },
-  {
-   "date": "2026-12-11",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "Dominique de Villepin dit vouloir bâtir une « coalition » s'il est élu à l'Élysée.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-souhaite-batir-une-coalition-sil-est-elu-a-lelysee-11-12-2026-7D6LQFEZ3ZGMZK7ZG4WFAJ7H6U.php"
   }
  ]
 }
