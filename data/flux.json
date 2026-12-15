@@ -5,14 +5,21 @@
 "t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T06:15:30Z",
+"d": "2026-12-15T06:30:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T06:15:30Z",
+"d": "2026-12-15T06:30:29Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : les pouvoirs du président de la République",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
+"d": "2026-12-15T06:24:17Z",
 "qui": []
 },
 {
@@ -23,7 +30,7 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027: Marine Tondelier estime que Jean-Luc Mélenchon n'a \"plus le droit à l'erreur\" sur l'antisémitisme",
+"t": "DIRECT. Présidentielle 2027: Marine Tondelier estime que Jean-Luc Mélenchon n'a \"plus le droit à l'erreur\" sur l'antisémitisme, le leader insoumis lui répond",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
 "d": "2026-12-15T06:03:44Z",
@@ -42,7 +49,7 @@
 "t": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie son maintien",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-gabriel-attal-enterre-sa-primaire-et-justifie-son-maintien_6821787_6205049.html",
-"d": "2026-12-15T05:33:28Z",
+"d": "2026-12-15T05:33:26Z",
 "qui": [
 "attal"
 ]
@@ -67,7 +74,7 @@
 "t": "Présidentielle 2027 : « David Lisnard, en développant un discours simpliste mais positif autour de la baisse des normes, bouscule le jeu politique »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-en-developpant-un-discours-simpliste-mais-positif-autour-de-la-baisse-des-normes-bouscule-le-jeu-politique_6821781_3232.html",
-"d": "2026-12-15T05:05:30Z",
+"d": "2026-12-15T05:05:28Z",
 "qui": [
 "lisnard"
 ]
@@ -1828,15 +1835,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "VIDEO. A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-13T15:55:56Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1853,5 +1851,5 @@
 "LCP": 34,
 "RFI": 9
 },
-"maj": "2026-12-15T06:15:30Z"
+"maj": "2026-12-15T06:30:29Z"
 }
