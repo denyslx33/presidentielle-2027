@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+"d": "2026-12-15T16:21:41Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
@@ -9,6 +18,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-15T16:03:04Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -37,15 +56,6 @@
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
 "d": "2026-12-15T15:43:55Z",
 "qui": []
-},
-{
-"t": "David Lisnard officialise sa mise en «réserve» de l’AMF, à compter du 15 janvier",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
-"d": "2026-12-15T15:19:34Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Présidentielle 2027 : Gabriel Attal, François Bayrou, Xavier Bertrand… au centre droit, grandes manœuvres dans le brouillard",
@@ -1812,16 +1822,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon en Martinique, David Lisnard à Lyon… Retrouvez les dernières informations de la campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-jean-luc-melenchon-en-martinique-david-lisnard-a-lyon-retrouvez-les-dernieres-informations-de-la-campagne_6821351_823448.html",
-"d": "2026-12-14T01:20:40Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1831,12 +1831,12 @@
 "Le Figaro": 11,
 "Le Parisien": 51,
 "20 Minutes": 12,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 1,
 "BFMTV": 15,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 33,
 "RFI": 11
 },
-"maj": "2026-12-15T16:20:03Z"
+"maj": "2026-12-15T16:30:33Z"
 }
