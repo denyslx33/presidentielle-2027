@@ -5,14 +5,40 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T10:00:34Z",
+"d": "2026-12-16T10:15:31Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T10:00:34Z",
+"d": "2026-12-16T10:15:31Z",
+"qui": []
+},
+{
+"t": "\"Je me battrai toujours face au RN\": Rania Kissi, porte-parole de Marine Tondelier, assure qu'elle voterait pour David Lisnard face à Marine Le Pen lors d'un éventuel second tour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-je-me-battrai-toujours-face-au-rn-rania-kissi-porte-parole-de-marine-tondelier-assure-qu-elle-voterait-pour-david-lisnard-face-a-marine-le-pen-lors-d-un-eventuel-second-tour_VN-202612160359.html",
+"d": "2026-12-16T10:08:53Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
+"d": "2026-12-16T10:05:17Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html",
+"d": "2026-12-16T10:00:12Z",
 "qui": []
 },
 {
@@ -58,13 +84,11 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Tondelier en meeting pour Mélenchon",
+"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka malgré l’appel à la « décence » de Macron",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
 "d": "2026-12-16T08:55:03Z",
-"qui": [
-"melenchon"
-],
+"qui": [],
 "camp": [
 "lepen"
 ]
@@ -418,16 +442,6 @@
 ]
 },
 {
-"t": "Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T22:48:36Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
@@ -547,15 +561,6 @@
 "d": "2026-12-15T20:00:02Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
-"d": "2026-12-15T19:48:19Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1799,21 +1804,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "ÉDITO. Le ralliement à Jean-Luc Mélenchon fracture Les Écologistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/edito-le-ralliement-a-jean-luc-melenchon-fracture-les-ecologistes_8328783.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T12:58:08Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 5,
-"Libération": 29,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
@@ -1824,5 +1820,5 @@
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T10:00:34Z"
+"maj": "2026-12-16T10:15:31Z"
 }
