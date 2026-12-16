@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T07:45:31Z",
+"d": "2026-12-16T07:57:15Z",
 "qui": []
+},
+{
+"t": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T07:43:15Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026",
@@ -1805,23 +1814,11 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "« Je l’ai découvert sur les images » : Fabien Roussel réagit à la présence de son fils au comité anti-RN à Mayotte",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/je-lai-decouvert-sur-les-images-fabien-roussel-reagit-a-la-presence-de-son-fils-au-comite-anti-rn-a-mayotte-14-12-2026-G5AQCOCJKRDTZAZSVNVVQ565EI.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1833,5 +1830,5 @@
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T07:45:31Z"
+"maj": "2026-12-16T07:57:15Z"
 }
