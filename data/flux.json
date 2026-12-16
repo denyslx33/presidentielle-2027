@@ -2,7 +2,7 @@
 "v": 4,
 "items": [
 {
-"t": "EN DIRECT, présidentielle 2027 : les sénateurs rejettent le budget de la « Sécu », le texte retourne à l’Assemblée",
+"t": "EN DIRECT, présidentielle 2027 : les sénateurs rejettent le budget de la « Sécu » ; le texte retourne à l’Assemblée",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
 "d": "2026-12-16T17:22:41Z",
@@ -23,6 +23,16 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
 "d": "2026-12-16T17:02:15Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -80,10 +90,10 @@
 ]
 },
 {
-"t": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette",
+"t": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à l’élection présidentielle et la baisse du pouvoir d’achat",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
-"d": "2026-12-16T16:00:09Z",
+"d": "2026-12-16T16:00:07Z",
 "qui": []
 },
 {
@@ -799,7 +809,7 @@
 ]
 },
 {
-"t": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin d'après-midi",
+"t": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin de journée",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
 "d": "2026-12-15T23:49:38Z",
@@ -1784,15 +1794,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "\"David Lisnard n'est pas d'extrême droite\" : Rémi Godeau, directeur de la rédaction de L'Opinion",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-n-est-pas-d-extreme-droite-remi-godeau-directeur-de-la-redaction-de-l-opinion_8329365.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T20:41:48Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1802,12 +1803,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 13,
-"France 24": 13,
+"Ouest-France": 0,
+"BFMTV": 12,
+"France 24": 15,
 "La Croix": 28,
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T17:30:56Z"
+"maj": "2026-12-16T17:45:31Z"
 }
