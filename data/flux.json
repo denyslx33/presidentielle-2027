@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Ce qu'il peut se passer au tribunal pour Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/ce-qu-il-peut-se-passer-au-tribunal-pour-marine-le-pen_8331867.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T13:00:02Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Teddy Riner repart en campagne",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
@@ -29,7 +38,7 @@
 "t": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
-"d": "2026-12-16T12:37:01Z",
+"d": "2026-12-16T12:37:00Z",
 "qui": []
 },
 {
@@ -56,6 +65,15 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : « Je me sens très proche des Insoumis », l’ancien athlète Yohann Diniz s’engage aux côtés de Jean-Luc Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-me-sens-tres-proche-des-insoumis-lancien-athlete-yohann-diniz-sengage-aux-cotes-de-jean-luc-melenchon-16-12-2026-AQ5V55ULFBH2RMI4R57YUS3WP4.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -71,6 +89,16 @@
 "d": "2026-12-16T11:47:24Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T11:40:42Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1782,36 +1810,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : un élu des Hauts-de-Seine frappé pendant qu’il collait des affiches d’Édouard Philippe, un suspect interpellé",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-un-elu-des-hauts-de-seine-frappe-pendant-quil-colle-des-affiches-dedouard-philippe-un-suspect-interpelle-508e516c-f7cd-11f1-aaa2-a0a3a7f8bdc8?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T14:51:28Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "David Lisnard gagne en popularité grâce aux réseaux sociaux",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/david-lisnard-gagne-en-popularite-grace-aux-reseaux-sociaux_8328903.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T14:28:50Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 en France : la bataille des candidats en Outre-mer",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-en-france-la-bataille-des-candidats-en-outre-mer",
-"d": "2026-12-14T14:22:39Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 46,
@@ -1823,5 +1826,5 @@
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T13:15:34Z"
+"maj": "2026-12-16T13:22:37Z"
 }
