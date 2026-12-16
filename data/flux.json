@@ -5,15 +5,33 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T11:45:30Z",
+"d": "2026-12-16T12:00:00Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T11:45:30Z",
+"d": "2026-12-16T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T11:49:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Cette phrase qui vaut à David Lisnard le grand prix de l’humour politique",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270430-20261216-presidentielle-2027-phrase-vaut-david-lisnard-grand-prix-humour-politique?at_medium=display&at_campaign=149",
+"d": "2026-12-16T11:47:24Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
@@ -179,7 +197,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : les deux premières motions de censure visant Sébastien Lecornu largement rejetées, deux autres vont être examinées dans la foulée",
+"t": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
 "d": "2026-12-16T09:18:20Z",
@@ -407,13 +425,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026, Le Pen chahutée à La Réunion...",
+"t": "EN DIRECT Présidentielle 2027 : Le Pen chahutée à La Réunion, Lecornu esquive encore la censure...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
 "d": "2026-12-16T05:20:16Z",
 "qui": [
-"lepen",
-"lisnard"
+"lepen"
 ]
 },
 {
@@ -475,15 +492,6 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
 "d": "2026-12-15T23:15:38Z",
 "qui": []
-},
-{
-"t": "\"Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi\": David Lisnard remporte le prix de l'Humour politique 2026",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-prix-de-l-humour-politique-2026_AD-202612150959.html",
-"d": "2026-12-15T23:14:28Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
@@ -1794,15 +1802,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
-"d": "2026-12-14T13:59:03Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1812,12 +1811,12 @@
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
-"France 24": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T11:45:30Z"
+"maj": "2026-12-16T12:00:29Z"
 }
