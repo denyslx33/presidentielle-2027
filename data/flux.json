@@ -2,21 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T16:28:31Z",
+"qui": []
+},
+{
+"t": "Présence du RN à l'hommage national à Ginette Kolinka: \"L’esprit de décence\", Emmanuel Macron “devrait se l’appliquer”, lui répond Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-l-esprit-de-decence-emmanuel-macron-devrait-se-l-appliquer-lui-repond-marine-le-pen_VN-202612160630.html",
+"d": "2026-12-16T16:24:40Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
 "d": "2026-12-16T16:00:09Z",
 "qui": []
-},
-{
-"t": "La famille de Ginette Kolinka assistera à l’hommage national qui lui est rendu jeudi, malgré la présence annoncée du RN",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/culture/histoire/la-famille-de-ginette-kolinka-assistera-a-lhommage-national-qui-lui-est-rendu-jeudi-malgre-la-presence-annoncee-du-rn-dbe77b52-f963-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T15:57:42Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Marine Le Pen",
@@ -70,13 +76,6 @@
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
 "d": "2026-12-16T15:16:42Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T15:08:24Z",
 "qui": []
 },
 {
@@ -316,16 +315,6 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1802,21 +1791,28 @@
 "lepen",
 "roussel"
 ]
+},
+{
+"t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
+"d": "2026-12-14T19:42:29Z",
+"qui": []
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 13,
-"France 24": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T16:15:30Z"
+"maj": "2026-12-16T16:30:30Z"
 }
