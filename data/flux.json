@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "La Réunion: Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html",
+"d": "2026-12-16T20:09:11Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Pour l'ancien président de la République, François Hollande, \"si Marine Le Pen arrivait aux responsabilités, la Russie aurait moins d'obstacles sur sa route\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-l-ancien-president-de-la-republique-francois-hollande-si-marine-le-pen-arrivait-aux-responsabilites-la-russie-aurait-moins-d-obstacles-sur-sa-route_VN-202612160827.html",
+"d": "2026-12-16T20:07:44Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés à domicile",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-a-domicile-20261216_TYHNLPYUJZFGLALFJHZ7M5NE2U/",
@@ -1799,42 +1817,21 @@
 "lepen",
 "roussel"
 ]
-},
-{
-"t": "VRAI OU FAUX. Le Code du travail français est-il trop long par rapport au suisse, comme l'affirme David Lisnard ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-code-du-travail-francais-est-il-trop-long-par-rapport-au-suisse-comme-l-affirme-david-lisnard_8307717.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T08:28:56Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Polémique sur la présence du RN à l'hommage à Ginette Kolinka, budget, David Lisnard... Le \"8h30 franceinfo\" de Sébastien Chenu",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T08:16:43Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 10,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T20:05:53Z"
+"maj": "2026-12-16T20:15:30Z"
 }
