@@ -2,19 +2,17 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T21:23:21Z",
-"qui": [
-"lepen"
-]
+"t": "EN DIRECT, présidentielle 2027 : l’examen des dernières motions de censure débutera vendredi, à 16 heures",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
+"d": "2026-12-16T21:43:51Z",
+"qui": []
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
+"t": "Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T21:20:54Z",
+"d": "2026-12-16T21:30:24Z",
 "qui": []
 },
 {
@@ -63,16 +61,6 @@
 ]
 },
 {
-"t": "Présence du RN lors de l'hommage national à Ginette Kolinka: \"C'est une affaire de conscience\", estime François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-lors-de-l-hommage-national-a-ginette-kolinka-c-est-une-affaire-de-conscience-estime-francois-hollande_VN-202612160852.html",
-"d": "2026-12-16T20:56:33Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -113,15 +101,6 @@
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
 "d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T20:45:56Z",
 "qui": [
 "lepen"
 ]
@@ -258,10 +237,30 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen estime \"crédible\" le ralliement de Sarah Knafo à David Lisnard et le désistement d'Éric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T19:17:49Z",
+"qui": [
+"lepen",
+"lisnard",
+"zemmour"
+]
+},
+{
 "t": "Marine Le Pen \"souhaite\" que Jordan Bardella soit Premier ministre pendant cinq ans en cas de victoire à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-que-jordan-bardella-soit-premier-ministre-pendant-cinq-ans-en-cas-de-victoire-a-l-election-presidentielle_VN-202612160792.html",
 "d": "2026-12-16T19:17:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T19:15:51Z",
 "qui": [
 "lepen"
 ]
@@ -657,7 +656,7 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon « ne peut pas être président de la République », affirme François Hollande",
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon « ne peut pas être président de la République », affirme François Hollande",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-budget-nouvelles-motions-de-censure-pour-sebastien-lecornu-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-avant-la-presidentielle-16-12-2026-QV44M2H2C5DSPB6UWE627HM5YE.php",
 "d": "2026-12-16T12:00:00Z",
@@ -1815,11 +1814,11 @@
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 24,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T21:30:31Z"
+"maj": "2026-12-16T21:45:36Z"
 }
