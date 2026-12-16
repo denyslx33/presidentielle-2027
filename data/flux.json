@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Participation du RN à l'hommage national à Ginette Kolinka: Marine Le Pen estime qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-participation-du-rn-a-l-hommage-national-a-ginette-kolinka-marine-le-pen-estime-qu-emmanuel-macron-ne-comprend-rien-ni-a-ce-qu-est-la-nation-ni-a-ce-qu-est-la-republique_VN-202612160497.html",
+"d": "2026-12-16T13:57:16Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : « Aujourd’hui, c’est Cachou la star »… Teddy Riner tente de relancer une campagne au point mort",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270383-20261216-presidentielle-2027-aujourd-hui-cachou-star-teddy-riner-tente-relancer-campagne-point-mort?at_medium=display&at_campaign=149",
@@ -1803,13 +1812,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
-"d": "2026-12-14T15:18:09Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1820,11 +1822,11 @@
 "Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 17,
-"France 24": 15,
+"BFMTV": 16,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T13:45:30Z"
+"maj": "2026-12-16T14:00:31Z"
 }
