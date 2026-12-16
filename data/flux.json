@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Rejet de la QPC de Marine Le Pen: \"C'est ce qui permettra que Marine Le Pen soit définitivement innocentée\", assure Aleksandar Nikolic, porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-rejet-de-la-qpc-de-marine-le-pen-c-est-ce-qui-permettra-que-marine-le-pen-soit-definitivement-innocentee-assure-aleksandar-nikolic-porte-parole-du-rn_VN-202612160911.html",
+"d": "2026-12-16T22:46:23Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Programme de David Lisnard: Natacha Polony, candidate à l'élection présidentielle, dénonce une \"troisième offre extrémiste\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-natacha-polony-candidate-a-l-election-presidentielle-denonce-une-troisieme-offre-extremiste_VN-202612160906.html",
+"d": "2026-12-16T22:43:45Z",
+"qui": [
+"lisnard",
+"polony"
+]
+},
+{
+"t": "Natacha Polony, candidate à l'élection présidentielle, veut supprimer le bac pour le remplacer par \"des certifications\" dans chaque matière",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-veut-supprimer-le-bac-pour-le-remplacer-par-des-certifications-dans-chaque-matiere_VN-202612160908.html",
+"d": "2026-12-16T22:43:19Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "19 décembre: pour Natacha Polony, candidate à l'élection présidentielle, il faut \"répondre à la demande du mouvement social, qui est légitime\", pour éviter d'éventuels débordements",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-19-decembre-pour-natacha-polony-candidate-a-l-election-presidentielle-il-faut-repondre-a-la-demande-du-mouvement-social-qui-est-legitime-pour-eviter-d-eventuels-debordements_VN-202612160892.html",
@@ -1776,32 +1804,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027 : les dates de l'élection font encore débat au sein de l'échiquier politique",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T10:27:40Z",
-"qui": []
-},
-{
-"t": "Ces élus LR qui soutiennent Bruno Retailleau et en même temps David Lisnard pour 2027",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/ces-elus-lr-qui-soutiennent-bruno-retailleau-et-en-meme-temps-david-lisnard-pour-2027-20261215_GAUVTEKNVVDXJL7FCOXOGS2VRA/",
-"d": "2026-12-15T10:19:05Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "Alain Madelin, ancien ministre de l'Économie, loue la capacité de David Lisnard à \"bousculer des choses que l'on croyait figées\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alain-madelin-ancien-ministre-de-l-economie-loue-la-capacite-de-david-lisnard-a-bousculer-des-choses-que-l-on-croyait-figees_VN-202612150376.html",
-"d": "2026-12-15T09:54:25Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1818,5 +1820,5 @@
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T22:45:36Z"
+"maj": "2026-12-16T22:52:14Z"
 }
