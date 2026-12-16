@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Le Pen promet d’être candidate jusqu’au bout ; Lisnard tend la main à Knafo",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T18:35:10Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: suivez l'interview de Marine Le Pen sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T18:34:54Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "\"Je souhaite que nous affrontions Marine Le Pen à l'élection présidentielle\", assure Charles Rodwell, député Ensemble pour la République des Yvelines",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-souhaite-que-nous-affrontions-marine-le-pen-a-l-election-presidentielle-assure-charles-rodwell-depute-ensemble-pour-la-republique-des-yvelines_VN-202612160746.html",
@@ -114,15 +132,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Le Pen promet d’être candidate jusqu’au bout ; Lisnard tend la main à Knafo",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T16:28:31Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Présence du RN à l'hommage national à Ginette Kolinka: \"L’esprit de décence\", Emmanuel Macron “devrait se l’appliquer”, lui répond Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-l-esprit-de-decence-emmanuel-macron-devrait-se-l-appliquer-lui-repond-marine-le-pen_VN-202612160630.html",
@@ -223,15 +232,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_VN-202612160531.html",
 "d": "2026-12-16T14:33:53Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T14:24:17Z",
 "qui": [
 "lepen"
 ]
@@ -1807,14 +1807,14 @@
 "franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 15,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T18:30:31Z"
+"maj": "2026-12-16T18:44:18Z"
 }
