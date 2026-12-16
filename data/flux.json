@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Natacha Polony, candidate à la présidentielle, affirme vouloir \"répondre au mouvement social\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-natacha-polony-candidate-a-la-presidentielle-affirme-vouloir-repondre-au-mouvement-social_VN-202612160913.html",
+"d": "2026-12-16T22:48:51Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Rejet de la QPC de Marine Le Pen: \"C'est ce qui permettra que Marine Le Pen soit définitivement innocentée\", assure Aleksandar Nikolic, porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-rejet-de-la-qpc-de-marine-le-pen-c-est-ce-qui-permettra-que-marine-le-pen-soit-definitivement-innocentee-assure-aleksandar-nikolic-porte-parole-du-rn_VN-202612160911.html",
@@ -1795,15 +1804,6 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "Gabriel Attal regrette que des candidats \"ont tout fait pour torpiller\" la primaire de la droite et du centre et estime que c'est désormais \"aux autres de proposer des solutions\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-regrette-que-des-candidats-ont-tout-fait-pour-torpiller-la-primaire-de-la-droite-et-du-centre-et-estime-que-c-est-desormais-aux-autres-de-proposer-des-solutions_AN-202612150405.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1814,11 +1814,11 @@
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 20,
+"BFMTV": 21,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T22:52:14Z"
+"maj": "2026-12-16T23:00:33Z"
 }
