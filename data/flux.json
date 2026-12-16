@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : Mélenchon dénonce le «coup de force» de Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T19:28:02Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "Présence du RN à l'hommage à Ginette Kolinka : \"On ne fait pas de la politique sur le dos des morts\", fustige Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/presence-du-rn-a-l-hommage-a-ginette-kolinka-on-ne-fait-pas-de-la-politique-sur-le-dos-des-morts-juge-pierre-henri-dumont-porte-parole-de-bruno-retailleau_8332488.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -165,16 +175,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : Mélenchon dénonce le «coup de force» de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T18:22:34Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
 "t": "\"C'est du populisme, c'est du poujadisme\", estime Richard Ramos, député Modem du Loiret, à propos de David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-du-populisme-c-est-du-poujadisme-estime-richard-ramos-depute-modem-du-loiret-a-propos-de-david-lisnard_VN-202612160740.html",
@@ -196,7 +196,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : les sénateurs rejettent le budget de la « Sécu » ; le texte retourne à l’Assemblée",
+"t": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
 "d": "2026-12-16T17:22:41Z",
@@ -461,14 +461,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Je pense qu’Eric Zemmour va rejoindre David Lisnard », a déclaré Marine Le Pen",
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen maintient sa volonté de nommer Jordan Bardella Premier ministre si elle est élue",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-budget-nouvelles-motions-de-censure-pour-sebastien-lecornu-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-avant-la-presidentielle-16-12-2026-QV44M2H2C5DSPB6UWE627HM5YE.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": [
-"lepen",
-"lisnard",
-"zemmour"
+"lepen"
 ]
 },
 {
@@ -1817,7 +1815,7 @@
 "franceinfo": 8,
 "Libération": 27,
 "Le Figaro": 10,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 20,
@@ -1826,5 +1824,5 @@
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T19:26:04Z"
+"maj": "2026-12-16T19:30:35Z"
 }
