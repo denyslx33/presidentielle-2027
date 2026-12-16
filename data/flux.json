@@ -2,21 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Teddy Riner repart en campagne",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T12:47:19Z",
+"qui": [
+"riner"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
+"d": "2026-12-16T12:45:35Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
 "d": "2026-12-16T12:37:01Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Macron appelle le RN à la « décence »… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T12:19:23Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
@@ -1796,15 +1810,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
-"d": "2026-12-14T13:59:03Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1816,10 +1821,10 @@
 "20 Minutes": 10,
 "Ouest-France": 2,
 "BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T12:45:37Z"
+"maj": "2026-12-16T13:00:30Z"
 }
