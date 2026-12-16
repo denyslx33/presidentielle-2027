@@ -2,7 +2,71 @@
 "v": 4,
 "items": [
 {
-"t": "France: la QPC de Marine Le Pen rejetée, la candidate sera fixée sur son pourvoi en cassation le 4 mars 2027",
+"t": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html",
+"d": "2026-12-16T20:58:42Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Pour François Hollande, ancien président de la République, David Lisnard est \"un candidat de la droite libérale et autoritaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-francois-hollande-ancien-president-de-la-republique-david-lisnard-est-un-candidat-de-la-droite-liberale-et-autoritaire_VN-202612160853.html",
+"d": "2026-12-16T20:58:03Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présence du RN lors de l'hommage national à Ginette Kolinka: \"C'est une affaire de conscience\", estime François Hollande",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-lors-de-l-hommage-national-a-ginette-kolinka-c-est-une-affaire-de-conscience-estime-francois-hollande_VN-202612160852.html",
+"d": "2026-12-16T20:56:33Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027: \"C'est aux Français de décider\", juge François Hollande",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html",
+"d": "2026-12-16T20:55:00Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T20:52:07Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Marine Le Pen sera fixée sur son sort judiciaire avant l'élection présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-sort-judiciaire-avant-l-election",
+"d": "2026-12-16T20:50:31Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T20:45:56Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "France: la QPC de Marine Le Pen rejetée, la candidate fixée sur son pourvoi en cassation le 4 mars 2027",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
 "d": "2026-12-16T20:38:33Z",
@@ -22,15 +86,6 @@
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
 "d": "2026-12-16T20:34:46Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T20:33:57Z",
 "qui": [
 "lepen"
 ]
@@ -165,15 +220,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-que-jordan-bardella-soit-premier-ministre-pendant-cinq-ans-en-cas-de-victoire-a-l-election-presidentielle_VN-202612160792.html",
 "d": "2026-12-16T19:17:14Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T19:15:51Z",
 "qui": [
 "lepen"
 ]
@@ -1764,53 +1810,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/le-gouvernement-relance-une-concertation-pourquoi-les-dates-pressenties-pour-la-presidentielle-2027-ont-toutes-des-defauts-56334e4c-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T09:13:12Z",
 "qui": []
-},
-{
-"t": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national en raison de la présence du RN, Marine Le Pen juge qu'il ne \"peut pas se faire en excluant une partie de la nation\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/la-famille-de-ginette-kolinka-envisage-de-ne-pas-se-rendre-a-l-hommage-national-en-raison-de-la-presence-du-rn-marine-le-pen-juge-qu-il-ne-peut-pas-se-faire-en-excluant-une-partie-de-la-nation_AV-202612150338.html",
-"d": "2026-12-15T09:12:27Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Il aurait été un militant stalinien, j'aurai tenu le même discours\": David Lisnard estime qu'il ne faut pas \"pratiquer l’inversion victimaire\" après la mort de Quentin Deranque",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/il-aurait-ete-un-militant-stalinien-j-aurai-tenu-le-meme-discours-david-lisnard-estime-qu-il-ne-faut-pas-pratiquer-l-inversion-victimaire-apres-la-mort-de-quentin-deranque_AN-202612150329.html",
-"d": "2026-12-15T09:03:55Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Le projet de David Lisnard est \"radical\" pour Marine Le Pen qui estime qu'\"il propose la liberté du renard dans le poulailler\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-le-projet-de-david-lisnard-est-radical-pour-marine-le-pen-qui-estime-qu-il-propose-la-liberte-du-renard-dans-le-poulailler_VN-202612150320.html",
-"d": "2026-12-15T08:58:28Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "REPORTAGE. \"On ne peut même pas passer dans la rue\" : en Martinique, Jean-Luc Mélenchon à la rencontre des habitants confrontés aux sargasses",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/france/martinique/reportage-on-ne-peut-meme-pas-passer-dans-la-rue-en-martinique-jean-luc-melenchon-a-la-rencontre-des-habitants-confrontes-aux-sargasses_8329923.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T08:58:15Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : LFI n’a pas d'« injonction » à recevoir de Marine Tondelier",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270129-20261215-presidentielle-2027-lfi-injonction-recevoir-marine-tondelier?at_medium=display&at_campaign=149",
-"d": "2026-12-15T08:56:50Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1821,11 +1820,11 @@
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 24,
 "France 24": 15,
 "La Croix": 28,
-"LCP": 33,
-"RFI": 15
+"LCP": 34,
+"RFI": 14
 },
-"maj": "2026-12-16T20:45:30Z"
+"maj": "2026-12-16T21:00:31Z"
 }
