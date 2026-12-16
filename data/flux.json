@@ -198,6 +198,15 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : la drag-queen Soa de Muse s’affiche dans un « look Mélenchon 2027 » lors d’un défilé Netflix",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-drag-queen-soa-de-muse-saffiche-dans-un-look-melenchon-2027-lors-dun-defile-netflix-16-12-2026-XHJAPNBOAJGW7PQMMCZX2VESZQ.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -232,6 +241,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1783,39 +1802,21 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et entend \"maintenir\" sa candidature",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-de-la-droite-et-du-centre-n-aura-pas-lieu-et-entend-maintenir-sa-candidature_AD-202612140730.html",
-"d": "2026-12-14T17:57:47Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "\"Le 20.27\" - Marine Le Pen à La Réunion pour en découdre avec ses opposants à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-le-20-27-marine-le-pen-a-la-reunion-pour-en-decoudre-avec-ses-opposants-a-l-election-presidentielle_VN-202612140732.html",
-"d": "2026-12-14T17:57:41Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 28,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 15,
-"France 24": 14,
+"France 24": 13,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:18:09Z"
+"maj": "2026-12-16T15:30:30Z"
 }
