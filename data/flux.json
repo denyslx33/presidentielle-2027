@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "La famille de Ginette Kolinka assistera à l’hommage national qui lui est rendu jeudi, malgré la présence annoncée du RN",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/culture/histoire/la-famille-de-ginette-kolinka-assistera-a-lhommage-national-qui-lui-est-rendu-jeudi-malgre-la-presence-annoncee-du-rn-dbe77b52-f963-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T15:57:42Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T15:49:16Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka: Marine Le Pen tacle Emmanuel Macron qui \"ne comprend rien à  à ce qu’est la Nation\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/hommage-national-a-ginette-kolinka-marine-le-pen-tacle-emmanuel-macron-qui-ne-comprend-rien-a-a-ce-qu-est-la-nation_AV-202612160599.html",
+"d": "2026-12-16T15:49:16Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T15:39:48Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: après le départ des LR et des centristes de l'hémicycle, Sébastien Lecornu fustige \"l’acte 2\" du \"bal des faux-culs\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-apres-le-depart-des-lr-et-des-centristes-de-l-hemicycle-sebastien-lecornu-fustige-l-acte-2-du-bal-des-faux-culs_VN-202612160589.html",
@@ -59,15 +96,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160548.html",
 "d": "2026-12-16T14:54:05Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T14:38:53Z",
 "qui": [
 "lepen"
 ]
@@ -227,6 +255,16 @@
 "d": "2026-12-16T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Mon candidat c’est Bruno Retailleau », réaffirme Gérard Larcher face à la dynamique de David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mon-candidat-cest-bruno-retailleau-reaffirme-gerard-larcher-face-a-la-dynamique-de-david-lisnard-16-12-2026-2NJNZUHTEZHFLCNZKAATUKSVTU.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"lisnard",
+"retailleau"
 ]
 },
 {
@@ -1771,56 +1809,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
-"d": "2026-12-14T19:42:29Z",
-"qui": []
-},
-{
-"t": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier appelle Jean-Luc Mélenchon à avoir des \"mots forts\" contre l'antisémitisme",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-contre-l-antisemitisme_8328945.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T19:37:19Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/en-quoi-consiste-le-projet-de-privatisation-partielle-de-la-securite-sociale-que-propose-david-lisnard-denonce-par-les-autres-candidats-a-la-presidentielle_8329173.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T18:58:15Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Je suis sceptique sur la crédibilité de cette annonce\", déclare Éric Ciotti, président de l'UDR et soutien de Marine Le Pen, sur le maintien de Gabriel Attal dans la course à l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-suis-sceptique-sur-la-credibilite-de-cette-annonce-declare-eric-ciotti-president-de-l-udr-et-soutien-de-marine-le-pen-sur-le-maintien-de-gabriel-attal-dans-la-course-a-l-elysee_VN-202612140777.html",
-"d": "2026-12-14T18:51:14Z",
-"qui": [
-"attal",
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 14,
+"Ouest-France": 1,
+"BFMTV": 13,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:45:30Z"
+"maj": "2026-12-16T15:58:00Z"
 }
