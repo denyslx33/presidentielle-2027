@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T06:30:31Z",
+"d": "2026-12-16T06:45:29Z",
 "qui": []
 },
 {
@@ -182,6 +182,15 @@
 ]
 },
 {
+"t": "EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
+"d": "2026-12-16T05:20:16Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "ENTRETIEN. « L’écologie n’est pas une sous-tendance de la gauche », affirme Delphine Batho, candidate à la présidentielle de 2027",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -189,7 +198,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : les dernières informations et déclarations de la campagne",
+"t": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu va devoir surmonter quatre nouvelles motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
 "d": "2026-12-16T05:13:29Z",
@@ -228,7 +237,7 @@
 "t": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-edouard-philippe-et-gabriel-attal-lestes-par-leur-statut-d-heritiers-d-emmanuel-macron_6822128_823448.html",
-"d": "2026-12-16T04:00:13Z",
+"d": "2026-12-16T04:00:08Z",
 "qui": [
 "attal",
 "philippe"
@@ -1802,13 +1811,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
-"d": "2026-12-14T11:36:58Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1816,8 +1818,8 @@
 "franceinfo": 3,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 50,
-"20 Minutes": 10,
+"Le Parisien": 48,
+"20 Minutes": 9,
 "Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 15,
@@ -1825,5 +1827,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T06:30:31Z"
+"maj": "2026-12-16T06:45:29Z"
 }
