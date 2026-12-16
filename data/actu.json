@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "items": [
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-16",
    "qui": [
@@ -548,15 +559,6 @@
    "texte": "Le président du Rassemblement national, Jordan Bardella, qualifie David Lisnard de « contrebandier du macronisme » et estime que « le système croit avoir trouvé son nouveau Macron ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-le-systeme-croit-avoir-trouve-son-nouveau-macron-estime-jordan-bardella-president-du-rassemblement-national_VN-202612120223.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "riner"
-   ],
-   "texte": "En campagne au marché couvert d'Épernay, Teddy Riner annonce un déplacement « sur l'Outre-mer en janvier ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html"
   }
  ]
 }
