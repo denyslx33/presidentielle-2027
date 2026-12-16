@@ -5,14 +5,21 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T09:00:33Z",
+"d": "2026-12-16T09:15:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T09:00:33Z",
+"d": "2026-12-16T09:15:29Z",
+"qui": []
+},
+{
+"t": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
+"d": "2026-12-16T09:02:28Z",
 "qui": []
 },
 {
@@ -1800,15 +1807,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-des-candidats-nouveaux-dans-les-prochaines-semaines-estime-francois-bayrou-14-12-2026-6XI3GAUBWJCCBBBUW4OR2EETCI.php",
 "d": "2026-12-14T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et prend acte que la primaire n’aura «pas lieu»",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-lecornu-affronte-quatre-motions-de-censure-melenchon-et-le-pen-toujours-en-deplacement-14-12-2026-B7BFYFXR2NDPRM5KYMIYVS732Q.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1816,14 +1814,14 @@
 "franceinfo": 4,
 "Libération": 29,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 19,
-"France 24": 15,
+"France 24": 16,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T09:00:33Z"
+"maj": "2026-12-16T09:15:29Z"
 }
