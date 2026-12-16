@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T19:07:07Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle: suivez l'interview de Marine Le Pen sur BFMTV",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
@@ -35,15 +44,6 @@
 "d": "2026-12-16T18:44:53Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T18:44:48Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -126,6 +126,16 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
 "d": "2026-12-16T17:02:15Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -483,6 +493,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1774,27 +1794,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
-"d": "2026-12-15T00:25:53Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "\"Il fait le choix de dire que Quentin Deranque a été qualifié à tort de néonazi, donc ça en dit beaucoup sur la ligne de David Lisnard\", estime Dieynaba Diop, porte-parole du PS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-fait-le-choix-de-dire-que-quentin-deranque-a-ete-qualifie-a-tort-de-neonazi-donc-ca-en-dit-beaucoup-sur-la-ligne-de-david-lisnard-estime-dieynaba-diop-porte-parole-du-ps_VN-202612140946.html",
-"d": "2026-12-14T22:53:41Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1805,11 +1804,11 @@
 "Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 12,
+"France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T19:00:30Z"
+"maj": "2026-12-16T19:15:30Z"
 }
