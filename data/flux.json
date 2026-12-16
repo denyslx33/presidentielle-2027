@@ -2,11 +2,39 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
+"d": "2026-12-16T17:02:15Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-16T16:55:27Z",
 "qui": []
+},
+{
+"t": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
+"d": "2026-12-16T16:53:02Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "VRAI OU FAUX. Le porte-parole de David Lisnard a-t-il tenu des \"propos révisionnistes\" sur le régime de Vichy, comme l'en accuse le parti Renaissance ?",
@@ -343,6 +371,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1761,49 +1799,10 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Applaudissements à Quentin Deranque : le clan Lisnard assure que le candidat voulait «dénoncer la violence extrême»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-"d": "2026-12-14T20:36:01Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Coalition Les Écologistes / LFI: \"Pour moi, tout ça c'est de la tambouille, mais je respecte le choix des adhérents\", lance Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-pour-moi-tout-ca-c-est-de-la-tambouille-mais-je-respecte-le-choix-des-adherents-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140835.html",
-"d": "2026-12-14T20:31:37Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"Je préfère la France du travail plutôt que la France des allocations\", lance Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-prefere-la-france-du-travail-plutot-que-la-france-des-allocations-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612140834.html",
-"d": "2026-12-14T20:28:23Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "\"L'erreur est humaine\": Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/l-erreur-est-humaine-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_AD-202612140833.html",
-"d": "2026-12-14T20:22:17Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
@@ -1811,10 +1810,10 @@
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"France 24": 15,
 "La Croix": 28,
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T17:00:31Z"
+"maj": "2026-12-16T17:15:30Z"
 }
