@@ -2,6 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "France: la QPC de Marine Le Pen rejetée, la candidate à la présidence sera fixée sur son sort le 4 mars",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+"d": "2026-12-16T20:38:33Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027. Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour du scrutin",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-tour-du-scrutin-22b39172-f943-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T20:38:22Z",
+"qui": []
+},
+{
+"t": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+"d": "2026-12-16T20:34:46Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T20:33:57Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Le Pen promet d’être candidate jusqu’au bout… Le résumé de ce mercredi 16 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
@@ -124,17 +158,6 @@
 "d": "2026-12-16T19:17:52Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen estime \"crédible\" le ralliement de Sarah Knafo à David Lisnard et le désistement d'Éric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T19:17:49Z",
-"qui": [
-"lepen",
-"lisnard",
-"zemmour"
 ]
 },
 {
@@ -626,6 +649,15 @@
 "qui": []
 },
 {
+"t": "Assistants parlementaires du RN : la Cour de cassation rejette la QPC de Marine Le Pen, l’examen des pourvois renvoyé au 4 mars",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/assistants-parlementaires-du-rn-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars-16-12-2026-5O6IPVKEPNGGZNYU3I4QFL5XVM.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1082,7 +1114,7 @@
 ]
 },
 {
-"t": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin de journée",
+"t": "Marine Le Pen sera fixée sur son pourvoi en cassation le 4 mars, avant la présidentielle",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
 "d": "2026-12-15T23:49:38Z",
@@ -1779,57 +1811,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Proposition de David Lisnard de privatiser partiellement la Sécurité sociale: Marine Le Pen pointe \"une forme de négation de ce qu'est notre pays\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-proposition-de-david-lisnard-de-privatiser-partiellement-la-securite-sociale-marine-le-pen-pointe-une-forme-de-negation-de-ce-qu-est-notre-pays_VN-202612150316.html",
-"d": "2026-12-15T08:55:54Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "Dates de l'élection présidentielle: \"Quelle que soit la décision qu'ils vont prendre, il faut la prendre\", souligne Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-quelle-que-soit-la-decision-qu-ils-vont-prendre-il-faut-la-prendre-souligne-marine-le-pen_VN-202612150314.html",
-"d": "2026-12-15T08:53:44Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : pourquoi le coût de l’organisation de l’élection va augmenter",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-pourquoi-l-organisation-de-l-election-va-couter-plus-cher-que-prevu_6821801_823448.html",
-"d": "2026-12-15T08:45:09Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « Je l’ai découvert »… Le fils de Roussel dans le comité d’accueil hostile à Le Pen à Mayotte",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270121-20261215-presidentielle-2027-decouvert-fils-roussel-comite-accueil-hostile-pen-mayotte?at_medium=display&at_campaign=149",
-"d": "2026-12-15T08:33:22Z",
-"qui": [
-"lepen",
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 10,
-"Libération": 26,
+"franceinfo": 9,
+"Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 23,
+"Ouest-France": 1,
+"BFMTV": 22,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
-"RFI": 14
+"RFI": 15
 },
-"maj": "2026-12-16T20:30:29Z"
+"maj": "2026-12-16T20:44:58Z"
 }
