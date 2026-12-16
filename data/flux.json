@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: suivez l'interview de Marine Le Pen sur BFMTV",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T18:55:59Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle, souhaite un \"référendum\" pour interdire le port du voile dans les universités, les administrations et les ligues sportives dans un premier temps",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-souhaite-un-referendum-pour-interdire-le-port-du-voile-dans-les-universites-les-administrations-et-les-ligues-sportives-dans-un-premier-temps_VN-202612160765.html",
+"d": "2026-12-16T18:50:57Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
+"d": "2026-12-16T18:47:45Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Pour Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle, Emmanuel Macron \"n'a apporté aucune attention à nos Outre-Mer\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-emmanuel-macron-n-a-apporte-aucune-attention-a-nos-outre-mer_VN-202612160760.html",
+"d": "2026-12-16T18:44:53Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -26,15 +62,6 @@
 "d": "2026-12-16T18:35:10Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: suivez l'interview de Marine Le Pen sur BFMTV",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T18:34:54Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -99,16 +126,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
 "d": "2026-12-16T17:02:15Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -466,16 +483,6 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1788,15 +1795,6 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Primaire de la droite et du centre: Bruno Retailleau est \"celui qui pose le moins de conditions\", assure Jonas Haddad, vice-président \"Les Républicains\" de la région Normandie et soutien de Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-bruno-retailleau-est-celui-qui-pose-le-moins-de-conditions-assure-jonas-haddad-vice-president-les-republicains-de-la-region-normandie-et-soutien-de-bruno-retailleau_VN-202612140940.html",
-"d": "2026-12-14T22:33:41Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1807,11 +1805,11 @@
 "Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 15,
-"France 24": 15,
+"BFMTV": 16,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
-"LCP": 32,
+"LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T18:45:35Z"
+"maj": "2026-12-16T19:00:30Z"
 }
