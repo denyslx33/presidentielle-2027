@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "\"Je souhaite que nous affrontions Marine Le Pen à l'élection présidentielle\", assure Charles Rodwell, député Ensemble pour la République des Yvelines",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-souhaite-que-nous-affrontions-marine-le-pen-a-l-election-presidentielle-assure-charles-rodwell-depute-ensemble-pour-la-republique-des-yvelines_VN-202612160746.html",
+"d": "2026-12-16T18:25:47Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : Mélenchon dénonce le «coup de force» de Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T18:22:34Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "\"C'est du populisme, c'est du poujadisme\", estime Richard Ramos, député Modem du Loiret, à propos de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-du-populisme-c-est-du-poujadisme-estime-richard-ramos-depute-modem-du-loiret-a-propos-de-david-lisnard_VN-202612160740.html",
+"d": "2026-12-16T18:20:13Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présence du RN à l'hommage à Ginette Kolinka: Jean-Luc Mélenchon dénonce \"une forme de brutalité\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-denonce-une-forme-de-brutalite_VN-202612160723.html",
@@ -163,15 +191,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
 "d": "2026-12-16T15:16:42Z",
 "qui": []
-},
-{
-"t": "EN DIRECT – Hommage à Ginette Kolinka : Emmanuel Macron «ne comprend rien» à la République, attaque Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T15:02:45Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
@@ -1781,40 +1800,21 @@
 "melenchon",
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\" à \"la France des allocations\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-prefere-la-france-du-travail-a-la-france-des-allocations_VN-202612140862.html",
-"d": "2026-12-14T21:05:24Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "David Lisnard: \"Je crains que cette purge sur les dépenses publiques conduise à une mise en panne de l'économie\", estime Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-je-crains-que-cette-purge-sur-les-depenses-publiques-conduise-a-une-mise-en-panne-de-l-economie-estime-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140861.html",
-"d": "2026-12-14T21:03:28Z",
-"qui": [
-"lisnard",
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 7,
-"Libération": 26,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 49,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 14,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T18:15:30Z"
+"maj": "2026-12-16T18:30:31Z"
 }
