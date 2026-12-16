@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
+"d": "2026-12-16T14:57:32Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
+"t": "Présidentielle 2027: Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160548.html",
+"d": "2026-12-16T14:54:05Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T14:43:55Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
@@ -9,27 +37,9 @@
 "qui": []
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T14:39:45Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T14:38:53Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\" s'il \"s'agit de sauver\" la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_AN-202612160533.html",
 "d": "2026-12-16T14:38:53Z",
 "qui": [
 "lepen"
@@ -172,6 +182,13 @@
 "lisnard",
 "retailleau"
 ]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen prête à faire « campagne avec un boulet au pied » s’il « s’agit de sauver » la France",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-sil-sagit-de-sauver-la-france-16-12-2026-M3GNJNNS5VH7LCET2QKOKDZO54.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": []
 },
 {
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -1786,22 +1803,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "INFO OUEST-FRANCE. Présidentielle 2027 : il affirme être le représentant de Gabriel Attal aux États-Unis… mais l’équipe du candidat dément",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/info-ouest-france-presidentielle-2027-il-affirme-etre-le-representant-de-gabriel-attal-aux-etats-unis-mais-lequipe-du-candidat-dement-f3be169e-f7ad-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T17:32:01Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "101 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
-"d": "2026-12-14T17:00:06Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1813,10 +1814,10 @@
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 16,
-"France 24": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T14:45:31Z"
+"maj": "2026-12-16T15:00:36Z"
 }
