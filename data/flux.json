@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html",
+"d": "2026-12-16T12:09:57Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Assistants parlementaires du RN : le parquet général demande à la Cour de cassation de ne pas donner suite aux QPC",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-parlementaires-du-rn-le-parquet-general-demande-a-la-cour-de-cassation-de-ne-pas-donner-suite-aux-qpc-9224b4d0-f927-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T12:04:13Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
@@ -1786,22 +1805,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 en France : la bataille des candidats en Outre-mer",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-en-france-la-bataille-des-candidats-en-outre-mer",
-"d": "2026-12-14T14:22:39Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: bain de foule de David Lisnard avec quelques dizaines de sympathisants à la sortie de sa séance de dédicaces près de Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-bain-de-foule-de-david-lisnard-avec-quelques-dizaines-de-sympathisants-a-la-sortie-de-sa-seance-de-dedicaces-pres-de-lyon_VN-202612140556.html",
-"d": "2026-12-14T14:21:48Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1811,12 +1814,12 @@
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"France 24": 14,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T12:00:29Z"
+"maj": "2026-12-16T12:15:30Z"
 }
