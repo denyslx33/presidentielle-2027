@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Pour Philippe Ballard, député RN, David Lisnard \"fait du en même temps, c'est pour ça qu'il est macroniste\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-philippe-ballard-depute-rn-david-lisnard-fait-du-en-meme-temps-c-est-pour-ca-qu-il-est-macroniste_VN-202612160816.html",
+"d": "2026-12-16T19:55:22Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T19:45:42Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Face à la percée de Lisnard, les camps Mélenchon et Glucksmann oscillent entre aubaine et embûche",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/face-a-la-percee-de-lisnard-les-camps-melenchon-et-glucksmann-oscillent-entre-aubaine-et-embuche-20261216_LUCYG36RCJFWPF532N2DM6HLSM/",
@@ -10,6 +31,15 @@
 "glucksmann",
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160811.html",
+"d": "2026-12-16T19:34:41Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1787,46 +1817,21 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T07:55:16Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027. Recours judiciaires de Marine Le Pen : les différents scénarios d’ici le scrutin",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-recours-judiciaires-de-marine-le-pen-les-differents-scenarios-dici-le-scrutin-c10b4e50-f858-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T07:54:34Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Judo. « Il fait sa campagne, nous, on fait du judo » : Nomis ne considère plus Teddy Riner, candidat à la présidentielle, comme son athlète",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/sport/judo/teddy-riner/judo-il-fait-sa-campagne-nous-on-fait-du-judo-nomis-ne-considere-plus-teddy-riner-candidat-a-la-presidentielle-comme-son-athlete-637877f4-f84e-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T06:54:24Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : les pouvoirs du président de la République",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
-"d": "2026-12-15T06:24:17Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 8,
+"Le Monde": 5,
+"franceinfo": 9,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 20,
+"Ouest-France": 0,
+"BFMTV": 22,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T19:45:30Z"
+"maj": "2026-12-16T20:00:36Z"
 }
