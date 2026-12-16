@@ -5,8 +5,18 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T08:00:30Z",
+"d": "2026-12-16T08:15:29Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Le RN est un parti de haine »… À La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
+"d": "2026-12-16T08:15:29Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
@@ -1804,15 +1814,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "« Il fait sa campagne, nous, on fait du judo » : Stéphane Nomis explique gérer sa fédération comme si Teddy Riner « ne combattait plus »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/sports/il-fait-sa-campagne-nous-on-fait-du-judo-stephane-nomis-explique-gerer-sa-federation-comme-si-teddy-riner-ne-combattait-plus-14-12-2026-A6XGMQYYNFA4HD4CLBEK4IXC3E.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1823,11 +1824,11 @@
 "Le Parisien": 47,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 19,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T08:00:30Z"
+"maj": "2026-12-16T08:15:29Z"
 }
