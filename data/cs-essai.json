@@ -13378,5 +13378,293 @@
    ]
   ],
   "quand": "2026-12-13T14:28Z"
+ },
+ {
+  "notice": {
+   "id": 2462,
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+   "titre": "10433 Pres IV OPINIONWAY Cnews 15 decembre"
+  },
+  "statut": "valide",
+  "problemes": [],
+  "extrait": {
+   "institut": "OpinionWay",
+   "commanditaire": "Cnews",
+   "debut": "2026-12-14",
+   "fin": "2026-12-15",
+   "echantillon": 1001,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Nathalie Arthaud": 0,
+      "Jean-Luc Mélenchon": 19,
+      "Fabien Roussel": 1,
+      "Raphaël Glucksmann": 12,
+      "Dominique de Villepin": 2,
+      "Gabriel Attal": 2,
+      "Édouard Philippe": 7,
+      "Teddy Riner": 1,
+      "Bruno Retailleau": 3,
+      "David Lisnard": 18,
+      "Nicolas Dupont-Aignan": 1,
+      "Éric Zemmour": 2,
+      "Marine Le Pen": 32
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 32,
+      "Marine Le Pen": 68
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Raphaël Glucksmann": 45,
+      "Marine Le Pen": 55
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "David Lisnard": 51,
+      "Marine Le Pen": 49
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    0
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    19
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    1
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "La France humaniste",
+    2
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    2
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    7
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Teddy Riner",
+    "",
+    1
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    3
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    18
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    1
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    2
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    32
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    32
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    68
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    45
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    55
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_3",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    51
+   ],
+   [
+    "2026-12-14",
+    "2026-12-15",
+    "OpinionWay",
+    "Cnews",
+    1001,
+    "2nd Tour",
+    "H2_3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    49
+   ]
+  ],
+  "quand": "2026-12-16T07:31Z"
  }
 ]
