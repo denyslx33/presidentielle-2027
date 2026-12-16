@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Face à la percée de Lisnard, les camps Mélenchon et Glucksmann oscillent entre aubaine et embûche",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/face-a-la-percee-de-lisnard-les-camps-melenchon-et-glucksmann-oscillent-entre-aubaine-et-embuche-20261216_LUCYG36RCJFWPF532N2DM6HLSM/",
+"d": "2026-12-16T19:37:28Z",
+"qui": [
+"glucksmann",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : Mélenchon dénonce le «coup de force» de Marine Le Pen",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
@@ -1801,19 +1812,12 @@
 "u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
 "d": "2026-12-15T06:24:17Z",
 "qui": []
-},
-{
-"t": "Eurovision 2027 : des pays pas sûrs de participer, trois candidats annoncés, la scène dévoilée… Les dernières infos à cinq mois de la finale",
-"s": "Ouest-France",
-"u": "https://programmetv.ouest-france.fr/divers/divertissement/eurovision/eurovision-2027-des-pays-pas-surs-de-participer-trois-candidats-annonces-la-scene-devoilee-les-dernieres-infos-a-cinq-mois-de-la-finale-4b1b550e-f471-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T06:00:32Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 8,
-"Libération": 27,
+"Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 10,
@@ -1824,5 +1828,5 @@
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T19:30:35Z"
+"maj": "2026-12-16T19:45:30Z"
 }
