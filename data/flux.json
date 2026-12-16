@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T06:15:30Z",
+"d": "2026-12-16T06:30:31Z",
 "qui": []
 },
 {
@@ -34,6 +34,16 @@
 "d": "2026-12-16T06:00:00Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - La stratégie de la modération de Marine Le Pen face à David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-la-strategie-de-la-moderation-de-marine-le-pen-face-a-david-lisnard_VN-202612160126.html",
+"d": "2026-12-16T05:57:57Z",
+"qui": [
+"lepen",
+"lisnard"
 ]
 },
 {
@@ -118,12 +128,31 @@
 ]
 },
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/",
 "d": "2026-12-16T05:52:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka: polémique autour de la présence du Rassemblement national, malgré l'opposition de la famille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-polemique-autour-de-la-presence-du-rassemblement-national-malgre-l-opposition-de-la-famille_VN-202612160105.html",
+"d": "2026-12-16T05:42:57Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -160,13 +189,11 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : première audience pour Marine Le Pen devant la Cour de cassation après sa condamnation",
+"t": "EN DIRECT, présidentielle 2027 : les dernières informations et déclarations de la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
 "d": "2026-12-16T05:13:29Z",
-"qui": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
@@ -344,15 +371,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T20:09:13Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1791,25 +1809,6 @@
 "u": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
 "d": "2026-12-14T11:36:58Z",
 "qui": []
-},
-{
-"t": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
-"d": "2026-12-14T11:36:22Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "\"La soupe est bonne\": Sébastien Lecornu s'en prend à l'alliance conclue entre LFI et les Écologistes en vue de la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/la-soupe-est-bonne-sebastien-lecornu-s-en-prend-a-l-alliance-conclue-entre-lfi-et-les-ecologistes-en-vue-de-la-presidentielle_AN-202612140441.html",
-"d": "2026-12-14T11:36:19Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1819,12 +1818,12 @@
 "Le Figaro": 10,
 "Le Parisien": 50,
 "20 Minutes": 10,
-"Ouest-France": 2,
-"BFMTV": 19,
+"Ouest-France": 1,
+"BFMTV": 22,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T06:15:30Z"
+"maj": "2026-12-16T06:30:31Z"
 }
