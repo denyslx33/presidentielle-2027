@@ -4,6 +4,17 @@
   {
    "date": "2026-12-16",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Présidentielle 2027: Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\" s'il \"s'agit de sauver\" la France",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_AN-202612160533.html",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
     "lisnard"
    ],
    "texte": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -546,16 +557,6 @@
    "texte": "En campagne au marché couvert d'Épernay, Teddy Riner annonce un déplacement « sur l'Outre-mer en janvier ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html"
-  },
-  {
-   "date": "2026-12-11",
-   "qui": [
-    "philippe",
-    "lepen"
-   ],
-   "texte": "Sur BFMTV, Édouard Philippe juge qu'arrêter de soutenir l'Ukraine serait « indigne » de la France et estime que les propositions de Marine Le Pen « auront pour effet de casser l'Union européenne telle que nous la connaissons ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
   }
  ]
 }
