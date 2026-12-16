@@ -72,72 +72,38 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-15",
-"n": 3,
-"t": "2026-12-15T18:15+01:00",
+"d": "2026-12-16",
+"n": 1,
+"t": "2026-12-16T08:00+01:00",
 "w": [
 [
-"arrive",
-"direct",
-"guadeloupe",
-"matinales",
-"reunion"
-],
-[
-"boulets",
-"doute",
-"macronistes"
-],
-[
-"chiffres",
-"contredisent",
-"derniers",
-"encore",
-"mayotte",
-"recensement"
+"calendrier",
+"campagne",
+"comprendre",
+"implications",
+"judiciaire",
+"schema"
 ]
 ]
 },
 "lisnard": {
-"d": "2026-12-15",
-"n": 3,
-"t": "2026-12-15T14:15+01:00",
+"d": "2026-12-16",
+"n": 1,
+"t": "2026-12-16T08:00+01:00",
 "w": [
 [
-"arrive",
 "direct",
-"guadeloupe",
-"matinales",
-"reunion"
-],
-[
-"boulets",
-"doute",
-"macronistes"
-],
-[
-"soutiennent",
-"temps"
+"humour",
+"politique",
+"remporte"
 ]
 ]
 },
 "melenchon": {
-"d": "2026-12-15",
-"n": 3,
-"t": "2026-12-15T14:30+01:00",
+"d": "2026-12-16",
+"n": 1,
+"t": "2026-12-16T08:00+01:00",
 "w": [
-[
-"arrive",
-"direct",
-"guadeloupe",
-"matinales",
-"reunion"
-],
-[
-"boulets",
-"doute",
-"macronistes"
-],
 []
 ]
 },
