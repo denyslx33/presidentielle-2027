@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T15:08:24Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Hommage à Ginette Kolinka : Emmanuel Macron «ne comprend rien» à la République, attaque Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T15:02:45Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
@@ -19,22 +35,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T14:43:55Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T14:43:21Z",
-"qui": []
 },
 {
 "t": "Marine Le Pen",
@@ -119,7 +119,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : après quatre motions de censure, le budget est adopté par l’Assemblée nationale",
+"t": "EN DIRECT, présidentielle 2027 : le budget adopté par l’Assemblée nationale ; Sébastien Lecornu défend un texte « réversible » qui « répond à toutes les crises »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
 "d": "2026-12-16T12:37:00Z",
@@ -1808,16 +1808,16 @@
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 29,
+"Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 15,
+"France 24": 14,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:00:36Z"
+"maj": "2026-12-16T15:15:29Z"
 }
