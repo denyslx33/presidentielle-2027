@@ -2,12 +2,28 @@
 "v": 4,
 "items": [
 {
-"t": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T21:06:26Z",
+"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T21:23:21Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T21:20:54Z",
+"qui": []
+},
+{
+"t": "Antisémitisme: \"Jean-Luc Mélenchon ne peut pas être président de la République\", estime François Hollande",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-antisemitisme-jean-luc-melenchon-ne-peut-pas-etre-president-de-la-republique-estime-francois-hollande_VN-202612160862.html",
+"d": "2026-12-16T21:15:46Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -70,15 +86,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html",
 "d": "2026-12-16T20:55:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T20:52:07Z",
 "qui": [
 "lepen"
 ]
@@ -1801,15 +1808,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/",
-"d": "2026-12-15T09:27:34Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1821,10 +1819,10 @@
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 23,
-"France 24": 15,
+"France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T21:15:30Z"
+"maj": "2026-12-16T21:24:01Z"
 }
