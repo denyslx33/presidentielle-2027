@@ -353,6 +353,15 @@
 "qui": []
 },
 {
+"t": "Ventes de livres : vers les 400 000 exemplaires pour Jean-Luc Mélenchon qui devance le prix Goncourt",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/culture-loisirs/livres/ventes-de-livres-vers-les-400-000-exemplaires-pour-jean-luc-melenchon-qui-devance-le-prix-goncourt-16-12-2026-WRXAAPSJXFHNJKAJDOMOFP7TDQ.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1785,15 +1794,6 @@
 "melenchon",
 "roussel"
 ]
-},
-{
-"t": "\"Nous condamnons l'antisémitisme, d'où qu'il vienne\", assure Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-condamnons-l-antisemitisme-d-ou-qu-il-vienne-assure-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140848.html",
-"d": "2026-12-14T20:53:07Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1801,7 +1801,7 @@
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 12,
@@ -1810,5 +1810,5 @@
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T17:45:31Z"
+"maj": "2026-12-16T17:53:59Z"
 }
