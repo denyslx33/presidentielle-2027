@@ -109,6 +109,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
+"d": "2026-12-16T20:50:31Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -735,6 +744,13 @@
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen critique une surtaxe « idéologique » sur le rhum produit à la Réunion",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-critique-une-surtaxe-ideologique-sur-le-rhum-produit-a-la-reunion-16-12-2026-MPMFQVMBFVECFDJQVYSRLVP5NA.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": []
 },
 {
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -1789,25 +1805,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
-"d": "2026-12-15T09:37:59Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T09:34:06Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1815,14 +1812,14 @@
 "franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T21:24:01Z"
+"maj": "2026-12-16T21:30:31Z"
 }
