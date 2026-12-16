@@ -5,15 +5,32 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T08:30:31Z",
+"d": "2026-12-16T08:45:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T08:30:31Z",
+"d": "2026-12-16T08:45:29Z",
 "qui": []
+},
+{
+"t": "Élection présidentielle 2027 : gauche ou droite, des candidats tous radicaux ?",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/election-presidentielle-2027-gauche-ou-droite-des-candidats-tous-radicaux-20261216",
+"d": "2026-12-16T08:34:42Z",
+"qui": []
+},
+{
+"t": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T08:29:36Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027: l'avocat et essayiste Richard Malka assume qu'il \"voterait blanc\" en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen",
@@ -1792,29 +1809,11 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : après l’accord Mélenchon-Tondelier, plusieurs dizaines d’élus écologistes claquent la porte",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-laccord-melenchon-tondelier-plusieurs-dizaines-delus-ecologistes-claquent-la-porte-14-12-2026-HRXE5TNM3ZHWRAM25EAOZ3AAUE.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : à quoi pourrait ressembler le « contrat de travail unique » que David Lisnard souhaite mettre en place ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-quoi-pourrait-ressembler-le-contrat-de-travail-unique-que-david-lisnard-souhaite-mettre-en-place-14-12-2026-KRRKFPAI5JA4ZESSLZD6QFEEMA.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 29,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1826,5 +1825,5 @@
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T08:30:31Z"
+"maj": "2026-12-16T08:45:29Z"
 }
