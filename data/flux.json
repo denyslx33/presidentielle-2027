@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T05:45:28Z",
+"d": "2026-12-16T05:57:30Z",
 "qui": []
+},
+{
+"t": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/",
+"d": "2026-12-16T05:52:00Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
@@ -1801,21 +1810,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Morin, Galzi, Pauget… Quels politiques ont assisté au meeting de David Lisnard à Lyon ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269905-20261214-presidentielle-2027-morin-galzi-pauget-politiques-assiste-meeting-david-lisnard-lyon?at_medium=display&at_campaign=149",
-"d": "2026-12-14T10:35:33Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 3,
-"Libération": 29,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 50,
 "20 Minutes": 10,
@@ -1826,5 +1826,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T05:45:28Z"
+"maj": "2026-12-16T05:57:30Z"
 }
