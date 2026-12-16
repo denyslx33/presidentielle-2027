@@ -5,8 +5,28 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T04:30:29Z",
+"d": "2026-12-16T04:45:32Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-16T04:32:36Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
+"t": "A Bordeaux, les insoumis intimidés par un groupuscule d’extrême droite : «Voilà à quoi ça mène de mettre un signe égal entre eux et nous»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/a-bordeaux-les-insoumis-intimides-par-un-groupuscule-dextreme-droite-voila-a-quoi-ca-mene-de-mettre-un-signe-egal-entre-eux-et-nous-20261216_3LZBRZZHXJA6RKVVEKFWQUYUME/",
+"d": "2026-12-16T04:31:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
@@ -950,7 +970,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen cible pour la première fois David Lisnard et dénonce sa « radicalité »…",
+"t": "Présidentielle 2027 : Marine Le Pen cible pour la première fois David Lisnard et dénonce sa « radicalité »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270106-20261215-direct-presidentielle-2027-antisemitisme-melenchon-repond-tondelier-erreur-humaine?at_medium=display&at_campaign=149",
 "d": "2026-12-15T05:18:53Z",
@@ -1791,32 +1811,12 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
 "d": "2026-12-14T09:01:21Z",
 "qui": []
-},
-{
-"t": "LFI/Écologistes: \"C'est un accord révoltant\", estime Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-lfi-ecologistes-c-est-un-accord-revoltant-estime-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140323.html",
-"d": "2026-12-14T08:58:07Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: Jean-Luc Mélenchon répond aux propositions de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-repond-aux-propositions-de-david-lisnard_VN-202612140307.html",
-"d": "2026-12-14T08:34:17Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 2,
-"Libération": 28,
+"Libération": 29,
 "Le Figaro": 11,
 "Le Parisien": 51,
 "20 Minutes": 11,
@@ -1827,5 +1827,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T04:30:29Z"
+"maj": "2026-12-16T04:45:32Z"
 }
