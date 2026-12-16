@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
+"d": "2026-12-16T16:00:09Z",
+"qui": []
+},
+{
 "t": "La famille de Ginette Kolinka assistera à l’hommage national qui lui est rendu jeudi, malgré la présence annoncée du RN",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/culture/histoire/la-famille-de-ginette-kolinka-assistera-a-lhommage-national-qui-lui-est-rendu-jeudi-malgre-la-presence-annoncee-du-rn-dbe77b52-f963-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -21,7 +28,7 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka: Marine Le Pen tacle Emmanuel Macron qui \"ne comprend rien à  à ce qu’est la Nation\"",
+"t": "Hommage national à Ginette Kolinka: Marine Le Pen tacle Emmanuel Macron qui \"ne comprend rien à ce qu’est la Nation\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/hommage-national-a-ginette-kolinka-marine-le-pen-tacle-emmanuel-macron-qui-ne-comprend-rien-a-a-ce-qu-est-la-nation_AV-202612160599.html",
 "d": "2026-12-16T15:49:16Z",
@@ -268,6 +275,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : les présidents d’université demandent aux candidats « un financement durable »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-presidents-duniversite-demandent-aux-candidats-un-financement-durable-16-12-2026-QZHDMJRIHFDYLF5Z4ZZJRILXI4.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": []
+},
+{
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -302,6 +316,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -652,7 +676,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le Pen chahutée à La Réunion, Lecornu esquive encore la censure...",
+"t": "EN DIRECT Présidentielle 2027 : Le Pen prête à faire « campagne avec un boulet au pied » s'il « s'agit de sauver » la France...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
 "d": "2026-12-16T05:20:16Z",
@@ -1778,49 +1802,21 @@
 "lepen",
 "roussel"
 ]
-},
-{
-"t": "Alliance avec LFI: \"Marine Tondelier a enterré l'âme des écologistes\", estime Karim Bouamrane, maire PS de Saint-Ouen, soutien de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-alliance-avec-lfi-marine-tondelier-a-enterre-l-ame-des-ecologistes-estime-karim-bouamrane-maire-ps-de-saint-ouen-soutien-de-raphael-glucksmann_VN-202612140824.html",
-"d": "2026-12-14T20:00:56Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, le trouble-fête ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
-"d": "2026-12-14T19:58:11Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
-"d": "2026-12-14T19:42:29Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 13,
-"France 24": "erreur: HTTPError",
+"France 24": 13,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T16:00:29Z"
+"maj": "2026-12-16T16:15:30Z"
 }
