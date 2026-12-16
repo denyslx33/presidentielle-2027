@@ -5,8 +5,24 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T05:00:29Z",
+"d": "2026-12-16T05:15:24Z",
 "qui": []
+},
+{
+"t": "ENTRETIEN. « L’écologie n’est pas une sous-tendance de la gauche », affirme Delphine Batho, candidate à la présidentielle de 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T05:15:04Z",
+"qui": []
+},
+{
+"t": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T05:01:42Z",
+"qui": [
+"attal"
+]
 },
 {
 "t": "Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
@@ -1795,37 +1811,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "David Lisnard choisit ses victimes : des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
-"d": "2026-12-14T09:09:31Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: François Bayrou \"pense qu'il y aura des candidats nouveaux\" et se dit \"persuadé qu'il y aura une candidature\" du centre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html",
-"d": "2026-12-14T09:01:21Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 2,
+"franceinfo": 3,
 "Libération": 29,
 "Le Figaro": 11,
 "Le Parisien": 51,
-"20 Minutes": 11,
-"Ouest-France": 0,
+"20 Minutes": 10,
+"Ouest-France": 1,
 "BFMTV": 19,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T05:00:29Z"
+"maj": "2026-12-16T05:15:24Z"
 }
