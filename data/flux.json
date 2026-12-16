@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T18:44:48Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: en déplacement en Guadeloupe, Jean-Luc Mélenchon assure qu'\"il est possible\" qu'il remporte l'élection",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-en-deplacement-en-guadeloupe-jean-luc-melenchon-assure-qu-il-est-possible-qu-il-remporte-l-election_VN-202612160759.html",
+"d": "2026-12-16T18:43:22Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Le Pen promet d’être candidate jusqu’au bout ; Lisnard tend la main à Knafo",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
@@ -405,6 +423,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés au domicile des électeurs",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-au-domicile-des-electeurs-16-12-2026-BEBMR2EFCVA6FGH2QCCB7DYTBM.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": []
 },
 {
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -1772,34 +1797,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-fabien-roussel-candidat-pcf-a-la-presidentielle-de-2027_VN-202612140897.html",
-"d": "2026-12-14T21:20:22Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Baisse des cotisations sociales: \"Je sais que ça ne marche pas\", affirme Fabien Roussel, candidat du Parti communiste français à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
-"d": "2026-12-14T21:14:42Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "\"C'est leur choix\": Fabien Roussel \"respecte\" la décision des Écologistes de se rallier à Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-leur-choix-fabien-roussel-respecte-la-decision-des-ecologistes-de-se-rallier-a-jean-luc-melenchon_AV-202612140867.html",
-"d": "2026-12-14T21:11:56Z",
-"qui": [
-"melenchon",
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1809,12 +1806,12 @@
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 15,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 32,
 "RFI": 14
 },
-"maj": "2026-12-16T18:44:18Z"
+"maj": "2026-12-16T18:45:35Z"
 }
