@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "items": [
+  {
+   "date": "2026-12-15",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
+   "auto": true,
+   "titre": true
+  },
   {
    "date": "2026-12-15",
    "qui": [
@@ -544,16 +555,6 @@
    "texte": "Édouard Philippe se dit « disposé à débattre » avec David Lisnard, tout en répondant qu'« un débat entre des candidats à l'élection présidentielle, ce n'est pas la Star Ac' ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dispose-a-debattre-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-a-l-election-presidentielle-ce-n-est-pas-la-star-ac_VN-202612110835.html"
-  },
-  {
-   "date": "2026-12-11",
-   "qui": [
-    "villepin",
-    "lisnard"
-   ],
-   "texte": "Dominique de Villepin estime que David Lisnard « emmène » les Français « dans un monde d'inégalités et d'injustice sociale ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-estime-que-david-lisnard-represente-un-monde-d-inegalites_VN-202612110860.html"
   }
  ]
 }
