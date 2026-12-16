@@ -5,8 +5,36 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T06:00:29Z",
+"d": "2026-12-16T06:15:30Z",
 "qui": []
+},
+{
+"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T06:08:34Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html",
+"d": "2026-12-16T06:00:03Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/",
+"d": "2026-12-16T06:00:00Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Marine Le Pen",
@@ -15,15 +43,6 @@
 "d": "2026-12-16T05:53:04Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -108,16 +127,6 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka: polémique autour de la présence du Rassemblement national, malgré l'opposition de la famille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-polemique-autour-de-la-presence-du-rassemblement-national-malgre-l-opposition-de-la-famille_VN-202612160105.html",
-"d": "2026-12-16T05:42:57Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/avant-la-presidentielle-2027-une-nouvelle-echeance-judiciaire-attend-marine-le-pen-20261215",
@@ -134,7 +143,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
+"t": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
 "d": "2026-12-16T05:22:13Z",
@@ -335,6 +344,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-15T20:09:13Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1792,25 +1810,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard",
-"d": "2026-12-14T11:32:21Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Quand l’ancienne porte-parole de Ségolène Royal se pointe au meeting de Jean-Luc Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/quand-lancienne-porte-parole-de-segolene-royal-se-pointe-au-meeting-de-jean-luc-melenchon-20261214_RUPZP4L56BH2FMUNBRQTNV5MKQ/",
-"d": "2026-12-14T11:16:36Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1820,12 +1819,12 @@
 "Le Figaro": 10,
 "Le Parisien": 50,
 "20 Minutes": 10,
-"Ouest-France": 1,
-"BFMTV": 22,
+"Ouest-France": 2,
+"BFMTV": 19,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T06:00:29Z"
+"maj": "2026-12-16T06:15:30Z"
 }
