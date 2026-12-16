@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
+"d": "2026-12-16T04:15:30Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-edouard-philippe-et-gabriel-attal-lestes-par-leur-statut-d-heritiers-d-emmanuel-macron_6822128_823448.html",
+"d": "2026-12-16T04:00:13Z",
+"qui": [
+"attal",
+"philippe"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
@@ -1794,26 +1811,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027. Depuis la Martinique, Jean-Luc Mélenchon adresse un « 0/20 » à David Lisnard",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-depuis-la-martinique-jean-luc-melenchon-adresse-un-0-20-a-david-lisnard-a355a802-f794-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T08:22:55Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT, budget 2027 : le RN et l’UDR ne voteront pas les motions de censure sur le budget de la « Sécu », mais « ce ne sont pas les raisons de fond qui manquent »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
-"d": "2026-12-14T08:16:13Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1821,7 +1818,7 @@
 "franceinfo": 2,
 "Libération": 28,
 "Le Figaro": 11,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 19,
@@ -1830,5 +1827,5 @@
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T03:30:29Z"
+"maj": "2026-12-16T04:15:30Z"
 }
