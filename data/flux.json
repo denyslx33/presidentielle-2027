@@ -5,15 +5,24 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T09:15:29Z",
+"d": "2026-12-16T09:30:36Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T09:15:29Z",
+"d": "2026-12-16T09:30:36Z",
 "qui": []
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : des motions de censure examinées à l’Assemblée ; Marine Le Pen huée à La Réunion",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
+"d": "2026-12-16T09:18:20Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
@@ -32,7 +41,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Tondelier en campagne pour Mélenchon",
+"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Tondelier en meeting pour Mélenchon",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
 "d": "2026-12-16T08:55:03Z",
@@ -313,11 +322,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026…",
+"t": "EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026, Le Pen chahutée à La Réunion...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
 "d": "2026-12-16T05:20:16Z",
 "qui": [
+"lepen",
 "lisnard"
 ]
 },
@@ -1800,13 +1810,6 @@
 "qui": [
 "villepin"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il y aura des candidats nouveaux » dans les prochaines semaines, estime François Bayrou",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-des-candidats-nouveaux-dans-les-prochaines-semaines-estime-francois-bayrou-14-12-2026-6XI3GAUBWJCCBBBUW4OR2EETCI.php",
-"d": "2026-12-14T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1823,5 +1826,5 @@
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T09:15:29Z"
+"maj": "2026-12-16T09:30:36Z"
 }
