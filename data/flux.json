@@ -5,8 +5,43 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T05:15:24Z",
+"d": "2026-12-16T05:30:35Z",
 "qui": []
+},
+{
+"t": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/avant-la-presidentielle-2027-une-nouvelle-echeance-judiciaire-attend-marine-le-pen-20261215",
+"d": "2026-12-16T05:30:13Z",
+"qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T05:26:09Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Affaire des assistants parlementaires du FN: étape importante pour Marine Le Pen ce mercredi devant la Cour de cassation",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/affaire-des-assistants-parlementaires-du-fn-etape-importante-pour-marine-le-pen-ce-mercredi-devant-la-cour-de-cassation_AN-202612160086.html",
+"d": "2026-12-16T05:26:09Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
+"d": "2026-12-16T05:22:14Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "ENTRETIEN. « L’écologie n’est pas une sous-tendance de la gauche », affirme Delphine Batho, candidate à la présidentielle de 2027",
@@ -14,6 +49,15 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-16T05:15:04Z",
 "qui": []
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : première audience pour Marine Le Pen devant la Cour de cassation après sa condamnation",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
+"d": "2026-12-16T05:13:29Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
@@ -677,15 +721,6 @@
 "qui": [
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-15T10:16:12Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1775,57 +1810,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: la candidate Delphine Batho fustige le vote d'un accord \"révoltant\" entre Les Écologistes et la France insoumise",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-delphine-batho-fustige-le-vote-d-un-accord-revoltant-entre-les-ecologistes-et-la-france-insoumise_AV-202612140378.html",
-"d": "2026-12-14T10:05:54Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T09:43:00Z",
-"qui": []
-},
-{
-"t": "Delphine Batho, candidate Génération Écologie, réagit au ralliement des Écologistes à LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-delphine-batho-candidate-generation-ecologie-reagit-au-ralliement-des-ecologistes-a-lfi_VN-202612140347.html",
-"d": "2026-12-14T09:23:28Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027. Les écologistes se rallient à Jean-Luc Mélenchon, « un crève-cœur » pour certains militants écologistes",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-ecologistes-se-rallient-a-jean-luc-melenchon-un-creve-cur-pour-certains-militants-ecologistes-afa27042-f797-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T09:15:04Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 3,
 "Libération": 29,
-"Le Figaro": 11,
+"Le Figaro": 10,
 "Le Parisien": 51,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 15,
-"La Croix": 26,
+"La Croix": 27,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T05:15:24Z"
+"maj": "2026-12-16T05:30:35Z"
 }
