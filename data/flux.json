@@ -5,7 +5,16 @@
 "t": "DIRECT. Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T14:16:45Z",
+"d": "2026-12-16T14:24:17Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
+"d": "2026-12-16T14:19:44Z",
 "qui": [
 "lepen"
 ]
@@ -109,6 +118,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-la-campagne-prudente-de-marine-le-pen-16-12-2026-F2BIE5UDRNEVDNY572KBK2MUFE.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen se dit prête à faire campagne « avec un boulet au pied » s’il « s’agit de sauver » la France",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-budget-nouvelles-motions-de-censure-pour-sebastien-lecornu-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-avant-la-presidentielle-16-12-2026-QV44M2H2C5DSPB6UWE627HM5YE.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -254,15 +272,6 @@
 "qui": [
 "lepen",
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
-"d": "2026-12-16T10:05:17Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1803,18 +1812,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle en France: «Il y a un peu tromperie sur la marchandise avec Lisnard», estime le député RN Philippe Ballard",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261214-pr%C3%A9sidentielle-en-france-il-y-a-un-peu-tromperie-sur-la-marchandise-avec-lisnard-estime-le-d%C3%A9put%C3%A9-rn-philippe-ballard",
-"d": "2026-12-14T16:10:04Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1822,7 +1819,7 @@
 "franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 17,
@@ -1831,5 +1828,5 @@
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T14:23:49Z"
+"maj": "2026-12-16T14:30:30Z"
 }
