@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T21:06:26Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
+"d": "2026-12-16T21:03:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Programme de David Lisnard: François Hollande reconnaît qu'il y a \"une cohérence\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-francois-hollande-reconnait-qu-il-y-a-une-coherence_VN-202612160855.html",
+"d": "2026-12-16T21:01:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html",
@@ -26,6 +53,15 @@
 "d": "2026-12-16T20:56:33Z",
 "qui": [],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T20:56:23Z",
+"qui": [
 "lepen"
 ]
 },
@@ -57,6 +93,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027: la Cour de cassation se penchera sur le sort judiciaire de Marine Le Pen avant l'élection",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
+"d": "2026-12-16T20:50:31Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -66,7 +111,7 @@
 ]
 },
 {
-"t": "France: la QPC de Marine Le Pen rejetée, la candidate fixée sur son pourvoi en cassation le 4 mars 2027",
+"t": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
 "d": "2026-12-16T20:38:33Z",
@@ -156,15 +201,6 @@
 ]
 },
 {
-"t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T19:45:42Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Face à la percée de Lisnard, les camps Mélenchon et Glucksmann oscillent entre aubaine et embûche",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/face-a-la-percee-de-lisnard-les-camps-melenchon-et-glucksmann-oscillent-entre-aubaine-et-embuche-20261216_LUCYG36RCJFWPF532N2DM6HLSM/",
@@ -182,16 +218,6 @@
 "d": "2026-12-16T19:34:41Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : Mélenchon dénonce le «coup de force» de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T19:28:02Z",
-"qui": [
-"lepen",
-"melenchon"
 ]
 },
 {
@@ -615,12 +641,12 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen maintient sa volonté de nommer Jordan Bardella Premier ministre si elle est élue",
+"t": "DIRECT. Présidentielle 2027 : Jean-Luc Mélenchon « ne peut pas être président de la République », affirme François Hollande",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-budget-nouvelles-motions-de-censure-pour-sebastien-lecornu-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-avant-la-presidentielle-16-12-2026-QV44M2H2C5DSPB6UWE627HM5YE.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": [
-"lepen"
+"melenchon"
 ]
 },
 {
@@ -1784,47 +1810,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Hommage national à Ginette Kolinka: malgré l’opposition de la famille, le RN annonce qu’il sera présent",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
-"d": "2026-12-15T09:27:09Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
-"d": "2026-12-15T09:23:40Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : pourquoi les dates pressenties ont-elles toutes des défauts ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/le-gouvernement-relance-une-concertation-pourquoi-les-dates-pressenties-pour-la-presidentielle-2027-ont-toutes-des-defauts-56334e4c-f480-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T09:13:12Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 9,
-"Libération": 25,
+"franceinfo": 8,
+"Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T21:00:31Z"
+"maj": "2026-12-16T21:15:30Z"
 }
