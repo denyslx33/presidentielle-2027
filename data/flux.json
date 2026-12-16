@@ -2,6 +2,56 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T14:43:21Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen se dit prête à faire «campagne avec un boulet au pied»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+"d": "2026-12-16T14:39:45Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T14:38:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\" s'il \"s'agit de sauver\" la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_AN-202612160533.html",
+"d": "2026-12-16T14:38:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle française 2027 : une élection sous influence ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
+"d": "2026-12-16T14:35:22Z",
+"qui": []
+},
+{
+"t": "Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\" s'il \"s'agit de sauver\" la France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_VN-202612160531.html",
+"d": "2026-12-16T14:33:53Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
@@ -47,18 +97,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Teddy Riner repart en campagne",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T12:47:19Z",
-"qui": [
-"riner"
-],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
@@ -71,14 +109,11 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : la motion de censure de la gauche hors Parti socialiste sur le budget n’est pas adoptée à l’Assemblée nationale",
+"t": "EN DIRECT, présidentielle 2027 : après quatre motions de censure, le budget est adopté par l’Assemblée nationale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
 "d": "2026-12-16T12:37:00Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
+"qui": []
 },
 {
 "t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
@@ -126,6 +161,16 @@
 "d": "2026-12-16T12:00:00Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : David Lisnard, une porte de sortie « inespérée » pour Bruno Retailleau ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-une-porte-de-sortie-inesperee-pour-bruno-retailleau-16-12-2026-WOPYIPDRBFGRJD6YU6F3RZKQHM.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": [
+"lisnard",
+"retailleau"
 ]
 },
 {
@@ -199,15 +244,6 @@
 "d": "2026-12-16T10:25:14Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1766,67 +1802,21 @@
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
 "d": "2026-12-14T17:00:06Z",
 "qui": []
-},
-{
-"t": "L'EFFET GRABLY - David Lisnard nie que Quentin Deranque était \"néonazi\" et alimente la polémique au lendemain de son meeting",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/extreme-droite/video-l-effet-grably-david-lisnard-nie-que-quentin-deranque-etait-neonazi-et-alimente-la-polemique-au-lendemain-de-son-meeting_VN-202612140665.html",
-"d": "2026-12-14T16:59:30Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Non, Quentin Deranque n’a pas été « pernicieusement » qualifié de néonazi, contrairement à ce que dit David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270017-20261214-non-quentin-deranque-pernicieusement-qualifie-neonazi-contrairement-dit-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-14T16:38:10Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/",
-"d": "2026-12-14T16:30:05Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: \"On nous explique que la modernité de David Lisnard, c'est de détruire la Sécurité sociale? Moi je ne suis pas d'accord avec ça\", déclare François Kalfon, eurodéputé PS-Place publique et soutien de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/video-presidentielle-2027-on-nous-explique-que-la-modernite-de-david-lisnard-c-est-de-detruire-la-securite-sociale-moi-je-ne-suis-pas-d-accord-avec-ca-declare-francois-kalfon-eurodepute-ps-place-publique-et-soutien-de-raphael-glucksmann_VN-202612140633.html",
-"d": "2026-12-14T16:26:15Z",
-"qui": [
-"glucksmann",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: \"C'était une sacrée performance\", estime le streamer \"Sardoche\" après le meeting de David Lisnard près de Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-c-etait-une-sacree-performance-estime-le-streamer-sardoche-apres-le-meeting-de-david-lisnard-pres-de-lyon_VN-202612140631.html",
-"d": "2026-12-14T16:22:19Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 28,
+"Libération": 29,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 17,
-"France 24": 13,
+"BFMTV": 16,
+"France 24": 14,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T14:30:30Z"
+"maj": "2026-12-16T14:45:31Z"
 }
