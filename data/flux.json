@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Macron appelle le RN à la « décence »… Le point à la mi-journée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T12:19:23Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html",
@@ -67,16 +77,6 @@
 "u": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
 "d": "2026-12-16T11:04:31Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Macron appelle le RN à la « décence »… Le point à la mi-journée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T10:57:44Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -415,6 +415,16 @@
 "d": "2026-12-16T05:52:00Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka: polémique autour de la présence du Rassemblement national, malgré l'opposition de la famille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-polemique-autour-de-la-presence-du-rassemblement-national-malgre-l-opposition-de-la-famille_VN-202612160105.html",
+"d": "2026-12-16T05:42:57Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1796,15 +1806,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: après Mayotte, Marine Le Pen arrive à La Réunion",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-apres-mayotte-marine-le-pen-arrive-a-la-reunion_VN-202612140558.html",
-"d": "2026-12-14T14:23:30Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1815,11 +1816,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 2,
-"BFMTV": 17,
+"BFMTV": 19,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T12:15:30Z"
+"maj": "2026-12-16T12:30:33Z"
 }
