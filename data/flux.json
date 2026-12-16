@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la France menacée par la multiplication des ingérences russes",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
+"d": "2026-12-16T15:16:42Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
@@ -1794,15 +1801,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
-"d": "2026-12-14T17:51:26Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1819,5 +1817,5 @@
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:15:29Z"
+"maj": "2026-12-16T15:18:09Z"
 }
