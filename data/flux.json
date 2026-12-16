@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "François Hollande estime que les accusations d’antisémitisme visant Jean-Luc Mélenchon sont \"un élément qui continuera de faire qu'il ne peut pas être président de la République\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/francois-hollande-estime-que-les-accusations-d-antisemitisme-visant-jean-luc-melenchon-sont-un-element-qui-continuera-de-faire-qu-il-ne-peut-pas-etre-president-de-la-republique_AV-202612160921.html",
+"d": "2026-12-16T23:06:26Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Le problème de la gauche, c'est de savoir \"comment elle va survivre à Jean-Luc Mélenchon\", affirme Prisca Thevenot, députée Ensemble pour la République des Hauts-de-Seine",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-le-probleme-de-la-gauche-c-est-de-savoir-comment-elle-va-survivre-a-jean-luc-melenchon-affirme-prisca-thevenot-deputee-ensemble-pour-la-republique-des-hauts-de-seine_VN-202612160917.html",
+"d": "2026-12-16T23:03:38Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: \"On pense que cette dynamique est capable, après une victoire éventuelle de David Lisnard, de porter une majorité à l'Assemblée nationale\", estime Hervé Novelli, coordinateur du projet de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-on-pense-que-cette-dynamique-est-capable-apres-une-victoire-eventuelle-de-david-lisnard-de-porter-une-majorite-a-l-assemblee-nationale-estime-herve-novelli-coordinateur-du-projet-de-david-lisnard_VN-202612160920.html",
+"d": "2026-12-16T23:02:41Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Il va soutenir la candidature de Raphaël Glucksmann, je ne vois pas d'autre chemin\", assure Arthur Delaporte, député PS, à propos de François Hollande",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-va-soutenir-la-candidature-de-raphael-glucksmann-je-ne-vois-pas-d-autre-chemin-assure-arthur-delaporte-depute-ps-a-propos-de-francois-hollande_VN-202612160919.html",
+"d": "2026-12-16T23:02:06Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Natacha Polony, candidate à la présidentielle, affirme vouloir \"répondre au mouvement social\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-natacha-polony-candidate-a-la-presidentielle-affirme-vouloir-repondre-au-mouvement-social_VN-202612160913.html",
@@ -1772,38 +1808,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : pourquoi vote-t-on au printemps ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-vote-t-on-au-printemps-15-12-2026-QEYFUWRPPFAT7CLY7HJTC5IG2Y.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": []
-},
-{
-"t": "« Ne perdez plus de temps à me convaincre, je vais voter pour moi » : David Lisnard récompensé pour un tweet",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/ne-perdez-plus-de-temps-a-me-convaincre-je-vais-voter-pour-moi-david-lisnard-recompense-pour-un-tweet-15-12-2026-DO4WIHZZGJFGBPY4OWIBXMV5IE.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "« Je ne renonce pas à mes convictions » : à Lille, Marine Tondelier lance la campagne des écolos pour Jean-Luc Mélenchon",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/je-ne-renonce-pas-a-mes-convictions-a-lille-marine-tondelier-lance-la-campagne-des-ecolos-pour-jean-luc-melenchon-15-12-2026-GT2FAYPQWNG65DF4LHRMQKH4YE.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen tiendra bien son deuxième grand meeting de campagne à Vannes",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T10:46:35Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1820,5 +1824,5 @@
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T23:00:33Z"
+"maj": "2026-12-16T23:15:30Z"
 }
