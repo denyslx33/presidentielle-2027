@@ -2,6 +2,17 @@
  "maj": "2026-12-16",
  "items": [
   {
+   "date": "2026-12-16",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+   "auto": true,
+   "titre": true
+  },
+  {
    "date": "2026-12-15",
    "qui": [
     "lepen"
@@ -545,16 +556,6 @@
    "texte": "Sur BFMTV, Édouard Philippe juge qu'arrêter de soutenir l'Ukraine serait « indigne » de la France et estime que les propositions de Marine Le Pen « auront pour effet de casser l'Union européenne telle que nous la connaissons ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard-marine-le-pen-relation-franco-allemande-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-a-bfmtv_AN-202612110832.html"
-  },
-  {
-   "date": "2026-12-11",
-   "qui": [
-    "philippe",
-    "lisnard"
-   ],
-   "texte": "Édouard Philippe se dit « disposé à débattre » avec David Lisnard, tout en répondant qu'« un débat entre des candidats à l'élection présidentielle, ce n'est pas la Star Ac' ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dispose-a-debattre-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-a-l-election-presidentielle-ce-n-est-pas-la-star-ac_VN-202612110835.html"
   }
  ]
 }
