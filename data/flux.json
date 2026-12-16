@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés à domicile",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-a-domicile-20261216_TYHNLPYUJZFGLALFJHZ7M5NE2U/",
+"d": "2026-12-16T20:01:20Z",
+"qui": []
+},
+{
+"t": "\"Une forme de brutalité\": Jean-Luc Mélenchon réagit à la présence du RN à l'hommage national à Ginette Kolinka",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-une-forme-de-brutalite-jean-luc-melenchon-reagit-a-la-presence-du-rn-a-l-hommage-national-a-ginette-kolinka_VN-202612160822.html",
+"d": "2026-12-16T20:01:12Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T19:58:38Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Pour Philippe Ballard, député RN, David Lisnard \"fait du en même temps, c'est pour ça qu'il est macroniste\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-philippe-ballard-depute-rn-david-lisnard-fait-du-en-meme-temps-c-est-pour-ca-qu-il-est-macroniste_VN-202612160816.html",
@@ -1792,46 +1820,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Hommage national à Ginette Kolinka: \"Un hommage national ne peut pas se faire en excluant une partie de la nation\", déclare Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-un-hommage-national-ne-peut-pas-se-faire-en-excluant-une-partie-de-la-nation-declare-marine-le-pen_VN-202612150275.html",
-"d": "2026-12-15T08:04:16Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Il y a un manque de logements\" à La Réunion, souligne Marine Le Pen depuis Saint-Denis",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-manque-de-logements-a-la-reunion-souligne-marine-le-pen-depuis-saint-denis_VN-202612150272.html",
-"d": "2026-12-15T08:00:52Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Élection présidentielle 2027 : consultations ce mardi, arguments, calendrier… Cinq questions sur le débat autour des dates du scrutin",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-cinq-questions-sur-le-debat-autour-des-dates-des-premier-et-second-tours-3b1b692c-e720-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T07:55:16Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 9,
+"franceinfo": 10,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T20:00:36Z"
+"maj": "2026-12-16T20:05:53Z"
 }
