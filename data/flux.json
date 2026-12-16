@@ -5,8 +5,36 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T07:15:29Z",
+"d": "2026-12-16T07:30:30Z",
 "qui": []
+},
+{
+"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-16T07:22:59Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen visée par les huées d'une trentaine d'opposants lors du dépôt d'une gerbe devant le monument pour la mémoire de l'esclavage à Saint-Pierre (La Réunion)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-marine-le-pen-visee-par-les-huees-d-une-trentaine-d-opposants-lors-du-depot-d-une-gerbe-devant-le-monument-pour-la-memoire-de-l-esclavage-a-saint-pierre-la-reunion_VN-202612160210.html",
+"d": "2026-12-16T07:21:02Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
+"d": "2026-12-16T07:08:53Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Tondelier en campagne pour Mélenchon",
@@ -24,7 +52,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html",
-"d": "2026-12-16T07:00:39Z",
+"d": "2026-12-16T07:00:07Z",
 "qui": []
 },
 {
@@ -1788,47 +1816,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
-"d": "2026-12-14T11:49:36Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi",
-"d": "2026-12-14T11:48:10Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : il sillonne le pays, est en campagne permanente, François Hollande, atout ou handicap pour la gauche ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-sillonne-le-pays-est-en-campagne-permanente-francois-hollande-atout-ou-handicap-pour-la-gauche-7668139e-f789-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T11:47:43Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 3,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 48,
-"20 Minutes": 10,
-"Ouest-France": 0,
+"20 Minutes": 9,
+"Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 15,
 "La Croix": 28,
-"LCP": 32,
+"LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T07:15:29Z"
+"maj": "2026-12-16T07:30:30Z"
 }
