@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027: après le départ des LR et des centristes de l'hémicycle, Sébastien Lecornu fustige \"l’acte 2\" du \"bal des faux-culs\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-apres-le-depart-des-lr-et-des-centristes-de-l-hemicycle-sebastien-lecornu-fustige-l-acte-2-du-bal-des-faux-culs_VN-202612160589.html",
+"d": "2026-12-16T15:38:06Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
+"t": "David Lisnard, Marine Le Pen... Qui sont les lauréats du prix de l'humour politique?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-marine-le-pen-qui-sont-les-laureats-du-prix-de-l-humour-politique_VN-202612160581.html",
+"d": "2026-12-16T15:28:54Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : la France menacée par la multiplication des ingérences russes",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
@@ -126,11 +146,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : le budget adopté par l’Assemblée nationale ; Sébastien Lecornu défend un texte « réversible » qui « répond à toutes les crises »",
+"t": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
 "d": "2026-12-16T12:37:00Z",
-"qui": []
+"qui": [],
+"camp": [
+"retailleau"
+]
 },
 {
 "t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
@@ -1783,40 +1806,21 @@
 "attal",
 "lepen"
 ]
-},
-{
-"t": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
-"d": "2026-12-14T18:47:17Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "SIGNÉ CONSIGNY - \"Je crois aussi que David Lisnard peut être mobilisateur pour Jean-Luc Mélenchon\", estime l'avocat et essayiste",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-signe-consigny-je-crois-aussi-que-david-lisnard-peut-etre-mobilisateur-pour-jean-luc-melenchon-estime-l-avocat-et-essayiste_VN-202612140756.html",
-"d": "2026-12-14T18:27:41Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 7,
-"Libération": 27,
+"Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:30:30Z"
+"maj": "2026-12-16T15:45:30Z"
 }
