@@ -5,14 +5,23 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T06:45:29Z",
+"d": "2026-12-16T06:54:12Z",
 "qui": []
 },
 {
-"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T06:08:34Z",
+"t": "Épisode 5: David Lisnard",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261216-%C3%A9pisode-5-david-lisnard",
+"d": "2026-12-16T06:48:05Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Marine Le Pen : Ce qu’implique la question prioritaire de constitutionnalité pour la candidate du RN",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270356-20261216-marine-pen-candidate-peut-sauver-candidature-grace-question-prioritaire-constitutionnalite?at_medium=display&at_campaign=149",
+"d": "2026-12-16T06:36:20Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -22,7 +31,7 @@
 "t": "Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html",
-"d": "2026-12-16T06:00:03Z",
+"d": "2026-12-16T06:00:01Z",
 "qui": [
 "lepen"
 ]
@@ -198,7 +207,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu va devoir surmonter quatre nouvelles motions de censure",
+"t": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu va devoir surmonter quatre nouvelles motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
 "d": "2026-12-16T05:13:29Z",
@@ -1802,15 +1811,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"David Lisnard veut réduire la dépense publique de 200 milliards d'euros par an\" estime l'économiste Gabriel Zucman",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/david-lisnard-veut-reduire-la-depense-publique-de-200-mds-d-euros-an-gabirel-zucman-professeur-d-economie-a-l-ens_8328687.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-14T11:38:34Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1819,13 +1819,13 @@
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 48,
-"20 Minutes": 9,
-"Ouest-France": 1,
+"20 Minutes": 10,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 32,
-"RFI": 12
+"RFI": 13
 },
-"maj": "2026-12-16T06:45:29Z"
+"maj": "2026-12-16T06:54:12Z"
 }
