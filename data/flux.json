@@ -305,16 +305,6 @@
 ]
 },
 {
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
@@ -1809,6 +1799,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/",
+"d": "2026-12-14T19:42:29Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1820,10 +1817,10 @@
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 13,
-"France 24": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T15:58:00Z"
+"maj": "2026-12-16T16:00:29Z"
 }
