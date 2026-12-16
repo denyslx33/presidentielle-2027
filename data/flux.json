@@ -5,8 +5,98 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T05:57:30Z",
+"d": "2026-12-16T06:00:29Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Nathalie Arthaud",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+"d": "2026-12-16T05:53:04Z",
+"qui": [
+"arthaud"
+]
 },
 {
 "t": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
@@ -18,20 +108,21 @@
 ]
 },
 {
+"t": "Hommage national à Ginette Kolinka: polémique autour de la présence du Rassemblement national, malgré l'opposition de la famille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-polemique-autour-de-la-presence-du-rassemblement-national-malgre-l-opposition-de-la-famille_VN-202612160105.html",
+"d": "2026-12-16T05:42:57Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/avant-la-presidentielle-2027-une-nouvelle-echeance-judiciaire-attend-marine-le-pen-20261215",
 "d": "2026-12-16T05:30:13Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T05:26:09Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "Affaire des assistants parlementaires du FN: étape importante pour Marine Le Pen ce mercredi devant la Cour de cassation",
@@ -247,15 +338,6 @@
 ]
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T20:09:13Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "\"À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme\" : Caroline De Haas, militante de gauche",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -390,15 +472,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-15T17:04:23Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
@@ -470,15 +543,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-15T13:35:35Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_VN-202612150520.html",
@@ -541,15 +605,6 @@
 "qui": [
 "lepen",
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-15T12:00:21Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -689,27 +744,9 @@
 "qui": []
 },
 {
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"retailleau"
-]
-},
-{
 "t": "Gabriel Attal regrette que des candidats \"ont tout fait pour torpiller\" la primaire de la droite et du centre et estime que c'est désormais \"aux autres de proposer des solutions\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-regrette-que-des-candidats-ont-tout-fait-pour-torpiller-la-primaire-de-la-droite-et-du-centre-et-estime-que-c-est-desormais-aux-autres-de-proposer-des-solutions_AN-202612150405.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
 "d": "2026-12-15T10:37:21Z",
 "qui": [
 "attal"
@@ -730,15 +767,6 @@
 "qui": [
 "lisnard",
 "retailleau"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-15T10:16:12Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -1114,15 +1142,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-baisse-des-cotisations-sociales-je-sais-que-ca-ne-marche-pas-affirme-fabien-roussel-candidat-du-parti-communiste-francais-a-la-presidentielle_VN-202612140873.html",
 "d": "2026-12-14T21:14:42Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-14T21:11:56Z",
 "qui": [
 "roussel"
 ]
@@ -1792,24 +1811,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213",
-"d": "2026-12-14T10:57:56Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard, le candidat extrême limite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/david-lisnard-le-candidat-extreme-limite-20261214_KD7U4NS3EBDPDBEUX57A2VRAVI/",
-"d": "2026-12-14T10:50:31Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1820,11 +1821,11 @@
 "Le Parisien": 50,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 15,
 "La Croix": 27,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T05:57:30Z"
+"maj": "2026-12-16T06:00:29Z"
 }
