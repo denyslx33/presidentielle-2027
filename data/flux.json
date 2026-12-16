@@ -5,15 +5,24 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T11:15:36Z",
+"d": "2026-12-16T11:30:36Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T11:15:36Z",
+"d": "2026-12-16T11:30:36Z",
 "qui": []
+},
+{
+"t": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html",
+"d": "2026-12-16T11:23:20Z",
+"qui": [
+"riner"
+]
 },
 {
 "t": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
@@ -170,12 +179,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : des motions de censure visant Lecornu examinées à l’Assemblée ; Marine Le Pen huée à La Réunion",
+"t": "EN DIRECT, présidentielle 2027 : la motion de censure déposée par LFI, les communistes et les Ecologistes a été largement rejetée",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
 "d": "2026-12-16T09:18:20Z",
-"qui": [
-"lepen"
+"qui": [],
+"camp": [
+"melenchon",
+"roussel"
 ]
 },
 {
@@ -371,16 +382,6 @@
 "d": "2026-12-16T05:52:00Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Hommage national à Ginette Kolinka: polémique autour de la présence du Rassemblement national, malgré l'opposition de la famille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-hommage-national-a-ginette-kolinka-polemique-autour-de-la-presence-du-rassemblement-national-malgre-l-opposition-de-la-famille_VN-202612160105.html",
-"d": "2026-12-16T05:42:57Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1816,11 +1817,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 16,
+"BFMTV": 18,
+"France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T11:15:36Z"
+"maj": "2026-12-16T11:30:36Z"
 }
