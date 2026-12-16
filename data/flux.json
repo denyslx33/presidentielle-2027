@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T07:57:15Z",
+"d": "2026-12-16T08:00:30Z",
 "qui": []
 },
 {
@@ -25,16 +25,6 @@
 "qui": [
 "lepen",
 "lisnard"
-]
-},
-{
-"t": "Assistants d’eurodéputés RN : la Cour de cassation va décider ce mercredi de la suite du calendrier judiciaire de Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-deurodeputes-rn-la-cour-de-cassation-va-decider-ce-mercredi-16-decembre-de-la-suite-du-calendrier-judiciaire-de-marine-le-pen-c5211de0-f7da-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T07:22:59Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1814,6 +1804,15 @@
 "lisnard",
 "melenchon"
 ]
+},
+{
+"t": "« Il fait sa campagne, nous, on fait du judo » : Stéphane Nomis explique gérer sa fédération comme si Teddy Riner « ne combattait plus »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/sports/il-fait-sa-campagne-nous-on-fait-du-judo-stephane-nomis-explique-gerer-sa-federation-comme-si-teddy-riner-ne-combattait-plus-14-12-2026-A6XGMQYYNFA4HD4CLBEK4IXC3E.php",
+"d": "2026-12-14T12:00:00Z",
+"qui": [
+"riner"
+]
 }
 ],
 "sources": {
@@ -1823,12 +1822,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T07:57:15Z"
+"maj": "2026-12-16T08:00:30Z"
 }
