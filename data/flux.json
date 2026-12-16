@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T04:29:19Z",
+"d": "2026-12-16T04:30:29Z",
 "qui": []
 },
 {
@@ -32,6 +32,16 @@
 "d": "2026-12-15T23:14:28Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+"d": "2026-12-15T22:48:36Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -145,6 +155,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-15T20:09:13Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -297,16 +316,6 @@
 "d": "2026-12-15T16:53:41Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: premier meeting de Marine Tondelier avec LFI ce mardi soir à Lille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-"d": "2026-12-15T16:49:42Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -589,15 +598,6 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-15T10:46:35Z",
 "qui": []
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-15T10:37:21Z",
-"qui": [
-"philippe"
-]
 },
 {
 "t": "Bruno Retailleau",
@@ -1821,11 +1821,11 @@
 "Le Parisien": 51,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 19,
 "France 24": 15,
 "La Croix": 26,
 "LCP": 32,
 "RFI": 12
 },
-"maj": "2026-12-16T04:29:19Z"
+"maj": "2026-12-16T04:30:29Z"
 }
