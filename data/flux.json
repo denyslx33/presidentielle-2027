@@ -5,15 +5,97 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T10:15:31Z",
+"d": "2026-12-16T10:30:29Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : à La Réunion, la commémoration de l’abolition de l’esclavage de Marine Le Pen fait polémique",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-est-un-parti-de-haine-a-la-reunion-la-commemoration-de-labolition-de-lesclavage-de-marine-le-pen-fait-polemique-16-12-2026-QKOO4572VBGQTDRTT2WRBK2S2M.php",
-"d": "2026-12-16T10:15:31Z",
+"d": "2026-12-16T10:30:29Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027: Gérard Larcher confie qu'il \"n'avait pas vu venir\" la percée de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gerard-larcher-confie-qu-il-n-avait-pas-vu-venir-la-percee-de-david-lisnard_AN-202612160372.html",
+"d": "2026-12-16T10:25:14Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka malgré l’appel à la « décence » de Macron",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T10:25:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/",
+"d": "2026-12-16T10:17:10Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "\"Je me battrai toujours face au RN\": Rania Kissi, porte-parole de Marine Tondelier, assure qu'elle voterait pour David Lisnard face à Marine Le Pen lors d'un éventuel second tour",
@@ -80,16 +162,6 @@
 "u": "https://www.bfmtv.com/politique/front-national/r-haine-ni-ici-ni-ailleurs-marine-le-pen-chahutee-a-la-reunion-pendant-un-hommage-a-l-abolition-de-l-esclavage_AD-202612160318.html",
 "d": "2026-12-16T08:58:59Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN ira à l’hommage à Kolinka malgré l’appel à la « décence » de Macron",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T08:55:03Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -228,57 +300,12 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
 "d": "2026-12-16T05:53:04Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -306,15 +333,6 @@
 "d": "2026-12-16T05:53:04Z",
 "qui": [
 "arthaud"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1786,24 +1804,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: après son grand meeting à Eurexpo, David Lisnard en dédicace près de Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-apres-son-grand-meeting-a-eurexpo-david-lisnard-en-dedicace-pres-de-lyon_VN-202612140518.html",
-"d": "2026-12-14T13:32:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard ou la fin programmée de l’Ecole de la République",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/tribunes/david-lisnard-ou-la-fin-programmee-de-lecole-de-la-republique-20261214_OAJKQL7TTBB6PM5IO4LOI3ERZA/",
-"d": "2026-12-14T13:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1820,5 +1820,5 @@
 "LCP": 33,
 "RFI": 13
 },
-"maj": "2026-12-16T10:15:31Z"
+"maj": "2026-12-16T10:30:29Z"
 }
