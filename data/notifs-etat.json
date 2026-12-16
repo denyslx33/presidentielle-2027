@@ -74,8 +74,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-16",
-"n": 1,
-"t": "2026-12-16T08:00+01:00",
+"n": 2,
+"t": "2026-12-16T11:00+01:00",
 "w": [
 [
 "calendrier",
@@ -84,6 +84,14 @@
 "implications",
 "judiciaire",
 "schema"
+],
+[
+"elysee",
+"examen",
+"possibles",
+"pourvoi",
+"scenarios",
+"trois"
 ]
 ]
 },
@@ -102,10 +110,17 @@
 },
 "melenchon": {
 "d": "2026-12-16",
-"n": 1,
-"t": "2026-12-16T08:00+01:00",
+"n": 2,
+"t": "2026-12-16T11:00+01:00",
 "w": [
-[]
+[],
+[
+"appelle",
+"decence",
+"macron",
+"meeting",
+"tondelier"
+]
 ]
 },
 "zemmour": {
