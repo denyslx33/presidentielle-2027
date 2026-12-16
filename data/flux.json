@@ -5,7 +5,26 @@
 "t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T07:00:30Z",
+"d": "2026-12-16T07:15:29Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Macron appelle le RN à la « décence » ; Tondelier en campagne pour Mélenchon",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+"d": "2026-12-16T07:01:44Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html",
+"d": "2026-12-16T07:00:39Z",
 "qui": []
 },
 {
@@ -1795,22 +1814,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-sillonne-le-pays-est-en-campagne-permanente-francois-hollande-atout-ou-handicap-pour-la-gauche-7668139e-f789-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-14T11:47:43Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Le meeting de Francis Lalanne à Chantilly annulé en raison de la venue de Dieudonné",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269954-20261214-presidentielle-2027-meeting-francis-lalanne-chantilly-annule-raison-venue-dieudonne?at_medium=display&at_campaign=149",
-"d": "2026-12-14T11:47:36Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « Trop de bureaucratie », « pas un politicard »… Pourquoi vont-ils voter David Lisnard ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4269912-20261214-presidentielle-2027-trop-bureaucratie-politicard-pourquoi-vont-voter-david-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-14T11:47:31Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1823,9 +1826,9 @@
 "Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 15,
-"La Croix": 27,
+"La Croix": 28,
 "LCP": 32,
 "RFI": 13
 },
-"maj": "2026-12-16T07:00:30Z"
+"maj": "2026-12-16T07:15:29Z"
 }
