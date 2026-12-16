@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "19 décembre: pour Natacha Polony, candidate à l'élection présidentielle, il faut \"répondre à la demande du mouvement social, qui est légitime\", pour éviter d'éventuels débordements",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-19-decembre-pour-natacha-polony-candidate-a-l-election-presidentielle-il-faut-repondre-a-la-demande-du-mouvement-social-qui-est-legitime-pour-eviter-d-eventuels-debordements_VN-202612160892.html",
+"d": "2026-12-16T22:02:27Z",
+"qui": [
+"polony"
+]
+},
+{
+"t": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-16T21:56:28Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Le problème que nous avons c'est que nous ne sommes pas passés en économie de guerre\", assure Natacha Polony, candidate à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-probleme-que-nous-avons-c-est-que-nous-ne-sommes-pas-passes-en-economie-de-guerre-assure-natacha-polony-candidate-a-l-election-presidentielle_VN-202612160887.html",
+"d": "2026-12-16T21:54:27Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : l’examen des dernières motions de censure débutera vendredi, à 16 heures",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
@@ -1775,46 +1802,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle en France: en déplacement à La Réunion, Marine Le Pen prône «l'emploi régional»",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261215-pr%C3%A9sidentielle-en-france-en-d%C3%A9placement-%C3%A0-la-r%C3%A9union-marine-le-pen-pr%C3%B4ne-l-emploi-r%C3%A9gional",
-"d": "2026-12-15T09:54:24Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : David Lisnard veut faire de la « lutte contre l’incivisme » une cause nationale",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-veut-faire-de-la-lutte-contre-l-incivisme-une-cause-nationale_6821351_823448.html",
-"d": "2026-12-15T09:53:24Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : les départements d’outre-mer méritent mieux qu’un défilé de démagogues",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-les-departements-d-outre-mer-meritent-mieux-qu-un-defile-de-demagogues_6821813_3232.html",
-"d": "2026-12-15T09:45:08Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 20,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-16T22:00:30Z"
+"maj": "2026-12-16T22:13:06Z"
 }
