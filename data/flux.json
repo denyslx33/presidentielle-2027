@@ -14,7 +14,7 @@
 ]
 },
 {
-"t": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
+"t": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
 "d": "2026-12-16T12:45:35Z",
@@ -39,16 +39,6 @@
 "d": "2026-12-16T12:09:57Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Assistants parlementaires du RN : le parquet général demande à la Cour de cassation de ne pas donner suite aux QPC",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/assistants-parlementaires-du-rn-le-parquet-general-demande-a-la-cour-de-cassation-de-ne-pas-donner-suite-aux-qpc-9224b4d0-f927-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T12:04:13Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1810,6 +1800,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 en France : la bataille des candidats en Outre-mer",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-en-france-la-bataille-des-candidats-en-outre-mer",
+"d": "2026-12-14T14:22:39Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1819,12 +1816,12 @@
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
-"Ouest-France": 2,
+"Ouest-France": 0,
 "BFMTV": 16,
 "France 24": 15,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T13:00:30Z"
+"maj": "2026-12-16T13:15:34Z"
 }
