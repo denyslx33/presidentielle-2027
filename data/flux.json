@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Marine Le Pen se dit \"prête à faire campagne avec un boulet au pied\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+"d": "2026-12-16T14:07:17Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Participation du RN à l'hommage national à Ginette Kolinka: Marine Le Pen estime qu'Emmanuel Macron \"ne comprend rien ni à ce qu'est la Nation, ni à ce qu'est la République\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-participation-du-rn-a-l-hommage-national-a-ginette-kolinka-marine-le-pen-estime-qu-emmanuel-macron-ne-comprend-rien-ni-a-ce-qu-est-la-nation-ni-a-ce-qu-est-la-republique_VN-202612160497.html",
@@ -53,11 +62,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
+"t": "EN DIRECT, présidentielle 2027 : la motion de censure de la gauche hors Parti socialiste sur le budget n’est pas adoptée à l’Assemblée nationale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
 "d": "2026-12-16T12:37:00Z",
-"qui": []
+"qui": [],
+"camp": [
+"glucksmann"
+]
 },
 {
 "t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
@@ -90,6 +102,13 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : à La Réunion, la campagne prudente de Marine Le Pen",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-la-campagne-prudente-de-marine-le-pen-16-12-2026-F2BIE5UDRNEVDNY572KBK2MUFE.php",
+"d": "2026-12-16T12:00:00Z",
+"qui": []
 },
 {
 "t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
@@ -553,6 +572,15 @@
 "qui": [
 "attal",
 "philippe"
+]
+},
+{
+"t": "Audience de Marine Le Pen : une décision de la Cour de cassation attendue en fin d'après-midi",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
+"d": "2026-12-15T23:49:38Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1787,31 +1815,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : bras de fer entre les candidats en Outre-mer",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-bras-de-fer-entre-les-candidats-en-outre-mer",
-"d": "2026-12-14T15:44:39Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027. Sur l’antisémitisme, « il n’y a plus de droit à l’erreur », lance Marine Tondelier à Jean-Luc Mélenchon",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-lantisemitisme-il-ny-a-plus-de-droit-a-lerreur-lance-marine-tondelier-a-jean-luc-melenchon-0de0ecae-f7d1-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-14T15:30:55Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: \"Son programme, on l'a découvert un peu hier et il faut qu'on continue de le découvrir\", confient les soutiens de David Lisnard après sa séance de dédicaces près de Lyon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-son-programme-on-l-a-decouvert-un-peu-hier-et-il-faut-qu-on-continue-de-le-decouvrir-confient-les-soutiens-de-david-lisnard-apres-sa-seance-de-dedicaces-pres-de-lyon_VN-202612140591.html",
-"d": "2026-12-14T15:18:40Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1822,11 +1825,11 @@
 "Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 18,
+"France 24": 13,
 "La Croix": 28,
 "LCP": 33,
 "RFI": 14
 },
-"maj": "2026-12-16T14:00:31Z"
+"maj": "2026-12-16T14:15:30Z"
 }
