@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/",
+"d": "2026-12-17T16:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle: La France insoumise publie un jeu pour Noël \"Convainquez vos parents\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
@@ -147,6 +156,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-le-scrutin-devrait-couter-largement-plus-cher-que-les-precedents-17-12-2026-GOQUIRPAZ5AGZCQ4KNZ5U7UZJI.php",
 "d": "2026-12-17T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : le député Charles de Courson, l’élu le plus ancien de l’Assemblée, soutien David Lisnard « pour battre Marine Le Pen »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-depute-charles-de-courson-doyen-de-lassemblee-soutien-david-lisnard-17-12-2026-26HZSZKLJVBBVHQAHRHFJXXWX4.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
@@ -1762,22 +1780,6 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
 "d": "2026-12-15T22:44:18Z",
 "qui": []
-},
-{
-"t": "Propos sur Pétain dans le camp de David Lisnard: \"Pour moi il n'y a pas de sujet\", estime Frank Tapiro, soutien du candidat Nouvelle Énergie à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-propos-sur-petain-dans-le-camp-de-david-lisnard-pour-moi-il-n-y-a-pas-de-sujet-estime-frank-tapiro-soutien-du-candidat-nouvelle-energie-a-la-presidentielle_VN-202612150931.html",
-"d": "2026-12-15T22:16:25Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: de 32 à 36 heures, chaque candidat a sa proposition sur le temps de travail",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-de-32-a-36-heures-chaque-candidat-a-sa-proposition-sur-le-temps-de-travail_VN-202612150912.html",
-"d": "2026-12-15T21:31:27Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1786,13 +1788,13 @@
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 43,
-"20 Minutes": 8,
+"20 Minutes": 6,
 "Ouest-France": 0,
-"BFMTV": 7,
-"France 24": 10,
+"BFMTV": 6,
+"France 24": 9,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T15:45:54Z"
+"maj": "2026-12-17T16:15:29Z"
 }
