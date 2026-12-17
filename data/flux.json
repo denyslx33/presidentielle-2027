@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : LFI sort un jeu pour convaincre à Noël… Le résumé de ce jeudi 17 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-d-anciens-bannis-de-lfi-appellent-a-voter-melenchon-20261217",
+"d": "2026-12-17T20:24:28Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Pour François Bayrou, président du Modem et ancien Premier ministre, David Lisnard est \"un ultra\" qui \"veut renverser le modèle français\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-francois-bayrou-president-du-modem-et-ancien-premier-ministre-david-lisnard-est-un-ultra-qui-veut-renverser-le-modele-francais_VN-202612170955.html",
@@ -218,16 +228,6 @@
 "u": "https://www.france24.com/fr/%C3%A9missions/pourquoi-france-24-dit-%C3%A7a/20261217-pr%C3%A9sidentielle-fran%C3%A7aise-2027-quel-temps-de-parole-pour-les-candidats-sur-france-24",
 "d": "2026-12-17T15:35:40Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : LFI sort un jeu pour convaincre à Noël ; Bayrou relaxé en appel",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-d-anciens-bannis-de-lfi-appellent-a-voter-melenchon-20261217",
-"d": "2026-12-17T14:55:32Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 },
 {
 "t": "\"Le calendrier judiciaire va heurter de plein fouet le calendrier électoral\" : Marine Le Pen toujours sous pression après le rejet de sa QPC",
@@ -1791,11 +1791,11 @@
 "Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 8,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T20:06:02Z"
+"maj": "2026-12-17T20:30:31Z"
 }
