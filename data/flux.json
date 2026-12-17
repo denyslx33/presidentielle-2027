@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+"d": "2026-12-17T21:04:18Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : LFI sort un jeu pour convaincre à Noël… Le résumé de ce jeudi 17 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-d-anciens-bannis-de-lfi-appellent-a-voter-melenchon-20261217",
@@ -135,15 +144,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/",
-"d": "2026-12-17T18:05:27Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Marine le Pen, \"extrêmement zen\"? \"On/Off\", épisode 14",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/marine-le-pen-extremement-zen-on-off-episode-14_8333196.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -160,15 +160,6 @@
 "qui": [
 "attal",
 "retailleau"
-]
-},
-{
-"t": "EN DIRECT – Les anciens insoumis de l’Après appellent à voter Mélenchon pour la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-"d": "2026-12-17T17:37:42Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1781,6 +1772,15 @@
 "lepen",
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
+"d": "2026-12-16T07:08:53Z",
+"qui": [
+"lepen"
+]
 }
 ],
 "sources": {
@@ -1797,5 +1797,5 @@
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T20:43:10Z"
+"maj": "2026-12-17T21:15:30Z"
 }
