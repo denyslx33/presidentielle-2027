@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T05:45:23Z",
+"d": "2026-12-17T06:00:29Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,9 +15,37 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T05:45:23Z",
+"d": "2026-12-17T06:00:29Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-17T05:55:04Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-17T05:55:04Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Peser d'une manière qui n'est pas juste sur le vote\": Jean-Luc Mélenchon \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-tres-surpris-par-le-rejet-de-la-qpc-soulevee-par-marine-le-pen_AD-202612170111.html",
+"d": "2026-12-17T05:55:04Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -54,6 +82,15 @@
 "qui": [
 "lepen",
 "melenchon"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : L’incertitude sur la candidature de Le Pen va planer au moins jusqu’au 4 mars…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars?at_medium=display&at_campaign=149",
+"d": "2026-12-17T04:31:36Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -285,15 +322,6 @@
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
 "d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T20:45:56Z",
 "qui": [
 "lepen"
 ]
@@ -1014,15 +1042,6 @@
 "d": "2026-12-16T10:25:14Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1792,22 +1811,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : « absolument rien ne peut m’empêcher » d’être candidate, assure Marine Le Pen",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-absolument-rien-ne-peut-mempecher-detre-candidate-assure-marine-le-pen-15-12-2026-IDWA6ACLNRCEFOLWVM67AN4M7Q.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage, volonté des puissants », lance Jean-Luc Mélenchon depuis la Martinique",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-le-peuple-francais-na-voulu-lesclavage-volonte-des-puissants-lance-jean-luc-melenchon-depuis-la-martinique-15-12-2026-32CKRMWH5BECBJR72VDOI5MK2I.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1816,13 +1819,13 @@
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 45,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T05:45:23Z"
+"maj": "2026-12-17T06:00:29Z"
 }
