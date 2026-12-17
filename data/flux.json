@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T06:30:34Z",
+"d": "2026-12-17T06:45:34Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T06:30:34Z",
+"d": "2026-12-17T06:45:34Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,25 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T06:30:34Z",
+"d": "2026-12-17T06:45:34Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027: qui pour tourner la page Macron?",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
+"d": "2026-12-17T06:41:26Z",
+"qui": []
+},
+{
+"t": "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T06:29:36Z",
+"qui": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Pourvoi en cassation en mars, bracelet… Un calendrier semé d’embûches",
@@ -33,16 +50,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-17T06:26:12Z",
 "qui": []
-},
-{
-"t": "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T06:07:41Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 },
 {
 "t": "Marine Le Pen",
@@ -131,7 +138,7 @@
 "t": "Présidentielle 2027 : « La Constitution de 1958 manque de remparts contre un virage autoritaire »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html",
-"d": "2026-12-17T05:00:08Z",
+"d": "2026-12-17T05:00:05Z",
 "qui": []
 },
 {
@@ -154,7 +161,7 @@
 "t": "Présidentielle 2027 : malgré les critiques contre le 49.3, les candidats se projettent dans un exercice du pouvoir sans compromis",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html",
-"d": "2026-12-17T04:30:18Z",
+"d": "2026-12-17T04:30:17Z",
 "qui": []
 },
 {
@@ -707,6 +714,16 @@
 "u": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-a-l-hommage-a-ginette-kolinka-bernard-henri-levy-assure-que-marine-le-pen-ne-comprend-rien-a-la-republique_VN-202612160643.html",
 "d": "2026-12-16T16:46:44Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN, annonce l’Elysée",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+"d": "2026-12-16T16:30:37Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -1789,27 +1806,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Il est radical\": en visite à La Réunion, Marine Le Pen s'en prend frontalement à David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-il-est-radical-en-visite-a-la-reunion-marine-le-pen-s-en-prend-frontalement-a-david-lisnard_VN-202612150462.html",
-"d": "2026-12-15T12:06:35Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Ce qu’il faut éviter, c’est de ne pas s’écouter », l’appel d’un sociologue à un réveillon apaisé",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 10,
@@ -1820,7 +1820,7 @@
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
-"RFI": 13
+"RFI": 14
 },
-"maj": "2026-12-17T06:30:34Z"
+"maj": "2026-12-17T06:45:34Z"
 }
