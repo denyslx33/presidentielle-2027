@@ -2,15 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027: Raphaël Glucksmann lance son mouvement de jeunesse",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T13:12:21Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
@@ -72,6 +63,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Laurent Nuñez « rendra compte dans les prochains jours » d’un possible changement des dates de l’élection",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-rendra-compte-dans-les-prochains-jours-dun-possible-changement-des-dates-de-lelection-17-12-2026-YTLO3MUVQJC45HUHFI3YR2GSAI.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
@@ -95,6 +93,15 @@
 "d": "2026-12-17T11:39:32Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: les anciens Insoumis de l'Après décident de soutenir Jean-Luc Mélenchon \"sans taire leurs critiques\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T11:34:53Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1781,16 +1788,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka… Le résumé de ce mardi 15 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T20:26:28Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1807,5 +1804,5 @@
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T13:36:16Z"
+"maj": "2026-12-17T13:45:36Z"
 }
