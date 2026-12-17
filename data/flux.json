@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T07:38:28Z",
+"d": "2026-12-17T07:45:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T07:38:28Z",
+"d": "2026-12-17T07:45:31Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,14 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T07:38:28Z",
+"d": "2026-12-17T07:45:31Z",
+"qui": []
+},
+{
+"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Pourvoi examiné en mars, bracelet… Un calendrier semé d’embûches",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-17T07:40:40Z",
 "qui": []
 },
 {
@@ -62,13 +69,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Pourvoi en cassation en mars, bracelet… Un calendrier semé d’embûches",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-17T06:26:12Z",
-"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -690,16 +690,6 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1070,16 +1060,6 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1807,6 +1787,24 @@
 "qui": [
 "attal"
 ]
+},
+{
+"t": "« Ne perdez plus de temps à me convaincre, je vais voter pour moi » : David Lisnard récompensé pour un tweet",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/ne-perdez-plus-de-temps-a-me-convaincre-je-vais-voter-pour-moi-david-lisnard-recompense-pour-un-tweet-15-12-2026-DO4WIHZZGJFGBPY4OWIBXMV5IE.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "« Je ne renonce pas à mes convictions » : à Lille, Marine Tondelier lance la campagne des écolos pour Jean-Luc Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-ne-renonce-pas-a-mes-convictions-a-lille-marine-tondelier-lance-la-campagne-des-ecolos-pour-jean-luc-melenchon-15-12-2026-GT2FAYPQWNG65DF4LHRMQKH4YE.php",
+"d": "2026-12-15T12:00:00Z",
+"qui": [
+"melenchon"
+]
 }
 ],
 "sources": {
@@ -1816,12 +1814,12 @@
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
-"France 24": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T07:38:28Z"
+"maj": "2026-12-17T07:45:31Z"
 }
