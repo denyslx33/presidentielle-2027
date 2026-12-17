@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T09:15:33Z",
+"d": "2026-12-17T09:25:03Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T09:15:33Z",
+"d": "2026-12-17T09:25:03Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,24 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T09:15:33Z",
+"d": "2026-12-17T09:25:03Z",
 "qui": []
+},
+{
+"t": "L'écologie a-t-elle déjà perdu la présidentielle française de 2027?",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027",
+"d": "2026-12-17T09:19:33Z",
+"qui": []
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | La décision de la Cour de cassation « fragilise incontestablement les moyens des avocats de Marine Le Pen »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
+"d": "2026-12-17T09:14:54Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
@@ -250,15 +266,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html",
 "d": "2026-12-17T05:00:05Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | La décision de la Cour de cassation « fragilise incontestablement les moyens des avocats de Marine Le Pen »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html",
-"d": "2026-12-17T04:51:41Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann... Un ticket Lisnard-Knafo ?...",
@@ -1802,21 +1809,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Le vote Le Pen est-il encore un vote de colère?",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
-"d": "2026-12-15T16:49:20Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 24,
+"Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 9,
@@ -1827,5 +1825,5 @@
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T09:15:33Z"
+"maj": "2026-12-17T09:25:03Z"
 }
