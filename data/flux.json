@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+"d": "2026-12-17T18:51:50Z",
+"qui": [
+"villepin"
+]
+},
+{
+"t": "Candidature de Gabriel Attal à la presidentielle 2027: \"Bien sûr que j'y crois\", assure Patrick Vignal, ancien député Renaissance",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/sondages/video-candidature-de-gabriel-attal-a-la-presidentielle-2027-bien-sur-que-j-y-crois-assure-patrick-vignal-ancien-depute-renaissance_VN-202612170852.html",
+"d": "2026-12-17T18:48:36Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Présidentielle 2027: \"Il faut se retirer à partir du moment où l'on n'est pas celui qui porte la dynamique pour être au second tour à la place de Jean-Luc Mélenchon\", affirme Olivier Galzi, maire d'Avignon et soutien de David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-il-faut-se-retirer-a-partir-du-moment-ou-l-on-n-est-pas-celui-qui-porte-la-dynamique-pour-etre-au-second-tour-a-la-place-de-jean-luc-melenchon-affirme-olivier-galzi-maire-d-avignon-et-soutien-de-david-lisnard_VN-202612170831.html",
@@ -1758,29 +1776,11 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"arthaud"
-]
-},
-{
-"t": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/",
-"d": "2026-12-16T05:52:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 1,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 44,
@@ -1789,8 +1789,8 @@
 "BFMTV": 7,
 "France 24": 9,
 "La Croix": 29,
-"LCP": 35,
+"LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T18:45:30Z"
+"maj": "2026-12-17T19:00:31Z"
 }
