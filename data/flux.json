@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T21:56:24Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1771,15 +1780,6 @@
 "u": "https://www.liberation.fr/politique/presidentielle-allocations-conges-parentaux-places-en-creche-pour-lutter-contre-la-denatalite-des-pistes-posees-et-opposees-20261216_6TA6JLTDRRHEXMAHMLUA4IECM4/",
 "d": "2026-12-16T08:15:00Z",
 "qui": []
-},
-{
-"t": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T07:43:15Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1796,5 +1796,5 @@
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T21:30:29Z"
+"maj": "2026-12-17T22:00:31Z"
 }
