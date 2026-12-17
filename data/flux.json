@@ -224,6 +224,13 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : comment les candidats tentent de s’immiscer dans les débats de familles lors des fêtes de fin d’année",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-candidats-tentent-de-simmiscer-dans-les-debats-de-familles-lors-des-fetes-de-fin-dannee-17-12-2026-BF7OXYDVKVAF5KLWXA5NMOJG6A.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
@@ -1765,15 +1772,6 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
 "d": "2026-12-16T05:13:29Z",
 "qui": []
-},
-{
-"t": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T05:01:42Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1781,14 +1779,14 @@
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 9,
-"Le Parisien": 42,
+"Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 5,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 35,
-"RFI": 12
+"RFI": 11
 },
-"maj": "2026-12-17T17:30:29Z"
+"maj": "2026-12-17T17:45:32Z"
 }
