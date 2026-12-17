@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T10:30:30Z",
+"d": "2026-12-17T10:45:35Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T10:30:30Z",
+"d": "2026-12-17T10:45:35Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,26 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T10:30:30Z",
+"d": "2026-12-17T10:45:35Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : quels scénarios pour Marine Le Pen après le rejet de sa QPC par la Cour de cassation ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quels-scenarios-pour-marine-le-pen-apres-le-rejet-de-sa-qpc-par-la-cour-de-cassation-17-12-2026-HAUS6YBFWZGNBAXMBRS33RARNE.php",
+"d": "2026-12-17T10:45:35Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T10:31:04Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : « La Constitution est le pacte fondamental qui unit le peuple par-delà les oppositions politiques »",
@@ -33,17 +51,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html",
 "d": "2026-12-17T10:00:01Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T09:57:37Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027. «Aucun candidat n’a demandé à être sensibilisé aux questions de défense», selon Catherine Vautrin, ministre des Armées",
@@ -813,6 +820,16 @@
 ]
 },
 {
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1183,6 +1200,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1775,33 +1802,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "David Lisnard: quelles sont ses principales propositions?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-quelles-sont-ses-principales-propositions_VN-202612150714.html",
-"d": "2026-12-15T17:30:06Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Le vote Le Pen est-il encore un vote de colère?",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
-"d": "2026-12-15T16:49:20Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
-"d": "2026-12-15T16:21:41Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1809,14 +1809,14 @@
 "franceinfo": 6,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 42,
+"Le Parisien": 43,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 21,
-"France 24": "erreur: HTTPError",
+"France 24": 13,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 12
 },
-"maj": "2026-12-17T10:30:30Z"
+"maj": "2026-12-17T10:45:35Z"
 }
