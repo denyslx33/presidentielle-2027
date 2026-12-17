@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Marine le Pen, \"extrêmement zen\"? \"On/Off\", épisode 14",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/marine-le-pen-extremement-zen-on-off-episode-14_8333196.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T17:43:15Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-renaud-muselier-demande-a-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course_VN-202612170766.html",
+"d": "2026-12-17T17:43:03Z",
+"qui": [
+"attal",
+"retailleau"
+]
+},
+{
+"t": "EN DIRECT – Les anciens insoumis de l’Après appellent à voter Mélenchon pour la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+"d": "2026-12-17T17:37:42Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027: «Un Français sur trois n'a pas choisi de candidat», assure Julie Boillot, porte-parole d’Édouard Philippe",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261217-pr%C3%A9sidentielle-2027-un-fran%C3%A7ais-sur-trois-n-a-pas-choisi-de-candidat-assure-julie-boillot-porte-parole-d-%C3%A9douard-philippe",
@@ -35,15 +63,6 @@
 "u": "https://www.la-croix.com/politique/presidentielle-2027-francois-hollande-le-non-candidat-en-campagne-20261217",
 "d": "2026-12-17T16:56:29Z",
 "qui": []
-},
-{
-"t": "EN DIRECT – Les anciens insoumis de l’Après appellent à voter Mélenchon pour la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-"d": "2026-12-17T16:54:20Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration la veille de l’élection",
@@ -392,16 +411,6 @@
 "d": "2026-12-17T08:16:42Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "\"Je m'entends très bien avec une de mes filles qui a pu voter LFI\", confie Patrick Martin, président du Medef",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-m-entends-tres-bien-avec-une-de-mes-filles-qui-a-pu-voter-lfi-confie-patrick-martin-president-du-medef_VN-202612170265.html",
-"d": "2026-12-17T07:57:01Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1765,18 +1774,11 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-16T05:15:04Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : les députés commencent l’examen de deux motions de censure visant Sébastien Lecornu déposées par les groupes de gauche",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
-"d": "2026-12-16T05:13:29Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 2,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 9,
 "Le Parisien": 43,
@@ -1788,5 +1790,5 @@
 "LCP": 35,
 "RFI": 11
 },
-"maj": "2026-12-17T17:45:32Z"
+"maj": "2026-12-17T17:55:29Z"
 }
