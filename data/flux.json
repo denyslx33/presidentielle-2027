@@ -398,6 +398,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : David Lisnard est un « ultra » qui veut « renverser le modèle français », juge François Bayrou",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-ultra-qui-veut-renverser-le-modele-francais-juge-francois-bayrou-17-12-2026-G5XHQVRLIZBYBNCQ7Y7G47QJBE.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
@@ -1772,15 +1781,6 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
-"d": "2026-12-16T07:08:53Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1797,5 +1797,5 @@
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T21:15:30Z"
+"maj": "2026-12-17T21:22:44Z"
 }
