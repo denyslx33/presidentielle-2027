@@ -191,6 +191,17 @@ def traiter(n, mv_rows, ref):
 def main():
     mv_rows = list(csv.DictReader(io.StringIO(get(MV).decode("utf-8"))))
     ref = candidats_connus(mv_rows)
+    # Ménage : un sondage ajouté par nous et que Mieux Voter a repris depuis est retiré de ajouts.csv,
+    # pour ne jamais l'avoir en double dans l'appli (même institut, même date de fin)
+    try:
+        mv = {(r["fin_enquete"], r["nom_institut"].lower()) for r in mv_rows}
+        lignes = open(AJOUTS, encoding="utf-8").read().splitlines()
+        garde = [lignes[0]] + [l for l in lignes[1:] if l.strip() and (lambda c: (c[1], c[2].lower()) not in mv)(next(csv.reader([l])))]
+        if len(garde) < len(lignes):
+            open(AJOUTS, "w", encoding="utf-8").write("\n".join(garde) + "\n")
+            print("ménage :", len(lignes) - len(garde), "lignes reprises par Mieux Voter")
+    except Exception as e:
+        print("ménage impossible", e)
     try:
         etat = json.load(open(ETAT, encoding="utf-8"))
     except FileNotFoundError:
