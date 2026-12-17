@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T06:00:29Z",
+"d": "2026-12-17T06:15:35Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,16 +15,33 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T06:00:29Z",
+"d": "2026-12-17T06:15:35Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
+"d": "2026-12-17T06:15:35Z",
+"qui": []
+},
+{
+"t": "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T06:07:41Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-17T05:55:04Z",
+"d": "2026-12-17T06:04:21Z",
 "qui": [
 "lepen"
 ]
@@ -33,9 +50,45 @@
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-17T05:55:04Z",
+"d": "2026-12-17T06:04:21Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-17T06:04:21Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-17T06:04:21Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-17T06:04:21Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-17T06:04:21Z",
+"qui": [
+"zemmour"
 ]
 },
 {
@@ -260,16 +313,6 @@
 "d": "2026-12-16T20:58:03Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Présence du RN lors de l'hommage national à Ginette Kolinka: \"C'est une affaire de conscience\", estime François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-lors-de-l-hommage-national-a-ginette-kolinka-c-est-une-affaire-de-conscience-estime-francois-hollande_VN-202612160852.html",
-"d": "2026-12-16T20:56:33Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1036,39 +1079,12 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
 "d": "2026-12-16T10:25:14Z",
 "qui": [
 "retailleau"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1273,15 +1289,6 @@
 "d": "2026-12-16T05:53:04Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-16T05:53:04Z",
-"qui": [
-"zemmour"
 ]
 },
 {
@@ -1802,30 +1809,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
 "d": "2026-12-15T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Édouard Philippe s'oppose à la déchéance de nationalité qui créerait « une distinction entre (les) Français »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-nunez-consulte-les-formations-politiques-sur-les-dates-du-scrutin-marine-tondelier-en-meeting-a-lille-avec-lfi-ce-mardi-soir-15-12-2026-4FGIC6VTGJDVBBCJSBUFXJLY3A.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": 7,
+"Le Monde": 5,
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T06:00:29Z"
+"maj": "2026-12-17T06:15:35Z"
 }
