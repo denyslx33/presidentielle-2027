@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T11:15:31Z",
+"d": "2026-12-17T11:30:30Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T11:15:31Z",
+"d": "2026-12-17T11:30:30Z",
 "qui": [
 "riner"
 ]
@@ -24,21 +24,31 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T11:15:31Z",
+"d": "2026-12-17T11:30:30Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : quels scénarios pour Marine Le Pen après le rejet de sa QPC par la Cour de cassation ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quels-scenarios-pour-marine-le-pen-apres-le-rejet-de-sa-qpc-par-la-cour-de-cassation-17-12-2026-HAUS6YBFWZGNBAXMBRS33RARNE.php",
-"d": "2026-12-17T11:15:31Z",
+"d": "2026-12-17T11:30:30Z",
 "qui": []
 },
 {
 "t": "Critiques de Miss France 2027 contre le RN : « Oh mince, elle est belle mais en plus elle réfléchit », Ségolène Royal défend Shana Mendes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/critiques-de-miss-france-2027-contre-le-rn-oh-mince-elle-est-belle-mais-en-plus-elle-reflechit-segolene-royal-defend-shana-mendes-17-12-2026-JT7VOXBM3VGGDB252PF7EQBFRQ.php",
-"d": "2026-12-17T11:15:31Z",
+"d": "2026-12-17T11:30:30Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "«Un avant-goût de la France en 2027» : dans le Var, un maire RN accusé d’avoir voulu censurer un ciné débat au dernier moment",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/un-avant-gout-de-la-france-en-2027-dans-le-var-un-maire-rn-accuse-davoir-voulu-censurer-un-cine-debat-au-dernier-moment-20261217_6VZOF3GB3NE4VGIOP2WIO3QV2Q/",
+"d": "2026-12-17T11:15:02Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -112,7 +122,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »",
+"t": "EN DIRECT, présidentielle 2027  : les dernières informations et nos réponses à vos questions",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T09:14:50Z",
@@ -1788,15 +1798,6 @@
 "attal",
 "philippe"
 ]
-},
-{
-"t": "Hommage national à Ginette Kolinka: \"Dans cette affaire on ne parle pas de madame Kolinka\", fustige Guillaume Lacroix (PRG) à propos de la participation de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-hommage-national-a-ginette-kolinka-dans-cette-affaire-on-ne-parle-pas-de-madame-kolinka-fustige-guillaume-lacroix-prg-a-propos-de-la-participation-de-marine-le-pen_VN-202612150781.html",
-"d": "2026-12-15T18:37:58Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1813,5 +1814,5 @@
 "LCP": 34,
 "RFI": 12
 },
-"maj": "2026-12-17T11:15:31Z"
+"maj": "2026-12-17T11:30:30Z"
 }
