@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
+"d": "2026-12-17T19:42:03Z",
+"qui": []
+},
+{
+"t": "\"Nous n'avons pas la même conception avec madame Le Pen de la dignité en politique\", lance Michel Barnier, député LR et ancien Premier ministre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-n-avons-pas-la-meme-conception-avec-madame-le-pen-de-la-dignite-en-politique-lance-michel-barnier-depute-lr-et-ancien-premier-ministre_VN-202612170908.html",
+"d": "2026-12-17T19:32:58Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/",
@@ -347,6 +366,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/il-attend-de-voir-de-quel-cote-la-piece-tombe-francois-hollande-toujours-dans-la-salle-dattente-de-la-presidentielle-2027-17-12-2026-SVBGULCYDFAL5DKMPLSHANU2AA.php",
 "d": "2026-12-17T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation sur Marine Le Pen",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-la-decision-de-la-cour-de-cassation-sur-marine-le-pen-17-12-2026-7MSROVV3PBEVHDBSOCL6KQ2DTY.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
@@ -1748,49 +1776,21 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html",
 "d": "2026-12-16T07:00:07Z",
 "qui": []
-},
-{
-"t": "Épisode 5: David Lisnard",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/en-campagne-avec/20261216-%C3%A9pisode-5-david-lisnard",
-"d": "2026-12-16T06:48:05Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Marine Le Pen : Ce qu’implique la question prioritaire de constitutionnalité pour la candidate du RN",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270356-20261216-marine-pen-candidate-peut-sauver-candidature-grace-question-prioritaire-constitutionnalite?at_medium=display&at_campaign=149",
-"d": "2026-12-16T06:36:20Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : un schéma pour comprendre le calendrier judiciaire de Marine Le Pen et les implications sur sa campagne",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/presidentielle-2027-un-schema-pour-comprendre-le-calendrier-judiciaire-de-marine-le-pen-et-les-implications-sur-sa-campagne_6822147_4355770.html",
-"d": "2026-12-16T06:00:01Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 0,
+"Le Monde": 1,
 "franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 8,
+"BFMTV": 9,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T19:28:51Z"
+"maj": "2026-12-17T19:45:34Z"
 }
