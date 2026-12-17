@@ -45,6 +45,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
+"d": "2026-12-17T11:56:27Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
@@ -141,7 +148,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027  : les dernières informations et nos réponses à vos questions",
+"t": "EN DIRECT, présidentielle 2027 : les dernières informations et nos réponses à vos questions",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T09:14:50Z",
@@ -1787,21 +1794,11 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Obsèques de Ginette Kolinka : le RN s’invite aux Invalides contre la volonté de la famille",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU/",
-"d": "2026-12-15T19:25:52Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
-"franceinfo": 6,
+"Le Monde": 6,
+"franceinfo": 7,
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 43,
@@ -1813,5 +1810,5 @@
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T12:00:30Z"
+"maj": "2026-12-17T12:15:29Z"
 }
