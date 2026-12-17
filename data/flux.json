@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T10:00:29Z",
+"d": "2026-12-17T10:15:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T10:00:29Z",
+"d": "2026-12-17T10:15:31Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,14 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T10:00:29Z",
+"d": "2026-12-17T10:15:31Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : « La Constitution est le pacte fondamental qui unit le peuple par-delà les oppositions politiques »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html",
+"d": "2026-12-17T10:00:01Z",
 "qui": []
 },
 {
@@ -1799,30 +1806,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : à Mayotte, les derniers chiffres du recensement contredisent encore Marine Le Pen",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-a-mayotte-les-derniers-chiffres-du-recensement-contredisent-encore-marine-le-pen_6821887_6205049.html",
-"d": "2026-12-15T17:12:45Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 8,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 21,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 12
 },
-"maj": "2026-12-17T10:00:29Z"
+"maj": "2026-12-17T10:15:31Z"
 }
