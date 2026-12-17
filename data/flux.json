@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T08:30:36Z",
+"d": "2026-12-17T08:34:41Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T08:30:36Z",
+"d": "2026-12-17T08:34:41Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,23 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T08:30:36Z",
+"d": "2026-12-17T08:34:41Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html",
+"d": "2026-12-17T08:34:06Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027. Bilan de deux mandats : ce qu’Emmanuel Macron a réussi, ce qu’il a manqué",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bilan-dun-mandat-ce-quemmanuel-macron-a-reussi-ce-quil-a-manque-4c12ac38-f9ed-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-17T08:21:25Z",
 "qui": []
 },
 {
@@ -198,7 +214,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Tout savoir sur le calendrier judiciaire de Marine Le Pen, et ses conséquences sur sa campagne : posez vos questions à notre journaliste",
+"t": "EN DIRECT, présidentielle 2027 | Quel est le calendrier judiciaire de Marine Le Pen, et ses conséquences sur sa campagne ? Posez vos questions à notre journaliste Franck Johannès",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T04:51:41Z",
@@ -217,7 +233,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : malgré les critiques contre le 49.3, les candidats se projettent dans un exercice du pouvoir sans compromis",
+"t": "Présidentielle 2027 : malgré leurs critiques contre le 49.3, les candidats se préparent à gouverner sans garantie de disposer d’une majorité parlementaire",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html",
 "d": "2026-12-17T04:30:17Z",
@@ -730,6 +746,16 @@
 ]
 },
 {
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1100,6 +1126,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1771,59 +1807,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Marine Le Pen étrille la « radicalité » du projet de David Lisnard pour se présenter en candidate « raisonnable »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-eric-coquerel-fustige-un-budget-qui-fait-payer-les-plus-defavorises-pour-ne-pas-toucher-les-plus-fortunes_6821351_823448.html",
-"d": "2026-12-15T14:20:01Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "VIDEO Présidentielle 2027 : notre analyse du premier meeting de campagne de David Lisnard",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/15/presidentielle-2027-notre-analyse-du-premier-meeting-de-campagne-de-david-lisnard_6821842_823448.html",
-"d": "2026-12-15T13:53:17Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a \"plus le droit à l'erreur\" sur la question de l'antisémitisme",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-repond-a-marine-tondelier-qui-estime-qu-il-n-a-plus-le-droit-a-l-erreur-sur-la-question-de-l-antisemitisme_VN-202612150520.html",
-"d": "2026-12-15T13:31:50Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l’antisémitisme",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme?at_medium=display&at_campaign=149",
-"d": "2026-12-15T13:26:30Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
-"franceinfo": "erreur: HTTPError",
+"Le Monde": 7,
+"franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 8,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 2,
 "BFMTV": 20,
-"France 24": "erreur: HTTPError",
+"France 24": 13,
 "La Croix": 28,
 "LCP": 35,
-"RFI": "erreur: HTTPError"
+"RFI": 13
 },
-"maj": "2026-12-17T08:30:36Z"
+"maj": "2026-12-17T08:34:41Z"
 }
