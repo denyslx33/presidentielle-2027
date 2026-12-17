@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T21:22:12Z",
+"qui": [
+"polony"
+]
+},
+{
 "t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
@@ -1771,21 +1780,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/david-lisnard-marine-le-pen-segolene-royal-les-phrases-politiques-distinguees-comme-les",
-"d": "2026-12-16T07:23:17Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 2,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 44,
@@ -1797,5 +1796,5 @@
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T21:22:44Z"
+"maj": "2026-12-17T21:30:29Z"
 }
