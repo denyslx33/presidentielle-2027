@@ -62,16 +62,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: La France insoumise publie un jeu pour Noël \"Convainquez vos parents\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T15:44:21Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle française 2027 : quel temps de parole pour les candidats sur France 24 ?",
 "s": "France 24",
 "u": "https://www.france24.com/fr/%C3%A9missions/pourquoi-france-24-dit-%C3%A7a/20261217-pr%C3%A9sidentielle-fran%C3%A7aise-2027-quel-temps-de-parole-pour-les-candidats-sur-france-24",
@@ -111,6 +101,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-florange-c-est-le-symbole-d-un-renoncement-deplore-raphael-glucksmann-en-deplacement-en-moselle_VN-202612170542.html",
 "d": "2026-12-17T13:52:10Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. \"Que la politique retrouve une forme de courage\": Raphaël Glucksmann considère Florange comme \"le symbole d'un renoncement\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T13:46:45Z",
 "qui": [
 "glucksmann"
 ]
@@ -1785,11 +1784,11 @@
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 5,
+"BFMTV": 12,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T17:15:30Z"
+"maj": "2026-12-17T17:20:50Z"
 }
