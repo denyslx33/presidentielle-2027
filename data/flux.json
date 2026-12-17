@@ -102,11 +102,14 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : l’examen des dernières motions de censure débutera vendredi, à 16 heures",
+"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation de rejeter la QPC de Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
 "d": "2026-12-16T21:43:48Z",
-"qui": []
+"qui": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
@@ -1824,5 +1827,5 @@
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-17T00:00:34Z"
+"maj": "2026-12-17T03:00:31Z"
 }
