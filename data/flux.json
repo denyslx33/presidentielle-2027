@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T08:45:30Z",
+"d": "2026-12-17T09:00:30Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T08:45:30Z",
+"d": "2026-12-17T09:00:30Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,46 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T08:45:30Z",
+"d": "2026-12-17T09:00:30Z",
 "qui": []
+},
+{
+"t": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T08:56:18Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Il y aura des décisions à prendre »… François Hollande poursuit sa vraie-fausse campagne",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne?at_medium=display&at_campaign=149",
+"d": "2026-12-17T08:54:44Z",
+"qui": []
+},
+{
+"t": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T08:54:08Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : et si Knafo finissait par rallier Lisnard ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-et-si-knafo-finissait-par-rallier-lisnard-20261217_2VTCFC2OZJEELOTSIAZYLVZVHY/",
+"d": "2026-12-17T08:50:30Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
@@ -214,7 +252,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Quel est le calendrier judiciaire de Marine Le Pen, et ses conséquences sur sa campagne ? Posez vos questions à notre journaliste Franck Johannès",
+"t": "EN DIRECT, présidentielle 2027 | « Le temps qu’un juge  définisse les modalités de pose d’un bracelet électronique pour Marine Le Pen, le premier tour de l’élection présidentielle aura probablement eu lieu »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T04:51:41Z",
@@ -1773,55 +1811,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
-"d": "2026-12-15T16:21:41Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « David Lisnard se réclame de Georges Pompidou, mais c’est à Pierre Poujade qu’il emprunte son vocabulaire »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/15/presidentielle-2027-david-lisnard-se-reclame-de-georges-pompidou-mais-c-est-a-pierre-poujade-qu-il-emprunte-son-vocabulaire_6821868_3232.html",
-"d": "2026-12-15T15:52:10Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle en France: «Il n'y a pas de ''droit à l'erreur'' sur l'antisémitisme», martèle Jérémie Iordanoff, député écologiste",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
-"d": "2026-12-15T15:43:55Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal, François Bayrou, Xavier Bertrand… au centre droit, grandes manœuvres dans le brouillard",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-francois-bayrou-xavier-bertrand-au-centre-droit-grandes-manuvres-dans-le-brouillard-3381ec02-f87f-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-15T15:17:22Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 42,
-"20 Minutes": 8,
-"Ouest-France": 2,
+"20 Minutes": 9,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 35,
-"RFI": 13
+"RFI": 12
 },
-"maj": "2026-12-17T08:45:30Z"
+"maj": "2026-12-17T09:00:30Z"
 }
