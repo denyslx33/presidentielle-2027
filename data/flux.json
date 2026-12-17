@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T06:15:35Z",
+"d": "2026-12-17T06:29:22Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T06:15:35Z",
+"d": "2026-12-17T06:29:22Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,14 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T06:15:35Z",
+"d": "2026-12-17T06:29:22Z",
+"qui": []
+},
+{
+"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Pourvoi en cassation en mars, bracelet… Un calendrier semé d’embûches",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-17T06:26:12Z",
 "qui": []
 },
 {
@@ -128,14 +135,11 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris par le calendrier » judiciaire après la décision de la Cour de cassation de rejeter la QPC de Marine Le Pen",
+"t": "EN DIRECT, présidentielle 2027 : les dernières informations sur la campagne",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-apres-la-decision-de-la-cour-de-cassation-de-rejeter-la-qpc-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T04:51:41Z",
-"qui": [
-"lepen",
-"melenchon"
-]
+"qui": []
 },
 {
 "t": "EN DIRECT Présidentielle 2027 : L’incertitude sur la candidature de Le Pen va planer au moins jusqu’au 4 mars…",
@@ -1802,13 +1806,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-quil-faut-eviter-cest-de-ne-pas-secouter-lappel-dun-sociologue-a-un-reveillon-apaise-15-12-2026-3KFGQHRTJJDYPFRJ33OQS2GUXQ.php",
 "d": "2026-12-15T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : un consensus en vue pour avancer la présidentielle d’une semaine",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-consensus-en-vue-pour-avancer-la-presidentielle-dune-semaine-15-12-2026-F7IHLSL2PVC3NEEILNNH73P2VQ.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1818,12 +1815,12 @@
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 8,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T06:15:35Z"
+"maj": "2026-12-17T06:29:22Z"
 }
