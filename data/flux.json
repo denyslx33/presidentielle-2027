@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
+"d": "2026-12-17T03:45:33Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
 "t": "François Hollande estime que les accusations d’antisémitisme visant Jean-Luc Mélenchon sont \"un élément qui continuera de faire qu'il ne peut pas être président de la République\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/parti-socialiste/francois-hollande-estime-que-les-accusations-d-antisemitisme-visant-jean-luc-melenchon-sont-un-element-qui-continuera-de-faire-qu-il-ne-peut-pas-etre-president-de-la-republique_AV-202612160921.html",
@@ -102,7 +112,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation de rejeter la QPC de Marine Le Pen",
+"t": "EN DIRECT, présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris par le calendrier » juridique après la décision de la Cour de cassation de rejeter la QPC de Marine Le Pen",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-l-examen-des-dernieres-motions-de-censure-debutera-vendredi-a-16-heures_6821351_823448.html",
 "d": "2026-12-16T21:43:48Z",
@@ -1802,15 +1812,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard se mettra en réserve de la présidence de l’Association des maires France le 15 janvier",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-lassociation-des-maires-france-le-15-janvier-15-12-2026-H37UMSRP4VHLLLZFRCHDV7KU2Q.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1818,7 +1819,7 @@
 "franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 21,
@@ -1827,5 +1828,5 @@
 "LCP": 34,
 "RFI": 14
 },
-"maj": "2026-12-17T03:15:44Z"
+"maj": "2026-12-17T03:45:33Z"
 }
