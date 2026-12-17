@@ -2,10 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T19:54:16Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"attal"
+]
+},
+{
+"t": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
+"d": "2026-12-17T19:53:04Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
-"d": "2026-12-17T19:42:03Z",
+"d": "2026-12-17T19:42:01Z",
 "qui": []
 },
 {
@@ -1760,26 +1781,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
-"d": "2026-12-16T07:08:53Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans l’outre-mer et en Corse",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html",
-"d": "2026-12-16T07:00:07Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 1,
+"Le Monde": 2,
 "franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 9,
@@ -1792,5 +1797,5 @@
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T19:45:34Z"
+"maj": "2026-12-17T20:00:34Z"
 }
