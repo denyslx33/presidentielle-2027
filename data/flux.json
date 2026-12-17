@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: La France insoumise publie un jeu pour Noël \"Convainquez vos parents\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T15:44:21Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle française 2027 : quel temps de parole pour les candidats sur France 24 ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/%C3%A9missions/pourquoi-france-24-dit-%C3%A7a/20261217-pr%C3%A9sidentielle-fran%C3%A7aise-2027-quel-temps-de-parole-pour-les-candidats-sur-france-24",
+"d": "2026-12-17T15:35:40Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : LFI sort un jeu pour convaincre à Noël ; Bayrou relaxé en appel",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-d-anciens-bannis-de-lfi-appellent-a-voter-melenchon-20261217",
@@ -9,15 +26,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "DIRECT. \"Que la politique retrouve une forme de courage\": Raphaël Glucksmann considère Florange comme \"le symbole d'un renoncement\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T14:55:01Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -132,6 +140,13 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : pourquoi le scrutin devrait coûter largement plus cher que les précédents",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-le-scrutin-devrait-couter-largement-plus-cher-que-les-precedents-17-12-2026-GOQUIRPAZ5AGZCQ4KNZ5U7UZJI.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
@@ -969,6 +984,16 @@
 ]
 },
 {
+"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
+"d": "2026-12-16T16:56:47Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1339,6 +1364,16 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+"d": "2026-12-16T11:20:27Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1743,51 +1778,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-de-32-a-36-heures-chaque-candidat-a-sa-proposition-sur-le-temps-de-travail_VN-202612150912.html",
 "d": "2026-12-15T21:31:27Z",
 "qui": []
-},
-{
-"t": "\"Il ne me viendrait pas à l'idée de m'imposer à un enterrement\": Édouard Philippe réagit à la polémique sur la présence du RN à l'hommage national pour Ginette Kolinka",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-il-ne-me-viendrait-pas-a-l-idee-de-m-imposer-a-un-enterrement-edouard-philippe-reagit-a-la-polemique-sur-la-presence-du-rn-a-l-hommage-national-pour-ginette-kolinka_VN-202612150911.html",
-"d": "2026-12-15T21:29:22Z",
-"qui": [
-"philippe"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
-"d": "2026-12-15T21:06:54Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Le RN s’impose à l’hommage à Ginette Kolinka : «Il ne me viendrait pas à l’idée de m’imposer à un enterrement», juge Edouard Philippe",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
-"d": "2026-12-15T21:00:20Z",
-"qui": [
-"philippe"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka… Le résumé de ce mardi 15 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
-"d": "2026-12-15T20:26:28Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1795,14 +1785,14 @@
 "franceinfo": 8,
 "Libération": 24,
 "Le Figaro": 9,
-"Le Parisien": 44,
+"Le Parisien": 43,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 8,
-"France 24": "erreur: HTTPError",
+"BFMTV": 7,
+"France 24": 10,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T15:30:30Z"
+"maj": "2026-12-17T15:45:54Z"
 }
