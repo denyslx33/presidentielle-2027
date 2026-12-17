@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T11:30:30Z",
+"d": "2026-12-17T11:38:50Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T11:30:30Z",
+"d": "2026-12-17T11:38:50Z",
 "qui": [
 "riner"
 ]
@@ -24,21 +24,21 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T11:30:30Z",
+"d": "2026-12-17T11:38:50Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : quels scénarios pour Marine Le Pen après le rejet de sa QPC par la Cour de cassation ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quels-scenarios-pour-marine-le-pen-apres-le-rejet-de-sa-qpc-par-la-cour-de-cassation-17-12-2026-HAUS6YBFWZGNBAXMBRS33RARNE.php",
-"d": "2026-12-17T11:30:30Z",
+"d": "2026-12-17T11:38:50Z",
 "qui": []
 },
 {
 "t": "Critiques de Miss France 2027 contre le RN : « Oh mince, elle est belle mais en plus elle réfléchit », Ségolène Royal défend Shana Mendes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/critiques-de-miss-france-2027-contre-le-rn-oh-mince-elle-est-belle-mais-en-plus-elle-reflechit-segolene-royal-defend-shana-mendes-17-12-2026-JT7VOXBM3VGGDB252PF7EQBFRQ.php",
-"d": "2026-12-17T11:30:30Z",
+"d": "2026-12-17T11:38:50Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -83,15 +83,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: les anciens Insoumis de l'Après décident de soutenir Jean-Luc Mélenchon \"sans taire leurs critiques\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T10:53:55Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : « La Constitution est le pacte fondamental qui unit le peuple par-delà les oppositions politiques »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html",
@@ -127,6 +118,17 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T09:14:50Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T09:12:01Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
@@ -1814,5 +1816,5 @@
 "LCP": 34,
 "RFI": 12
 },
-"maj": "2026-12-17T11:30:30Z"
+"maj": "2026-12-17T11:38:50Z"
 }
