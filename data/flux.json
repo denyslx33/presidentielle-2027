@@ -1065,16 +1065,6 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1448,16 +1438,6 @@
 ]
 },
 {
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
@@ -1774,21 +1754,42 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-16T05:15:04Z",
 "qui": []
+},
+{
+"t": "A Bordeaux, les insoumis intimidés par un groupuscule d’extrême droite : «Voilà à quoi ça mène de mettre un signe égal entre eux et nous»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/a-bordeaux-les-insoumis-intimides-par-un-groupuscule-dextreme-droite-voila-a-quoi-ca-mene-de-mettre-un-signe-egal-entre-eux-et-nous-20261216_3LZBRZZHXJA6RKVVEKFWQUYUME/",
+"d": "2026-12-16T04:31:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
+"d": "2026-12-15T21:06:54Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
+]
 }
 ],
 "sources": {
 "Le Monde": 2,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 9,
 "Le Parisien": 43,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 5,
-"France 24": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 35,
 "RFI": 11
 },
-"maj": "2026-12-17T17:55:29Z"
+"maj": "2026-12-17T18:00:35Z"
 }
