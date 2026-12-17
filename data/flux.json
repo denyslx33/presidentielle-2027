@@ -2,13 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : François Hollande, le non-candidat en campagne",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-francois-hollande-le-non-candidat-en-campagne-20261217",
+"d": "2026-12-17T16:56:29Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Les anciens insoumis de l’Après appellent à voter Mélenchon pour la présidentielle",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-"d": "2026-12-17T16:31:48Z",
+"d": "2026-12-17T16:54:20Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration la veille de l’élection",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/",
+"d": "2026-12-17T16:50:04Z",
+"qui": []
 },
 {
 "t": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
@@ -1763,37 +1777,21 @@
 "attal",
 "philippe"
 ]
-},
-{
-"t": "Marine Le Pen sera fixée sur son pourvoi en cassation avant la présidentielle",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
-"d": "2026-12-15T23:49:38Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
-"d": "2026-12-15T23:15:38Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 7,
-"Libération": 25,
+"Libération": 26,
 "Le Figaro": 9,
 "Le Parisien": 43,
 "20 Minutes": 6,
 "Ouest-France": 0,
-"BFMTV": 6,
+"BFMTV": 5,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T16:45:35Z"
+"maj": "2026-12-17T17:00:29Z"
 }
