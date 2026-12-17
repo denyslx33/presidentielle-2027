@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-17",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2197,6 +2197,25 @@
     "lepen": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-deplacement-a-mayotte-marine-le-pen-promet-d-organiser-un-grand-referendum-constitutionnel-sur-l-immigration_VN-202612130258.html",
     "lisnard": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-elargirons-l-article-11-de-la-constitution-assure-david-lisnard-candidat-nouvelle-energie-qui-veut-consulter-directement-les-francais-sur-l-immigration-l-organisation-territoriale-ou-la-justice-penale-des-mineurs_VN-202612130334.html"
    }
+  },
+  {
+   "theme": "Institutions",
+   "q": "Le port du voile doit être interdit dans les universités, les administrations et les ligues sportives.",
+   "pos": {
+    "lepen": 1
+   },
+   "src": {
+    "lepen": "Référendum pour interdire le voile dans les universités, les administrations et les ligues sportives"
+   },
+   "srcu": {
+    "lepen": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-souhaite-un-referendum-pour-interdire-le-port-du-voile-dans-les-universites-les-administrations-et-les-ligues-sportives-dans-un-premier-temps_VN-202612160765.html"
+   },
+   "id": "q133",
+   "exp": "Depuis 2004, les signes religieux ostensibles sont interdits aux élèves des écoles, collèges et lycées publics, et les agents publics sont tenus à la neutralité. Les étudiants à l'université et les usagers des administrations peuvent porter le voile. Dans le sport, les règles dépendent des fédérations.",
+   "axe": [
+    "soc",
+    1
+   ]
   }
  ],
  "axes": [

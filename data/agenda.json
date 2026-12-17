@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-17",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -857,6 +857,44 @@
    "dep": "971"
   },
   {
+   "date": "2026-12-18",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "heure": "19h56",
+   "type": "emission",
+   "titre": "Conversation française : Dominique de Villepin et François-Henri Désérable",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "villepin"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2026-12-21",
    "heure": null,
    "type": "meeting",
@@ -929,14 +967,16 @@
    "heure": null,
    "type": "meeting",
    "titre": "Marine Le Pen tiendra son premier grand meeting présidentiel de 2027 à Vannes le 16 janvier",
-   "lieu": null,
+   "lieu": "Vannes (Morbihan)",
    "chaine": null,
    "qui": [
     "lepen"
    ],
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
    "source": "BFMTV",
-   "auto": true
+   "auto": true,
+   "commune": "Vannes",
+   "dep": "56"
   },
   {
    "date": "2027-01-24",
@@ -1009,6 +1049,18 @@
    "dep": "75"
   },
   {
+   "date": "2027-03-04",
+   "heure": null,
+   "type": "cle",
+   "titre": "Examen du pourvoi de Marine Le Pen par la Cour de cassation",
+   "lieu": null,
+   "chaine": null,
+   "qui": [
+    "lepen"
+   ],
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
+  },
+  {
    "date": "2027-03-12",
    "heure": null,
    "type": "cle",
@@ -1060,32 +1112,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-20",
-   "heure": "18h",
-   "type": "emission",
-   "titre": "Le grand oral 2027",
-   "lieu": null,
-   "chaine": "BFMTV",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "heure": "19h56",
-   "type": "emission",
-   "titre": "Conversation française : Dominique de Villepin et François-Henri Désérable",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "villepin"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-17",
  "principaux": [
   {
    "id": "arthaud",
@@ -453,14 +453,14 @@
    "role": "Députée du Pas-de-Calais, candidate en 2012, 2017 et 2022.",
    "annonce": "Candidate depuis le 7 juillet 2026, après sa condamnation en appel. L'examen de son pourvoi en cassation est prévu le 4 mars 2027, avec une décision possible début avril.",
    "mesures": [
+    "Référendum pour interdire le voile dans les universités, les administrations et les ligues sportives",
     "Plan d'économies de 142 Md€ d'ici 2032",
     "Blocage temporaire des prix de l'énergie financé par une taxe sur les énergéticiens",
     "TVA à 5,5 % sur carburants, gaz et électricité",
-    "Retraites : 15 à 20 Md€ d'économies à terme",
     "Barème progressif à cinq tranches pour l'impôt sur les sociétés"
    ],
    "source_mesures": {
-    "nom": "Rassemblement national, LCP, L'Essentiel de l'éco, Le Parisien",
+    "nom": "Rassemblement national, LCP, L'Essentiel de l'éco, Le Parisien, BFMTV",
     "url": "https://rassemblementnational.fr/22-mesures"
    },
    "parrainages": {
@@ -469,9 +469,9 @@
     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-nous-en-manque-un-peu-moins-dune-centaine-le-rn-na-pas-encore-ses-500-parrainages-26-11-2026-Z2UDOULBLJGNRHSCKQTIIWREWI.php"
    },
    "finances": {
-    "texte": "Aucune banque française n'a accepté de prêter. Préaccord annoncé le 10 novembre avec deux banques européennes pour 10,6 M€, pas encore signé. En 2022, prêt du même montant auprès d'une banque hongroise.",
-    "source": "Euronews / AFP, 10 nov. 2026",
-    "url": "https://fr.euronews.com/2026/11/10/presidentielle-le-rn-tient-enfin-une-piste-a-letranger-pour-financer-sa-campagne"
+    "texte": "Aucune banque française n'a accepté de prêter. Préaccord annoncé le 10 novembre avec deux banques européennes pour 10,6 M€ ; le 16 décembre, Marine Le Pen indique qu'il n'y a « pas encore » d'accord. En 2022, prêt du même montant auprès d'une banque hongroise.",
+    "source": "BFMTV, 16 déc. 2026",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-financement-de-la-campagne-presidentielle-marine-le-pen-admet-qu-il-n-y-a-pas-encore-d-accord-avec-les-banques-europeennes_VN-202612160793.html"
    },
    "programme": {
     "url": "https://rassemblementnational.fr/22-mesures",
@@ -487,7 +487,8 @@
        "Minimum vieillesse à 1 000 € par mois",
        "Barème progressif à cinq tranches pour l'impôt sur les sociétés",
        "Retraite : départ à 60 ou 62 ans, avec une part de capitalisation",
-       "Gratuité des services bancaires essentiels"
+       "Gratuité des services bancaires essentiels",
+       "Priorité régionale pour les emplois dans les outre-mer et en Corse"
       ]
      },
      {
@@ -545,7 +546,8 @@
        "Une « grande loi programme » sur 12 ans pour les outre-mer",
        "Geler les discussions institutionnelles en outre-mer",
        "Remettre les anciens vitraux à Notre-Dame de Paris",
-       "Rétablir le septennat"
+       "Rétablir le septennat",
+       "Référendum pour interdire le voile dans les universités, les administrations et les ligues sportives"
       ]
      },
      {
@@ -969,7 +971,8 @@
       "mesures": [
        "Recréer les écoles normales, et au moins +20 % de salaire pour les enseignants",
        "Certifications nationales anonymes de la 6e à la terminale",
-       "Loi de programmation de l'enseignement supérieur sur 15 ans"
+       "Loi de programmation de l'enseignement supérieur sur 15 ans",
+       "Supprimer le bac, remplacé par des certifications dans chaque matière"
       ]
      },
      {
@@ -1484,6 +1487,7 @@
   "Mira Markovic (Parti animaliste)",
   "Antoine Mikolajczak (Équinoxe)",
   "Florian Philippot (Les Patriotes)",
+  "Olivier Becht (candidature indépendante)",
   "et plusieurs autres candidatures moins connues"
  ],
  "retraits": [

@@ -2,15 +2,23 @@
  "maj": "2026-12-17",
  "items": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "qui": [
-    "glucksmann"
+    "melenchon",
+    "lepen"
    ],
-   "texte": "Présidentielle : Bernard Cazeneuve tout proche de soutenir Raphaël Glucksmann",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/presidentielle-bernard-cazeneuve-tout-proche-de-soutenir-raphael-glucksmann-20261216_5FEB3I4MJZEEBJPRKR2GH3NGOA/",
-   "auto": true,
-   "titre": true
+   "texte": "Jean-Luc Mélenchon se dit « très surpris » par le rejet de la QPC de Marine Le Pen et refuse que la justice arbitre leur duel.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-tres-surpris-par-le-rejet-de-la-qpc-soulevee-par-marine-le-pen_AD-202612170111.html"
+  },
+  {
+   "date": "2026-12-17",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Le président du Medef, Patrick Martin, estime que David Lisnard « a plutôt le vent en poupe donc ça nous intéresse ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-david-lisnard-a-plutot-le-vent-en-poupe-donc-ca-nous-interesse-analyse-patrick-martin-president-du-medef_VN-202612170252.html"
   },
   {
    "date": "2026-12-16",
@@ -33,6 +41,177 @@
    "url": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "La Cour de cassation rejette les questions prioritaires de constitutionnalité déposées par Marine Le Pen et le RN. Son pourvoi sera examiné le 4 mars 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [],
+   "texte": "Pour la présidentielle 2027, les bulletins de vote ne seront plus envoyés au domicile des électeurs.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-au-domicile-des-electeurs-16-12-2026-BEBMR2EFCVA6FGH2QCCB7DYTBM.php"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen souhaite un référendum pour interdire le port du voile dans les universités, les administrations et les ligues sportives, « dans un premier temps ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-souhaite-un-referendum-pour-interdire-le-port-du-voile-dans-les-universites-les-administrations-et-les-ligues-sportives-dans-un-premier-temps_VN-202612160765.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans les outre-mer et en Corse.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen dit souhaiter que Jordan Bardella soit son Premier ministre pendant tout le quinquennat si elle est élue.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Financement de la campagne : Marine Le Pen indique qu'il n'y a « pas encore » d'accord avec les banques européennes.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-financement-de-la-campagne-presidentielle-marine-le-pen-admet-qu-il-n-y-a-pas-encore-d-accord-avec-les-banques-europeennes_VN-202612160793.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Marine Le Pen juge « dangereux » de maintenir le second tour de la présidentielle au lendemain du 1er-Mai.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-pense-que-c-est-dangereux-de-maintenir-le-second-tour-de-l-election-presidentielle-au-lendemain-du-1er-mai_VN-202612160772.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "À La Réunion, Marine Le Pen est chahutée par des opposants lors d'un hommage à l'abolition de l'esclavage.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "François Hollande estime que Jean-Luc Mélenchon « ne peut pas être président de la République », en raison des accusations d'antisémitisme.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-antisemitisme-jean-luc-melenchon-ne-peut-pas-etre-president-de-la-republique-estime-francois-hollande_VN-202612160862.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Bernard Cazeneuve déclare que sa candidature « n'est pas d'actualité » et officialisera vendredi 18 décembre son soutien à Raphaël Glucksmann.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "polony"
+   ],
+   "texte": "Natacha Polony propose de supprimer le baccalauréat pour le remplacer par des certifications dans chaque matière.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-veut-supprimer-le-bac-pour-le-remplacer-par-des-certifications-dans-chaque-matiere_VN-202612160908.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "retailleau",
+    "lisnard"
+   ],
+   "texte": "Gérard Larcher réaffirme : « Mon candidat c'est Bruno Retailleau ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mon-candidat-cest-bruno-retailleau-reaffirme-gerard-larcher-face-a-la-dynamique-de-david-lisnard-16-12-2026-2NJNZUHTEZHFLCNZKAATUKSVTU.php"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard répète qu'il ne « gouvernera pas avec le RN ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-suis-en-train-de-faire-emerger-une-droite-renouvelee-david-lisnard-repete-quil-ne-gouvernera-pas-avec-le-rn-16-12-2026-YJXKVKCLJVE3RI2PLUMGBHC3LI.php"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "L'ancien athlète Yohann Diniz annonce son soutien à Jean-Luc Mélenchon.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-me-sens-tres-proche-des-insoumis-lancien-athlete-yohann-diniz-sengage-aux-cotes-de-jean-luc-melenchon-16-12-2026-AQ5V55ULFBH2RMI4R57YUS3WP4.php"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "À Lille, Marine Tondelier apparaît pour la première fois aux côtés de La France insoumise depuis l'accord entre les deux partis.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner se rend à Toulouse pour défendre l'industrie française.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [],
+   "texte": "Après l'accord entre Les Écologistes et LFI, Les Écologistes retirent leur soutien à Clémentine Autain.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [],
+   "texte": "Les présidents d'université demandent aux candidats « un financement durable » de l'enseignement supérieur.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-presidents-duniversite-demandent-aux-candidats-un-financement-durable-16-12-2026-QZHDMJRIHFDYLF5Z4ZZJRILXI4.php"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [],
+   "texte": "Des sites imitant des médias sont utilisés pour diffuser de fausses informations sur les candidats à la présidentielle.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle"
+  },
+  {
+   "date": "2026-12-16",
+   "qui": [],
+   "texte": "Le député du Haut-Rhin Olivier Becht, candidat depuis septembre, mène une campagne hors des partis.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html"
   },
   {
    "date": "2026-12-15",
@@ -66,6 +245,13 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
    "auto": true,
    "titre": true
+  },
+  {
+   "date": "2026-12-15",
+   "qui": [],
+   "texte": "Reçus par Laurent Nuñez, les partis se montrent divisés sur un éventuel avancement des dates du scrutin.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html"
   },
   {
    "date": "2026-12-14",
@@ -349,216 +535,6 @@
    "texte": "Marine Tondelier retire sa candidature à la présidentielle et déclare « quitter la course à l'Élysée » pour soutenir Jean-Luc Mélenchon.",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Les adhérents des Écologistes approuvent à 67 % l'accord de coalition avec La France insoumise et le soutien à la candidature de Jean-Luc Mélenchon.",
-   "source": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-   "parti": "Les Écologistes"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Jean-Luc Mélenchon salue « un formidable encouragement » et un possible « chemin de victoire » après le ralliement des Écologistes.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La France insoumise salue « le choix historique » des Écologistes de rejoindre la candidature de Jean-Luc Mélenchon.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/la-france-insoumise-salue-le-choix-historique-des-ecologistes-de-rejoindre-la-candidature-de-jean-luc-melenchon_AN-202612130197.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "David Lisnard se mettra en retrait de l'Association des maires de France en janvier.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-mettra-en-retrait-de-lassociation-des-maires-de-france-en-janvier-13-12-2026-ZL54ECYPHJEZ3LBR37KB2WDZ44.php"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "David Lisnard estime que « chaque jour qui passe » rend une primaire de la droite et du centre « moins probable ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "lisnard",
-    "retailleau"
-   ],
-   "texte": "François-Xavier Bellamy, vice-président des Républicains et soutien de Bruno Retailleau, juge qu'une « convergence » des candidatures de David Lisnard et Bruno Retailleau « ne serait pas contre-nature ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-xavier-bellamy-juge-qu-une-convergence-des-candidatures-de-david-lisnard-et-bruno-retailleau-ne-serait-pas-contre-nature_AV-202612130235.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "En Nouvelle-Calédonie, les indépendantistes du FLNKS confirment leur soutien à Jean-Luc Mélenchon pour la présidentielle.",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/france/20261213-nouvelle-cal%C3%A9donie-les-ind%C3%A9pendantistes-du-flnks-confirment-soutenir-jean-luc-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "tondelier",
-    "melenchon"
-   ],
-   "texte": "Marine Tondelier estime que Jean-Luc Mélenchon « ne pourra pas s'exonérer » de « mots très forts » sur l'antisémitisme.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-marine-tondelier-estime-que-jean-luc-melenchon-ne-pourra-pas-s-exonerer-de-mots-tres-forts-sur-l-antisemitisme_AD-202612130075.html"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À Mayotte, Marine Le Pen qualifie l'immigration de « problème numéro un de tous les services publics ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-david-lisnard-attendu-a-lyon-pour-son-premier-meeting-le-resultat-du-vote-des-ecologistes-sur-l-accord-avec-lfi-attendu-dans-la-matinee_LN-202612130070.html"
-  },
-  {
-   "date": "2026-12-13",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "melenchon",
-    "lisnard"
-   ],
-   "texte": "Jean-Luc Mélenchon juge David Lisnard « caricaturalement libéral » et n'est « pas sûr » qu'il « maîtrise bien ce qu'il raconte ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/il-est-caricaturalement-liberal-jean-luc-melenchon-n-est-pas-sur-que-david-lisnard-maitrise-bien-ce-qu-il-raconte_AV-202612120409.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "tondelier",
-    "melenchon"
-   ],
-   "parti": true,
-   "texte": "Selon la députée Sandrine Rousseau, le protocole d'accord entre Les Écologistes et LFI prévoit une « sortie graduelle de l'Otan », avec à chaque étape une décision de l'Assemblée nationale.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-protocole-d-accord-entre-les-ecologistes-et-lfi-on-va-proposer-une-sortie-graduelle-de-l-otan-avec-a-chaque-fois-une-decision-de-l-assemblee-nationale-detaille-sandrine-rousseau-deputee-de-paris_VN-202612120412.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "polony"
-   ],
-   "texte": "Natacha Polony tient à Paris son premier meeting de campagne et se présente comme « la candidate de cette civilisation à la française ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À Mayotte, Marine Le Pen appelle à « élever la voix à l'égard des Comores » sur l'immigration et promet plus de moyens contre l'immigration illégale.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/a-mayotte-marine-le-pen-appelle-a-elever-la-voix-a-l-egard-des-comores-sur-la-question-de-l-immigration_AD-202612120271.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "En Mayenne, Christelle Morançais, présidente de la région Pays de la Loire, accompagne Édouard Philippe : « Je suis une femme loyale, je soutiens Édouard Philippe ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-suis-une-femme-loyale-je-soutiens-edouard-philippe-christelle-morancais-aux-cotes-du-candidat-en-mayenne-453dc626-f638-11f1-b219-3f5f3696a494"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "tondelier",
-    "melenchon"
-   ],
-   "texte": "Le résultat du vote des adhérents des Écologistes sur l'alliance avec La France insoumise est attendu dimanche 13 décembre au matin.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "En déplacement aux Antilles, Jean-Luc Mélenchon souhaite « bonne chance » à Emmanuel Macron « pour sa tournée d'excuses ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen se rend à Mayotte les 12 et 13 décembre, avant La Réunion du 14 au 16 décembre.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [],
-   "texte": "Les détournements de contenus politiques par l'intelligence artificielle se multiplient en ligne pendant la campagne présidentielle.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-detournements-politiques-ia-affolent-la-toile-et-la-campagne-12-12-2026-CHVTRSJGW5GIZPOIEXUW2UE2KU.php"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Hervé Novelli, coordinateur du projet présidentiel de David Lisnard, promet sur franceinfo : « Nous allons transformer l'État ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html"
-  },
-  {
-   "date": "2026-12-12",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Le président du Rassemblement national, Jordan Bardella, qualifie David Lisnard de « contrebandier du macronisme » et estime que « le système croit avoir trouvé son nouveau Macron ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-candidature-de-david-lisnard-le-systeme-croit-avoir-trouve-son-nouveau-macron-estime-jordan-bardella-president-du-rassemblement-national_VN-202612120223.html"
   }
  ]
 }
