@@ -176,6 +176,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : il y a désormais une date limite pour déposer une demande de procuration",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-a-desormais-une-date-limite-pour-deposer-une-demande-de-procuration-17-12-2026-YMHRQ63R6VHJBOEQ4VCE4FW3CU.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
@@ -1772,13 +1779,6 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
 "d": "2026-12-15T23:15:38Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
-"d": "2026-12-15T22:44:18Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1795,5 +1795,5 @@
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T16:42:18Z"
+"maj": "2026-12-17T16:45:35Z"
 }
