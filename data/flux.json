@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T05:04:29Z",
+"d": "2026-12-17T05:15:33Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,9 +15,18 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T05:04:29Z",
+"d": "2026-12-17T05:15:33Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Ode à la Sécurité sociale, part de l’identité française que David Lisnard veut détruire",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/ode-a-la-securite-sociale-part-de-lidentite-francaise-que-david-lisnard-veut-detruire-20261217_J4IYJK7INJETLFBDNL3XGBUYCA/",
+"d": "2026-12-17T05:12:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1798,21 +1807,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : LFI n’a d’« injonction » à recevoir de personne sur l’antisémitisme, assure Clémence Guetté",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-na-d-injonction-a-recevoir-de-personne-sur-lantisemitisme-assure-clemence-guette-15-12-2026-FNQZBPXWFRFBDORNSMU2VR3RLQ.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
@@ -1824,5 +1823,5 @@
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T05:04:29Z"
+"maj": "2026-12-17T05:15:33Z"
 }
