@@ -1110,6 +1110,20 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "16h",
+   "type": "emission",
+   "titre": "Conversation française : Fabien Roussel et Jean-Christophe Rufin",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "roussel"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
