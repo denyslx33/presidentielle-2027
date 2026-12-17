@@ -287,6 +287,13 @@
 ]
 },
 {
+"t": "« Il attend de voir de quel côté la pièce tombe » : François Hollande toujours dans la salle d’attente de la présidentielle 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/il-attend-de-voir-de-quel-cote-la-piece-tombe-francois-hollande-toujours-dans-la-salle-dattente-de-la-presidentielle-2027-17-12-2026-SVBGULCYDFAL5DKMPLSHANU2AA.php",
+"d": "2026-12-17T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
@@ -1769,13 +1776,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Avant la présidentielle 2027, une nouvelle échéance judiciaire attend Marine Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/avant-la-presidentielle-2027-une-nouvelle-echeance-judiciaire-attend-marine-le-pen-20261215",
-"d": "2026-12-16T05:30:13Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1783,7 +1783,7 @@
 "franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 9,
-"Le Parisien": 43,
+"Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
 "BFMTV": 7,
@@ -1792,5 +1792,5 @@
 "LCP": 35,
 "RFI": 11
 },
-"maj": "2026-12-17T18:43:22Z"
+"maj": "2026-12-17T18:45:30Z"
 }
