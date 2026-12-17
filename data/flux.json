@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T04:30:29Z",
+"d": "2026-12-17T04:45:35Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,10 +15,17 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T04:30:29Z",
+"d": "2026-12-17T04:45:35Z",
 "qui": [
 "riner"
 ]
+},
+{
+"t": "Présidentielle 2027 : malgré les critiques contre le 49.3, les candidats se projettent dans un exercice du pouvoir sans compromis",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html",
+"d": "2026-12-17T04:30:18Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Mélenchon refuse que la justice arbitre son duel avec Le Pen",
@@ -1803,23 +1810,14 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et accuse ses rivaux d’avoir « torpillé » la primaire",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gabriel-attal-maintient-sa-candidature-et-accuse-ses-rivaux-davoir-torpille-la-primaire-15-12-2026-JVMRA7EZMBG33J3T7RVIX7YSR4.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 8,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 20,
@@ -1828,5 +1826,5 @@
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T04:30:29Z"
+"maj": "2026-12-17T04:45:35Z"
 }
