@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027: Raphaël Glucksmann lance son mouvement de jeunesse",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T13:12:21Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
@@ -86,15 +95,6 @@
 "d": "2026-12-17T11:39:32Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027: les anciens Insoumis de l'Après décident de soutenir Jean-Luc Mélenchon \"sans taire leurs critiques\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T11:34:53Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1801,11 +1801,11 @@
 "Le Parisien": 43,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 21,
-"France 24": 11,
+"BFMTV": 20,
+"France 24": 10,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T13:00:36Z"
+"maj": "2026-12-17T13:15:30Z"
 }
