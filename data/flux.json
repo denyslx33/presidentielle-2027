@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T07:15:30Z",
+"d": "2026-12-17T07:30:30Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T07:15:30Z",
+"d": "2026-12-17T07:30:30Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,7 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T07:15:30Z",
+"d": "2026-12-17T07:30:30Z",
 "qui": []
 },
 {
@@ -113,6 +113,15 @@
 "d": "2026-12-17T06:04:21Z",
 "qui": [
 "zemmour"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-17T06:04:21Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -337,16 +346,6 @@
 ]
 },
 {
-"t": "Présence du RN lors de l'hommage national à Ginette Kolinka: \"C'est une affaire de conscience\", estime François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presence-du-rn-lors-de-l-hommage-national-a-ginette-kolinka-c-est-une-affaire-de-conscience-estime-francois-hollande_VN-202612160852.html",
-"d": "2026-12-16T20:56:33Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -396,15 +395,6 @@
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
 "d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-16T20:45:56Z",
 "qui": [
 "lepen"
 ]
@@ -1808,6 +1798,15 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
+"d": "2026-12-15T13:14:41Z",
+"qui": [
+"attal"
+]
 }
 ],
 "sources": {
@@ -1815,14 +1814,14 @@
 "franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 9,
-"Le Parisien": 43,
+"Le Parisien": 42,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
 "RFI": 13
 },
-"maj": "2026-12-17T07:15:30Z"
+"maj": "2026-12-17T07:30:30Z"
 }
