@@ -5,10 +5,20 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T03:45:33Z",
+"d": "2026-12-17T04:00:33Z",
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Mélenchon refuse que la justice arbitre son duel avec Le Pen",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270584-20261217-presidentielle-2027-melenchon-refuse-justice-arbitre-duel-pen?at_medium=display&at_campaign=149",
+"d": "2026-12-17T03:53:55Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -1802,16 +1812,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Miss France 2027 : Shana Mendes revendique ses republications anti-RN, pourtant désormais supprimées de ses comptes",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/culture-loisirs/miss-france/miss-france-2027-shana-mendes-19-ans-revendique-ses-republications-anti-rn-pourtant-desormais-supprimees-de-ses-comptes-15-12-2026-OY3TFK3FOFFHJPAMIQTFM4ZX6E.php",
-"d": "2026-12-15T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1826,7 +1826,7 @@
 "France 24": 14,
 "La Croix": 28,
 "LCP": 34,
-"RFI": 14
+"RFI": 13
 },
-"maj": "2026-12-17T03:45:33Z"
+"maj": "2026-12-17T04:00:33Z"
 }
