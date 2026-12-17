@@ -77,8 +77,8 @@
 "fav": {
 "lepen": {
 "d": "2026-12-17",
-"n": 1,
-"t": "2026-12-17T08:00+01:00",
+"n": 2,
+"t": "2026-12-17T11:00+01:00",
 "w": [
 [
 "candidature",
@@ -87,13 +87,20 @@
 "jusqu",
 "moins",
 "planer"
+],
+[
+"election",
+"judiciaire",
+"pression",
+"quelques",
+"reste"
 ]
 ]
 },
 "lisnard": {
 "d": "2026-12-17",
-"n": 1,
-"t": "2026-12-17T08:00+01:00",
+"n": 2,
+"t": "2026-12-17T11:00+01:00",
 "w": [
 [
 "detruire",
@@ -101,6 +108,11 @@
 "identite",
 "securite",
 "sociale"
+],
+[
+"finissait",
+"knafo",
+"rallier"
 ]
 ]
 },
