@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T09:25:03Z",
+"d": "2026-12-17T09:30:31Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T09:25:03Z",
+"d": "2026-12-17T09:30:31Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,17 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T09:25:03Z",
+"d": "2026-12-17T09:30:31Z",
 "qui": []
+},
+{
+"t": "REPORTAGE. \"Un discours très difficile à transformer en vote\" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T09:21:49Z",
+"qui": [
+"philippe"
+]
 },
 {
 "t": "L'écologie a-t-elle déjà perdu la présidentielle française de 2027?",
@@ -41,6 +50,17 @@
 "d": "2026-12-17T09:14:54Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Aurore Bergé estime qu'\"on\" peut encore échapper à la \"fatalité\" d'un duel LFI-RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
+"d": "2026-12-17T09:12:01Z",
+"qui": [],
+"camp": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -166,16 +186,6 @@
 "u": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
 "d": "2026-12-17T06:41:26Z",
 "qui": []
-},
-{
-"t": "DIRECT. Jean-Luc Mélenchon se dit \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-preside-la-ceremonie-d-hommage-a-ginette-kolinka-en-presence-du-rn-ce-jeudi_LN-202612170122.html",
-"d": "2026-12-17T06:29:36Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -1800,15 +1810,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
-"d": "2026-12-15T16:53:41Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1818,12 +1819,12 @@
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 9,
-"Ouest-France": 1,
-"BFMTV": 20,
+"Ouest-France": 0,
+"BFMTV": 21,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T09:25:03Z"
+"maj": "2026-12-17T09:30:31Z"
 }
