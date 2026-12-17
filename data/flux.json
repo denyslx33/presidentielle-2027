@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "Pour François Bayrou, président du Modem et ancien Premier ministre, David Lisnard est \"un ultra\" qui \"veut renverser le modèle français\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-francois-bayrou-president-du-modem-et-ancien-premier-ministre-david-lisnard-est-un-ultra-qui-veut-renverser-le-modele-francais_VN-202612170955.html",
+"d": "2026-12-17T19:58:26Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T19:54:16Z",
+"d": "2026-12-17T19:55:32Z",
 "qui": [
 "lisnard"
 ],
@@ -1772,15 +1781,6 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "Marine Le Pen visée par les huées d'une trentaine d'opposants lors du dépôt d'une gerbe devant le monument pour la mémoire de l'esclavage à Saint-Pierre (La Réunion)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-marine-le-pen-visee-par-les-huees-d-une-trentaine-d-opposants-lors-du-depot-d-une-gerbe-devant-le-monument-pour-la-memoire-de-l-esclavage-a-saint-pierre-la-reunion_VN-202612160210.html",
-"d": "2026-12-16T07:21:02Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1791,11 +1791,11 @@
 "Le Parisien": 44,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 9,
+"BFMTV": 10,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 11
 },
-"maj": "2026-12-17T20:00:34Z"
+"maj": "2026-12-17T20:06:02Z"
 }
