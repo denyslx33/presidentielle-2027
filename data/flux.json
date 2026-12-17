@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
+"d": "2026-12-17T12:39:22Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"Une offense insupportable faite aux victimes de la Shoah\" : Emmanuel Macron rappelle les mots de Jean-Marie Le Pen lors de l'hommage à Ginette Kolinka",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-offense-insupportable-faite-aux-victimes-de-la-shoah-emmanuel-macron-rappelle-les-mots-de-jean-marie-le-pen-lors-de-l-hommage-a-ginette-kolinka_8333568.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-17T12:29:17Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
@@ -1776,24 +1794,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"À gauche, on est nombreuses et nombreux à dire à Mélenchon qu'il n'est pas carré sur l'antisémitisme\" : Caroline De Haas, militante de gauche",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/a-gauche-on-est-nombreuses-et-nombreux-a-dire-a-melenchon-qu-il-n-est-pas-carre-sur-l-antisemitisme-caroline-de-haas-militante-de-gauche_8330745.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-15T20:00:02Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Mort de Quentin Deranque: \"Rien ne justifie le lynchage\", assure Édouard Philippe, candidat Horizons à l'élection présidentielle, même s'il ne partage \"aucune de ses thèses\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/horizons/video-mort-de-quentin-deranque-rien-ne-justifie-le-lynchage-assure-edouard-philippe-candidat-horizons-a-l-election-presidentielle-meme-s-il-ne-partage-aucune-de-ses-theses_VN-202612150839.html",
-"d": "2026-12-15T19:34:40Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1804,11 +1804,11 @@
 "Le Parisien": 43,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": 12,
 "La Croix": 29,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T12:30:29Z"
+"maj": "2026-12-17T12:45:30Z"
 }
