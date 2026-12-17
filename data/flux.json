@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T08:15:29Z",
+"d": "2026-12-17T08:30:36Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T08:15:29Z",
+"d": "2026-12-17T08:30:36Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,17 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T08:15:29Z",
+"d": "2026-12-17T08:30:36Z",
 "qui": []
+},
+{
+"t": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+"d": "2026-12-17T08:16:42Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "\"Je m'entends très bien avec une de mes filles qui a pu voter LFI\", confie Patrick Martin, président du Medef",
@@ -198,12 +207,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : L’incertitude sur la candidature de Le Pen va planer au moins jusqu’au 4 mars…",
+"t": "EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann... Un ticket Lisnard-Knafo ?...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars?at_medium=display&at_campaign=149",
 "d": "2026-12-17T04:31:36Z",
 "qui": [
-"lepen"
+"glucksmann",
+"lisnard"
 ]
 },
 {
@@ -720,16 +730,6 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1100,16 +1100,6 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1809,21 +1799,31 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l’antisémitisme",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme?at_medium=display&at_campaign=149",
+"d": "2026-12-15T13:26:30Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 6,
+"franceinfo": "erreur: HTTPError",
 "Libération": 24,
 "Le Figaro": 9,
 "Le Parisien": 42,
 "20 Minutes": 8,
-"Ouest-France": 2,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 20,
-"France 24": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
-"LCP": 34,
-"RFI": 13
+"LCP": 35,
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-17T08:15:29Z"
+"maj": "2026-12-17T08:30:36Z"
 }
