@@ -13666,5 +13666,789 @@
    ]
   ],
   "quand": "2026-12-16T07:31Z"
+ },
+ {
+  "notice": {
+   "id": 2464,
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464",
+   "titre": "10436 Pres IV YOUGOV Le HuffPost 17 décembre"
+  },
+  "statut": "valide",
+  "problemes": [
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)",
+   "duel rejeté (total 0.0)"
+  ],
+  "extrait": {
+   "institut": "YouGov",
+   "commanditaire": "Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "hypotheses": [
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Bruno Retailleau": 4,
+      "Édouard Philippe": 5,
+      "Éric Zemmour": 3,
+      "Fabien Roussel": 3,
+      "Gabriel Attal": 4,
+      "Jean-Luc Mélenchon": 15,
+      "Marine Le Pen": 31,
+      "Marine Tondelier": 2,
+      "Nathalie Arthaud": 2,
+      "Nicolas Dupont-Aignan": 3,
+      "Raphaël Glucksmann": 12,
+      "David Lisnard": 15,
+      "Dominique de Villepin": 2
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Éric Zemmour": 4,
+      "Fabien Roussel": 3,
+      "Gabriel Attal": 5,
+      "Jean-Luc Mélenchon": 15,
+      "Marine Le Pen": 34,
+      "Marine Tondelier": 3,
+      "Nathalie Arthaud": 1,
+      "Nicolas Dupont-Aignan": 2,
+      "Raphaël Glucksmann": 12,
+      "David Lisnard": 18,
+      "Dominique de Villepin": 3
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Éric Zemmour": 4,
+      "Fabien Roussel": 3,
+      "Édouard Philippe": 7,
+      "Jean-Luc Mélenchon": 14,
+      "Marine Le Pen": 33,
+      "Marine Tondelier": 2,
+      "Nathalie Arthaud": 2,
+      "Nicolas Dupont-Aignan": 2,
+      "Raphaël Glucksmann": 12,
+      "David Lisnard": 17,
+      "Dominique de Villepin": 4
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Éric Zemmour": 4,
+      "Fabien Roussel": 3,
+      "Jean-Luc Mélenchon": 16,
+      "Marine Le Pen": 35,
+      "Nathalie Arthaud": 1,
+      "Nicolas Dupont-Aignan": 3,
+      "Raphaël Glucksmann": 14,
+      "David Lisnard": 20,
+      "Dominique de Villepin": 5
+     }
+    },
+    {
+     "tour": "1er Tour",
+     "scores": {
+      "Éric Zemmour": 5,
+      "Fabien Roussel": 3,
+      "Édouard Philippe": 12,
+      "Jean-Luc Mélenchon": 16,
+      "Marine Le Pen": 39,
+      "Nathalie Arthaud": 2,
+      "Nicolas Dupont-Aignan": 4,
+      "Raphaël Glucksmann": 15,
+      "Dominique de Villepin": 5
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard Philippe": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Marine Le Pen": 0,
+      "Raphaël Glucksmann": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Jean-Luc Mélenchon": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Gabriel Attal": 0,
+      "Marine Le Pen": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Édouard Philippe": 0,
+      "Jean-Luc Mélenchon": 0
+     }
+    },
+    {
+     "tour": "2nd Tour",
+     "scores": {
+      "Marine Le Pen": 0,
+      "David Lisnard": 0
+     }
+    }
+   ]
+  },
+  "lignes": [
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Bruno Retailleau",
+    "Les Républicains",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Édouard Philippe",
+    "Horizon",
+    5
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Éric Zemmour",
+    "Reconquête",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Gabriel Attal",
+    "Renaissance",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    15
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Marine Le Pen",
+    "Rassemblement National",
+    31
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    15
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H1",
+    "Dominique de Villepin",
+    "La France humaniste",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Gabriel Attal",
+    "Renaissance",
+    5
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    15
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Marine Le Pen",
+    "Rassemblement National",
+    34
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    18
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H2",
+    "Dominique de Villepin",
+    "La France humaniste",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Édouard Philippe",
+    "Horizon",
+    7
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    14
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Marine Le Pen",
+    "Rassemblement National",
+    33
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Marine Tondelier",
+    "Europe Écologie Les Verts",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    12
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    17
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H3",
+    "Dominique de Villepin",
+    "La France humaniste",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Éric Zemmour",
+    "Reconquête",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    16
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Marine Le Pen",
+    "Rassemblement National",
+    35
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    1
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    14
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "David Lisnard",
+    "Nouvelle Énergie",
+    20
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H4",
+    "Dominique de Villepin",
+    "La France humaniste",
+    5
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Éric Zemmour",
+    "Reconquête",
+    5
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Fabien Roussel",
+    "Parti Communiste Français",
+    3
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Édouard Philippe",
+    "Horizon",
+    12
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Jean-Luc Mélenchon",
+    "La France Insoumise",
+    16
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Marine Le Pen",
+    "Rassemblement National",
+    39
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Nathalie Arthaud",
+    "Lutte Ouvrière",
+    2
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Nicolas Dupont-Aignan",
+    "Debout la France",
+    4
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Raphaël Glucksmann",
+    "Place Publique",
+    15
+   ],
+   [
+    "2026-12-09",
+    "2026-12-15",
+    "YouGov",
+    "Le HuffPost",
+    1045,
+    "1er Tour",
+    "H5",
+    "Dominique de Villepin",
+    "La France humaniste",
+    5
+   ]
+  ],
+  "quand": "2026-12-17T08:31Z"
  }
 ]
