@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T10:18:36Z",
+"d": "2026-12-17T10:30:30Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T10:18:36Z",
+"d": "2026-12-17T10:30:30Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,7 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T10:18:36Z",
+"d": "2026-12-17T10:30:30Z",
 "qui": []
 },
 {
@@ -69,13 +69,11 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »",
+"t": "EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T09:14:50Z",
-"qui": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "\"Ça risque de peser d'une manière qui n'est pas juste sur le vote\" : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
@@ -815,16 +813,6 @@
 ]
 },
 {
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1195,16 +1183,6 @@
 "d": "2026-12-16T11:23:20Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-"d": "2026-12-16T11:20:27Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1806,6 +1784,24 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Le vote Le Pen est-il encore un vote de colère?",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
+"d": "2026-12-15T16:49:20Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+"d": "2026-12-15T16:21:41Z",
+"qui": [
+"lisnard"
+]
 }
 ],
 "sources": {
@@ -1817,10 +1813,10 @@
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 21,
-"France 24": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 34,
 "RFI": 12
 },
-"maj": "2026-12-17T10:18:36Z"
+"maj": "2026-12-17T10:30:30Z"
 }
