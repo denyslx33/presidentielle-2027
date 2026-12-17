@@ -5,7 +5,7 @@
 "t": "« Il a l’espace pour être un anti-Lisnard » : dans le camp Glucksmann, espoir et interrogations face à la nouvelle donne sondagière",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/il-a-lespace-pour-etre-un-anti-lisnard-dans-le-camp-glucksmann-espoir-et-interrogations-face-a-la-nouvelle-donne-sondagiere-17-12-2026-FLOEICQLSFGFPA6LFG3BGQ7ZTU.php",
-"d": "2026-12-17T09:30:31Z",
+"d": "2026-12-17T09:45:32Z",
 "qui": [
 "glucksmann",
 "lisnard"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T09:30:31Z",
+"d": "2026-12-17T09:45:32Z",
 "qui": [
 "riner"
 ]
@@ -24,7 +24,14 @@
 "t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T09:30:31Z",
+"d": "2026-12-17T09:45:32Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027. «Aucun candidat n’a demandé à être sensibilisé aux questions de défense», selon Catherine Vautrin, ministre des Armées",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-aucun-candidat-na-demande-a-etre-sensibilise-aux-questions-de-defense-selon-catherine-vautrin-ministre-des-armees-6e64c760-f9f9-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-17T09:37:43Z",
 "qui": []
 },
 {
@@ -44,10 +51,10 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | La décision de la Cour de cassation « fragilise incontestablement les moyens des avocats de Marine Le Pen »",
+"t": "EN DIRECT, présidentielle 2027 | « En résumé, il est très peu probable que Marine Le Pen soit empêchée de se présenter »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
-"d": "2026-12-17T09:14:54Z",
+"d": "2026-12-17T09:14:50Z",
 "qui": [
 "lepen"
 ]
@@ -1801,15 +1808,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle: David Lisnard se mettra en \"réserve\" de la présidence de l'AMF à partir du 15 janvier",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-l-amf-a-partir-du-15-janvier_AD-202612150682.html",
-"d": "2026-12-15T17:10:26Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1818,13 +1816,13 @@
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 42,
-"20 Minutes": 9,
-"Ouest-France": 0,
-"BFMTV": 21,
+"20 Minutes": 8,
+"Ouest-France": 1,
+"BFMTV": 20,
 "France 24": 13,
 "La Croix": 28,
 "LCP": 35,
 "RFI": 12
 },
-"maj": "2026-12-17T09:30:31Z"
+"maj": "2026-12-17T09:45:32Z"
 }
