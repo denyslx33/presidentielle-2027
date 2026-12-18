@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T09:00:34Z",
+"d": "2026-12-18T09:15:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,9 +15,48 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T09:00:34Z",
+"d": "2026-12-18T09:15:34Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Cazeneuve se rallie à Glucksmann ; LFI présente son plan pour la Guadeloupe",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T09:10:18Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/",
+"d": "2026-12-18T09:10:16Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 : « si Marine Le Pen prend le pouvoir, elle sera celle qui distribue les postes »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
+"d": "2026-12-18T09:08:20Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html",
+"d": "2026-12-18T09:00:27Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1753,48 +1792,10 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Mon candidat c’est Bruno Retailleau », réaffirme Gérard Larcher face à la dynamique de David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-mon-candidat-cest-bruno-retailleau-reaffirme-gerard-larcher-face-a-la-dynamique-de-david-lisnard-16-12-2026-2NJNZUHTEZHFLCNZKAATUKSVTU.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : les présidents d’université demandent aux candidats « un financement durable »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-presidents-duniversite-demandent-aux-candidats-un-financement-durable-16-12-2026-QZHDMJRIHFDYLF5Z4ZZJRILXI4.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": []
-},
-{
-"t": "Ventes de livres : vers les 400 000 exemplaires pour Jean-Luc Mélenchon qui devance le prix Goncourt",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/culture-loisirs/livres/ventes-de-livres-vers-les-400-000-exemplaires-pour-jean-luc-melenchon-qui-devance-le-prix-goncourt-16-12-2026-WRXAAPSJXFHNJKAJDOMOFP7TDQ.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : « Je suis en train de faire émerger une droite renouvelée », David Lisnard répète qu’il ne « gouvernera pas avec le RN »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-suis-en-train-de-faire-emerger-une-droite-renouvelee-david-lisnard-repete-quil-ne-gouvernera-pas-avec-le-rn-16-12-2026-YJXKVKCLJVE3RI2PLUMGBHC3LI.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 9,
@@ -1807,5 +1808,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T09:00:34Z"
+"maj": "2026-12-18T09:15:34Z"
 }
