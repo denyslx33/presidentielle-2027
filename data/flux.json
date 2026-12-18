@@ -20,12 +20,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+"t": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
 "d": "2026-12-17T21:04:18Z",
 "qui": [
-"philippe"
+"melenchon"
 ]
 },
 {
@@ -159,6 +159,15 @@
 "d": "2026-12-17T18:21:42Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/",
+"d": "2026-12-17T18:05:27Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -1773,13 +1782,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle : allocations, congés parentaux, places en crèche… pour lutter contre la dénatalité, des pistes posées et opposées",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-allocations-conges-parentaux-places-en-creche-pour-lutter-contre-la-denatalite-des-pistes-posees-et-opposees-20261216_6TA6JLTDRRHEXMAHMLUA4IECM4/",
-"d": "2026-12-16T08:15:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1796,5 +1798,5 @@
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-17T23:15:34Z"
+"maj": "2026-12-18T01:15:36Z"
 }
