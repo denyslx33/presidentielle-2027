@@ -2,6 +2,42 @@
 "v": 4,
 "items": [
 {
+"t": "Guerre en Ukraine: pour Gabriel Attal, candidat Renaissance à l’élection présidentielle, les récentes déclarations de Donald Trump \"servent le narratif russe\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-pour-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-les-recentes-declarations-de-donald-trump-servent-le-narratif-russe_VN-202612180834.html",
+"d": "2026-12-18T20:03:19Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Guerre en Ukraine: \"On est dans les fêtes de Noël, et les Ukrainiens les vivent pour beaucoup sans électricité, sans chauffage\", déplore Gabriel Attal, candidat Renaissance à la présidentielle en déplacement à Kiev",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-on-est-dans-les-fetes-de-noel-et-les-ukrainiens-les-vivent-pour-beaucoup-sans-electricite-sans-chauffage-deplore-gabriel-attal-candidat-renaissance-a-la-presidentielle-en-deplacement-a-kiev_VN-202612180833.html",
+"d": "2026-12-18T20:01:03Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "\"Les images de ce G20 ont été brutales\", dénonce Gabriel Attal, candidat Renaissance à l’élection présidentielle, qui regrette notamment l’exclusion du président ukrainien du sommet",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-images-de-ce-g20-ont-ete-brutales-denonce-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-qui-regrette-notamment-l-exclusion-du-president-ukrainien-du-sommet_VN-202612180829.html",
+"d": "2026-12-18T19:53:01Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Guerre en Ukraine: \"Ce qui se joue ici, ça nous impacte très directement\", estime Gabriel Attal, candidat Renaissance à l'élection présidentielle en déplacement à Kiev",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-ce-qui-se-joue-ici-ca-nous-impacte-tres-directement-estime-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-en-deplacement-a-kiev_VN-202612180827.html",
+"d": "2026-12-18T19:45:49Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Marine Le Pen souhaite \"défendre et faire vivre\" la \"tradition\" des banquets en France",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-defendre-et-faire-vivre-la-tradition-des-banquets-en-france_VN-202612180823.html",
@@ -221,7 +257,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | les discussions budgétaires sont closes ; les députés votent sur les motions de censure",
+"t": "EN DIRECT, présidentielle 2027 | le PLFSS est définitivement adopté après le rejet des motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
 "d": "2026-12-18T14:47:53Z",
@@ -1744,44 +1780,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: la Cour de cassation se penchera sur le sort judiciaire de Marine Le Pen avant l'élection",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-sur-le-sort-judiciaire-de-marine-le",
-"d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
-"d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-"d": "2026-12-16T20:38:33Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027. Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour du scrutin",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-tour-du-scrutin-22b39172-f943-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T20:38:22Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 6,
 "Libération": 26,
 "Le Figaro": 10,
@@ -1790,9 +1792,9 @@
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 7,
-"La Croix": 29,
+"La Croix": 28,
 "LCP": 36,
-"RFI": 8
+"RFI": 7
 },
-"maj": "2026-12-18T19:45:37Z"
+"maj": "2026-12-18T20:15:33Z"
 }
