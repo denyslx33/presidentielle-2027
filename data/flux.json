@@ -2,6 +2,40 @@
 "v": 4,
 "items": [
 {
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-18T21:28:39Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Gabriel Attal admet qu'\"avoir été aux responsabilités\" rend \"difficile d'incarner un changement crédible\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-admet-qu-avoir-ete-aux-responsabilites-rend-difficile-d-incarner-un-changement-credible_AV-202612180869.html",
+"d": "2026-12-18T21:28:39Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
+"d": "2026-12-18T21:20:32Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-fait-d-avoir-ete-aux-responsabilites-ces-dernieres-annees-rend-difficile-a-premiere-vue-d-incarner-un-changement-credible-reconnait-gabriel-attal-candidat-renaissance-a-l-election-presidentielle_VN-202612180863.html",
+"d": "2026-12-18T21:15:11Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
@@ -21,10 +55,10 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale",
+"t": "Présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale, retrouvez l’actualité politique du vendredi 18 décembre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
-"d": "2026-12-18T20:26:41Z",
+"d": "2026-12-18T20:26:39Z",
 "qui": []
 },
 {
@@ -801,15 +835,6 @@
 "d": "2026-12-18T05:55:29Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"attal"
 ]
 },
 {
@@ -1750,39 +1775,12 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
-"d": "2026-12-16T21:03:04Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Programme de David Lisnard: François Hollande reconnaît qu'il y a \"une cohérence\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-francois-hollande-reconnait-qu-il-y-a-une-coherence_VN-202612160855.html",
-"d": "2026-12-16T21:01:22Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html",
-"d": "2026-12-16T20:58:42Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 7,
-"Libération": 26,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 8,
@@ -1793,5 +1791,5 @@
 "LCP": 36,
 "RFI": 6
 },
-"maj": "2026-12-18T21:12:29Z"
+"maj": "2026-12-18T21:30:33Z"
 }
