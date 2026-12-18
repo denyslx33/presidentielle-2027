@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Le dessin de Chaunu : François Bayrou à nouveau relaxé en appel, le pourvoi de Marine Le Pen examiné en mars",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-francois-bayrou-a-nouveau-relaxe-en-appel-le-pourvoi-de-marine-le-pen-examine-en-mars-7baea8c6-fa64-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-18T04:45:07Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d’euros venir à bout de la crise de l’eau en Guadeloupe.",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1773,16 +1782,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: l'avocat et essayiste Richard Malka assume qu'il \"voterait blanc\" en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-l-avocat-et-essayiste-richard-malka-assume-qu-il-voterait-blanc-en-cas-de-second-tour-entre-jean-luc-melenchon-et-marine-le-pen_VN-202612160287.html",
-"d": "2026-12-16T08:21:28Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1792,12 +1791,12 @@
 "Le Figaro": 9,
 "Le Parisien": 44,
 "20 Minutes": 7,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T03:15:35Z"
+"maj": "2026-12-18T04:45:34Z"
 }
