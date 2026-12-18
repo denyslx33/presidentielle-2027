@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T19:09:23Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027: \"Je resterai fidèle\" à Édouard Philippe, confie Jean-Pierre Raffarin, ancien Premier ministre",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/horizons/video-presidentielle-2027-je-resterai-fidele-a-edouard-philippe-confie-jean-pierre-raffarin-ancien-premier-ministre_VN-202612180793.html",
@@ -67,16 +77,6 @@
 "u": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218",
 "d": "2026-12-18T17:45:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T17:30:28Z",
-"qui": [
-"attal",
-"glucksmann"
-]
 },
 {
 "t": "Le Premier ministre Sébastien Lecornu annonce qu'il saisira lui-même le Conseil constitutionnel sur son budget pour 2027",
@@ -1786,11 +1786,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T19:00:33Z"
+"maj": "2026-12-18T19:09:38Z"
 }
