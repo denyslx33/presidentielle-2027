@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "EN IMAGES – Sarkozy, Hollande, Montebourg, Macron, Glucksmann… Dix-huit ans de visites politiques chez ArcelorMittal",
+"s": "Libération",
+"u": "https://www.liberation.fr/culture/photographie/en-images-sarkozy-hollande-montebourg-macron-glucksmann-dix-huit-ans-de-visites-politiques-chez-arcelormittal-20261218_H6H7PFQ76FHYJIBJVDE6CBGONM/",
+"d": "2026-12-18T05:00:01Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : quelles sont les règles de l’Arcom pour le temps de parole des candidats dans les médias et sur les plateformes ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/checknews/presidentielle-2027-quelles-sont-les-regles-de-larcom-pour-le-temps-de-parole-des-candidats-dans-les-medias-et-sur-les-plateformes-20261218_34RJCUTGIJF3FLSQSNWQPCE4XI/",
+"d": "2026-12-18T05:00:01Z",
+"qui": []
+},
+{
 "t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
@@ -107,7 +123,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
+"t": "Présidentielle 2027 : retrouvez l’actualité politique du 13 au 17 décembre",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
 "d": "2026-12-17T19:42:01Z",
@@ -1768,28 +1784,12 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
-"d": "2026-12-16T09:02:28Z",
-"qui": []
-},
-{
-"t": "\"R-haine ni ici ni ailleurs\": Marine Le Pen chahutée à La Réunion pendant un hommage à l'abolition de l'esclavage",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/r-haine-ni-ici-ni-ailleurs-marine-le-pen-chahutee-a-la-reunion-pendant-un-hommage-a-l-abolition-de-l-esclavage_AD-202612160318.html",
-"d": "2026-12-16T08:58:59Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 6,
-"Libération": 25,
+"Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 44,
 "20 Minutes": 7,
@@ -1800,5 +1800,5 @@
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T05:00:41Z"
+"maj": "2026-12-18T05:15:34Z"
 }
