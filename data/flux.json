@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T09:15:34Z",
+"d": "2026-12-18T09:29:40Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,10 +15,26 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T09:15:34Z",
+"d": "2026-12-18T09:29:40Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : « Quand est-ce qu’on vote ? On ne sait pas », alerte Jean-Luc Mélenchon en Guadeloupe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quand-est-ce-quon-vote-on-ne-sait-pas-alerte-jean-luc-melenchon-en-guadeloupe-18-12-2026-VZLIWVZZCNGBHHDJQY566IL7FY.php",
+"d": "2026-12-18T09:29:40Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T09:27:23Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Cazeneuve se rallie à Glucksmann ; LFI présente son plan pour la Guadeloupe",
@@ -42,11 +58,12 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : « si Marine Le Pen prend le pouvoir, elle sera celle qui distribue les postes »",
+"t": "EN DIRECT, présidentielle 2027 : « Les plus de 65 ans rejettent l’offre partisane du RN, mais ils participent de la demande autoritaire qui porte le parti »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
-"d": "2026-12-18T09:08:20Z",
-"qui": [
+"d": "2026-12-18T09:08:19Z",
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -54,7 +71,7 @@
 "t": "Présidentielle 2027 : En Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html",
-"d": "2026-12-18T09:00:27Z",
+"d": "2026-12-18T09:00:07Z",
 "qui": [
 "melenchon"
 ]
@@ -79,13 +96,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T08:25:27Z",
-"qui": []
 },
 {
 "t": "Présidentielle : David Lisnard et la stratégie des petits riens",
@@ -1783,15 +1793,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-sil-sagit-de-sauver-la-france-16-12-2026-M3GNJNNS5VH7LCET2QKOKDZO54.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : la drag-queen Soa de Muse s’affiche dans un « look Mélenchon 2027 » lors d’un défilé Netflix",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-drag-queen-soa-de-muse-saffiche-dans-un-look-melenchon-2027-lors-dun-defile-netflix-16-12-2026-XHJAPNBOAJGW7PQMMCZX2VESZQ.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1800,7 +1801,7 @@
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 45,
-"20 Minutes": 6,
+"20 Minutes": 5,
 "Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 9,
@@ -1808,5 +1809,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T09:15:34Z"
+"maj": "2026-12-18T09:29:40Z"
 }
