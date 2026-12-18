@@ -95,13 +95,18 @@
 },
 "lisnard": {
 "d": "2026-12-18",
-"n": 1,
-"t": "2026-12-18T09:45+01:00",
+"n": 2,
+"t": "2026-12-18T12:45+01:00",
 "w": [
 [
 "petits",
 "riens",
 "strategie"
+],
+[
+"decheance",
+"epreuve",
+"nationalite"
 ]
 ]
 },
