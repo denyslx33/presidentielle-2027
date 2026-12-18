@@ -76,34 +76,19 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-17",
-"n": 3,
-"t": "2026-12-17T14:01+01:00",
+"d": "2026-12-18",
+"n": 1,
+"t": "2026-12-18T08:01+01:00",
 "w": [
 [
-"candidature",
-"direct",
-"incertitude",
-"jusqu",
-"moins",
-"planer"
-],
-[
-"election",
-"judiciaire",
-"pression",
-"quelques",
-"reste"
-],
-[
-"eloge",
-"emmanuel",
-"funebre",
-"ginette",
-"kolinka",
-"macron",
-"marie",
-"tacle"
+"appel",
+"bayrou",
+"chaunu",
+"dessin",
+"examine",
+"nouveau",
+"pourvoi",
+"relaxe"
 ]
 ]
 },
@@ -127,32 +112,11 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-17",
-"n": 3,
-"t": "2026-12-17T17:31+01:00",
+"d": "2026-12-18",
+"n": 1,
+"t": "2026-12-18T08:01+01:00",
 "w": [
-[
-"alliance",
-"assume",
-"campagne",
-"independantistes",
-"martinique"
-],
-[
-"antisemitisme",
-"attribue",
-"dupond",
-"exprime",
-"moretti"
-],
-[
-"anciens",
-"appellent",
-"apres",
-"direct",
-"insoumis",
-"voter"
-]
+[]
 ]
 },
 "zemmour": {
