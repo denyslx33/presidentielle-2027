@@ -2,20 +2,30 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration au dernier moment, voici la nouvelle règle",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-18T14:59:30Z",
-"qui": []
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T15:05:58Z",
+"qui": [
+"attal",
+"glucksmann"
+]
 },
 {
 "t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-"d": "2026-12-18T14:57:56Z",
+"d": "2026-12-18T15:02:05Z",
 "qui": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration au dernier moment, voici la nouvelle règle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-18T14:59:30Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen affirme que \"le projet de David Lisnard\" est \"éloigné\" de celui du RN",
@@ -25,15 +35,6 @@
 "qui": [
 "lepen",
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T14:49:05Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -67,6 +68,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-pour-l-instant-je-n-ai-aucune-raison-de-retirer-mon-pourvoi-en-cassation-declare-marine-le-pen-candidate-rn-a-la-presidentielle_VN-202612180546.html",
 "d": "2026-12-18T14:39:51Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T14:34:44Z",
 "qui": [
 "lepen"
 ]
@@ -133,16 +143,6 @@
 "u": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-18T13:32:53Z",
 "qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T13:01:19Z",
-"qui": [
-"attal",
 "glucksmann"
 ]
 },
@@ -1807,12 +1807,12 @@
 "Le Figaro": 9,
 "Le Parisien": 47,
 "20 Minutes": 8,
-"Ouest-France": 1,
-"BFMTV": 16,
+"Ouest-France": 0,
+"BFMTV": 14,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T15:00:37Z"
+"maj": "2026-12-18T15:15:45Z"
 }
