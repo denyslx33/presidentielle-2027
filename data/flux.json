@@ -123,15 +123,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T15:13:09Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration au dernier moment, voici la nouvelle règle",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -210,13 +201,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T14:11:12Z",
-"qui": []
-},
-{
 "t": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bernard-cazeneuve-s-affiche-aux-cotes-de-raphael-glucksmann-pour-2027_VN-202612180531.html",
@@ -263,15 +247,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-18T12:57:11Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -442,6 +417,15 @@
 "d": "2026-12-18T11:11:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T11:01:13Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -622,6 +606,24 @@
 "u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
 "d": "2026-12-18T07:43:53Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T07:19:37Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-18T06:06:47Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
@@ -1788,11 +1790,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T18:00:40Z"
+"maj": "2026-12-18T18:07:38Z"
 }
