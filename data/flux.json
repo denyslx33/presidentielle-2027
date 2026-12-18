@@ -2,6 +2,32 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+"d": "2026-12-18T20:26:41Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027: Gabriel Attal affirme que Vladimir Poutine \"veut la victoire de Marine Le Pen\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-affirme-que-vladimir-poutine-veut-la-victoire-de-marine-le-pen_AV-202612180842.html",
+"d": "2026-12-18T20:21:22Z",
+"qui": [
+"attal",
+"lepen"
+]
+},
+{
+"t": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T20:10:02Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Guerre en Ukraine: pour Gabriel Attal, candidat Renaissance à l’élection présidentielle, les récentes déclarations de Donald Trump \"servent le narratif russe\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-pour-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-les-recentes-declarations-de-donald-trump-servent-le-narratif-russe_VN-202612180834.html",
@@ -1753,38 +1779,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027: \"C'est aux Français de décider\", juge François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html",
-"d": "2026-12-16T20:55:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-"d": "2026-12-16T20:52:07Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: Marine Le Pen sera fixée sur son sort judiciaire avant l'élection présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-sort-judiciaire-avant-l-election",
-"d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 49,
@@ -1796,5 +1795,5 @@
 "LCP": 36,
 "RFI": 7
 },
-"maj": "2026-12-18T20:15:33Z"
+"maj": "2026-12-18T20:30:35Z"
 }
