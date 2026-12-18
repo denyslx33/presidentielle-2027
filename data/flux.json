@@ -5,17 +5,17 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T11:45:33Z",
+"d": "2026-12-18T12:00:00Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Je suis là pour vous aider », lance Bernard Cazeneuve à Raphaël Glucksmann",
+"t": "DIRECT. Présidentielle 2027 : « Votre soutien m’honore et nourrit l’espoir », lance Raphaël Glucksmann à Bernard Cazeneuve",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T11:45:33Z",
+"d": "2026-12-18T12:00:00Z",
 "qui": [
 "glucksmann"
 ]
@@ -24,7 +24,7 @@
 "t": "Présidentielle 2027 : « Quand est-ce qu’on vote ? On ne sait pas », alerte Jean-Luc Mélenchon en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quand-est-ce-quon-vote-on-ne-sait-pas-alerte-jean-luc-melenchon-en-guadeloupe-18-12-2026-VZLIWVZZCNGBHHDJQY566IL7FY.php",
-"d": "2026-12-18T11:45:33Z",
+"d": "2026-12-18T12:00:00Z",
 "qui": [
 "melenchon"
 ]
@@ -33,7 +33,7 @@
 "t": "« Pathétique », « honte de la République » : Lisnard, Retailleau, Ciotti… La demande de stage de Hamza « La Douane » à l’Élysée fait réagir",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php",
-"d": "2026-12-18T11:45:33Z",
+"d": "2026-12-18T12:00:00Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -43,7 +43,7 @@
 "t": "Présidentielle 2027 : sans changement démocratique « profond », le prochain candidat élu « n’y arrivera pas », met en garde Yaël Braun-Pivet",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-changement-democratique-profond-le-prochain-candidat-elu-ny-arrivera-pas-met-en-garde-yael-braun-pivet-18-12-2026-BTZR4NFFLRFLVGIPSV4JS4BAZI.php",
-"d": "2026-12-18T11:45:33Z",
+"d": "2026-12-18T12:00:00Z",
 "qui": []
 },
 {
@@ -62,6 +62,18 @@
 "d": "2026-12-18T11:43:27Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
+"d": "2026-12-18T11:40:10Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -197,11 +209,12 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | « Les discours des ministres d’Emmanuel Macron, comme les lois proposées, ont fortement contribué au sentiment, dans l’électorat macroniste, que les analyses et propositions de Marine Le Pen étaient fondées » : notre journaliste Clément Guillou répond à vos questions sur l’image du parti",
+"t": "EN DIRECT, présidentielle 2027 | « Il y a un doute, qui est nouveau à droite, sur la capacité à “faire mieux” que le gouvernement actuel » : notre journaliste Clément Guillou répond à vos questions sur l’image du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
 "d": "2026-12-18T09:08:19Z",
-"qui": [
+"qui": [],
+"camp": [
 "lepen"
 ]
 },
@@ -1787,15 +1800,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen menacée par l’inéligibilité : la Cour de cassation se penche sur le recours de la candidate",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-par-lineligibilite-la-cour-de-cassation-se-penche-sur-le-recours-de-la-candidate-20261215_QPQRI7NYMVD6DK2TPAWH5R6K5Y/",
-"d": "2026-12-16T14:19:44Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1812,5 +1816,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T11:45:33Z"
+"maj": "2026-12-18T12:00:34Z"
 }
