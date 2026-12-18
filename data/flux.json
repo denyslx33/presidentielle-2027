@@ -5,19 +5,49 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T07:45:36Z",
+"d": "2026-12-18T08:00:21Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Clément Beaune appelle le bloc central à désigner un seul candidat, «de Raphaël Glucksmann à Xavier Bertrand»",
+"t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T07:45:36Z",
+"d": "2026-12-18T08:00:21Z",
 "qui": [
-"glucksmann"
+"lepen"
+]
+},
+{
+"t": "Jean-Marie Le Pen: \"Je pense qu'il faut être juste\", estime Marion Maréchal, présidente du parti Identité-Libertés, qui évoque un \"homme généreux\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-jean-marie-le-pen-je-pense-qu-il-faut-etre-juste-estime-marion-marechal-presidente-du-parti-identite-libertes-qui-evoque-un-homme-genereux_VN-202612180270.html",
+"d": "2026-12-18T07:57:28Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Ginette Kolinka: Marion Maréchal juge \"indécent de transformer un hommage national en meeting politique\" après les propos d'Emmanuel Macron en référence à Jean-Marie Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/ginette-kolinka-marion-marechal-juge-indecent-de-transformer-un-hommage-national-en-meeting-politique-apres-les-propos-d-emmanuel-macron-en-reference-a-jean-marie-le-pen_AV-202612180265.html",
+"d": "2026-12-18T07:55:53Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marion Maréchal, présidente du parti Identité-Libertés confirme que le RN pourrait gouverner avec David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-marion-marechal-presidente-du-parti-identite-libertes-confirme-que-le-rn-pourrait-gouverner-avec-david-lisnard_VN-202612180258.html",
+"d": "2026-12-18T07:48:54Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -26,6 +56,15 @@
 "u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
 "d": "2026-12-18T07:43:53Z",
 "qui": []
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T07:19:37Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -89,15 +128,6 @@
 "d": "2026-12-18T05:55:29Z",
 "qui": [
 "zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1756,34 +1786,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Cette phrase qui vaut à David Lisnard le grand prix de l’humour politique",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270430-20261216-presidentielle-2027-phrase-vaut-david-lisnard-grand-prix-humour-politique?at_medium=display&at_campaign=149",
-"d": "2026-12-16T11:47:24Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T11:40:42Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html",
-"d": "2026-12-16T11:23:20Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1794,11 +1796,11 @@
 "Le Parisien": 46,
 "20 Minutes": 6,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 13,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T07:45:36Z"
+"maj": "2026-12-18T08:00:21Z"
 }
