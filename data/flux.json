@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/",
+"d": "2026-12-18T15:42:48Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -1788,21 +1797,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Pour Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle, Emmanuel Macron \"n'a apporté aucune attention à nos Outre-Mer\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-emmanuel-macron-n-a-apporte-aucune-attention-a-nos-outre-mer_VN-202612160760.html",
-"d": "2026-12-16T18:44:53Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 9,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 8,
@@ -1813,5 +1813,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T15:39:30Z"
+"maj": "2026-12-18T15:45:32Z"
 }
