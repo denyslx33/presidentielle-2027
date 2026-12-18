@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T17:30:28Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
+"t": "Le Premier ministre Sébastien Lecornu annonce qu'il saisira lui-même le Conseil constitutionnel sur son budget pour 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-le-premier-ministre-sebastien-lecornu-annonce-qu-il-saisira-lui-meme-le-conseil-constitutionnel-sur-son-budget-pour-2027_VN-202612180689.html",
+"d": "2026-12-18T17:20:23Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Budget 2027 : Lecornu annonce qu’il saisira le Conseil constitutionnel",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
@@ -17,16 +34,6 @@
 "attal",
 "glucksmann",
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T17:00:33Z",
-"qui": [
-"attal",
-"glucksmann"
 ]
 },
 {
@@ -378,6 +385,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : avec plus de 37,7 millions de vues sur X, comment ce post sur Jean-Luc Mélenchon est devenu viral",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-plus-de-377-millions-de-vues-sur-x-comment-ce-post-sur-jean-luc-melenchon-est-devenu-viral-18-12-2026-JU6KHINUYJEIVKBYSNFKKTCREQ.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -725,6 +741,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Sébastien Lecornu parvient à clore la séquence budgétaire grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1760,34 +1786,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen \"souhaite\" que Jordan Bardella soit Premier ministre pendant cinq ans en cas de victoire à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-que-jordan-bardella-soit-premier-ministre-pendant-cinq-ans-en-cas-de-victoire-a-l-election-presidentielle_VN-202612160792.html",
-"d": "2026-12-16T19:17:14Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Bien sûr\": Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html",
-"d": "2026-12-16T19:15:51Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Le grand ennemi de David Lisnard, c'est le Rassemblement national\", estime Marine Le Pen candidate RN à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-grand-ennemi-de-david-lisnard-c-est-le-rassemblement-national-estime-marine-le-pen-candidate-rn-a-l-election-presidentielle_VN-202612160786.html",
-"d": "2026-12-16T19:10:51Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1799,10 +1797,10 @@
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T17:15:35Z"
+"maj": "2026-12-18T17:30:34Z"
 }
