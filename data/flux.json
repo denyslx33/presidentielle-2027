@@ -2,6 +2,116 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
+"d": "2026-12-18T05:57:49Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"zemmour"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Nathalie Arthaud",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"arthaud"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : avec une crédibilité en baisse, l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html",
+"d": "2026-12-18T05:55:05Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "EN IMAGES – Sarkozy, Hollande, Montebourg, Macron, Glucksmann… Dix-huit ans de visites politiques chez ArcelorMittal",
 "s": "Libération",
 "u": "https://www.liberation.fr/culture/photographie/en-images-sarkozy-hollande-montebourg-macron-glucksmann-dix-huit-ans-de-visites-politiques-chez-arcelormittal-20261218_H6H7PFQ76FHYJIBJVDE6CBGONM/",
@@ -21,7 +131,7 @@
 "t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
-"d": "2026-12-18T04:51:20Z",
+"d": "2026-12-18T04:51:18Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -691,60 +801,6 @@
 "u": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
 "d": "2026-12-17T06:41:26Z",
 "qui": []
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"zemmour"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-17T06:04:21Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "\"Peser d'une manière qui n'est pas juste sur le vote\": Jean-Luc Mélenchon \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
@@ -1730,75 +1786,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/",
-"d": "2026-12-16T10:17:10Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "\"Je me battrai toujours face au RN\": Rania Kissi, porte-parole de Marine Tondelier, assure qu'elle voterait pour David Lisnard face à Marine Le Pen lors d'un éventuel second tour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-je-me-battrai-toujours-face-au-rn-rania-kissi-porte-parole-de-marine-tondelier-assure-qu-elle-voterait-pour-david-lisnard-face-a-marine-le-pen-lors-d-un-eventuel-second-tour_VN-202612160359.html",
-"d": "2026-12-16T10:08:53Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html",
-"d": "2026-12-16T10:00:10Z",
-"qui": []
-},
-{
-"t": "Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T09:49:55Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Clémentine Autain lâchée par les Ecologistes après l’accord avec LFI",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi?at_medium=display&at_campaign=149",
-"d": "2026-12-16T09:36:38Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 6,
 "Libération": 27,
 "Le Figaro": 9,
-"Le Parisien": 44,
+"Le Parisien": 45,
 "20 Minutes": 7,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T05:30:33Z"
+"maj": "2026-12-18T05:57:49Z"
 }
