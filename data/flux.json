@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Hommage à Ginette Kolinka: \"Un hommage national est un hommage qui doit rassembler\", estime Charles Alloncle, porte-parole de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-hommage-a-ginette-kolinka-un-hommage-national-est-un-hommage-qui-doit-rassembler-estime-charles-alloncle-porte-parole-de-marine-le-pen_VN-202612180817.html",
+"d": "2026-12-18T19:19:15Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Budget 2027: \"On a obtenu un certain nombre de victoires\", estime Charles Alloncle, porte-parole de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-budget-2027-on-a-obtenu-un-certain-nombre-de-victoires-estime-charles-alloncle-porte-parole-de-marine-le-pen_VN-202612180814.html",
+"d": "2026-12-18T19:16:18Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
@@ -185,7 +203,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Sébastien Lecornu saisira le Conseil constitutionnel « sur un certain nombre » de mesures du PLFSS",
+"t": "EN DIRECT, présidentielle 2027 | les discussions budgétaires sont closes ; les députés votent sur les motions de censure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
 "d": "2026-12-18T14:47:53Z",
@@ -1758,37 +1776,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Pour l'ancien président de la République, François Hollande, \"si Marine Le Pen arrivait aux responsabilités, la Russie aurait moins d'obstacles sur sa route\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-l-ancien-president-de-la-republique-francois-hollande-si-marine-le-pen-arrivait-aux-responsabilites-la-russie-aurait-moins-d-obstacles-sur-sa-route_VN-202612160827.html",
-"d": "2026-12-16T20:07:44Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés à domicile",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-a-domicile-20261216_TYHNLPYUJZFGLALFJHZ7M5NE2U/",
-"d": "2026-12-16T20:01:20Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 6,
-"Libération": 28,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 18,
 "France 24": 7,
 "La Croix": 29,
 "LCP": 36,
-"RFI": 9
+"RFI": 8
 },
-"maj": "2026-12-18T19:15:52Z"
+"maj": "2026-12-18T19:30:34Z"
 }
