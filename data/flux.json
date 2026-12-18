@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
+"d": "2026-12-18T13:46:05Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
@@ -9,13 +21,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T13:33:51Z",
-"qui": []
 },
 {
 "t": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
@@ -49,7 +54,7 @@
 "t": "« Le Rassemblement national a du mal à conserver son assise » : comment évolue l’image du parti à l’approche de la présidentielle ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/videos/video/2026/12/18/le-rassemblement-national-a-du-mal-a-conserver-son-assise-comment-evolue-l-image-du-parti-a-l-approche-de-la-presidentielle_6822827_1669088.html",
-"d": "2026-12-18T13:00:07Z",
+"d": "2026-12-18T13:00:05Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -84,18 +89,6 @@
 ]
 },
 {
-"t": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
-"d": "2026-12-18T12:52:32Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
 "s": "Libération",
 "u": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/",
@@ -112,7 +105,14 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer Lisnard",
+"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T12:33:23Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
 "d": "2026-12-18T12:32:22Z",
@@ -1810,7 +1810,7 @@
 "franceinfo": 9,
 "Libération": 27,
 "Le Figaro": 9,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 11,
@@ -1819,5 +1819,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T13:45:34Z"
+"maj": "2026-12-18T14:00:36Z"
 }
