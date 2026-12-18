@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle: \"Je propose un doublement du budget du ministère de la Justice\", déclare Nicolas Dupont-Aignan, candidat \"Debout la France\" à l'élection présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html",
+"d": "2026-12-18T22:31:19Z",
+"qui": [
+"dupont-aignan"
+]
+},
+{
 "t": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1766,13 +1775,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-"d": "2026-12-16T21:30:24Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1789,5 +1791,5 @@
 "LCP": 36,
 "RFI": 6
 },
-"maj": "2026-12-18T22:30:34Z"
+"maj": "2026-12-18T22:34:53Z"
 }
