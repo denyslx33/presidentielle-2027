@@ -5,26 +5,26 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T10:45:46Z",
+"d": "2026-12-18T10:59:50Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
+"t": "DIRECT. Présidentielle 2027 : « Je suis là pour vous aider », lance Bernard Cazeneuve à Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T10:45:46Z",
+"d": "2026-12-18T10:59:50Z",
 "qui": [
-"lepen"
+"glucksmann"
 ]
 },
 {
 "t": "Présidentielle 2027 : « Quand est-ce qu’on vote ? On ne sait pas », alerte Jean-Luc Mélenchon en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quand-est-ce-quon-vote-on-ne-sait-pas-alerte-jean-luc-melenchon-en-guadeloupe-18-12-2026-VZLIWVZZCNGBHHDJQY566IL7FY.php",
-"d": "2026-12-18T10:45:46Z",
+"d": "2026-12-18T10:59:50Z",
 "qui": [
 "melenchon"
 ]
@@ -33,9 +33,35 @@
 "t": "« Pathétique », « honte de la République » : Lisnard, Retailleau, Ciotti… La demande de stage de Hamza « La Douane » à l’Élysée fait réagir",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php",
-"d": "2026-12-18T10:45:46Z",
+"d": "2026-12-18T10:59:50Z",
 "qui": [
 "lisnard",
+"retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : sans changement démocratique « profond », le prochain candidat élu « n’y arrivera pas », met en garde Yaël Braun-Pivet",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-changement-democratique-profond-le-prochain-candidat-elu-ny-arrivera-pas-met-en-garde-yael-braun-pivet-18-12-2026-BTZR4NFFLRFLVGIPSV4JS4BAZI.php",
+"d": "2026-12-18T10:59:50Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T10:46:52Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle : Retailleau désormais prêt à renoncer à sa candidature",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/",
+"d": "2026-12-18T10:45:30Z",
+"qui": [
 "retailleau"
 ]
 },
@@ -58,23 +84,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T10:36:07Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T10:33:25Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -105,6 +114,13 @@
 "lepen",
 "melenchon"
 ]
+},
+{
+"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T09:27:23Z",
+"qui": []
 },
 {
 "t": "Présidentielle : Renaud Muselier quitte Renaissance et lâche Attal",
@@ -1783,22 +1799,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html",
-"d": "2026-12-16T12:09:57Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen entame la dernière ligne droite de son marathon judiciaire avant le scrutin",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-entame-la-derniere-ligne-droite-de-son-marathon-judiciaire-avant-le-scrutin-16-12-2026-HC5HCO22GZEO5NIEIB73EUMKBU.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1806,14 +1806,14 @@
 "franceinfo": 8,
 "Libération": 25,
 "Le Figaro": 9,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 5,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T10:45:46Z"
+"maj": "2026-12-18T10:59:50Z"
 }
