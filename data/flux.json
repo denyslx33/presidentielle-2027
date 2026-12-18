@@ -563,6 +563,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : en Alsace, Marine Le Pen termine l’année sur une carte postale de Noël",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": []
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -919,6 +926,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1760,24 +1777,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Pour François Hollande, ancien président de la République, David Lisnard est \"un candidat de la droite libérale et autoritaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-francois-hollande-ancien-president-de-la-republique-david-lisnard-est-un-candidat-de-la-droite-liberale-et-autoritaire_VN-202612160853.html",
-"d": "2026-12-16T20:58:03Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
-"d": "2026-12-16T20:50:31Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1788,11 +1787,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"BFMTV": 17,
+"France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 6
 },
-"maj": "2026-12-18T21:00:32Z"
+"maj": "2026-12-18T21:12:29Z"
 }
