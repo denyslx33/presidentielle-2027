@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T08:50:33Z",
+"d": "2026-12-18T09:00:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,7 +15,16 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T08:50:33Z",
+"d": "2026-12-18T09:00:34Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Audience de Le Pen devant la Cour de cassation : \"C'est une ingérence sur la vie démocratique\", dénonce le député RN Thomas Ménagé",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T08:52:36Z",
 "qui": [
 "lepen"
 ]
@@ -1782,18 +1791,11 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : les bulletins de vote ne seront plus envoyés au domicile des électeurs",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-au-domicile-des-electeurs-16-12-2026-BEBMR2EFCVA6FGH2QCCB7DYTBM.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 45,
@@ -1805,5 +1807,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T08:50:33Z"
+"maj": "2026-12-18T09:00:34Z"
 }
