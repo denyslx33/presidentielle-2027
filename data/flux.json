@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T08:15:34Z",
+"d": "2026-12-18T08:30:44Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,18 +15,24 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T08:15:34Z",
+"d": "2026-12-18T08:30:44Z",
 "qui": [
 "lepen"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Marion Maréchal estime qu'il y a \"beaucoup de points communs\" avec David Lisnard et l'appelle à rejoindre Marine Le Pen",
+"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T08:11:47Z",
+"d": "2026-12-18T08:25:27Z",
+"qui": []
+},
+{
+"t": "Présidentielle : David Lisnard et la stratégie des petits riens",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-david-lisnard-et-la-strategie-des-petits-riens-20261218_UZFLG6MR7RDY5AAASI26JZTZ6A/",
+"d": "2026-12-18T08:21:53Z",
 "qui": [
-"lepen",
 "lisnard"
 ]
 },
@@ -1780,13 +1786,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen critique une surtaxe « idéologique » sur le rhum produit à la Réunion",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-critique-une-surtaxe-ideologique-sur-le-rhum-produit-a-la-reunion-16-12-2026-MPMFQVMBFVECFDJQVYSRLVP5NA.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1803,5 +1802,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T08:15:34Z"
+"maj": "2026-12-18T08:30:44Z"
 }
