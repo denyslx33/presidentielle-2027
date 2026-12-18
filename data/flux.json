@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: \"Je resterai fidèle\" à Édouard Philippe, confie Jean-Pierre Raffarin, ancien Premier ministre",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/horizons/video-presidentielle-2027-je-resterai-fidele-a-edouard-philippe-confie-jean-pierre-raffarin-ancien-premier-ministre_VN-202612180793.html",
+"d": "2026-12-18T18:53:02Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "EN DIRECT – Budget 2027 : Lecornu annonce qu’il saisira le Conseil constitutionnel",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
@@ -1767,15 +1776,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen prête à faire campagne \"un boulet au pied\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-prete-a-faire-campagne-un-boulet-au-pied_8332560.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T19:58:38Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1786,11 +1786,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 16,
+"BFMTV": 17,
 "France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T18:45:35Z"
+"maj": "2026-12-18T19:00:33Z"
 }
