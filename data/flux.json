@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«On ne peut pas réduire l’autre à un animal» : une plainte pour injures racistes déposée contre une militante pro Le Pen à La Réunion",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/police-justice/on-ne-peut-pas-reduire-lautre-a-un-animal-une-plainte-pour-injures-racistes-deposee-contre-une-militante-pro-le-pen-a-la-reunion-20261218_E4OBU5EUWFBEDDZCNCPFNYNB2Q/",
+"d": "2026-12-18T18:04:32Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Budget 2027: à l'Assemblée, Éric Coquerel (LFI) dénonce \"l'arnaque du macronisme\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-budget-2027-a-l-assemblee-eric-coquerel-lfi-denonce-l-arnaque-du-macronisme_VN-202612180735.html",
@@ -117,6 +126,15 @@
 "t": "Marine Le Pen affirme qu’elle n’a “aucune raison pour l’instant d’envisager de retirer son pourvoi” en cassation",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
+"d": "2026-12-18T15:13:09Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-12-18T15:13:09Z",
 "qui": [
 "lepen"
@@ -247,6 +265,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-18T12:57:11Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -608,24 +635,6 @@
 "qui": []
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T07:19:37Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-18T06:06:47Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -776,16 +785,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Sébastien Lecornu parvient à clore la séquence budgétaire grâce à la non-censure du RN et sept 49.3",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-"d": "2026-12-17T23:27:46Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1785,16 +1784,16 @@
 "sources": {
 "Le Monde": 8,
 "franceinfo": 6,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
-"France 24": 7,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T18:07:38Z"
+"maj": "2026-12-18T18:15:34Z"
 }
