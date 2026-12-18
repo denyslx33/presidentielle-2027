@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « La vie politique française a toujours été rythmée par l’art du mot offensif »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-la-vie-politique-francaise-a-toujours-ete-rythmee-par-l-art-du-mot-offensif_6822860_823448.html",
+"d": "2026-12-18T16:30:20Z",
+"qui": []
+},
+{
 "t": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_medium=display&at_campaign=149",
@@ -95,7 +102,7 @@
 "t": "EN DIRECT, présidentielle 2027 | Objectif de déficit, motions de censure... : suivez les dernières heures avant l’adoption du budget 2027 à l’Assemblée nationale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
-"d": "2026-12-18T14:47:54Z",
+"d": "2026-12-18T14:47:53Z",
 "qui": []
 },
 {
@@ -1782,19 +1789,10 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
-"d": "2026-12-16T18:47:45Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 8,
 "Libération": 28,
 "Le Figaro": 9,
@@ -1807,5 +1805,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T16:30:29Z"
+"maj": "2026-12-18T16:45:34Z"
 }
