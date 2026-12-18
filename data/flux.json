@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « un large rassemblement »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html",
+"d": "2026-12-18T12:14:42Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
@@ -151,6 +160,15 @@
 "t": "Présidentielle: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael",
+"d": "2026-12-18T10:43:02Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
 "d": "2026-12-18T10:43:02Z",
 "qui": [
 "glucksmann"
@@ -1782,22 +1800,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle française 2027 : une élection sous influence ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
-"d": "2026-12-16T14:35:22Z",
-"qui": []
-},
-{
-"t": "Présidentielle: Marine Le Pen se dit prête à faire \"campagne avec un boulet au pied\" s'il \"s'agit de sauver\" la France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied-s-il-s-agit-de-sauver-la-france_VN-202612160531.html",
-"d": "2026-12-16T14:33:53Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1808,11 +1810,11 @@
 "Le Parisien": 46,
 "20 Minutes": 5,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T12:15:35Z"
+"maj": "2026-12-18T12:22:18Z"
 }
