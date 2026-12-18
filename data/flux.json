@@ -311,6 +311,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Marine Le Pen dit n’avoir « aucune raison » de retirer son pourvoi en cassation « pour l’instant »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-dit-navoir-aucune-raison-de-retirer-son-pourvoi-en-cassation-pour-linstant-18-12-2026-R7VMNGFRKZHXNCUGMTJLRV2NN4.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": []
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -1790,15 +1797,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: en déplacement en Guadeloupe, Jean-Luc Mélenchon assure qu'\"il est possible\" qu'il remporte l'élection",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-en-deplacement-en-guadeloupe-jean-luc-melenchon-assure-qu-il-est-possible-qu-il-remporte-l-election_VN-202612160759.html",
-"d": "2026-12-16T18:43:22Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1806,7 +1804,7 @@
 "franceinfo": 9,
 "Libération": 27,
 "Le Figaro": 9,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1815,5 +1813,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T15:30:38Z"
+"maj": "2026-12-18T15:39:30Z"
 }
