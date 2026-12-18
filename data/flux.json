@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
+"d": "2026-12-18T04:51:20Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T04:49:28Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Le dessin de Chaunu : François Bayrou à nouveau relaxé en appel, le pourvoi de Marine Le Pen examiné en mars",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-francois-bayrou-a-nouveau-relaxe-en-appel-le-pourvoi-de-marine-le-pen-examine-en-mars-7baea8c6-fa64-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1765,38 +1784,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Élection présidentielle 2027 : gauche ou droite, des candidats tous radicaux ?",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/election-presidentielle-2027-gauche-ou-droite-des-candidats-tous-radicaux-20261216",
-"d": "2026-12-16T08:34:42Z",
-"qui": []
-},
-{
-"t": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T08:29:36Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 2,
+"Le Monde": 3,
 "franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 9,
 "Le Parisien": 44,
 "20 Minutes": 7,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T04:45:34Z"
+"maj": "2026-12-18T05:00:41Z"
 }
