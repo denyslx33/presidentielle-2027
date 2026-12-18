@@ -5,10 +5,19 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T06:15:35Z",
+"d": "2026-12-18T06:30:47Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-18T06:06:47Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -29,15 +38,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-quelle-retraite-aura-droit-emmanuel-macron-a-sa-sortie-de-lelysee-a-49-ans-seulement-ouest-france-vous-repond-1e854070-e96f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-18T06:00:39Z",
 "qui": []
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "David Lisnard",
@@ -128,6 +128,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Mélenchon estime que la tenue de l’élection est menacée de « chaos »…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
+"d": "2026-12-18T05:41:45Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1778,15 +1787,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T10:42:23Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1796,12 +1796,12 @@
 "Le Figaro": 9,
 "Le Parisien": 45,
 "20 Minutes": 7,
-"Ouest-France": 1,
-"BFMTV": 10,
+"Ouest-France": 0,
+"BFMTV": 17,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T06:15:35Z"
+"maj": "2026-12-18T06:30:47Z"
 }
