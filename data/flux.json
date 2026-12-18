@@ -2,10 +2,61 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : il ne sera plus possible de faire une procuration au dernier moment, voici la nouvelle règle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-procuration-au-dernier-moment-voici-la-nouvelle-regle-e28ad5ce-faf0-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-18T14:59:30Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+"d": "2026-12-18T14:57:56Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Marine Le Pen affirme que \"le projet de David Lisnard\" est \"éloigné\" de celui du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-marine-le-pen-affirme-que-le-projet-de-david-lisnard-est-eloigne-de-celui-du-rn_VN-202612180557.html",
+"d": "2026-12-18T14:56:29Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T14:49:05Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Mobilisations du 19 décembre: Marine Le Pen, candidate RN à l'élection présidentielle, affirme que des \"débordements\" ont eu lieu \"à chaque manifestation\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-mobilisations-du-19-decembre-marine-le-pen-candidate-rn-a-l-election-presidentielle-affirme-que-des-debordements-ont-eu-lieu-a-chaque-manifestation_VN-202612180552.html",
+"d": "2026-12-18T14:48:39Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT, présidentielle 2027 | Objectif de déficit, motions de censure... : suivez les dernières heures avant l’adoption du budget 2027 à l’Assemblée nationale",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
+"d": "2026-12-18T14:47:54Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
-"d": "2026-12-18T14:42:51Z",
+"d": "2026-12-18T14:42:49Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -16,15 +67,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-pour-l-instant-je-n-ai-aucune-raison-de-retirer-mon-pourvoi-en-cassation-declare-marine-le-pen-candidate-rn-a-la-presidentielle_VN-202612180546.html",
 "d": "2026-12-18T14:39:51Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T14:34:44Z",
 "qui": [
 "lepen"
 ]
@@ -90,15 +132,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-18T13:32:53Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-"d": "2026-12-18T13:16:12Z",
 "qui": [
 "glucksmann"
 ]
@@ -1765,43 +1798,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "\"C'est du populisme, c'est du poujadisme\", estime Richard Ramos, député Modem du Loiret, à propos de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-du-populisme-c-est-du-poujadisme-estime-richard-ramos-depute-modem-du-loiret-a-propos-de-david-lisnard_VN-202612160740.html",
-"d": "2026-12-16T18:20:13Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présence du RN à l'hommage à Ginette Kolinka: Jean-Luc Mélenchon dénonce \"une forme de brutalité\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-denonce-une-forme-de-brutalite_VN-202612160723.html",
-"d": "2026-12-16T18:01:44Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
-"d": "2026-12-16T17:22:41Z",
-"qui": []
-},
-{
-"t": "A Toulouse, Teddy Riner réapparaît dans la campagne… au fin fond d’une cave",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/a-toulouse-teddy-riner-reapparait-dans-la-campagne-au-fin-fond-dune-cave-20261216_7E3DVSDUI5DBRAUFC6C4LOOVOA/",
-"d": "2026-12-16T17:18:58Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1812,11 +1808,11 @@
 "Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 14,
+"BFMTV": 16,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T14:45:44Z"
+"maj": "2026-12-18T15:00:37Z"
 }
