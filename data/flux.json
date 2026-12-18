@@ -2,11 +2,20 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T12:26:14Z",
+"t": "Présidentielle 2027 : Vous ne pourrez plus déposer votre demande de procuration au dernier moment",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment?at_medium=display&at_campaign=149",
+"d": "2026-12-18T12:42:36Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer Lisnard",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
+"d": "2026-12-18T12:32:22Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
@@ -72,15 +81,6 @@
 "qui": []
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-18T11:43:27Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
@@ -111,11 +111,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Le Pen candidate quoi que dise la justice",
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
 "d": "2026-12-18T11:05:18Z",
 "qui": [
+"attal",
 "glucksmann"
 ]
 },
@@ -253,6 +254,13 @@
 ]
 },
 {
+"t": "DIRECT. Dates de la présidentielle: \"la décision définitive sera normalement prise avant la fin de l'année\", selon le ministère de l'Intérieur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T08:25:27Z",
+"qui": []
+},
+{
 "t": "Présidentielle : David Lisnard et la stratégie des petits riens",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/presidentielle-david-lisnard-et-la-strategie-des-petits-riens-20261218_UZFLG6MR7RDY5AAASI26JZTZ6A/",
@@ -336,6 +344,15 @@
 "qui": []
 },
 {
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-18T05:55:29Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -409,12 +426,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Mélenchon estime que la tenue de l’élection est menacée de « chaos »…",
+"t": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
 "d": "2026-12-18T05:41:45Z",
 "qui": [
-"melenchon"
+"glucksmann"
 ]
 },
 {
@@ -1781,25 +1798,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
 "d": "2026-12-16T15:16:42Z",
 "qui": []
-},
-{
-"t": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
-"d": "2026-12-16T14:57:32Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027: Marine Le Pen se dit prête à \"faire campagne avec un boulet au pied\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-marine-le-pen-se-dit-prete-a-faire-campagne-avec-un-boulet-au-pied_VN-202612160548.html",
-"d": "2026-12-16T14:54:05Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1808,13 +1806,13 @@
 "Libération": 26,
 "Le Figaro": 9,
 "Le Parisien": 46,
-"20 Minutes": 5,
+"20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 14,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T12:30:35Z"
+"maj": "2026-12-18T12:45:33Z"
 }
