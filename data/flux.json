@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d’euros venir à bout de la crise de l’eau en Guadeloupe.",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-18T03:09:19Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1773,15 +1783,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Accusations d'antisémitisme visant Jean-Luc Mélenchon: \"Qui peut croire qu'il a appuyé sur un bouton par erreur?\", questionne l'avocat et et essayiste Richard Malka",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-accusations-d-antisemitisme-visant-jean-luc-melenchon-qui-peut-croire-qu-il-a-appuye-sur-un-bouton-par-erreur-questionne-l-avocat-et-et-essayiste-richard-malka_VN-202612160282.html",
-"d": "2026-12-16T08:20:02Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1791,12 +1792,12 @@
 "Le Figaro": 9,
 "Le Parisien": 44,
 "20 Minutes": 7,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T01:15:36Z"
+"maj": "2026-12-18T03:15:35Z"
 }
