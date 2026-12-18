@@ -5,11 +5,30 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T06:00:35Z",
+"d": "2026-12-18T06:15:35Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T06:03:04Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : à quelle retraite aura droit Emmanuel Macron, à sa sortie de l’Élysée, à 49 ans seulement ? Ouest-France vous répond",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-quelle-retraite-aura-droit-emmanuel-macron-a-sa-sortie-de-lelysee-a-49-ans-seulement-ouest-france-vous-repond-1e854070-e96f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-18T06:00:39Z",
+"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -105,7 +124,7 @@
 "t": "Présidentielle 2027 : avec une crédibilité en baisse, l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html",
-"d": "2026-12-18T05:55:05Z",
+"d": "2026-12-18T05:55:01Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1768,39 +1787,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Comment Raphaël Glucksmann prépare déjà sa rentrée",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/comment-raphael-glucksmann-prepare-deja-sa-rentree-20261216_C53MS7GT3VCPFB3BHYVD4ZUBAQ/",
-"d": "2026-12-16T10:42:02Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: Gérard Larcher confie qu'il \"n'avait pas vu venir\" la percée de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gerard-larcher-confie-qu-il-n-avait-pas-vu-venir-la-percee-de-david-lisnard_AN-202612160372.html",
-"d": "2026-12-16T10:25:14Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
 "franceinfo": 6,
-"Libération": 27,
+"Libération": 26,
 "Le Figaro": 9,
 "Le Parisien": 45,
 "20 Minutes": 7,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 10,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 10
 },
-"maj": "2026-12-18T06:00:35Z"
+"maj": "2026-12-18T06:15:35Z"
 }
