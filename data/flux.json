@@ -2,11 +2,48 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
+"d": "2026-12-18T14:42:51Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "\"Pour l'instant, je n'ai aucune raison de retirer mon pourvoi\" en cassation, déclare Marine Le Pen, candidate RN à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-pour-l-instant-je-n-ai-aucune-raison-de-retirer-mon-pourvoi-en-cassation-declare-marine-le-pen-candidate-rn-a-la-presidentielle_VN-202612180546.html",
+"d": "2026-12-18T14:39:51Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T14:34:44Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : cahier de Noël, 7 familles, jeu vidéo… Les idées des candidats pour s’inviter à la table des fêtes",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cahier-de-noel-7-familles-jeu-video-les-idees-des-candidats-pour-sinviter-dans-les-repas-des-fetes-ef1de63a-fac5-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-18T14:30:09Z",
 "qui": []
+},
+{
+"t": "\"Cette dynamique va se poursuivre et s'amplifier\": Raphaël Glucksmann croit au ralliement de François Hollande dans sa campagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-cette-dynamique-va-se-poursuivre-et-s-amplifier-raphael-glucksmann-croit-au-ralliement-de-francois-hollande-dans-sa-campagne_VN-202612180543.html",
+"d": "2026-12-18T14:27:58Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
@@ -17,13 +54,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T14:11:12Z",
-"qui": []
 },
 {
 "t": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
@@ -175,12 +205,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Votre soutien m’honore et nourrit l’espoir », lance Raphaël Glucksmann à Bernard Cazeneuve",
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen n’envisage pas « pour l’instant » de retirer son pourvoi en cassation",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": [
-"glucksmann"
+"lepen"
 ]
 },
 {
@@ -227,6 +257,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-decision-definitive-sur-les-dates-de-lelection-sera-prise-normalement-avant-la-fin-de-lannee-18-12-2026-T4WUSNMKIJGKZGIXZ4Y7ICASUY.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : gants de boxe, casquettes, chaussettes… Édouard Philippe lance sa boutique de produits dérivés",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gants-de-boxe-casquettes-chaussettes-edouard-philippe-lance-sa-boutique-de-produits-derives-18-12-2026-FMYFZB4I35DCROUSJVWSMAT3KY.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": [
+"philippe"
+]
 },
 {
 "t": "Raphaël Glucksmann",
@@ -1763,56 +1802,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
-"d": "2026-12-16T17:02:15Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Hommage national à Ginette Kolinka : le RN insiste pour y assister malgré le refus des proches",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-national-%C3%A0-ginette-kolinka-le-rn-insiste-pour-y-assister-malgr%C3%A9-les-refus-des-proches",
-"d": "2026-12-16T16:56:47Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "REPORTAGE. Présidentielle 2027 : à La Réunion, le déplacement très encadré de Marine Le Pen malgré tout ponctué de manifestations",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-a-la-reunion-le-deplacement-tres-encadre-de-marine-le-pen-malgre-tout-ponctue-de-manifestations-f4fe0432-f96b-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T16:55:27Z",
-"qui": []
-},
-{
-"t": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
-"d": "2026-12-16T16:53:02Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 9,
 "Libération": 27,
 "Le Figaro": 9,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 1,
-"BFMTV": 12,
+"BFMTV": 14,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T14:30:36Z"
+"maj": "2026-12-18T14:45:44Z"
 }
