@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -869,6 +869,20 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67"
   },
   {
+   "date": "2026-12-18",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Bruno Retailleau présente son projet à Nîmes",
+   "lieu": "Nîmes (Gard)",
+   "chaine": null,
+   "qui": [
+    "retailleau"
+   ],
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-a-nimes-bruno-retailleau-presente-son-projet-en-petit-comite-mais-veut-encore-y-croire_6822874_823448.html",
+   "commune": "Nîmes",
+   "dep": "30"
+  },
+  {
    "date": "2026-12-20",
    "heure": "18h",
    "type": "emission",
@@ -907,6 +921,20 @@
    "url": "https://www.info-chalon.com/articles/2026/12/02/116127/presidentielles-une-reunion-de-soutien-a-david-lisnard-le-21-decembre-au-creusot/",
    "commune": "Le Creusot",
    "dep": "71"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": "16h",
+   "type": "emission",
+   "titre": "Conversation française : Fabien Roussel et Jean-Christophe Rufin",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "roussel"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   },
   {
    "date": "2027-01-04",
@@ -1110,20 +1138,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-22",
-   "heure": "16h",
-   "type": "emission",
-   "titre": "Conversation française : Fabien Roussel et Jean-Christophe Rufin",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "roussel"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
