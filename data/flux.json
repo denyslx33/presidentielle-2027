@@ -2,19 +2,35 @@
 "v": 4,
 "items": [
 {
-"t": "EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-"d": "2026-12-18T13:16:12Z",
+"t": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
+"d": "2026-12-18T13:36:22Z",
 "qui": [
 "glucksmann"
 ]
 },
 {
+"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T13:33:51Z",
+"qui": []
+},
+{
 "t": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T13:09:28Z",
+"d": "2026-12-18T13:32:53Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+"d": "2026-12-18T13:16:12Z",
 "qui": [
 "glucksmann"
 ]
@@ -37,6 +53,24 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T12:57:11Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-18T12:57:11Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -162,10 +196,17 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
+"t": "Présidentielle 2027 : « La décision définitive » sur les dates de l’élection sera prise « normalement avant la fin de l’année »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-decision-definitive-sur-les-dates-de-lelection-sera-prise-normalement-avant-la-fin-de-lannee-18-12-2026-T4WUSNMKIJGKZGIXZ4Y7ICASUY.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": []
+},
+{
+"t": "Raphaël Glucksmann",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T11:30:05Z",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-18T11:43:27Z",
 "qui": [
 "glucksmann"
 ]
@@ -359,24 +400,6 @@
 "qui": []
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T07:19:37Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-18T06:06:47Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -394,15 +417,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-quelle-retraite-aura-droit-emmanuel-macron-a-sa-sortie-de-lelysee-a-49-ans-seulement-ouest-france-vous-repond-1e854070-e96f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-18T06:00:39Z",
 "qui": []
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"glucksmann"
-]
 },
 {
 "t": "David Lisnard",
@@ -1789,22 +1803,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présence du RN à l'hommage national à Ginette Kolinka: \"L’esprit de décence\", Emmanuel Macron “devrait se l’appliquer”, lui répond Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-l-esprit-de-decence-emmanuel-macron-devrait-se-l-appliquer-lui-repond-marine-le-pen_VN-202612160630.html",
-"d": "2026-12-16T16:24:40Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Pas d’embellie en vue pour l’économie française en 2027, sur fond d’élection présidentielle et de baisse du pouvoir d’achat",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
-"d": "2026-12-16T16:00:07Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1815,11 +1813,11 @@
 "Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T13:30:23Z"
+"maj": "2026-12-18T13:45:34Z"
 }
