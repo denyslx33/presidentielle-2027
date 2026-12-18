@@ -2,11 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann… Le résumé de ce vendredi 18 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T20:31:23Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "EN DIRECT, présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
 "d": "2026-12-18T20:26:41Z",
 "qui": []
+},
+{
+"t": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
+"d": "2026-12-18T20:26:36Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Présidentielle 2027: Gabriel Attal affirme que Vladimir Poutine \"veut la victoire de Marine Le Pen\"",
@@ -97,16 +116,6 @@
 "d": "2026-12-18T19:16:18Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T19:09:23Z",
-"qui": [
-"attal",
-"glucksmann"
 ]
 },
 {
@@ -913,7 +922,7 @@
 ]
 },
 {
-"t": "Sébastien Lecornu parvient à clore la séquence budgétaire grâce à la non-censure du RN et sept 49.3",
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
 "d": "2026-12-17T23:27:46Z",
@@ -1770,15 +1779,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T20:56:23Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1786,14 +1786,14 @@
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
-"RFI": 7
+"RFI": 6
 },
-"maj": "2026-12-18T20:30:35Z"
+"maj": "2026-12-18T20:36:29Z"
 }
