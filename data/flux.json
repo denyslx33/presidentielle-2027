@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen souhaite \"défendre et faire vivre\" la \"tradition\" des banquets en France",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-defendre-et-faire-vivre-la-tradition-des-banquets-en-france_VN-202612180823.html",
+"d": "2026-12-18T19:38:20Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Menace de bracelet électronique en cas de condamnation de Marine Le Pen: \"Je ne la vois pas être empêchée de participer à certains événements\", estime Charles Alloncle, porte-parole de la candidate",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/front-national/video-menace-de-bracelet-electronique-en-cas-de-condamnation-de-marine-le-pen-je-ne-la-vois-pas-etre-empechee-de-participer-a-certains-evenements-estime-charles-alloncle-porte-parole-de-la-candidate_VN-202612180822.html",
+"d": "2026-12-18T19:29:54Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Hommage à Ginette Kolinka: \"Un hommage national est un hommage qui doit rassembler\", estime Charles Alloncle, porte-parole de Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/front-national/video-hommage-a-ginette-kolinka-un-hommage-national-est-un-hommage-qui-doit-rassembler-estime-charles-alloncle-porte-parole-de-marine-le-pen_VN-202612180817.html",
@@ -462,6 +480,15 @@
 "d": "2026-12-18T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : jeux, bingo, mots croisés… Pour les fêtes, Raphaël Glucksmann lance un « cahier de Noël »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jeux-bingo-mots-croises-pour-les-fetes-raphael-glucksmann-lance-un-cahier-de-noel-18-12-2026-D7654NKJV5BHLMJ4SYERWY4PJU.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1751,46 +1778,21 @@
 "u": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-tour-du-scrutin-22b39172-f943-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-16T20:38:22Z",
 "qui": []
-},
-{
-"t": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
-"d": "2026-12-16T20:34:42Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Le Pen promet d’être candidate jusqu’au bout… Le résumé de ce mercredi 16 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-"d": "2026-12-16T20:21:34Z",
-"qui": []
-},
-{
-"t": "La Réunion: Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html",
-"d": "2026-12-16T20:09:11Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 6,
-"Libération": 27,
+"Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 20,
 "France 24": 7,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 8
 },
-"maj": "2026-12-18T19:30:34Z"
+"maj": "2026-12-18T19:45:37Z"
 }
