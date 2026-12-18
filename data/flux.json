@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T08:00:21Z",
+"d": "2026-12-18T08:15:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,9 +15,19 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T08:00:21Z",
+"d": "2026-12-18T08:15:34Z",
 "qui": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027: Marion Maréchal estime qu'il y a \"beaucoup de points communs\" avec David Lisnard et l'appelle à rejoindre Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T08:11:47Z",
+"qui": [
+"lepen",
+"lisnard"
 ]
 },
 {
@@ -654,7 +664,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation sur Marine Le Pen",
+"t": "Présidentielle 2027 : Jean-Luc Mélenchon se dit « très surpris » par la décision de la Cour de cassation sur Marine Le Pen",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-la-decision-de-la-cour-de-cassation-sur-marine-le-pen-17-12-2026-7MSROVV3PBEVHDBSOCL6KQ2DTY.php",
 "d": "2026-12-17T12:00:00Z",
@@ -1777,15 +1787,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-critique-une-surtaxe-ideologique-sur-le-rhum-produit-a-la-reunion-16-12-2026-MPMFQVMBFVECFDJQVYSRLVP5NA.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": []
-},
-{
-"t": "« Ne perdez plus de temps à essayer de me convaincre ; je vais voter pour moi » : David Lisnard remporte le Grand prix de l’humour politique",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-16T11:49:24Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1793,14 +1794,14 @@
 "franceinfo": 6,
 "Libération": 26,
 "Le Figaro": 9,
-"Le Parisien": 46,
+"Le Parisien": 45,
 "20 Minutes": 6,
 "Ouest-France": 0,
-"BFMTV": 13,
+"BFMTV": 14,
 "France 24": 9,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T08:00:21Z"
+"maj": "2026-12-18T08:15:34Z"
 }
