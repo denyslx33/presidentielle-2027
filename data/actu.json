@@ -4,6 +4,60 @@
   {
    "date": "2026-12-18",
    "qui": [
+    "glucksmann"
+   ],
+   "texte": "Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann et appelle à un « large rassemblement » derrière lui.",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau se dit désormais prêt à renoncer à sa candidature.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
+    "attal"
+   ],
+   "parti": true,
+   "texte": "Renaud Muselier quitte Renaissance et ne soutient plus Gabriel Attal.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "En Guadeloupe, Jean-Luc Mélenchon s'inquiète d'une élection « menacée de chaos » : « Quand est-ce qu'on vote ? On ne sait pas ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [],
+   "texte": "Yaël Braun-Pivet, présidente de l'Assemblée nationale, estime que sans changement démocratique « profond », le prochain président élu « n'y arrivera pas ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-changement-democratique-profond-le-prochain-candidat-elu-ny-arrivera-pas-met-en-garde-yael-braun-pivet-18-12-2026-BTZR4NFFLRFLVGIPSV4JS4BAZI.php"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
+    "lisnard",
+    "retailleau"
+   ],
+   "texte": "David Lisnard et Bruno Retailleau critiquent l'Élysée, qui a contacté l'influenceur Hamza « La Douane » au sujet de sa demande de stage.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
     "lepen"
    ],
    "texte": "Sébastien Chenu, vice-président du RN, affirme que Marine Le Pen « est éligible » et « sera candidate », quelle que soit la décision de la Cour de cassation.",
@@ -481,56 +535,6 @@
    "texte": "Un élu des Hauts-de-Seine est frappé pendant qu'il collait des affiches d'Édouard Philippe. Un suspect est interpellé.",
    "source": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-un-elu-des-hauts-de-seine-frappe-pendant-quil-colle-des-affiches-dedouard-philippe-un-suspect-interpelle-508e516c-f7cd-11f1-aaa2-a0a3a7f8bdc8"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [
-    "attal"
-   ],
-   "texte": "L'équipe de Gabriel Attal dément qu'un homme se présentant comme son représentant aux États-Unis travaille pour la campagne.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/info-ouest-france-presidentielle-2027-il-affirme-etre-le-representant-de-gabriel-attal-aux-etats-unis-mais-lequipe-du-candidat-dement-f3be169e-f7ad-11f1-a42a-9e0dd52ecb90"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Au lendemain de son meeting, David Lisnard conteste que Quentin Deranque ait été « néonazi », ce qui suscite une polémique.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/extreme-droite/video-l-effet-grably-david-lisnard-nie-que-quentin-deranque-etait-neonazi-et-alimente-la-polemique-au-lendemain-de-son-meeting_VN-202612140665.html"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "Dominique de Villepin refuse de « mettre sur le même plan » l'extrême gauche et l'extrême droite.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-refuse-de-mettre-sur-le-meme-plan-lextreme-gauche-et-lextreme-droite-14-12-2026-B6FNIESMEVEYPDTWMDVYVQPAHM.php"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [],
-   "texte": "François Bayrou dit penser « qu'il y aura des candidats nouveaux » et se dit « persuadé qu'il y aura une candidature » du centre.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-francois-bayrou-pense-qu-il-y-aura-des-candidats-nouveaux-et-se-dit-persuade-qu-il-y-aura-une-candidature-du-centre_AN-202612140326.html"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [],
-   "texte": "Delphine Batho, candidate de Génération Écologie, qualifie de « révoltant » l'accord entre Les Écologistes et La France insoumise.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-delphine-batho-fustige-le-vote-d-un-accord-revoltant-entre-les-ecologistes-et-la-france-insoumise_AV-202612140378.html"
-  },
-  {
-   "date": "2026-12-14",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Le Premier ministre Sébastien Lecornu critique l'alliance entre La France insoumise et Les Écologistes : « La soupe est bonne ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/gouvernement/la-soupe-est-bonne-sebastien-lecornu-s-en-prend-a-l-alliance-conclue-entre-lfi-et-les-ecologistes-en-vue-de-la-presidentielle_AN-202612140441.html"
   }
  ]
 }
