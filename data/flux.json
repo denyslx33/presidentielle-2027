@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T08:30:44Z",
+"d": "2026-12-18T08:45:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,8 +15,20 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T08:30:44Z",
+"d": "2026-12-18T08:45:35Z",
 "qui": [
+"lepen"
+]
+},
+{
+"t": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T08:39:24Z",
+"qui": [
+"lisnard"
+],
+"camp": [
 "lepen"
 ]
 },
@@ -218,7 +230,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
+"t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Posez vos questions à Nicolas Lebourg, historien",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
 "d": "2026-12-18T04:51:18Z",
@@ -1777,15 +1789,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-au-domicile-des-electeurs-16-12-2026-BEBMR2EFCVA6FGH2QCCB7DYTBM.php",
 "d": "2026-12-16T12:00:00Z",
 "qui": []
-},
-{
-"t": "Assistants parlementaires du RN : la Cour de cassation rejette la QPC de Marine Le Pen, l’examen des pourvois renvoyé au 4 mars",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/assistants-parlementaires-du-rn-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars-16-12-2026-5O6IPVKEPNGGZNYU3I4QFL5XVM.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1802,5 +1805,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T08:30:44Z"
+"maj": "2026-12-18T08:45:35Z"
 }
