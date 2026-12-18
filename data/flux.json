@@ -2,6 +2,33 @@
 "v": 4,
 "items": [
 {
+"t": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en Cassation",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_medium=display&at_campaign=149",
+"d": "2026-12-18T16:05:02Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+"d": "2026-12-18T16:02:21Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T15:57:57Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/",
@@ -20,6 +47,15 @@
 ]
 },
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T15:13:09Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
@@ -27,15 +63,6 @@
 "qui": [
 "attal",
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-"d": "2026-12-18T15:02:05Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -169,15 +196,6 @@
 "d": "2026-12-18T13:00:05Z",
 "qui": [],
 "camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T12:57:11Z",
-"qui": [
 "lepen"
 ]
 },
@@ -323,6 +341,15 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-dit-navoir-aucune-raison-de-retirer-son-pourvoi-en-cassation-pour-linstant-18-12-2026-R7VMNGFRKZHXNCUGMTJLRV2NN4.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": []
+},
+{
+"t": "« Sa venue va nous aider avec l’électorat centriste » : Glucksmann décroche le soutien de Cazeneuve et appelle au rassemblement",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/sa-venue-va-nous-aider-avec-lelectorat-centriste-glucksmann-decroche-le-soutien-de-cazeneuve-et-appelle-au-rassemblement-18-12-2026-Y3KVWDAG3VBTFAAQOGS75RKWUA.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Raphaël Glucksmann",
@@ -614,13 +641,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
+"t": "EN DIRECT Présidentielle 2027 : Le gouvernement Lecornu fait face à quatre dernières motions de censure...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
 "d": "2026-12-18T05:41:45Z",
-"qui": [
-"glucksmann"
-]
+"qui": []
 },
 {
 "t": "EN IMAGES – Sarkozy, Hollande, Montebourg, Macron, Glucksmann… Dix-huit ans de visites politiques chez ArcelorMittal",
@@ -674,6 +699,16 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Sébastien Lecornu parvient à clore la séquence budgétaire grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1757,44 +1792,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle: Marine Le Pen, candidate Rassemblement national, \"pense\" que David Lisnard et Éric Zemmour \"vont se rejoindre\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-candidate-rassemblement-national-pense-que-david-lisnard-et-eric-zemmour-vont-se-rejoindre_VN-202612160778.html",
-"d": "2026-12-16T19:05:07Z",
-"qui": [
-"lepen",
-"lisnard",
-"zemmour"
-]
-},
-{
-"t": "Marine Le Pen, candidate du Rassemblement national, \"pense que c'est dangereux\" de maintenir le second tour de l'élection présidentielle au lendemain du 1er-Mai",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-pense-que-c-est-dangereux-de-maintenir-le-second-tour-de-l-election-presidentielle-au-lendemain-du-1er-mai_VN-202612160772.html",
-"d": "2026-12-16T19:00:03Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen, candidate du Rassemblement national à l'élection présidentielle, souhaite un \"référendum\" pour interdire le port du voile dans les universités, les administrations et les ligues sportives dans un premier temps",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-souhaite-un-referendum-pour-interdire-le-port-du-voile-dans-les-universites-les-administrations-et-les-ligues-sportives-dans-un-premier-temps_VN-202612160765.html",
-"d": "2026-12-16T18:50:57Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
-"d": "2026-12-16T18:47:45Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1802,14 +1799,14 @@
 "franceinfo": 9,
 "Libération": 28,
 "Le Figaro": 9,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"BFMTV": 15,
+"France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T16:00:38Z"
+"maj": "2026-12-18T16:15:34Z"
 }
