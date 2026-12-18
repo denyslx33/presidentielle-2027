@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T22:27:44Z",
+"qui": []
+},
+{
 "t": "Gabriel Attal",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
@@ -1766,15 +1773,6 @@
 "u": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
 "d": "2026-12-16T21:30:24Z",
 "qui": []
-},
-{
-"t": "Antisémitisme: \"Jean-Luc Mélenchon ne peut pas être président de la République\", estime François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-antisemitisme-jean-luc-melenchon-ne-peut-pas-etre-president-de-la-republique-estime-francois-hollande_VN-202612160862.html",
-"d": "2026-12-16T21:15:46Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1791,5 +1789,5 @@
 "LCP": 36,
 "RFI": 6
 },
-"maj": "2026-12-18T22:15:32Z"
+"maj": "2026-12-18T22:30:34Z"
 }
