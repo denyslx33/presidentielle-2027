@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Budget 2027 : Lecornu annonce qu’il saisira le Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+"d": "2026-12-18T17:01:56Z",
+"qui": []
+},
+{
+"t": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+"d": "2026-12-18T17:01:31Z",
+"qui": [
+"attal",
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
@@ -33,15 +51,6 @@
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_medium=display&at_campaign=149",
 "d": "2026-12-18T16:05:02Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Marine Le Pen ne voit «aucune raison pour l’instant» de retirer son pourvoi en cassation",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-"d": "2026-12-18T16:02:21Z",
 "qui": [
 "lepen"
 ]
@@ -109,7 +118,7 @@
 ]
 },
 {
-"t": "EN DIRECT, présidentielle 2027 | Objectif de déficit, motions de censure... : suivez les dernières heures avant l’adoption du budget 2027 à l’Assemblée nationale",
+"t": "EN DIRECT, présidentielle 2027 | Sébastien Lecornu saisira le Conseil constitutionnel « sur un certain nombre » de mesures du PLFSS",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-objectif-de-deficit-motions-de-censure-suivez-les-dernieres-heures-avant-l-adoption-du-budget-2027-a-l-assemblee-nationale_6822762_823448.html",
 "d": "2026-12-18T14:47:53Z",
@@ -1779,20 +1788,11 @@
 "lepen",
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
-"d": "2026-12-16T18:47:45Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 28,
 "Le Figaro": 9,
 "Le Parisien": 48,
@@ -1804,5 +1804,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T17:00:37Z"
+"maj": "2026-12-18T17:15:35Z"
 }
