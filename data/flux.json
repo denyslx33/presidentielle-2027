@@ -11,15 +11,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T15:13:09Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Marine Le Pen affirme qu’elle n’a “aucune raison pour l’instant d’envisager de retirer son pourvoi” en cassation",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
@@ -100,15 +91,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: Marine Le Pen dit n'avoir \"aucune raison\" de retirer son pourvoi en cassation pour le moment",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T14:34:44Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Présidentielle 2027 : cahier de Noël, 7 familles, jeu vidéo… Les idées des candidats pour s’inviter à la table des fêtes",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cahier-de-noel-7-familles-jeu-video-les-idees-des-candidats-pour-sinviter-dans-les-repas-des-fetes-ef1de63a-fac5-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -133,6 +115,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "DIRECT. Présidentielle: Yaël Braun-Pivet \"favorable\" à \"voter la proportionnelle\" avant de dissoudre l'Assemblée nationale en 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
+"d": "2026-12-18T14:11:12Z",
+"qui": []
 },
 {
 "t": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
@@ -180,6 +169,15 @@
 "d": "2026-12-18T13:00:05Z",
 "qui": [],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T12:57:11Z",
+"qui": [
 "lepen"
 ]
 },
@@ -1807,11 +1805,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": 8,
+"BFMTV": 12,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T15:45:32Z"
+"maj": "2026-12-18T16:00:38Z"
 }
