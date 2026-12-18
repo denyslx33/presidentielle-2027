@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-18T15:13:09Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Marine Le Pen affirme qu’elle n’a “aucune raison pour l’instant d’envisager de retirer son pourvoi” en cassation",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
+"d": "2026-12-18T15:13:09Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
@@ -157,15 +175,6 @@
 ]
 },
 {
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-18T12:57:11Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -238,12 +247,13 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen n’envisage pas « pour l’instant » de retirer son pourvoi en cassation",
+"t": "DIRECT. Présidentielle 2027 : Marine Le Pen n’a pas « d’inquiétude » face à la progression de David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": [
-"lepen"
+"lepen",
+"lisnard"
 ]
 },
 {
@@ -1789,15 +1799,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Je souhaite que nous affrontions Marine Le Pen à l'élection présidentielle\", assure Charles Rodwell, député Ensemble pour la République des Yvelines",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-souhaite-que-nous-affrontions-marine-le-pen-a-l-election-presidentielle-assure-charles-rodwell-depute-ensemble-pour-la-republique-des-yvelines_VN-202612160746.html",
-"d": "2026-12-16T18:25:47Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1808,11 +1809,11 @@
 "Le Parisien": 47,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 16,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T15:15:45Z"
+"maj": "2026-12-18T15:30:38Z"
 }
