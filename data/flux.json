@@ -2,6 +2,35 @@
 "v": 4,
 "items": [
 {
+"t": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-18T13:09:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T13:01:19Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
+"t": "« Le Rassemblement national a du mal à conserver son assise » : comment évolue l’image du parti à l’approche de la présidentielle ?",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/videos/video/2026/12/18/le-rassemblement-national-a-du-mal-a-conserver-son-assise-comment-evolue-l-image-du-parti-a-l-approche-de-la-presidentielle_6822827_1669088.html",
+"d": "2026-12-18T13:00:07Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -164,16 +193,6 @@
 "d": "2026-12-18T11:11:00Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T11:05:18Z",
-"qui": [
-"attal",
-"glucksmann"
 ]
 },
 {
@@ -1784,40 +1803,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T15:39:48Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027: après le départ des LR et des centristes de l'hémicycle, Sébastien Lecornu fustige \"l’acte 2\" du \"bal des faux-culs\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-apres-le-depart-des-lr-et-des-centristes-de-l-hemicycle-sebastien-lecornu-fustige-l-acte-2-du-bal-des-faux-culs_VN-202612160589.html",
-"d": "2026-12-16T15:38:06Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
-"franceinfo": 8,
+"Le Monde": 6,
+"franceinfo": 9,
 "Libération": 27,
 "Le Figaro": 9,
 "Le Parisien": 46,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 12,
+"BFMTV": 11,
 "France 24": 8,
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T13:00:34Z"
+"maj": "2026-12-18T13:15:49Z"
 }
