@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
+"d": "2026-12-18T20:43:08Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann… Le résumé de ce vendredi 18 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
@@ -16,16 +26,6 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
 "d": "2026-12-18T20:26:41Z",
 "qui": []
-},
-{
-"t": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
-"d": "2026-12-18T20:26:36Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Présidentielle 2027: Gabriel Attal affirme que Vladimir Poutine \"veut la victoire de Marine Le Pen\"",
@@ -922,16 +922,6 @@
 ]
 },
 {
-"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-"d": "2026-12-17T23:27:46Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1779,6 +1769,15 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
+"d": "2026-12-16T20:50:31Z",
+"qui": [
+"lepen"
+]
 }
 ],
 "sources": {
@@ -1789,11 +1788,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 7,
+"BFMTV": 18,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 36,
 "RFI": 6
 },
-"maj": "2026-12-18T20:45:33Z"
+"maj": "2026-12-18T21:00:32Z"
 }
