@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T17:00:33Z",
+"qui": [
+"attal",
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Marine Le Pen fixée avant le scrutin, Cazeneuve rejoint Glucksmann, le récap hebdo",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo",
@@ -70,16 +80,6 @@
 "d": "2026-12-18T15:13:09Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T15:05:58Z",
-"qui": [
-"attal",
-"glucksmann"
 ]
 },
 {
@@ -716,16 +716,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Sébastien Lecornu parvient à clore la séquence budgétaire grâce à la non-censure du RN et sept 49.3",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-"d": "2026-12-17T23:27:46Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1789,6 +1779,15 @@
 "lepen",
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
+"d": "2026-12-16T18:47:45Z",
+"qui": [
+"lisnard"
+]
 }
 ],
 "sources": {
@@ -1799,11 +1798,11 @@
 "Le Parisien": 48,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 15,
-"France 24": 7,
+"BFMTV": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T16:57:41Z"
+"maj": "2026-12-18T17:00:37Z"
 }
