@@ -5,7 +5,7 @@
 "t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T09:30:38Z",
+"d": "2026-12-18T09:45:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,7 +15,7 @@
 "t": "DIRECT. Présidentielle 2027 : «Marine Le Pen est éligible, elle sera candidate», quelle que soit la décision de la Cour de cassation, affirme Chenu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T09:30:38Z",
+"d": "2026-12-18T09:45:35Z",
 "qui": [
 "lepen"
 ]
@@ -24,8 +24,31 @@
 "t": "Présidentielle 2027 : « Quand est-ce qu’on vote ? On ne sait pas », alerte Jean-Luc Mélenchon en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-quand-est-ce-quon-vote-on-ne-sait-pas-alerte-jean-luc-melenchon-en-guadeloupe-18-12-2026-VZLIWVZZCNGBHHDJQY566IL7FY.php",
-"d": "2026-12-18T09:30:38Z",
+"d": "2026-12-18T09:45:35Z",
 "qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Cazeneuve se rallie à Glucksmann ; LFI présente son plan pour la Guadeloupe",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
+"d": "2026-12-18T09:42:14Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « L’oncle qui dit qu’on n’a jamais essayé le RN »… LFI sort son jeu des 7 familles pour Noël",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4270870-20261218-presidentielle-2027-oncle-dit-jamais-essaye-rn-lfi-sort-jeu-7-familles-noel?at_medium=display&at_campaign=149",
+"d": "2026-12-18T09:36:42Z",
+"qui": [],
+"camp": [
+"lepen",
 "melenchon"
 ]
 },
@@ -37,15 +60,12 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : Cazeneuve se rallie à Glucksmann ; LFI présente son plan pour la Guadeloupe",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T09:10:18Z",
+"t": "Présidentielle : Renaud Muselier quitte Renaissance et lâche Attal",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/",
+"d": "2026-12-18T09:27:06Z",
 "qui": [
-"glucksmann"
-],
-"camp": [
-"melenchon"
+"attal"
 ]
 },
 {
@@ -1776,31 +1796,14 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, une porte de sortie « inespérée » pour Bruno Retailleau ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-une-porte-de-sortie-inesperee-pour-bruno-retailleau-16-12-2026-WOPYIPDRBFGRJD6YU6F3RZKQHM.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": [
-"lisnard",
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen prête à faire « campagne avec un boulet au pied » s’il « s’agit de sauver » la France",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-sil-sagit-de-sauver-la-france-16-12-2026-M3GNJNNS5VH7LCET2QKOKDZO54.php",
-"d": "2026-12-16T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 7,
-"Libération": 25,
+"Libération": 26,
 "Le Figaro": 9,
-"Le Parisien": 45,
+"Le Parisien": 44,
 "20 Minutes": 5,
 "Ouest-France": 0,
 "BFMTV": 14,
@@ -1809,5 +1812,5 @@
 "LCP": 36,
 "RFI": 9
 },
-"maj": "2026-12-18T09:30:38Z"
+"maj": "2026-12-18T09:45:35Z"
 }
