@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+"d": "2026-12-19T04:00:20Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html",
@@ -1765,20 +1775,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Programme de David Lisnard: Natacha Polony, candidate à l'élection présidentielle, dénonce une \"troisième offre extrémiste\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-programme-de-david-lisnard-natacha-polony-candidate-a-l-election-presidentielle-denonce-une-troisieme-offre-extremiste_VN-202612160906.html",
-"d": "2026-12-16T22:43:45Z",
-"qui": [
-"lisnard",
-"polony"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
@@ -1791,5 +1791,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T03:15:34Z"
+"maj": "2026-12-19T04:15:14Z"
 }
