@@ -1241,16 +1241,6 @@
 ]
 },
 {
-"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-"d": "2026-12-17T23:27:46Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1782,6 +1772,15 @@
 "u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
 "d": "2026-12-17T09:14:50Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : et si Knafo finissait par rallier Lisnard ?",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-et-si-knafo-finissait-par-rallier-lisnard-20261217_2VTCFC2OZJEELOTSIAZYLVZVHY/",
+"d": "2026-12-17T08:50:30Z",
+"qui": [
+"lisnard"
+]
 }
 ],
 "sources": {
@@ -1793,10 +1792,10 @@
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 6,
-"France 24": 6,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T21:15:37Z"
+"maj": "2026-12-19T21:30:45Z"
 }
