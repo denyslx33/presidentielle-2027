@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-19T08:36:04Z",
+"qui": [
+"attal",
+"lisnard"
+]
+},
+{
 "t": "EN DIRECT Présidentielle 2027 : Les budgets de l’État et de la Sécu adoptés, du répit pour Lecornu…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
@@ -1774,18 +1784,11 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « La Constitution de 1958 manque de remparts contre un virage autoritaire »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html",
-"d": "2026-12-17T05:00:05Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 46,
@@ -1797,5 +1800,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T08:39:20Z"
+"maj": "2026-12-19T08:45:44Z"
 }
