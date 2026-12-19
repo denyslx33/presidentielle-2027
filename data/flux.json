@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/",
+"d": "2026-12-19T12:07:00Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
@@ -1779,22 +1788,12 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Procès RN : la Cour de cassation rejette la QPC de Marine Le Pen",
-"s": "La Croix",
-"u": "https://www.la-croix.com/premiere-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation-20261215",
-"d": "2026-12-17T05:26:05Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 7,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 9,
@@ -1805,5 +1804,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T12:03:05Z"
+"maj": "2026-12-19T12:15:34Z"
 }
