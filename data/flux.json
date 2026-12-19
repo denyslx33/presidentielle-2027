@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-19T19:27:39Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Élargir les cas de déchéance de nationalité, décryptage de la proposition de David Lisnard",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/elargir-les-cas-de-decheance-de-nationalite-decryptage-de-la-proposition-de-david-lisnard-20261219",
@@ -1774,23 +1783,11 @@
 "u": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne?at_medium=display&at_campaign=149",
 "d": "2026-12-17T08:54:44Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le \"8h30 franceinfo\" d'Éric Dupond-Moretti",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T08:54:08Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1802,5 +1799,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T19:30:34Z"
+"maj": "2026-12-19T19:45:34Z"
 }
