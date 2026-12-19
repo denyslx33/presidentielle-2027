@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "«Il y a vraiment quelque chose qui se passe» : à Mayotte, derrière le succès de Le Pen, la nouvelle audience de Mélenchon",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/il-y-a-vraiment-quelque-chose-qui-se-passe-a-mayotte-derriere-le-succes-de-le-pen-la-nouvelle-audience-de-melenchon-20261219_YS5YXR5PMZG3JBHQQETWUBEXHA/",
+"d": "2026-12-19T05:00:01Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
@@ -1766,21 +1776,12 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Natacha Polony, candidate à la présidentielle, affirme vouloir \"répondre au mouvement social\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-natacha-polony-candidate-a-la-presidentielle-affirme-vouloir-repondre-au-mouvement-social_VN-202612160913.html",
-"d": "2026-12-16T22:48:51Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
 "franceinfo": 7,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 9,
@@ -1791,5 +1792,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T04:45:33Z"
+"maj": "2026-12-19T05:00:33Z"
 }
