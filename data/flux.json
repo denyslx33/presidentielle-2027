@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html",
+"d": "2026-12-19T01:30:09Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
@@ -1766,15 +1775,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "19 décembre: pour Natacha Polony, candidate à l'élection présidentielle, il faut \"répondre à la demande du mouvement social, qui est légitime\", pour éviter d'éventuels débordements",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-19-decembre-pour-natacha-polony-candidate-a-l-election-presidentielle-il-faut-repondre-a-la-demande-du-mouvement-social-qui-est-legitime-pour-eviter-d-eventuels-debordements_VN-202612160892.html",
-"d": "2026-12-16T22:02:27Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1791,5 +1791,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T00:30:33Z"
+"maj": "2026-12-19T01:45:56Z"
 }
