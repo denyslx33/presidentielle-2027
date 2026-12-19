@@ -1778,7 +1778,7 @@
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 7,
+"franceinfo": "erreur: HTTPError",
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1790,5 +1790,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T05:36:56Z"
+"maj": "2026-12-19T06:00:38Z"
 }
