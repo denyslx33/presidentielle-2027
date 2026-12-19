@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Cyclisme. Paris-Roubaix pourrait être menacé de report en raison de l’élection présidentielle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/cyclisme-paris-roubaix-pourrait-etre-menace-de-report-en-raison-de-lelection-presidentielle-bed968fa-fbab-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-19T13:14:00Z",
+"qui": []
+},
+{
 "t": "Proportionnelle par scrutin régional, saut fédéral européen… Raphaël Glucksmann détaille son projet institutionnel au «Grand Continent»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/",
@@ -1780,13 +1787,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: qui pour tourner la page Macron?",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
-"d": "2026-12-17T06:41:26Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1796,12 +1796,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T13:00:32Z"
+"maj": "2026-12-19T13:15:42Z"
 }
