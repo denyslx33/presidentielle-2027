@@ -79,6 +79,24 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : Bayrou s’accroche à faire émerger un nouveau candidat et s’en prend à Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bayrou-saccroche-a-faire-emerger-un-nouveau-candidat-et-sen-prend-a-lisnard-19-12-2026-K2NNKDE7FFFI5K73JMFWFQRKDA.php",
+"d": "2026-12-19T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Les amitiés qu’on forge quand c’est difficile durent longtemps », la réponse d’Édouard Philippe aux soutiens qui le critiquent",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-amities-quon-forge-quand-cest-difficile-durent-longtemps-la-reponse-dedouard-philippe-aux-soutiens-qui-le-critiquent-19-12-2026-426EPWU25ZCLXFUDA4NUFENVLY.php",
+"d": "2026-12-19T12:00:00Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
@@ -1768,24 +1786,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : et si Knafo finissait par rallier Lisnard ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-2027-et-si-knafo-finissait-par-rallier-lisnard-20261217_2VTCFC2OZJEELOTSIAZYLVZVHY/",
-"d": "2026-12-17T08:50:30Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html",
-"d": "2026-12-17T08:34:05Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1793,7 +1793,7 @@
 "franceinfo": 5,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 12,
@@ -1802,5 +1802,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T18:15:33Z"
+"maj": "2026-12-19T18:38:17Z"
 }
