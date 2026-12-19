@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
+"d": "2026-12-19T13:34:17Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Cyclisme. Paris-Roubaix pourrait être menacé de report en raison de l’élection présidentielle",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/cyclisme-paris-roubaix-pourrait-etre-menace-de-report-en-raison-de-lelection-presidentielle-bed968fa-fbab-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -46,15 +55,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets...",
+"t": "EN DIRECT Présidentielle 2027 : Pourquoi David Lisnard bouscule le vote des fonctionnaires...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
 "d": "2026-12-19T08:07:48Z",
 "qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
+"lisnard"
 ]
 },
 {
@@ -1778,15 +1784,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-17T07:40:40Z",
 "qui": []
-},
-{
-"t": "Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T07:04:58Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1795,7 +1792,7 @@
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 7,
@@ -1803,5 +1800,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T13:15:42Z"
+"maj": "2026-12-19T13:45:34Z"
 }
