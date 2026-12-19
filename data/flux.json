@@ -2,6 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-19T07:39:55Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE - Présidentielle: Marine Le Pen lance sa bataille de Noël en s'attaquant à LFI en déplacement à Colmar",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-marine-le-pen-lance-sa-bataille-de-noel-en-s-attaquant-a-lfi-en-deplacement-a-colmar_VN-202612190124.html",
+"d": "2026-12-19T07:16:04Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
@@ -45,7 +69,7 @@
 "t": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
-"d": "2026-12-19T04:30:08Z",
+"d": "2026-12-19T04:30:06Z",
 "qui": [
 "lisnard"
 ]
@@ -1753,40 +1777,21 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html",
 "d": "2026-12-17T04:30:17Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Mélenchon refuse que la justice arbitre son duel avec Le Pen",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270584-20261217-presidentielle-2027-melenchon-refuse-justice-arbitre-duel-pen?at_medium=display&at_campaign=149",
-"d": "2026-12-17T03:53:55Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "François Hollande estime que les accusations d’antisémitisme visant Jean-Luc Mélenchon sont \"un élément qui continuera de faire qu'il ne peut pas être président de la République\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/parti-socialiste/francois-hollande-estime-que-les-accusations-d-antisemitisme-visant-jean-luc-melenchon-sont-un-element-qui-continuera-de-faire-qu-il-ne-peut-pas-etre-president-de-la-republique_AV-202612160921.html",
-"d": "2026-12-16T23:06:26Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T07:30:33Z"
+"maj": "2026-12-19T07:45:35Z"
 }
