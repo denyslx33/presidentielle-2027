@@ -909,6 +909,20 @@
    "url": "https://la1ere.franceinfo.fr/martinique/presidentielle-2027-le-candidat-dominique-de-villepin-en-deplacement-en-martinique-les-18-et-19-decembre-1767437.html"
   },
   {
+   "date": "2026-12-19",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Réunion publique d'Édouard Philippe",
+   "lieu": "Templeuve-en-Pévèle (Nord)",
+   "chaine": null,
+   "qui": [
+    "philippe"
+   ],
+   "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html",
+   "commune": "Templeuve-en-Pévèle",
+   "dep": "59"
+  },
+  {
    "date": "2026-12-20",
    "heure": "18h",
    "type": "emission",
