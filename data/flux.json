@@ -11,6 +11,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : « On a le voile, ça ne vous dérange pas ? », quand Bruno Retailleau est l’invité surprise d’une famille d’origine algérienne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-le-voile-ca-ne-vous-derange-pas-quand-bruno-retailleau-est-linvite-surprise-dune-famille-dorigine-algerienne-19-12-2026-Q4ZBXJGFMVGUREYXSBXYJOWU54.php",
+"d": "2026-12-19T12:00:00Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
@@ -1778,16 +1787,6 @@
 "u": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
 "d": "2026-12-17T06:41:26Z",
 "qui": []
-},
-{
-"t": "\"Peser d'une manière qui n'est pas juste sur le vote\": Jean-Luc Mélenchon \"très surpris\" par le rejet de la QPC soulevée par Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-tres-surpris-par-le-rejet-de-la-qpc-soulevee-par-marine-le-pen_AD-202612170111.html",
-"d": "2026-12-17T05:55:04Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1795,7 +1794,7 @@
 "franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 14,
@@ -1804,5 +1803,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T12:15:34Z"
+"maj": "2026-12-19T12:30:33Z"
 }
