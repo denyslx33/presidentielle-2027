@@ -125,12 +125,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Pourquoi David Lisnard bouscule le vote des fonctionnaires...",
+"t": "EN DIRECT Présidentielle 2027 : « Une fois qu’on a renversé la table, il faut savoir où est-ce qu’on mange » pour Édouard Philippe...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
 "d": "2026-12-19T08:07:48Z",
 "qui": [
-"lisnard"
+"philippe"
 ]
 },
 {
@@ -1225,6 +1225,16 @@
 ]
 },
 {
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1773,15 +1783,6 @@
 "u": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne?at_medium=display&at_campaign=149",
 "d": "2026-12-17T08:54:44Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : et si Knafo finissait par rallier Lisnard ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-2027-et-si-knafo-finissait-par-rallier-lisnard-20261217_2VTCFC2OZJEELOTSIAZYLVZVHY/",
-"d": "2026-12-17T08:50:30Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1792,11 +1793,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"BFMTV": 5,
+"France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T20:00:07Z"
+"maj": "2026-12-19T20:00:41Z"
 }
