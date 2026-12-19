@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html",
+"d": "2026-12-19T03:00:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html",
@@ -1766,19 +1775,10 @@
 "lisnard",
 "polony"
 ]
-},
-{
-"t": "Natacha Polony, candidate à l'élection présidentielle, veut supprimer le bac pour le remplacer par \"des certifications\" dans chaque matière",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-veut-supprimer-le-bac-pour-le-remplacer-par-des-certifications-dans-chaque-matiere_VN-202612160908.html",
-"d": "2026-12-16T22:43:19Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
@@ -1791,5 +1791,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T01:45:56Z"
+"maj": "2026-12-19T03:15:34Z"
 }
