@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : pourquoi les outre-mer sont-ils au cœur de la campagne ? Comprendre en trois minutes",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/19/presidentielle-2027-pourquoi-les-outre-mer-sont-ils-au-c-ur-de-la-campagne-comprendre-en-trois-minutes_6823353_6176282.html",
+"d": "2026-12-19T05:00:32Z",
+"qui": []
+},
+{
 "t": "«Il y a vraiment quelque chose qui se passe» : à Mayotte, derrière le succès de Le Pen, la nouvelle audience de Mélenchon",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/il-y-a-vraiment-quelque-chose-qui-se-passe-a-mayotte-derriere-le-succes-de-le-pen-la-nouvelle-audience-de-melenchon-20261219_YS5YXR5PMZG3JBHQQETWUBEXHA/",
@@ -1767,19 +1774,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Il va soutenir la candidature de Raphaël Glucksmann, je ne vois pas d'autre chemin\", assure Arthur Delaporte, député PS, à propos de François Hollande",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-va-soutenir-la-candidature-de-raphael-glucksmann-je-ne-vois-pas-d-autre-chemin-assure-arthur-delaporte-depute-ps-a-propos-de-francois-hollande_VN-202612160919.html",
-"d": "2026-12-16T23:02:06Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 10,
@@ -1792,5 +1790,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T05:00:33Z"
+"maj": "2026-12-19T05:15:32Z"
 }
