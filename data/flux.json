@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "\"Il ne faut pas casser l’école\", Édouard Philippe, candidat Horizons à l'élection présidentielle, s’exprime sur sa vision de l’éducation",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html",
+"d": "2026-12-19T15:47:02Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : \"Je propose que nous faisions le choix du progrès\", déclare Édouard Philippe, candidat Horizons à l'élection présidentielle, lors d'une réunion publique à Templeuve-en-Pévèle (Nord)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html",
+"d": "2026-12-19T15:45:22Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
@@ -1768,24 +1786,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027. « Il risque de subir des croche-pieds » : Didier Deschamps entre humour et respect sur la candidature de Teddy Riner",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/sport/football/didier-deschamps/presidentielle-2027-il-risque-de-subir-des-croche-pieds-didier-deschamps-entre-humour-et-respect-sur-la-candidature-de-teddy-riner-c03663f4-f9e6-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-17T07:50:56Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "David Lisnard \"a plutôt le vent en poupe donc ça nous intéresse\", analyse Patrick Martin, président du Medef",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-a-plutot-le-vent-en-poupe-donc-ca-nous-interesse-analyse-patrick-martin-president-du-medef_VN-202612170252.html",
-"d": "2026-12-17T07:49:43Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1796,11 +1796,11 @@
 "Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 12,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T15:50:49Z"
+"maj": "2026-12-19T16:00:35Z"
 }
