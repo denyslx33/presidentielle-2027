@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-19T20:13:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/brocarde-par-david-lisnard-francois-bayrou-l-accuse-de-vouloir-donner-le-pouvoir-a-l-argent_AD-202612190357.html",
+"d": "2026-12-19T20:13:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1100,15 +1118,6 @@
 "qui": []
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -1776,13 +1785,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il y aura des décisions à prendre »… François Hollande poursuit sa vraie-fausse campagne",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne?at_medium=display&at_campaign=149",
-"d": "2026-12-17T08:54:44Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1793,11 +1795,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 5,
+"BFMTV": 6,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T20:00:41Z"
+"maj": "2026-12-19T20:15:33Z"
 }
