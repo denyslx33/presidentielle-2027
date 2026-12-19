@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Dans l’œil du dessinateur Frap. Marine Tondelier fait les gros yeux à Mélenchon",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/actualite-en-continu/dans-lil-du-dessinateur-frap-marine-tondelier-fait-les-gros-yeux-a-melenchon-409ad850-facc-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-19T05:36:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : pourquoi les outre-mer sont-ils au cœur de la campagne ? Comprendre en trois minutes",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/19/presidentielle-2027-pourquoi-les-outre-mer-sont-ils-au-c-ur-de-la-campagne-comprendre-en-trois-minutes_6823353_6176282.html",
@@ -1765,30 +1774,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: \"On pense que cette dynamique est capable, après une victoire éventuelle de David Lisnard, de porter une majorité à l'Assemblée nationale\", estime Hervé Novelli, coordinateur du projet de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-on-pense-que-cette-dynamique-est-capable-apres-une-victoire-eventuelle-de-david-lisnard-de-porter-une-majorite-a-l-assemblee-nationale-estime-herve-novelli-coordinateur-du-projet-de-david-lisnard_VN-202612160920.html",
-"d": "2026-12-16T23:02:41Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 7,
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 9,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-19T05:15:32Z"
+"maj": "2026-12-19T05:36:56Z"
 }
