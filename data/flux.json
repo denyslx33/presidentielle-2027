@@ -36,6 +36,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : critiqué par François Bayrou, David Lisnard invite l’ex-Premier ministre à « partir » et ne plus « squatter la République »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-critique-par-francois-bayrou-david-lisnard-invite-lex-premier-ministre-a-partir-et-ne-plus-squatter-la-republique-19-12-2026-7I7RNGJ5TNHGVJLLYNDTYDOSAA.php",
+"d": "2026-12-19T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
@@ -1777,13 +1786,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Pourvoi examiné en mars, bracelet… Un calendrier semé d’embûches",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-17T07:40:40Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1791,7 +1793,7 @@
 "franceinfo": 6,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 10,
 "Ouest-France": 1,
 "BFMTV": 14,
@@ -1800,5 +1802,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T14:05:19Z"
+"maj": "2026-12-19T14:30:33Z"
 }
