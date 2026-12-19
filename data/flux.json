@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
+"d": "2026-12-19T07:05:52Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : François Hollande dans un trou de souris",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/",
@@ -47,7 +54,7 @@
 "t": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
-"d": "2026-12-19T04:00:20Z",
+"d": "2026-12-19T04:00:13Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -122,13 +129,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
-"d": "2026-12-18T21:20:32Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle",
@@ -1775,8 +1775,8 @@
 }
 ],
 "sources": {
-"Le Monde": 8,
-"franceinfo": 7,
+"Le Monde": 7,
+"franceinfo": 6,
 "Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 46,
@@ -1788,5 +1788,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T07:00:32Z"
+"maj": "2026-12-19T07:14:15Z"
 }
