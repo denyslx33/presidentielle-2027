@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Élargir les cas de déchéance de nationalité, décryptage de la proposition de David Lisnard",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/elargir-les-cas-de-decheance-de-nationalite-decryptage-de-la-proposition-de-david-lisnard-20261219",
+"d": "2026-12-19T17:02:38Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
@@ -1777,13 +1786,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027. Bilan de deux mandats : ce qu’Emmanuel Macron a réussi, ce qu’il a manqué",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bilan-dun-mandat-ce-quemmanuel-macron-a-reussi-ce-quil-a-manque-4c12ac38-f9ed-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-17T08:21:25Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1800,5 +1802,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T16:15:33Z"
+"maj": "2026-12-19T17:15:33Z"
 }
