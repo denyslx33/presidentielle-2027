@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
+"d": "2026-12-19T16:00:06Z",
+"qui": []
+},
+{
 "t": "\"Il ne faut pas casser l’école\", Édouard Philippe, candidat Horizons à l'élection présidentielle, s’exprime sur sa vision de l’éducation",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html",
@@ -1777,23 +1784,14 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bilan-dun-mandat-ce-quemmanuel-macron-a-reussi-ce-quil-a-manque-4c12ac38-f9ed-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-17T08:21:25Z",
 "qui": []
-},
-{
-"t": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
-"d": "2026-12-17T08:16:42Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
-"franceinfo": 6,
+"Le Monde": 5,
+"franceinfo": 5,
 "Libération": 28,
 "Le Figaro": 10,
-"Le Parisien": 48,
+"Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 12,
@@ -1802,5 +1800,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T16:00:35Z"
+"maj": "2026-12-19T16:15:33Z"
 }
