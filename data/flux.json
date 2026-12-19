@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
+"d": "2026-12-18T23:54:13Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
+"d": "2026-12-18T23:48:55Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "Présidentielle: \"Je propose un doublement du budget du ministère de la Justice\", déclare Nicolas Dupont-Aignan, candidat \"Debout la France\" à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html",
@@ -909,7 +927,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le gouvernement Lecornu fait face à quatre dernières motions de censure...",
+"t": "Présidentielle 2027 : Le budget de la Sécurité sociale définitivement adopté, échec des motions de censure",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
 "d": "2026-12-18T05:41:45Z",
@@ -1757,33 +1775,15 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-16T21:56:28Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "\"Le problème que nous avons c'est que nous ne sommes pas passés en économie de guerre\", assure Natacha Polony, candidate à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-probleme-que-nous-avons-c-est-que-nous-ne-sommes-pas-passes-en-economie-de-guerre-assure-natacha-polony-candidate-a-l-election-presidentielle_VN-202612160887.html",
-"d": "2026-12-16T21:54:27Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 7,
 "Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 47,
-"20 Minutes": 8,
+"20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 17,
 "France 24": 7,
@@ -1791,5 +1791,5 @@
 "LCP": 36,
 "RFI": 5
 },
-"maj": "2026-12-18T23:07:14Z"
+"maj": "2026-12-19T00:00:32Z"
 }
