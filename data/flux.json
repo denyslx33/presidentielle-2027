@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : François Hollande dans un trou de souris",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/",
+"d": "2026-12-19T06:40:00Z",
+"qui": []
+},
+{
 "t": "Dans l’œil du dessinateur Frap. Marine Tondelier fait les gros yeux à Mélenchon",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/actualite-en-continu/dans-lil-du-dessinateur-frap-marine-tondelier-fait-les-gros-yeux-a-melenchon-409ad850-facc-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1765,15 +1772,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Le problème de la gauche, c'est de savoir \"comment elle va survivre à Jean-Luc Mélenchon\", affirme Prisca Thevenot, députée Ensemble pour la République des Hauts-de-Seine",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-le-probleme-de-la-gauche-c-est-de-savoir-comment-elle-va-survivre-a-jean-luc-melenchon-affirme-prisca-thevenot-deputee-ensemble-pour-la-republique-des-hauts-de-seine_VN-202612160917.html",
-"d": "2026-12-16T23:03:38Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1790,5 +1788,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T06:15:35Z"
+"maj": "2026-12-19T06:45:43Z"
 }
