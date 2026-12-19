@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Lisnard, merde à Le Pen-Mélenchon, par Mathieu Lindon",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/opinions/lisnard-merde-a-le-pen-melenchon-par-mathieu-lindon-20261219_RK75M6OXHJDHDP537Z3KHATXDY/",
+"d": "2026-12-19T07:49:00Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1770,13 +1781,6 @@
 "u": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars?at_medium=display&at_campaign=149",
 "d": "2026-12-17T04:31:36Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : malgré leurs critiques contre le 49.3, les candidats se préparent à gouverner sans garantie de disposer d’une majorité parlementaire",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html",
-"d": "2026-12-17T04:30:17Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1793,5 +1797,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T07:45:35Z"
+"maj": "2026-12-19T07:58:46Z"
 }
