@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : en Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
+"d": "2026-12-19T10:30:06Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1780,15 +1789,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Ode à la Sécurité sociale, part de l’identité française que David Lisnard veut détruire",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/ode-a-la-securite-sociale-part-de-lidentite-francaise-que-david-lisnard-veut-detruire-20261217_J4IYJK7INJETLFBDNL3XGBUYCA/",
-"d": "2026-12-17T05:12:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1799,11 +1799,11 @@
 "Le Parisien": 46,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 7,
 "La Croix": 28,
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-19T10:33:10Z"
+"maj": "2026-12-19T10:45:33Z"
 }
