@@ -76,22 +76,18 @@
 "tv": [],
 "fav": {
 "lepen": {
-"d": "2026-12-18",
-"n": 3,
-"t": "2026-12-18T14:16+01:00",
+"d": "2026-12-19",
+"n": 1,
+"t": "2026-12-19T08:46+01:00",
 "w": [
 [
-"appel",
-"bayrou",
-"chaunu",
-"dessin",
-"examine",
-"nouveau",
-"pourvoi",
-"relaxe"
-],
-[],
-[]
+"banquet",
+"canon",
+"colmar",
+"francais",
+"organise",
+"resistance"
+]
 ]
 },
 "lisnard": {
@@ -118,22 +114,14 @@
 ]
 },
 "melenchon": {
-"d": "2026-12-18",
-"n": 3,
-"t": "2026-12-18T14:16+01:00",
+"d": "2026-12-19",
+"n": 1,
+"t": "2026-12-19T08:46+01:00",
 "w": [
-[],
 [
-"chaos",
-"election",
-"guadeloupe",
-"inquiete",
-"locales",
-"menacee",
-"preoccupations",
-"soigne"
-],
-[]
+"dessinateur",
+"tondelier"
+]
 ]
 },
 "zemmour": {
