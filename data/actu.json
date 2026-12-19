@@ -2,6 +2,24 @@
  "maj": "2026-12-19",
  "items": [
   {
+   "date": "2026-12-19",
+   "qui": [
+    "villepin"
+   ],
+   "texte": "En déplacement en Martinique les 18 et 19 décembre, Dominique de Villepin présente ses premières orientations pour les outre-mer, dont leur rattachement direct à l'Élysée, et cherche des parrainages.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html"
+  },
+  {
+   "date": "2026-12-18",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Raphaël Glucksmann lance un « cahier de Noël » (jeux, bingo, mots croisés) pour que la campagne s'invite aux repas des fêtes.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jeux-bingo-mots-croises-pour-les-fetes-raphael-glucksmann-lance-un-cahier-de-noel-18-12-2026-D7654NKJV5BHLMJ4SYERWY4PJU.php"
+  },
+  {
    "date": "2026-12-18",
    "qui": [
     "lepen"
@@ -519,24 +537,6 @@
    "texte": "David Lisnard répète qu'il ne « gouvernera pas avec le RN ».",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-suis-en-train-de-faire-emerger-une-droite-renouvelee-david-lisnard-repete-quil-ne-gouvernera-pas-avec-le-rn-16-12-2026-YJXKVKCLJVE3RI2PLUMGBHC3LI.php"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "L'ancien athlète Yohann Diniz annonce son soutien à Jean-Luc Mélenchon.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-me-sens-tres-proche-des-insoumis-lancien-athlete-yohann-diniz-sengage-aux-cotes-de-jean-luc-melenchon-16-12-2026-AQ5V55ULFBH2RMI4R57YUS3WP4.php"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "À Lille, Marine Tondelier apparaît pour la première fois aux côtés de La France insoumise depuis l'accord entre les deux partis.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html"
   }
  ]
 }

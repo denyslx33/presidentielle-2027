@@ -897,6 +897,18 @@
    "dep": "68"
   },
   {
+   "date": "2026-12-18",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Dominique de Villepin en Martinique (18 et 19 décembre)",
+   "lieu": "Martinique",
+   "chaine": null,
+   "qui": [
+    "villepin"
+   ],
+   "url": "https://la1ere.franceinfo.fr/martinique/presidentielle-2027-le-candidat-dominique-de-villepin-en-deplacement-en-martinique-les-18-et-19-decembre-1767437.html"
+  },
+  {
    "date": "2026-12-20",
    "heure": "18h",
    "type": "emission",
