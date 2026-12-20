@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+"d": "2026-12-20T05:00:30Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+"d": "2026-12-20T05:00:26Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
@@ -159,7 +178,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : « Une fois qu’on a renversé la table, il faut savoir où est-ce qu’on mange » pour Édouard Philippe...",
+"t": "Présidentielle 2027 : « Une fois qu’on a renversé la table, il faut savoir où est-ce qu’on mange » pour Édouard Philippe",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
 "d": "2026-12-19T08:07:48Z",
@@ -1768,26 +1787,10 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-aucun-candidat-na-demande-a-etre-sensibilise-aux-questions-de-defense-selon-catherine-vautrin-ministre-des-armees-6e64c760-f9f9-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-17T09:37:43Z",
 "qui": []
-},
-{
-"t": "REPORTAGE. \"Un discours très difficile à transformer en vote\" : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T09:21:49Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "L'écologie a-t-elle déjà perdu la présidentielle française de 2027?",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027",
-"d": "2026-12-17T09:19:33Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 6,
 "Libération": 28,
 "Le Figaro": 10,
@@ -1800,5 +1803,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-20T04:30:32Z"
+"maj": "2026-12-20T05:11:27Z"
 }
