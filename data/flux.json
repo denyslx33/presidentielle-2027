@@ -52,6 +52,15 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-20T05:19:35Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
@@ -85,15 +94,6 @@
 "u": "https://www.bfmtv.com/politique/video-plus-de-900-000-euros-d-indemnites-presidentielles-les-revenus-d-emmanuel-macron-durant-son-second-mandat-devoiles_VN-202612190359.html",
 "d": "2026-12-19T20:19:33Z",
 "qui": []
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-19T20:13:15Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
@@ -1796,11 +1796,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 6,
+"BFMTV": 7,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T07:30:33Z"
+"maj": "2026-12-20T07:37:54Z"
 }
