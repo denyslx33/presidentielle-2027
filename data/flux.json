@@ -210,6 +210,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : une décision sur la date du scrutin « sera prise dans les jours qui viennent », promet Laurent Nuñez",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-decision-sur-la-date-du-scrutin-sera-prise-dans-les-jours-qui-viennent-promet-laurent-nunez-20-12-2026-VWQZILFK65AMXKQ42QG3P2QQSY.php",
+"d": "2026-12-20T12:00:00Z",
+"qui": []
+},
+{
 "t": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html",
@@ -1802,15 +1809,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle: pour l'ancien Premier ministre et député LR, Michel Barnier, \"le centre de gravité de la société française est pile-poil sur les idées que Bruno Retailleau défend\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-pour-l-ancien-premier-ministre-et-depute-lr-michel-barnier-le-centre-de-gravite-de-la-societe-francaise-est-pile-poil-sur-les-idees-que-bruno-retailleau-defend_VN-202612170875.html",
-"d": "2026-12-17T19:03:46Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1818,14 +1816,14 @@
 "franceinfo": 8,
 "Libération": 27,
 "Le Figaro": 10,
-"Le Parisien": 45,
+"Le Parisien": 46,
 "20 Minutes": 11,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 27,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T14:45:33Z"
+"maj": "2026-12-20T15:00:33Z"
 }
