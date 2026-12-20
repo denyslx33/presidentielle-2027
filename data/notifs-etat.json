@@ -92,8 +92,8 @@
 },
 "lisnard": {
 "d": "2026-12-20",
-"n": 1,
-"t": "2026-12-20T08:00+01:00",
+"n": 2,
+"t": "2026-12-20T11:01+01:00",
 "w": [
 [
 "bayrou",
@@ -102,6 +102,13 @@
 "entre",
 "fusent",
 "pleine"
+],
+[
+"autour",
+"liberal",
+"madelin",
+"reconstitution",
+"reseaux"
 ]
 ]
 },
