@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149",
+"d": "2026-12-20T05:26:06Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
@@ -1780,13 +1789,6 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html",
 "d": "2026-12-17T10:00:01Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027. «Aucun candidat n’a demandé à être sensibilisé aux questions de défense», selon Catherine Vautrin, ministre des Armées",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-aucun-candidat-na-demande-a-etre-sensibilise-aux-questions-de-defense-selon-catherine-vautrin-ministre-des-armees-6e64c760-f9f9-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-17T09:37:43Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1795,7 +1797,7 @@
 "Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 46,
-"20 Minutes": 9,
+"20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 6,
 "France 24": 6,
@@ -1803,5 +1805,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-20T05:11:27Z"
+"maj": "2026-12-20T05:30:38Z"
 }
