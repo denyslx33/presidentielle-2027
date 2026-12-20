@@ -1310,6 +1310,16 @@
 ]
 },
 {
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1776,15 +1786,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Teddy Riner à la recherche d’un second souffle",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-a-la-recherche-d-un-second-souffle-20261217",
-"d": "2026-12-17T11:09:29Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
@@ -1792,14 +1793,14 @@
 "franceinfo": 6,
 "Libération": 27,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 7,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T08:15:33Z"
+"maj": "2026-12-20T08:27:33Z"
 }
