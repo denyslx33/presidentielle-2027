@@ -5,7 +5,23 @@
 "t": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
-"d": "2026-12-20T10:15:32Z",
+"d": "2026-12-20T10:30:33Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027. L’ancien patron du Monde, Matthieu Pigasse, renonce à se présenter et prône une forme de coalition de la gauche",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lancien-patron-du-monde-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-forme-de-coalition-de-la-gauche-4905ca36-fc5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T10:22:49Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+"d": "2026-12-20T10:18:40Z",
 "qui": [
 "melenchon"
 ]
@@ -30,7 +46,7 @@
 "t": "Présidentielle 2027 : face à la percée de David Lisnard, Edouard Philippe continue de faire le pari du sérieux",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html",
-"d": "2026-12-20T09:58:59Z",
+"d": "2026-12-20T09:58:55Z",
 "qui": [
 "lisnard",
 "philippe"
@@ -99,6 +115,15 @@
 "d": "2026-12-20T08:30:04Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Matthieu Pigasse prône une « coalition » autour de Mélenchon…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149",
+"d": "2026-12-20T07:54:33Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1768,44 +1793,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : il y a désormais une date limite pour déposer une demande de procuration",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-a-desormais-une-date-limite-pour-deposer-une-demande-de-procuration-17-12-2026-YMHRQ63R6VHJBOEQ4VCE4FW3CU.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : comment les candidats tentent de s’immiscer dans les débats de familles lors des fêtes de fin d’année",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comment-les-candidats-tentent-de-simmiscer-dans-les-debats-de-familles-lors-des-fetes-de-fin-dannee-17-12-2026-BF7OXYDVKVAF5KLWXA5NMOJG6A.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : en visite à Florange, Raphaël Glucksmann plaide pour la relance de l’industrie française",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-visite-a-florange-raphael-glucksmann-plaide-pour-la-relance-de-lindustrie-francaise-17-12-2026-JHICV4PKDZAAHA4P3SNGK4TW3M.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 8,
 "Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 46,
-"20 Minutes": 10,
-"Ouest-France": 1,
+"20 Minutes": 11,
+"Ouest-France": 2,
 "BFMTV": 8,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T10:15:32Z"
+"maj": "2026-12-20T10:30:33Z"
 }
