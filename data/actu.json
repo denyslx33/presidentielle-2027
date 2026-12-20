@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-19",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "François Bayrou accuse David Lisnard de vouloir donner le « pouvoir » à « l'argent ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
+  },
+  {
+   "date": "2026-12-19",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Sur BFMTV, Édouard Philippe présente sa vision de l'éducation : « Il ne faut pas casser l'école ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html"
+  },
   {
    "date": "2026-12-19",
    "qui": [
@@ -517,24 +535,6 @@
    "texte": "Financement de la campagne : Marine Le Pen indique qu'il n'y a « pas encore » d'accord avec les banques européennes.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-financement-de-la-campagne-presidentielle-marine-le-pen-admet-qu-il-n-y-a-pas-encore-d-accord-avec-les-banques-europeennes_VN-202612160793.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen juge « dangereux » de maintenir le second tour de la présidentielle au lendemain du 1er-Mai.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-pense-que-c-est-dangereux-de-maintenir-le-second-tour-de-l-election-presidentielle-au-lendemain-du-1er-mai_VN-202612160772.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À La Réunion, Marine Le Pen est chahutée par des opposants lors d'un hommage à l'abolition de l'esclavage.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html"
   }
  ]
 }
