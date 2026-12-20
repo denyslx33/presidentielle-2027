@@ -5,9 +5,30 @@
 "t": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
-"d": "2026-12-20T11:34:13Z",
+"d": "2026-12-20T11:45:33Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Budget : le Rassemblement national \"protège le gouvernement\" en ne votant pas la censure, estime Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
+"d": "2026-12-20T11:41:22Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Acronyme \"ACAB\" : \"All communists are beautiful” (Tous les communistes sont beaux), lance Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-acronyme-acab-all-communists-are-beautiful-tous-les-communistes-sont-beaux-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200181.html",
+"d": "2026-12-20T11:40:28Z",
+"qui": [
+"roussel"
 ]
 },
 {
@@ -1780,22 +1801,6 @@
 "glucksmann",
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il risque de subir quelques croche-pieds », Didier Deschamps réagit à la candidature de Teddy Riner",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/sports/presidentielle-2027-il-risque-de-subir-quelques-croche-pieds-didier-deschamps-reagit-a-la-candidature-de-teddy-riner-17-12-2026-L7TRBRP7QVD5HFUTMBRZPBCLJY.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1806,11 +1811,11 @@
 "Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 13,
+"BFMTV": 15,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T11:34:13Z"
+"maj": "2026-12-20T11:45:33Z"
 }
