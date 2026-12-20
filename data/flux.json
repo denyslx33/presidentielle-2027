@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "“Il y a une certaine forme de rupture qui plaît”: Hervé Marseille, président de l’UDI, n’exclut pas de soutenir David Lisnard pour la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-de-l-udi-n-exclut-pas-de-soutenir-david-lisnard-pour-la-presidentielle_AN-202612200241.html",
+"d": "2026-12-20T13:41:20Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : la décision sur les dates de l’élection sera prise « dans les jours qui viennent », annonce Laurent Nuñez",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T13:37:59Z",
+"qui": []
+},
+{
+"t": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/",
+"d": "2026-12-20T13:32:06Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle : être le “David Lisnard de gauche?\": “Je le souhaite”, répond Fabien Roussel (PCF)",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-etre-le-david-lisnard-de-gauche-je-le-souhaite-repond-fabien-roussel-pcf_VN-202612200229.html",
@@ -1792,34 +1817,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027: \"Il faut se retirer à partir du moment où l'on n'est pas celui qui porte la dynamique pour être au second tour à la place de Jean-Luc Mélenchon\", affirme Olivier Galzi, maire d'Avignon et soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-il-faut-se-retirer-a-partir-du-moment-ou-l-on-n-est-pas-celui-qui-porte-la-dynamique-pour-etre-au-second-tour-a-la-place-de-jean-luc-melenchon-affirme-olivier-galzi-maire-d-avignon-et-soutien-de-david-lisnard_VN-202612170831.html",
-"d": "2026-12-17T18:36:15Z",
-"qui": [
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Rejet des onze QPC de Marine Le Pen par la Cour de cassation: \"Une situation totalement ubuesque\", affirme Aleksandar Nikolic, porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-rejet-des-onze-qpc-de-marine-le-pen-par-la-cour-de-cassation-une-situation-totalement-ubuesque-affirme-aleksandar-nikolic-porte-parole-du-rn_VN-202612170816.html",
-"d": "2026-12-17T18:21:42Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/",
-"d": "2026-12-17T18:05:27Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1829,12 +1826,12 @@
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 27,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T13:30:34Z"
+"maj": "2026-12-20T13:45:32Z"
 }
