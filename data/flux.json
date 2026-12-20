@@ -5,7 +5,25 @@
 "t": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
-"d": "2026-12-20T11:00:34Z",
+"d": "2026-12-20T11:03:03Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T10:46:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle: Matthieu Pigasse renonce à se présenter et prône une \"coalition\" autour de Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_AD-202612200160.html",
+"d": "2026-12-20T10:46:16Z",
 "qui": [
 "melenchon"
 ]
@@ -59,15 +77,6 @@
 "d": "2026-12-20T09:36:23Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T09:36:23Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1401,6 +1410,16 @@
 ]
 },
 {
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1774,24 +1793,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-le-scrutin-devrait-couter-largement-plus-cher-que-les-precedents-17-12-2026-GOQUIRPAZ5AGZCQ4KNZ5U7UZJI.php",
 "d": "2026-12-17T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : le député Charles de Courson, l’élu le plus ancien de l’Assemblée, soutien David Lisnard « pour battre Marine Le Pen »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-depute-charles-de-courson-doyen-de-lassemblee-soutien-david-lisnard-17-12-2026-26HZSZKLJVBBVHQAHRHFJXXWX4.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard est un « ultra » qui veut « renverser le modèle français », juge François Bayrou",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-ultra-qui-veut-renverser-le-modele-francais-juge-francois-bayrou-17-12-2026-G5XHQVRLIZBYBNCQ7Y7G47QJBE.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1802,11 +1803,11 @@
 "Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 8,
-"France 24": "erreur: HTTPError",
+"BFMTV": 9,
+"France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T11:00:34Z"
+"maj": "2026-12-20T11:03:03Z"
 }
