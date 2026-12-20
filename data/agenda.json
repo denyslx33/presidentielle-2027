@@ -417,18 +417,6 @@
   },
   {
    "date": "2026-12-07",
-   "heure": "21h30",
-   "type": "emission",
-   "titre": "Événements : Présidentielle 2027 : les candidats face aux étudiants",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
    "heure": "9h30",
    "type": "emission",
    "titre": "« Les candidats face à la presse présidentielle » : matinée de débats avec les candidats",
@@ -686,20 +674,6 @@
   {
    "date": "2026-12-12",
    "heure": "10h14",
-   "type": "emission",
-   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "glucksmann"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-12",
-   "heure": "12h29",
    "type": "emission",
    "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
    "lieu": null,
@@ -977,20 +951,6 @@
    "auto": true
   },
   {
-   "date": "2026-12-22",
-   "heure": "16h02",
-   "type": "emission",
-   "titre": "Conversation française : Fabien Roussel et Jean-Christophe Rufin",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "roussel"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
    "date": "2026-12-23",
    "heure": "19h31",
    "type": "emission",
@@ -1204,32 +1164,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
-  },
-  {
-   "date": "2026-12-20",
-   "heure": "19h54",
-   "type": "emission",
-   "titre": "Conversation française : Dominique de Villepin et François-Henri Désérable",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "villepin"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "heure": "19h36",
-   "type": "emission",
-   "titre": "Le banquet : 2027, bataille culturelle ?",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [

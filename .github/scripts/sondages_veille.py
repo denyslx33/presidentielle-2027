@@ -4,7 +4,7 @@ présidentielle, et prévient Dénys (sujet « gardien ») si ce sondage n'est p
 Sources : le fil d'actu de l'appli (data/flux.json) et Google Actualités (flux RSS public, gratuit).
 Sans IA. Un titre compte s'il parle de sondage, baromètre ou intentions de vote, de la présidentielle
 ou d'un candidat, et nomme un institut. Le sondage est « déjà là » si l'institut a un sondage dans
-Mieux Voter ou data/ajouts.csv terminé dans les 10 jours avant le titre. Une alerte au plus par institut tous les 4 jours.
+Mieux Voter ou data/ajouts.csv terminé dans les 16 jours avant le titre. Une alerte au plus par institut tous les 4 jours.
 VEILLE_TEST=1 : affiche sans rien envoyer ni écrire."""
 import csv, datetime as dt, io, json, os, re, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -79,8 +79,8 @@ def main():
         if not ('presidentielle' in nt or '2027' in nt or any(n in nt for n in noms)): continue
         inst = next((v for k, v in INSTITUTS.items() if re.search(k, nt)), None)
         if not inst: continue
-        # déjà dans l'appli : un sondage de cet institut terminé dans les 10 jours avant l'article
-        if connus.get(inst, '') >= (quand - dt.timedelta(days=10)).date().isoformat(): continue
+        # déjà dans l'appli : un sondage de cet institut terminé dans les 16 jours avant l'article
+        if connus.get(inst, '') >= (quand - dt.timedelta(days=16)).date().isoformat(): continue
         vus.setdefault(inst, (t, u, s, quand))
     for inst, (t, u, s, quand) in vus.items():
         print('NOUVEAU ?', inst, '|', s, '|', t[:120])

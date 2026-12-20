@@ -127,7 +127,9 @@ def main():
     ajout = 0
     for e in trouves:
         # déjà là : même jour et même chaîne, à la même heure ou sans heure (rendez-vous trouvé dans la presse)
-        meme = [x for x in evs if x.get('date') == e['date'] and (x.get('chaine') or '') == e['chaine'] and x.get('heure') in (None, e['heure'])]
+        # même émission : même jour, même chaîne, et même titre (l'heure du programme bouge parfois de 2 minutes)
+        meme = [x for x in evs if x.get('date') == e['date'] and (x.get('chaine') or '') == e['chaine']
+                and (x.get('heure') in (None, e['heure']) or norm(x.get('titre', ''))[:40] == norm(e['titre'])[:40])]
         if meme:
             for x in meme:
                 if not x.get('heure'):
