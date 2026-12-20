@@ -5,10 +5,26 @@
 "t": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
-"d": "2026-12-20T11:03:03Z",
+"d": "2026-12-20T11:15:33Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » à gauche autour de Jean-Luc Mélenchon",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T11:11:37Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Qui sera au départ ? La grande course à la présidentielle 2027",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/qui-sera-au-depart-la-grande-course-a-la-presidentielle-2027-20261220_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
+"d": "2026-12-20T11:00:00Z",
+"qui": []
 },
 {
 "t": "Jean-Luc Mélenchon",
@@ -34,15 +50,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lancien-patron-du-monde-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-forme-de-coalition-de-la-gauche-4905ca36-fc5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-20T10:22:49Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
-"d": "2026-12-20T10:18:40Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
@@ -1786,28 +1793,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : pourquoi le scrutin devrait coûter largement plus cher que les précédents",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-le-scrutin-devrait-couter-largement-plus-cher-que-les-precedents-17-12-2026-GOQUIRPAZ5AGZCQ4KNZ5U7UZJI.php",
-"d": "2026-12-17T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 8,
-"Libération": 27,
+"Libération": 28,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 9,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T11:03:03Z"
+"maj": "2026-12-20T11:15:33Z"
 }
