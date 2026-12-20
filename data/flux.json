@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-20T09:23:18Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "\"Tout est loin d'être terminé\": Édouard Philippe se laisse \"trois mois pour démontrer sa capacité à rompre\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/tout-est-loin-d-etre-termine-edouard-philippe-se-laisse-trois-mois-pour-demontrer-sa-capacite-a-rompre_AN-202612200126.html",
+"d": "2026-12-20T09:23:18Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027. En campagne, Edouard Philippe promet de « monter le son », notamment face à la montée de David Lisnard",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-campagne-edouard-philippe-promet-de-monter-le-son-notamment-face-a-la-montee-de-david-lisnard-77c722f2-fc52-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T09:16:06Z",
+"qui": [
+"lisnard",
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1213,15 +1241,6 @@
 "qui": []
 },
 {
-"t": "Edouard Philippe",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Eric Zemmour",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
@@ -1769,23 +1788,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : y aura-t-il de la gêne à Noël ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-2027-y-aura-t-il-de-la-gene-a-noel-20261217_FXU2IO3YPBCJXM3VCAUFSNVPYI/",
-"d": "2026-12-17T11:56:27Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
-"d": "2026-12-17T11:51:32Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1795,12 +1797,12 @@
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 10,
-"Ouest-France": 0,
-"BFMTV": 7,
+"Ouest-France": 1,
+"BFMTV": 9,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T09:11:27Z"
+"maj": "2026-12-20T09:30:34Z"
 }
