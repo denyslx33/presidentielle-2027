@@ -11,6 +11,15 @@
 ]
 },
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T15:03:06Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
@@ -79,15 +88,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T12:21:16Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1818,11 +1818,11 @@
 "Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 27,
+"BFMTV": 26,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T15:54:56Z"
+"maj": "2026-12-20T16:00:33Z"
 }
