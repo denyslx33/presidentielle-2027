@@ -4,6 +4,43 @@
   {
    "date": "2026-12-20",
    "qui": [
+    "roussel"
+   ],
+   "texte": "Sur BFMTV, Fabien Roussel demande l'amnistie des jeunes manifestants « qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre » et affirme être « différent » de Jean-Luc Mélenchon.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-manifestations-fabien-roussel-candidat-pcf-a-l-election-presidentielle-demande-l-amnistie-des-jeunes-qui-n-ont-pas-ete-pris-en-train-de-piller-ou-d-agresser-des-forces-de-l-ordre_VN-202612200176.html"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "À propos des dates de l'élection présidentielle, Fabien Roussel dit souhaiter « un consensus ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe affirme que « tout est loin d'être terminé » et se laisse « trois mois pour démontrer sa capacité à rompre ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/tout-est-loin-d-etre-termine-edouard-philippe-se-laisse-trois-mois-pour-demontrer-sa-capacite-a-rompre_AN-202612200126.html"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
+    "lepen",
+    "melenchon"
+   ],
+   "texte": "Le Haut-commissaire au Plan, Clément Beaune, annonce qu'il démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
     "melenchon"
    ],
    "texte": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
@@ -503,40 +540,6 @@
    "texte": "La Cour de cassation rejette les questions prioritaires de constitutionnalité déposées par Marine Le Pen et le RN. Son pourvoi sera examiné le 4 mars 2027.",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [],
-   "texte": "Pour la présidentielle 2027, les bulletins de vote ne seront plus envoyés au domicile des électeurs.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-bulletins-de-vote-ne-seront-plus-envoyes-au-domicile-des-electeurs-16-12-2026-BEBMR2EFCVA6FGH2QCCB7DYTBM.php"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen souhaite un référendum pour interdire le port du voile dans les universités, les administrations et les ligues sportives, « dans un premier temps ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-candidate-du-rassemblement-national-a-l-election-presidentielle-souhaite-un-referendum-pour-interdire-le-port-du-voile-dans-les-universites-les-administrations-et-les-ligues-sportives-dans-un-premier-temps_VN-202612160765.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen veut instaurer une « priorité régionale » pour les emplois dans les outre-mer et en Corse.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/16/presidentielle-2027-marine-le-pen-veut-instaurer-une-priorite-regionale-pour-les-emplois-dans-l-outre-mer-et-en-corse_6822153_6205049.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen dit souhaiter que Jordan Bardella soit son Premier ministre pendant tout le quinquennat si elle est élue.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html"
   }
  ]
 }
