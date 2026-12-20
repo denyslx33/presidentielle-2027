@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html",
+"d": "2026-12-20T08:30:08Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
@@ -73,7 +82,7 @@
 "t": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-"d": "2026-12-20T05:00:26Z",
+"d": "2026-12-20T05:00:21Z",
 "qui": [
 "lisnard",
 "philippe"
@@ -1776,20 +1785,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "«Un avant-goût de la France en 2027» : dans le Var, un maire RN accusé d’avoir voulu censurer un ciné débat au dernier moment",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/un-avant-gout-de-la-france-en-2027-dans-le-var-un-maire-rn-accuse-davoir-voulu-censurer-un-cine-debat-au-dernier-moment-20261217_6VZOF3GB3NE4VGIOP2WIO3QV2Q/",
-"d": "2026-12-17T11:15:02Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 6,
 "Libération": 27,
 "Le Figaro": 10,
@@ -1802,5 +1801,5 @@
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T08:27:33Z"
+"maj": "2026-12-20T08:45:35Z"
 }
