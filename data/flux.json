@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
+"d": "2026-12-20T17:00:22Z",
+"qui": []
+},
+{
 "t": "Projet d'action violente déjoué, LFI parmi les cibles: sur X, Jean-Luc Mélenchon remercie \"le FBI et le renseignement français\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-sur-x-jean-luc-melenchon-remercie-le-fbi-et-le-renseignement-francais_VN-202612200285.html",
@@ -1798,19 +1805,10 @@
 "camp": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
-"d": "2026-12-17T19:53:04Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
@@ -1823,5 +1821,5 @@
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T16:45:32Z"
+"maj": "2026-12-20T17:15:34Z"
 }
