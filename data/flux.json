@@ -2,11 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T17:32:45Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
 "d": "2026-12-20T17:00:22Z",
 "qui": []
+},
+{
+"t": "« C’est moins sérieux que le tractage et ça soude l’équipe » : dimanche à Rennes, ils étaient 80 à courir pour David Lisnard",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/bretagne/rennes-35000/cest-moins-serieux-que-le-tractage-et-ca-soude-lequipe-dimanche-a-rennes-ils-etaient-80-a-courir-pour-david-lisnard-db662982-fc86-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T16:48:53Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Projet d'action violente déjoué, LFI parmi les cibles: sur X, Jean-Luc Mélenchon remercie \"le FBI et le renseignement français\"",
@@ -22,15 +40,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html",
 "d": "2026-12-20T15:24:59Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T15:03:06Z",
 "qui": [
 "melenchon"
 ]
@@ -1739,16 +1748,6 @@
 ]
 },
 {
-"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
-"d": "2026-12-17T23:27:46Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1814,12 +1813,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 25,
-"France 24": 5,
+"Ouest-France": 1,
+"BFMTV": 22,
+"France 24": "erreur: HTTPError",
 "La Croix": 28,
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T17:50:43Z"
+"maj": "2026-12-20T18:00:33Z"
 }
