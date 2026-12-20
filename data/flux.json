@@ -2,6 +2,69 @@
 "v": 4,
 "items": [
 {
+"t": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-pcf-souhaite-parler-a-ceux-qui-ne-se-retrouvent-pas-dans-la-candidature-lfi-ou-ps_VN-202612200215.html",
+"d": "2026-12-20T12:26:34Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"melenchon",
+"glucksmann"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T12:21:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-20T12:21:16Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "\"C'est logique\": en cas de victoire de Marine Le Pen ou de Jean-Luc Mélenchon à la présidentielle, le Haut-commissaire au Plan Clément Beaune démissionnera",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-logique-en-cas-de-victoire-de-marine-le-pen-ou-de-jean-luc-melenchon-a-la-presidentielle-le-haut-commissaire-au-plan-clement-beaune-demissionnera_AN-202612200210.html",
+"d": "2026-12-20T12:21:16Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Présence du RN à l’hommage national à Ginette Kolinka: elle ne voulait pas \"des héritiers du Front national\", un parti \"crée par des Waffen-SS\", affirme Fabien Roussel (PCF)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-elle-ne-voulait-pas-des-heritiers-du-front-national-un-parti-cree-par-des-waffen-ss-affirme-fabien-roussel-pcf_VN-202612200209.html",
+"d": "2026-12-20T12:18:56Z",
+"qui": [
+"roussel"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Chanson d'Aldebert dans une école: \"Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire\", interroge Fabien Roussel, candidat PCF à la présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-chanson-d-aldebert-dans-une-ecole-si-marine-le-pen-est-presidente-j-aimerais-qu-elle-nous-dise-ce-qu-elle-va-interdire-interroge-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200207.html",
+"d": "2026-12-20T12:15:57Z",
+"qui": [
+"lepen",
+"roussel"
+]
+},
+{
 "t": "Droit de vote à 16 ans: \"Que l'on puisse voter à 16 ans, pourquoi pas, mais que l'on puisse baisser la majorité à 16 ans, ça me gêne\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html",
@@ -205,15 +268,6 @@
 "u": "https://www.liberation.fr/politique/elections/qui-sera-au-depart-la-grande-course-a-la-presidentielle-2027-20261220_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
 "d": "2026-12-20T11:00:00Z",
 "qui": []
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T10:46:16Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle: Matthieu Pigasse renonce à se présenter et prône une \"coalition\" autour de Jean-Luc Mélenchon",
@@ -971,15 +1025,6 @@
 "t": "Marine Le Pen affirme qu’elle n’a “aucune raison pour l’instant d’envisager de retirer son pourvoi” en cassation",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
-"d": "2026-12-18T15:13:09Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
 "d": "2026-12-18T15:13:09Z",
 "qui": [
 "lepen"
@@ -1774,44 +1819,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-renaud-muselier-demande-a-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course_VN-202612170766.html",
-"d": "2026-12-17T17:43:03Z",
-"qui": [
-"attal",
-"retailleau"
-]
-},
-{
-"t": "Présidentielle 2027: «Un Français sur trois n'a pas choisi de candidat», assure Julie Boillot, porte-parole d’Édouard Philippe",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261217-pr%C3%A9sidentielle-2027-un-fran%C3%A7ais-sur-trois-n-a-pas-choisi-de-candidat-assure-julie-boillot-porte-parole-d-%C3%A9douard-philippe",
-"d": "2026-12-17T17:13:22Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : Malgré la polémique, LFI publie un livret « Convainquez vos parents » pour Noël",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270787-20261217-presidentielle-2027-malgre-polemique-lfi-publie-livret-convainquez-parents-noel?at_medium=display&at_campaign=149",
-"d": "2026-12-17T17:06:37Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: \"sans taire leurs critiques\", les ex-insoumis de l’Après appellent à voter Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sans-taire-leurs-critiques-les-ex-insoumis-de-l-apres-appellent-a-voter-jean-luc-melenchon_AD-202612170707.html",
-"d": "2026-12-17T17:03:57Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1822,11 +1829,11 @@
 "Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 19,
+"BFMTV": 27,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T12:30:44Z"
+"maj": "2026-12-20T12:45:33Z"
 }
