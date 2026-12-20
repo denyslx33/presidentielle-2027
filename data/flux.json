@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
+"d": "2026-12-20T14:19:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
@@ -1804,30 +1813,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "\"Je ne lui ferai plus de confidence\": le président du Medef Patrick Martin \"confirme\" avoir confié à Jean-Luc Mélenchon que sa fille avait pu voter LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/je-ne-lui-ferai-plus-de-confidence-le-president-du-medef-patrick-martin-confirme-avoir-confie-a-jean-luc-melenchon-que-sa-fille-avait-pu-voter-lfi_AV-202612170865.html",
-"d": "2026-12-17T19:01:47Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
 "franceinfo": 8,
-"Libération": 26,
+"Libération": 27,
 "Le Figaro": 10,
 "Le Parisien": 45,
 "20 Minutes": 11,
 "Ouest-France": 2,
-"BFMTV": 6,
+"BFMTV": 27,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T14:15:49Z"
+"maj": "2026-12-20T14:27:12Z"
 }
