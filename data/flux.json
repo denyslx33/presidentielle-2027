@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-20T09:36:23Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T09:36:23Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Edouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
@@ -43,7 +61,7 @@
 "t": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html",
-"d": "2026-12-20T08:30:08Z",
+"d": "2026-12-20T08:30:04Z",
 "qui": [
 "lisnard"
 ]
@@ -99,19 +117,10 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-20T05:19:35Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-"d": "2026-12-20T05:00:30Z",
+"d": "2026-12-20T05:00:21Z",
 "qui": [
 "lisnard"
 ]
@@ -845,15 +854,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-18T12:57:11Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1798,11 +1798,11 @@
 "Le Parisien": 45,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 9,
+"BFMTV": 8,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T09:30:34Z"
+"maj": "2026-12-20T09:45:32Z"
 }
