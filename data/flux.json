@@ -1748,6 +1748,16 @@
 ]
 },
 {
+"t": "Les budgets de l'État et de la Sécurité sociale adoptés grâce à la non-censure du RN et sept 49.3",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261217-s%C3%A9bastien-lecornu-parvient-%C3%A0-clore-la-s%C3%A9quence-budg%C3%A9taire-gr%C3%A2ce-%C3%A0-la-non-censure-du-rn-et-sept-49-3",
+"d": "2026-12-17T23:27:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Pourquoi Natacha Polony veut remplacer le bac par des certifications",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1792,33 +1802,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Le porte-parole de David Lisnard a-t-il tenu des propos révisionnistes, comme l'affirme le parti Renaissance ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/vrai-ou-fake/le-porte-parole-de-david-lisnard-a-t-il-tenu-des-propos-revisionnistes-comme-l-affirme-le-parti-renaissance_8334087.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T19:55:32Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"attal"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 46,
 "20 Minutes": 11,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 22,
-"France 24": "erreur: HTTPError",
+"France 24": 5,
 "La Croix": 28,
 "LCP": 37,
-"RFI": "erreur: HTTPError"
+"RFI": 3
 },
-"maj": "2026-12-20T18:15:39Z"
+"maj": "2026-12-20T18:30:51Z"
 }
