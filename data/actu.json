@@ -2,6 +2,17 @@
  "maj": "2026-12-20",
  "items": [
   {
+   "date": "2026-12-20",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+   "auto": true,
+   "titre": true
+  },
+  {
    "date": "2026-12-19",
    "qui": [
     "lisnard"
@@ -526,15 +537,6 @@
    "texte": "Marine Le Pen dit souhaiter que Jordan Bardella soit son Premier ministre pendant tout le quinquennat si elle est élue.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html"
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Financement de la campagne : Marine Le Pen indique qu'il n'y a « pas encore » d'accord avec les banques européennes.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-financement-de-la-campagne-presidentielle-marine-le-pen-admet-qu-il-n-y-a-pas-encore-d-accord-avec-les-banques-europeennes_VN-202612160793.html"
   }
  ]
 }
