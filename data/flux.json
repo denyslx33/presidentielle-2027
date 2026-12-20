@@ -43,15 +43,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-20T05:19:35Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -94,6 +85,15 @@
 "u": "https://www.bfmtv.com/politique/video-plus-de-900-000-euros-d-indemnites-presidentielles-les-revenus-d-emmanuel-macron-durant-son-second-mandat-devoiles_VN-202612190359.html",
 "d": "2026-12-19T20:19:33Z",
 "qui": []
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-19T20:13:15Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
@@ -1796,11 +1796,11 @@
 "Le Parisien": 46,
 "20 Minutes": 10,
 "Ouest-France": 1,
-"BFMTV": 7,
+"BFMTV": 6,
 "France 24": 6,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T07:15:39Z"
+"maj": "2026-12-20T07:30:33Z"
 }
