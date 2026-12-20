@@ -226,6 +226,15 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : Mélenchon, les vertiges d’une dernière campagne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-les-vertiges-dune-derniere-campagne-20-12-2026-PK4XVPL4LVCHBGJOIQL76RD5DI.php",
+"d": "2026-12-20T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html",
@@ -1799,15 +1808,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/",
-"d": "2026-12-17T19:15:04Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1818,11 +1818,11 @@
 "Le Parisien": 46,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 26,
+"BFMTV": 25,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T16:00:33Z"
+"maj": "2026-12-20T16:15:34Z"
 }
