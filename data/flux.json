@@ -2,6 +2,20 @@
 "v": 4,
 "items": [
 {
+"t": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+"d": "2026-12-20T07:05:02Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027. Élection reportée ou recommencée… Que se passe-t-il en cas de décès ou d’empêchement d’un candidat ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-election-reportee-ou-recommencee-que-se-passe-t-il-en-cas-de-deces-ou-dempechement-dun-candidat-e6d5b094-ee35-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-20T07:02:12Z",
+"qui": []
+},
+{
 "t": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1772,24 +1786,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Teddy Riner à la recherche d’un second souffle",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-a-la-recherche-d-un-second-souffle-20261217",
-"d": "2026-12-17T11:09:29Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Éric Dupond-Moretti s'exprime sur l'antisémitisme attribué à Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/eric-dupond-moretti-s-exprime-sur-l-antisemitisme-attribue-a-jean-luc-melenchon_8333478.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-17T11:08:27Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1799,12 +1795,12 @@
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 7,
 "France 24": 6,
 "La Croix": 28,
-"LCP": 36,
+"LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T06:45:33Z"
+"maj": "2026-12-20T07:15:39Z"
 }
