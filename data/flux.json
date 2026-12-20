@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
+"d": "2026-12-20T04:30:10Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Plus de 900.000 euros d'indemnités présidentielles: les revenus d'Emmanuel Macron durant son second mandat dévoilés",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-plus-de-900-000-euros-d-indemnites-presidentielles-les-revenus-d-emmanuel-macron-durant-son-second-mandat-devoiles_VN-202612190359.html",
@@ -1775,17 +1784,10 @@
 "u": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027",
 "d": "2026-12-17T09:19:33Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : les dernières informations et nos réponses à vos questions",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
-"d": "2026-12-17T09:14:50Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 6,
 "Libération": 28,
 "Le Figaro": 10,
@@ -1798,5 +1800,5 @@
 "LCP": 36,
 "RFI": 4
 },
-"maj": "2026-12-20T02:12:39Z"
+"maj": "2026-12-20T04:30:32Z"
 }
