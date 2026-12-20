@@ -4,6 +4,17 @@
   {
    "date": "2026-12-20",
    "qui": [
+    "lisnard"
+   ],
+   "texte": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
     "roussel"
    ],
    "texte": "Sur BFMTV, Fabien Roussel demande l'amnistie des jeunes manifestants « qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre » et affirme être « différent » de Jean-Luc Mélenchon.",
@@ -531,15 +542,6 @@
    "url": "https://www.ouest-france.fr/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-grand-prix-de-lhumour-politique-527e73d6-f939-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
    "auto": true,
    "titre": true
-  },
-  {
-   "date": "2026-12-16",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "La Cour de cassation rejette les questions prioritaires de constitutionnalité déposées par Marine Le Pen et le RN. Son pourvoi sera examiné le 4 mars 2027.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
   }
  ]
 }
