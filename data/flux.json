@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Projet d'attentat déjoué, LFI parmi les cibles: \"Encore une tentative de meurtre contre les insoumis\", réagit Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html",
+"d": "2026-12-20T15:24:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -1799,22 +1808,12 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Michel Barnier, député LR et ancien Premier ministre, veut \"un seul candidat\" de la droite \"en janvier ou en février\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-michel-barnier-depute-lr-et-ancien-premier-ministre-veut-un-seul-candidat-de-la-droite-en-janvier-ou-en-fevrier_VN-202612170880.html",
-"d": "2026-12-17T19:11:05Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 8,
-"Libération": 27,
+"Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 11,
@@ -1825,5 +1824,5 @@
 "LCP": 37,
 "RFI": 4
 },
-"maj": "2026-12-20T15:15:02Z"
+"maj": "2026-12-20T15:30:33Z"
 }
