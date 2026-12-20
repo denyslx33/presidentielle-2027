@@ -2,15 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T17:32:45Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
@@ -31,6 +22,15 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html",
 "d": "2026-12-20T15:24:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T15:03:06Z",
 "qui": [
 "melenchon"
 ]
@@ -1815,11 +1815,11 @@
 "Le Parisien": 47,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 25,
 "France 24": 5,
 "La Croix": 28,
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T17:45:32Z"
+"maj": "2026-12-20T17:50:43Z"
 }
