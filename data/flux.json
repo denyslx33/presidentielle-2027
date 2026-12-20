@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Projet d'action violente déjoué, LFI parmi les cibles: sur X, Jean-Luc Mélenchon remercie \"le FBI et le renseignement français\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-sur-x-jean-luc-melenchon-remercie-le-fbi-et-le-renseignement-francais_VN-202612200285.html",
+"d": "2026-12-20T16:26:24Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Projet d'attentat déjoué, LFI parmi les cibles: \"Encore une tentative de meurtre contre les insoumis\", réagit Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html",
@@ -232,6 +241,15 @@
 "d": "2026-12-20T12:00:00Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Ça apporte des solutions », le président de l’UDI Hervé Marseille n’exclut pas de soutenir David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-apporte-des-solutions-le-president-de-ludi-herve-marseille-nexclut-pas-de-soutenir-david-lisnard-20-12-2026-UU3SLFGWHFBBFFT5QM2LBTVA6Q.php",
+"d": "2026-12-20T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1789,33 +1807,14 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : retrouvez l’actualité politique du 13 au 17 décembre",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
-"d": "2026-12-17T19:42:01Z",
-"qui": []
-},
-{
-"t": "\"Nous n'avons pas la même conception avec madame Le Pen de la dignité en politique\", lance Michel Barnier, député LR et ancien Premier ministre",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nous-n-avons-pas-la-meme-conception-avec-madame-le-pen-de-la-dignite-en-politique-lance-michel-barnier-depute-lr-et-ancien-premier-ministre_VN-202612170908.html",
-"d": "2026-12-17T19:32:58Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 8,
+"franceinfo": 7,
 "Libération": 26,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 25,
@@ -1824,5 +1823,5 @@
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-20T16:15:34Z"
+"maj": "2026-12-20T16:30:37Z"
 }
