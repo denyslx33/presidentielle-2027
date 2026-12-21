@@ -58,6 +58,13 @@
 ]
 },
 {
+"t": "EN DIRECT –  Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
+"d": "2026-12-21T13:15:54Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre?at_medium=display&at_campaign=149",
@@ -128,7 +135,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : « Ne croyez pas tout ce que vous lisez », répond Marine Le Pen sur les accusations d’antisémitisme au RN",
+"t": "Présidentielle 2027 : « Ne croyez pas tout ce que vous lisez », répond Marine Le Pen à Marc Levy sur les accusations d’antisémitisme au RN",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ne-croyez-pas-tout-ce-que-vous-lisez-repond-marine-le-pen-interrogee-sur-les-accusations-dantisemitisme-au-rn-par-marc-levy-21-12-2026-ESLOQPDZW5FNBGR5P2PBZL6TCQ.php",
 "d": "2026-12-21T12:00:00Z",
@@ -203,18 +210,6 @@
 "u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
 "d": "2026-12-21T10:09:42Z",
 "qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "EN DIRECT – Attentat déjoué contre LFI : «Nous vivons une campagne à haut risque», selon Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T09:57:29Z",
-"qui": [
-"glucksmann"
-],
 "camp": [
 "melenchon"
 ]
@@ -1819,16 +1814,16 @@
 "sources": {
 "Le Monde": 7,
 "franceinfo": 6,
-"Libération": 23,
+"Libération": 24,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
-"RFI": 3
+"RFI": 2
 },
-"maj": "2026-12-21T15:30:34Z"
+"maj": "2026-12-21T15:45:33Z"
 }
