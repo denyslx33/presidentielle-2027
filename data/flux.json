@@ -11,6 +11,16 @@
 ]
 },
 {
+"t": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque l’ex-référent éducation du RN parlait sans filtre de ce qu’il ferait s’il était ministre",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
+"d": "2026-12-21T05:00:10Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "L'interview en intégralité de Natacha Polony, candidate à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200383.html",
@@ -1796,20 +1806,10 @@
 "u": "https://www.liberation.fr/checknews/presidentielle-2027-quelles-sont-les-regles-de-larcom-pour-le-temps-de-parole-des-candidats-dans-les-medias-et-sur-les-plateformes-20261218_34RJCUTGIJF3FLSQSNWQPCE4XI/",
 "d": "2026-12-18T05:00:01Z",
 "qui": []
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Posez vos questions à Nicolas Lebourg, historien",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
-"d": "2026-12-18T04:51:18Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 6,
 "franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 10,
@@ -1822,5 +1822,5 @@
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-21T05:00:35Z"
+"maj": "2026-12-21T05:15:44Z"
 }
