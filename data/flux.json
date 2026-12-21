@@ -1822,10 +1822,10 @@
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 15,
-"France 24": 4,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T19:30:15Z"
+"maj": "2026-12-21T20:00:33Z"
 }
