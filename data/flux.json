@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T09:30:33Z",
+"d": "2026-12-21T09:45:34Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T09:30:33Z",
+"d": "2026-12-21T09:45:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -27,6 +27,15 @@
 "d": "2026-12-21T09:24:53Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T09:22:02Z",
+"qui": [
 "melenchon"
 ]
 },
@@ -1794,15 +1803,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Ginette Kolinka: Marion Maréchal juge \"indécent de transformer un hommage national en meeting politique\" après les propos d'Emmanuel Macron en référence à Jean-Marie Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/ginette-kolinka-marion-marechal-juge-indecent-de-transformer-un-hommage-national-en-meeting-politique-apres-les-propos-d-emmanuel-macron-en-reference-a-jean-marie-le-pen_AV-202612180265.html",
-"d": "2026-12-18T07:55:53Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1819,5 +1819,5 @@
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T09:30:33Z"
+"maj": "2026-12-21T09:45:34Z"
 }
