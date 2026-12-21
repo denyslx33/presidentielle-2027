@@ -2,6 +2,49 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: face à David Lisnard, Marine Le Pen tire à boulet rouge",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
+"d": "2026-12-21T06:15:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T06:08:20Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+"d": "2026-12-21T06:05:01Z",
+"qui": []
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/editorial-presidentielle-2027-la-prudence-commande-davancer-les-dates-de-lelection-dune-semaine-aux-11-et-25-avril-ca9de864-fc7d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -95,15 +138,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T17:32:45Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -209,15 +243,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-20T12:21:16Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1778,47 +1803,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"arthaud"
-]
-},
-{
-"t": "Présidentielle 2027 : avec une crédibilité en baisse, l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html",
-"d": "2026-12-18T05:55:01Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Le budget de la Sécurité sociale définitivement adopté, échec des motions de censure",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
-"d": "2026-12-18T05:41:45Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 10,
-"Le Parisien": 47,
+"Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 1,
-"BFMTV": 20,
+"BFMTV": 19,
 "France 24": 5,
 "La Croix": 29,
-"LCP": 37,
+"LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T06:00:34Z"
+"maj": "2026-12-21T06:15:36Z"
 }
