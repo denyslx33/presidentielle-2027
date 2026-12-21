@@ -4,6 +4,19 @@
   {
    "date": "2026-12-21",
    "qui": [
+    "lepen",
+    "lisnard",
+    "melenchon"
+   ],
+   "texte": "Présidentielle 2027 : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard… Le grand écart du vote entre jeunes et seniors à un niveau « jamais observé depuis 30 ans »",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-grand-ecart-des-intentions-de-vote-entre-les-jeunes-et-les-seniors-a-un-niveau-jamais-observe-depuis-30-ans-selon-jerome-fourquet-21-12-2026-G5CG6SU34BCRBGJJQ2CNWZISJQ.php",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
     "lepen"
    ],
    "texte": "Le Rassemblement national espère un changement des dates de l'élection et redoute une « désorganisation financière » des partis.",
@@ -527,13 +540,6 @@
    "texte": "Renaud Muselier demande à Bruno Retailleau et à Gabriel Attal de se retirer de la course.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-renaud-muselier-demande-a-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course_VN-202612170766.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [],
-   "texte": "Michel Barnier, député LR, souhaite « un seul candidat » de la droite « en janvier ou en février ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-michel-barnier-depute-lr-et-ancien-premier-ministre-veut-un-seul-candidat-de-la-droite-en-janvier-ou-en-fevrier_VN-202612170880.html"
   }
  ]
 }
