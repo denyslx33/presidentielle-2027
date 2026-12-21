@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-sapin-de-noel-gants-de-boxe-jeu-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-mener-une-campagne-active-sur-les-reseaux-sociaux_VN-202612210759.html",
+"d": "2026-12-21T23:04:07Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "David Lisnard: \"Je trouve que son programme est un peu impraticable\", lance Laurent Jacobelli, porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-david-lisnard-je-trouve-que-son-programme-est-un-peu-impraticable-lance-laurent-jacobelli-porte-parole-du-rn_VN-202612210755.html",
+"d": "2026-12-21T22:59:17Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : Kessaci dénonce l’accord avec LFI… Le résumé de ce lundi 21 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
@@ -1792,24 +1813,6 @@
 "u": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment?at_medium=display&at_campaign=149",
 "d": "2026-12-18T12:42:36Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
-"d": "2026-12-18T12:32:22Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-bernard-cazeneuve-appelle-a-un-large-rassemblement-derriere-raphael-glucksmann-qu-il-espere-voir-gagner_AV-202612180432.html",
-"d": "2026-12-18T12:22:58Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1826,5 +1829,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T23:11:27Z"
+"maj": "2026-12-21T23:15:33Z"
 }
