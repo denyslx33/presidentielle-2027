@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Kessaci dénonce l’accord avec LFI… Le résumé de ce lundi 21 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"d": "2026-12-21T20:19:11Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027. À La Réunion, une enquête pour des injures publiques racistes en marge du déplacement de Marine Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-une-enquete-pour-des-injures-publiques-racistes-en-marge-du-deplacement-de-marine-le-pen-9777bb22-fd5e-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T20:15:37Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Projet d'attentat: \"La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle\", réagit Edwige Diaz (RN)",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
@@ -108,16 +127,6 @@
 "d": "2026-12-21T16:53:03Z",
 "qui": [],
 "camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Lisnard talonne Mélenchon ; Kessaci dénonce l’accord des Écologistes avec LFI",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
-"d": "2026-12-21T16:23:53Z",
-"qui": [
-"lisnard",
 "melenchon"
 ]
 },
@@ -1801,16 +1810,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Budget 2027 : y a-t-il eu un « deal » entre Sébastien Lecornu et le RN ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/budget-2027-y-a-t-il-eu-un-deal-entre-sebastien-lecornu-et-le-rn-18-12-2026-6226WUWICZBBJLXG7RNNXHQUHU.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1820,12 +1819,12 @@
 "Le Figaro": 8,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 15,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T20:12:40Z"
+"maj": "2026-12-21T20:30:35Z"
 }
