@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T11:45:49Z",
+"d": "2026-12-21T11:46:58Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T11:45:49Z",
+"d": "2026-12-21T11:46:58Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,7 +24,7 @@
 "t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
-"d": "2026-12-21T11:45:49Z",
+"d": "2026-12-21T11:46:58Z",
 "qui": [
 "lisnard"
 ],
@@ -36,10 +36,19 @@
 "t": "Présidentielle 2027 : Mélenchon, Marine Le Pen, David Lisnard… Le grand écart du vote entre jeunes et seniors atteint un niveau « jamais observé depuis 30 ans »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-grand-ecart-des-intentions-de-vote-entre-les-jeunes-et-les-seniors-a-un-niveau-jamais-observe-depuis-30-ans-selon-jerome-fourquet-21-12-2026-G5CG6SU34BCRBGJJQ2CNWZISJQ.php",
-"d": "2026-12-21T11:45:49Z",
+"d": "2026-12-21T11:46:58Z",
 "qui": [
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/david-lisnard-c-est-bizarre-qu-il-ait-pas-ete-elu-miss-france-s-interroge-julien-odoul_8338559.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T11:32:52Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1799,30 +1808,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
-"d": "2026-12-18T10:43:02Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 12,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 14,
-"France 24": "erreur: HTTPError",
+"France 24": 5,
 "La Croix": 29,
 "LCP": 39,
-"RFI": "erreur: HTTPError"
+"RFI": 3
 },
-"maj": "2026-12-21T11:45:49Z"
+"maj": "2026-12-21T11:46:58Z"
 }
