@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-21",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -1020,14 +1020,14 @@
    "date": "2027-01-16",
    "heure": null,
    "type": "meeting",
-   "titre": "Marine Le Pen tiendra son premier grand meeting présidentiel de 2027 à Vannes le 16 janvier",
+   "titre": "Grand meeting de Marine Le Pen",
    "lieu": "Vannes (Morbihan)",
    "chaine": null,
    "qui": [
     "lepen"
    ],
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-   "source": "BFMTV",
+   "url": "https://www.ouest-france.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-tiendra-bien-son-deuxieme-grand-meeting-de-campagne-a-vannes-7cb9ed98-f86b-11f1-bc35-f5b0b2963f67",
+   "source": "Ouest-France",
    "auto": true,
    "commune": "Vannes",
    "dep": "56"

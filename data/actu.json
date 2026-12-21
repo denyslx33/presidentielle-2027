@@ -1,6 +1,32 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "items": [
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lepen",
+    "lisnard"
+   ],
+   "texte": "Marine Le Pen multiplie les critiques contre David Lisnard.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [
+    "polony"
+   ],
+   "texte": "Sur BFMTV, Natacha Polony dit avoir recueilli « 324 parrainages » et veut « imposer un rapport de force » avec l'Union européenne.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-assure-avoir-recueilli-324-parrainages_VN-202612200382.html"
+  },
+  {
+   "date": "2026-12-20",
+   "qui": [],
+   "texte": "En Seine-Saint-Denis, Bally Bagayoko lance une campagne pour inciter les habitants à s'inscrire sur les listes électorales.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/seine-saint-denis-93/faire-reculer-labstention-bally-bagayoko-lance-une-grande-campagne-pour-inciter-les-habitants-a-sinscrire-sur-les-listes-electorales-20-12-2026-EMVLOYZCOJFB7NZRBYT7CDE5MI.php"
+  },
   {
    "date": "2026-12-20",
    "qui": [],
@@ -509,31 +535,6 @@
    "texte": "David Lisnard veut couper les financements publics des associations qui attaquent l'État.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/lisnard-veut-couper-les-vivres-aux-associations-qui-attaquent-letat-20261217_YUQ3QNACTBAN3NFWK5MBHORQRU/"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann : « Il faut qu'il y ait un rassemblement large ».",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "En Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec des indépendantistes.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [],
-   "texte": "La ministre des Armées, Catherine Vautrin, indique qu'aucun candidat n'a demandé à être sensibilisé aux questions de défense.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-aucun-candidat-na-demande-a-etre-sensibilise-aux-questions-de-defense-selon-catherine-vautrin-ministre-des-armees-6e64c760-f9f9-11f1-bc35-f5b0b2963f67"
   }
  ]
 }
