@@ -291,6 +291,15 @@
 "qui": []
 },
 {
+"t": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne Teddy Riner",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-veux-tenir-mon-cap-a-paris-le-discret-deplacement-de-campagne-teddy-riner-21-12-2026-5IRVE54T2VHJNKI4KQK3MTTRYE.php",
+"d": "2026-12-21T12:00:00Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/infographie-presidentielle-2027-suivez-la-grande-course-des-candidats-20261221_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
@@ -1801,15 +1810,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html",
-"d": "2026-12-18T12:14:37Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1826,5 +1826,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T20:30:35Z"
+"maj": "2026-12-21T20:45:34Z"
 }
