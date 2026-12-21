@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T09:00:33Z",
+"d": "2026-12-21T09:15:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T09:00:33Z",
+"d": "2026-12-21T09:15:32Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,7 +24,7 @@
 "t": "EN DIRECT – Présidentielle 2027 : LFI remercie «le FBI et le renseignement» après le projet d’attentat déjoué",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T08:00:44Z",
+"d": "2026-12-21T08:58:46Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -1816,11 +1816,11 @@
 "Le Parisien": 47,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"BFMTV": 15,
+"France 24": 5,
 "La Croix": 29,
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T09:00:33Z"
+"maj": "2026-12-21T09:15:32Z"
 }
