@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T08:30:33Z",
+"d": "2026-12-21T08:45:35Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T08:30:33Z",
+"d": "2026-12-21T08:45:35Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -101,10 +101,10 @@
 ]
 },
 {
-"t": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque l’ex-référent éducation du RN parlait sans filtre de ce qu’il ferait s’il était ministre",
+"t": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
-"d": "2026-12-21T05:00:10Z",
+"d": "2026-12-21T05:00:02Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -1810,17 +1810,17 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": 4,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T08:30:33Z"
+"maj": "2026-12-21T08:45:35Z"
 }
