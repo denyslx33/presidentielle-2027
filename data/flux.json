@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : après un trou de vingt jours dans son agenda, le candidat Teddy Riner, de retour dans les écrans radar",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T14:32:13Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Présidentielle 2027 : L’écrivain Pierre Lemaitre appelle les « boomers » à ne pas voter « contre les jeunes »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271429-20261221-presidentielle-2027-ecrivain-pierre-lemaitre-appelle-boomers-voter-contre-jeunes?at_medium=display&at_campaign=149",
@@ -1798,15 +1807,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": []
-},
-{
-"t": "La déchéance de nationalité de Lisnard à l’épreuve du bon sens",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/tribunes/la-decheance-de-nationalite-de-lisnard-a-lepreuve-du-bon-sens-20261218_WXCWG4COVRBQDLAQUXKT24P75A/",
-"d": "2026-12-18T11:11:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1816,12 +1816,12 @@
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 14,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T14:30:36Z"
+"maj": "2026-12-21T14:34:38Z"
 }
