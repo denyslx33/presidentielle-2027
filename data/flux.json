@@ -2,10 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : Pourquoi la droite et la gauche parlementaires saisissent le Conseil constitutionnel",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
+"d": "2026-12-21T15:47:14Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-"d": "2026-12-21T15:30:13Z",
+"d": "2026-12-21T15:30:07Z",
 "qui": [
 "glucksmann"
 ]
@@ -275,12 +282,15 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard talonne toujours Mélenchon, Philippe ne remonte pas…",
+"t": "EN DIRECT Présidentielle 2027 : Glucksmann condamne l’attentat déjoué contre LFI, des « personnalités du RN » aussi visées...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
 "d": "2026-12-21T06:59:40Z",
 "qui": [
-"lisnard",
+"glucksmann"
+],
+"camp": [
+"lepen",
 "melenchon"
 ]
 },
@@ -1802,13 +1812,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen dit n’avoir « aucune raison » de retirer son pourvoi en cassation « pour l’instant »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-dit-navoir-aucune-raison-de-retirer-son-pourvoi-en-cassation-pour-linstant-18-12-2026-R7VMNGFRKZHXNCUGMTJLRV2NN4.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1817,7 +1820,7 @@
 "Libération": 24,
 "Le Figaro": 10,
 "Le Parisien": 48,
-"20 Minutes": 11,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 4,
@@ -1825,5 +1828,5 @@
 "LCP": 39,
 "RFI": 2
 },
-"maj": "2026-12-21T15:45:33Z"
+"maj": "2026-12-21T16:00:35Z"
 }
