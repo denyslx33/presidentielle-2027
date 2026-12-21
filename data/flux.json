@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T10:00:44Z",
+"d": "2026-12-21T10:15:32Z",
 "qui": [
 "lisnard"
 ]
@@ -14,10 +14,27 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T10:00:44Z",
+"d": "2026-12-21T10:15:32Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Voter sur son lieu de vacances ? Les sénateurs centristes planchent sur un projet de loi",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi?at_medium=display&at_campaign=149",
+"d": "2026-12-21T10:09:44Z",
+"qui": []
+},
+{
+"t": "Projet terroriste contre le siège de La France insoumise: quels dispositifs de protection pour nos responsables politiques?",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+"d": "2026-12-21T10:09:42Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -90,6 +107,16 @@
 "d": "2026-12-21T07:51:49Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : « Nuñez se défausse », LFI aurait aimé être prévenue du projet d'attentat...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
+"d": "2026-12-21T06:59:40Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -704,7 +731,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : La décision sur les dates de l’élection présidentielle « sera prise dans les jours qui viennent »…",
+"t": "Présidentielle 2027 : La décision sur les dates de l’élection présidentielle « sera prise dans les jours qui viennent »…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149",
 "d": "2026-12-20T07:54:33Z",
@@ -1781,49 +1808,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "EN DIRECT, présidentielle 2027 | « Il y a un doute, qui est nouveau à droite, sur la capacité à “faire mieux” que le gouvernement actuel » : notre journaliste Clément Guillou répond à vos questions sur l’image du RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-si-marine-le-pen-prend-le-pouvoir-elle-sera-celle-qui-distribue-les-postes_6822762_823448.html",
-"d": "2026-12-18T09:08:19Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html",
-"d": "2026-12-18T09:00:07Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Audience de Le Pen devant la Cour de cassation : \"C'est une ingérence sur la vie démocratique\", dénonce le député RN Thomas Ménagé",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T08:52:36Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": 4,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 47,
-"20 Minutes": 12,
+"20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 15,
 "France 24": 5,
 "La Croix": 29,
-"LCP": 38,
+"LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T10:00:44Z"
+"maj": "2026-12-21T10:15:32Z"
 }
