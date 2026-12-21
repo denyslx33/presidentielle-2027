@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "« Je suis profondément choquée » : la tête de liste RN de Saint-Malo doit démissionner pour 40 € non déclarés de comptes de campagne",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/rassemblement-national/je-suis-profondement-choquee-la-tete-de-liste-rn-de-saint-malo-doit-demissionner-pour-40-euros-non-declares-de-comptes-de-campagne-952ddc24-fd41-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T14:45:05Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : après un trou de vingt jours dans son agenda, le candidat Teddy Riner, de retour dans les écrans radar",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1800,28 +1810,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : en Alsace, Marine Le Pen termine l’année sur une carte postale de Noël",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 10,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 2,
+"Ouest-France": 3,
 "BFMTV": 14,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T14:34:38Z"
+"maj": "2026-12-21T14:45:35Z"
 }
