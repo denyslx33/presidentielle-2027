@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "« J’étais fan du PSG avant qu’il soit champion d’Europe » : Raphaël Glucksmann dévoile sa passion adolescente pour le football",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/politique/raphael-glucksmann/jetais-fan-du-psg-avant-quil-soit-champion-deurope-raphael-glucksmann-devoile-sa-passion-adolescente-pour-le-football-0e5a97d4-fd3a-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T13:58:23Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre?at_medium=display&at_campaign=149",
@@ -51,6 +60,15 @@
 "lepen",
 "lisnard",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Ma candidature ne clive pas » assure Natacha Polony, qui revendique déjà 324 parrainages",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ma-candidature-ne-clive-pas-assure-natacha-polony-qui-revendique-deja-324-parrainages-21-12-2026-ZLTM74B2HNHEBGCSX2H55EV77I.php",
+"d": "2026-12-21T12:00:00Z",
+"qui": [
+"polony"
 ]
 },
 {
@@ -1791,25 +1809,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle: \"Je suis là pour vous aider\", affirme Bernard Cazeneuve à Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-la-pour-vous-aider-affirme-bernard-cazeneuve-a-raphael-glucksmann_VN-202612180403.html",
-"d": "2026-12-18T10:54:23Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T10:46:52Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1817,14 +1816,14 @@
 "franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 10,
-"Le Parisien": 46,
+"Le Parisien": 47,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T13:45:44Z"
+"maj": "2026-12-21T14:00:34Z"
 }
