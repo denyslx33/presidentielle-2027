@@ -2,24 +2,6 @@
 "v": 4,
 "items": [
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"lepen"
-]
-},
-{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
@@ -381,6 +363,24 @@
 "u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
 "d": "2026-12-21T06:05:01Z",
 "qui": []
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
@@ -1830,5 +1830,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T17:08:08Z"
+"maj": "2026-12-21T17:15:33Z"
 }
