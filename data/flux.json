@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T09:45:34Z",
+"d": "2026-12-21T09:57:41Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,17 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T09:45:34Z",
+"d": "2026-12-21T09:57:41Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Frédéric Chatillon a travaillé pour la campagne européenne de Jordan Bardella, malgré les promesses de Marine Le Pen",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/frederic-chatillon-a-travaille-pour-la-campagne-europeenne-de-jordan-bardella-20261221_C2OTLHCFU5ADRE7CMM56H427IQ/",
+"d": "2026-12-21T09:48:56Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,10 +34,22 @@
 "t": "EN DIRECT – Présidentielle 2027 : LFI remercie «le FBI et le renseignement» après le projet d’attentat déjoué",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T09:24:53Z",
+"d": "2026-12-21T09:45:25Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T09:42:46Z",
+"qui": [
+"melenchon"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1785,29 +1807,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle : David Lisnard et la stratégie des petits riens",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-david-lisnard-et-la-strategie-des-petits-riens-20261218_UZFLG6MR7RDY5AAASI26JZTZ6A/",
-"d": "2026-12-18T08:21:53Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Jean-Marie Le Pen: \"Je pense qu'il faut être juste\", estime Marion Maréchal, présidente du parti Identité-Libertés, qui évoque un \"homme généreux\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-jean-marie-le-pen-je-pense-qu-il-faut-etre-juste-estime-marion-marechal-presidente-du-parti-identite-libertes-qui-evoque-un-homme-genereux_VN-202612180270.html",
-"d": "2026-12-18T07:57:28Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1819,5 +1823,5 @@
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T09:45:34Z"
+"maj": "2026-12-21T09:57:41Z"
 }
