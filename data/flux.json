@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
+"d": "2026-12-21T16:57:34Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Amine Kessaci annonce quitter ses fonctions de porte-parole des Écologistes après l’accord du parti avec LFI",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes-apres-laccord-du-parti-avec-lfi-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T16:53:03Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Lisnard talonne Mélenchon ; Kessaci dénonce l’accord des Écologistes avec LFI",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
@@ -10,13 +27,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T16:19:08Z",
-"qui": []
 },
 {
 "t": "«L'ensemble de l'impôt sur le revenu sert à payer les intérêts de la dette», dénonce Valérie Boyer, sénatrice LR",
@@ -1804,30 +1814,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-changement-democratique-profond-le-prochain-candidat-elu-ny-arrivera-pas-met-en-garde-yael-braun-pivet-18-12-2026-BTZR4NFFLRFLVGIPSV4JS4BAZI.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : en visite en Ukraine, Gabriel Attal estime que « le souhait » de Vladimir Poutine est que Marine Le Pen soit élue",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-visite-en-ukraine-gabriel-attal-estime-que-le-souhait-de-vladimir-poutine-est-que-marine-le-pen-soit-elue-18-12-2026-MXMHSBE6GVDJZIZ4W7YDC4NJ24.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 6,
+"franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 49,
+"Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 0,
-"BFMTV": 13,
+"Ouest-France": 1,
+"BFMTV": 12,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T16:45:36Z"
+"maj": "2026-12-21T17:00:47Z"
 }
