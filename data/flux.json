@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "«L'ensemble de l'impôt sur le revenu sert à payer les intérêts de la dette», dénonce Valérie Boyer, sénatrice LR",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261221-l-ensemble-de-l-imp%C3%B4t-sur-le-revenu-sert-%C3%A0-payer-les-int%C3%A9r%C3%AAts-de-la-dette-d%C3%A9nonce-val%C3%A9rie-boyer-d%C3%A9put%C3%A9e-lr",
+"d": "2026-12-21T16:13:04Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Budget 2027 : Pourquoi la droite et la gauche parlementaires saisissent le Conseil constitutionnel",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
@@ -150,6 +160,13 @@
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027 : pourra-t-on voter depuis son lieu de vacances ? Le sénateur UDI Hervé Marseille déclare travailler sur un texte de loi",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourra-t-on-voter-depuis-son-lieu-de-vacances-le-senateur-udi-herve-marseille-declare-travailler-sur-un-texte-de-loi-21-12-2026-HPNL2VDO3JHT7P73RAWUKZRTEI.php",
+"d": "2026-12-21T12:00:00Z",
+"qui": []
 },
 {
 "t": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
@@ -1796,37 +1813,21 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Présidentielle 2027 : « La décision définitive » sur les dates de l’élection sera prise « normalement avant la fin de l’année »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-decision-definitive-sur-les-dates-de-lelection-sera-prise-normalement-avant-la-fin-de-lannee-18-12-2026-T4WUSNMKIJGKZGIXZ4Y7ICASUY.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : gants de boxe, casquettes, chaussettes… Édouard Philippe lance sa boutique de produits dérivés",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gants-de-boxe-casquettes-chaussettes-edouard-philippe-lance-sa-boutique-de-produits-derives-18-12-2026-FMYFZB4I35DCROUSJVWSMAT3KY.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 6,
 "Libération": 24,
-"Le Figaro": 10,
-"Le Parisien": 48,
-"20 Minutes": 12,
+"Le Figaro": 9,
+"Le Parisien": 49,
+"20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 13,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
-"RFI": 2
+"RFI": 3
 },
-"maj": "2026-12-21T16:00:35Z"
+"maj": "2026-12-21T16:15:35Z"
 }
