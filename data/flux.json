@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T10:53:10Z",
+"d": "2026-12-21T11:00:47Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T10:53:10Z",
+"d": "2026-12-21T11:00:47Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,12 +24,22 @@
 "t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
-"d": "2026-12-21T10:53:10Z",
+"d": "2026-12-21T11:00:47Z",
 "qui": [
 "lisnard"
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Lisnard talonne Mélenchon au premier tour ; LFI s’en prend à Nuñez",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"d": "2026-12-21T10:54:38Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -1800,23 +1810,12 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : « L’oncle qui dit qu’on n’a jamais essayé le RN »… LFI sort son jeu des 7 familles pour Noël",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270870-20261218-presidentielle-2027-oncle-dit-jamais-essaye-rn-lfi-sort-jeu-7-familles-noel?at_medium=display&at_campaign=149",
-"d": "2026-12-18T09:36:42Z",
-"qui": [],
-"camp": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 4,
-"Libération": 26,
+"Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 12,
@@ -1827,5 +1826,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T10:53:10Z"
+"maj": "2026-12-21T11:00:47Z"
 }
