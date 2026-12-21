@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Projet d'attentat: \"La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle\", réagit Edwige Diaz (RN)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
+"d": "2026-12-21T20:01:39Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
@@ -1801,16 +1811,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen n’a pas « d’inquiétude » face à la progression de David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1821,11 +1821,11 @@
 "Le Parisien": 48,
 "20 Minutes": 11,
 "Ouest-France": 0,
-"BFMTV": 15,
-"France 24": "erreur: HTTPError",
+"BFMTV": 16,
+"France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T20:00:33Z"
+"maj": "2026-12-21T20:12:40Z"
 }
