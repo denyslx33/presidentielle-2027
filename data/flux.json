@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T10:45:33Z",
+"d": "2026-12-21T10:53:10Z",
 "qui": [
 "lisnard"
 ]
@@ -14,10 +14,31 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T10:45:33Z",
+"d": "2026-12-21T10:53:10Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
+"d": "2026-12-21T10:53:10Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Mettre en concurrence l’Assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
+"s": "Libération",
+"u": "https://www.liberation.fr/societe/sante/mettre-en-concurrence-lassurance-maladie-avec-le-prive-comme-le-propose-lisnard-sans-regulation-ca-ne-peut-que-creer-de-gros-degats-20261221_47NVVBMXANFQREHRWISPPFPC7E/",
+"d": "2026-12-21T10:40:27Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -110,12 +131,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : « Nuñez se défausse », LFI aurait aimé être prévenue du projet d'attentat...",
+"t": "EN DIRECT Présidentielle 2027 : Lisnard talonne toujours Mélenchon, Philippe ne remonte pas…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
 "d": "2026-12-21T06:59:40Z",
-"qui": [],
-"camp": [
+"qui": [
+"lisnard",
 "melenchon"
 ]
 },
@@ -1790,33 +1811,15 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle : Renaud Muselier quitte Renaissance et lâche Attal",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/",
-"d": "2026-12-18T09:27:06Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Critiqué à Florange par Raphaël Glucksmann, Hollande défend son bilan industriel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/critique-a-florange-par-raphael-glucksmann-hollande-defend-son-bilan-industriel-20261218_PA7P5R5KQJCDVD3NLFXWA3TLKQ/",
-"d": "2026-12-18T09:10:16Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
 "franceinfo": 4,
-"Libération": 25,
+"Libération": 26,
 "Le Figaro": 10,
 "Le Parisien": 46,
-"20 Minutes": 13,
+"20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 15,
 "France 24": 5,
@@ -1824,5 +1827,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T10:45:33Z"
+"maj": "2026-12-21T10:53:10Z"
 }
