@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T09:15:32Z",
+"d": "2026-12-21T09:30:33Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T09:15:32Z",
+"d": "2026-12-21T09:30:33Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,10 +24,19 @@
 "t": "EN DIRECT – Présidentielle 2027 : LFI remercie «le FBI et le renseignement» après le projet d’attentat déjoué",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T08:58:46Z",
+"d": "2026-12-21T09:24:53Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T09:13:24Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1513,7 +1522,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Marine Le Pen n’a pas « d’inquiétude » face à la progression de David Lisnard",
+"t": "Présidentielle 2027 : Marine Le Pen n’a pas « d’inquiétude » face à la progression de David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php",
 "d": "2026-12-18T12:00:00Z",
@@ -1794,23 +1803,11 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Marion Maréchal, présidente du parti Identité-Libertés confirme que le RN pourrait gouverner avec David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-marion-marechal-presidente-du-parti-identite-libertes-confirme-que-le-rn-pourrait-gouverner-avec-david-lisnard_VN-202612180258.html",
-"d": "2026-12-18T07:48:54Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 47,
@@ -1822,5 +1819,5 @@
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T09:15:32Z"
+"maj": "2026-12-21T09:30:33Z"
 }
