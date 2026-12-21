@@ -11,16 +11,6 @@
 ]
 },
 {
-"t": "\"Je ne prends pas cette décision de gaieté de cœur\": Amine Kessaci démissionne de son poste de porte-parole des Écologistes après l'alliance avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/je-ne-prends-pas-cette-decision-de-gaiete-de-c-ur-amine-kessaci-demissionne-de-son-poste-de-porte-parole-des-ecologistes-apres-l-alliance-avec-lfi_AV-202612210557.html",
-"d": "2026-12-21T17:18:52Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l’accord avec LFI",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi?at_medium=display&at_campaign=149",
@@ -55,24 +45,6 @@
 "d": "2026-12-21T17:01:44Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -398,6 +370,24 @@
 "u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
 "d": "2026-12-21T06:05:01Z",
 "qui": []
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
@@ -1811,6 +1801,13 @@
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : en Alsace, Marine Le Pen termine l’année sur une carte postale de Noël",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php",
+"d": "2026-12-18T12:00:00Z",
+"qui": []
 }
 ],
 "sources": {
@@ -1820,12 +1817,12 @@
 "Le Figaro": 9,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 14,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T17:30:43Z"
+"maj": "2026-12-21T17:57:34Z"
 }
