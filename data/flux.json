@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T11:00:47Z",
+"d": "2026-12-21T11:15:34Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T11:00:47Z",
+"d": "2026-12-21T11:15:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,11 +24,20 @@
 "t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
-"d": "2026-12-21T11:00:47Z",
+"d": "2026-12-21T11:15:34Z",
 "qui": [
 "lisnard"
 ],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-21T10:57:27Z",
+"qui": [
 "lepen"
 ]
 },
@@ -1801,30 +1810,21 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Je ne veux pas cracher sur sa tombe\": Marion Maréchal revient sur les propos négationnistes de Jean-Marie Le Pen, une \"parole critiquable et condamnable\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/il-faut-etre-juste-marion-marechal-qualifie-de-condamnables-les-propos-negationnistes-de-jean-marie-le-pen-une-figure-complexe-selon-elle_AV-202612180358.html",
-"d": "2026-12-18T09:47:44Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T11:00:47Z"
+"maj": "2026-12-21T11:15:34Z"
 }
