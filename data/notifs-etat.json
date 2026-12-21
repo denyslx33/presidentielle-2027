@@ -128,8 +128,8 @@
 },
 "melenchon": {
 "d": "2026-12-21",
-"n": 1,
-"t": "2026-12-21T11:15+01:00",
+"n": 2,
+"t": "2026-12-21T14:15+01:00",
 "w": [
 [
 "affirme",
@@ -144,6 +144,15 @@
 "personne",
 "projet",
 "terroriste"
+],
+[
+"deuxieme",
+"ecart",
+"entre",
+"place",
+"qualificative",
+"serre",
+"toujours"
 ]
 ]
 },
