@@ -4,6 +4,42 @@
   {
    "date": "2026-12-21",
    "qui": [
+    "lepen"
+   ],
+   "texte": "Le Rassemblement national espère un changement des dates de l'élection et redoute une « désorganisation financière » des partis.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
+   "parti": true
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [],
+   "texte": "Des sénateurs centristes travaillent à une proposition de loi pour permettre de voter à la présidentielle sur son lieu de vacances.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Après le projet d'attentat déjoué dont La France insoumise faisait partie des cibles, Raphaël Glucksmann estime que « nous vivons une campagne à haut risque ».",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Selon Libération, Frédéric Chatillon a travaillé pour la campagne européenne de Jordan Bardella.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/frederic-chatillon-a-travaille-pour-la-campagne-europeenne-de-jordan-bardella-20261221_C2OTLHCFU5ADRE7CMM56H427IQ/",
+   "parti": true
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
     "lepen",
     "lisnard"
    ],
@@ -498,43 +534,6 @@
    "texte": "Michel Barnier, député LR, souhaite « un seul candidat » de la droite « en janvier ou en février ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-michel-barnier-depute-lr-et-ancien-premier-ministre-veut-un-seul-candidat-de-la-droite-en-janvier-ou-en-fevrier_VN-202612170880.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La France insoumise publie un livret « Convainquez vos parents » pour les fêtes de fin d'année.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4270787-20261217-presidentielle-2027-malgre-polemique-lfi-publie-livret-convainquez-parents-noel",
-   "parti": true
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe lance un jeu, « À table ! », pour que la campagne s'invite au repas de Noël.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-2027-edouard-philippe-lance-son-jeu-a-table-pour-que-la-campagne-s-invite-au-repas-de-noel_VN-202612170535.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Le mouvement L'Après, fondé par des personnalités exclues de LFI, appelle à voter pour Jean-Luc Mélenchon « sans taire ses critiques ».",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "David Lisnard veut couper les financements publics des associations qui attaquent l'État.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/lisnard-veut-couper-les-vivres-aux-associations-qui-attaquent-letat-20261217_YUQ3QNACTBAN3NFWK5MBHORQRU/"
   }
  ]
 }
