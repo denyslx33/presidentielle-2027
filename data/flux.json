@@ -5,9 +5,29 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T08:00:36Z",
+"d": "2026-12-21T08:15:34Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
+"d": "2026-12-21T08:15:34Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : LFI remercie «le FBI et le renseignement» après le projet d’attentat déjoué",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
+"d": "2026-12-21T08:00:44Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -31,16 +51,6 @@
 ]
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : LFI remercie «le FBI et le renseignement» après le projet d’attentat déjoué",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T07:36:03Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -55,6 +65,24 @@
 "u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
 "d": "2026-12-21T06:05:01Z",
 "qui": []
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-21T06:01:12Z",
+"qui": [
+"lepen"
+]
 },
 {
 "t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
@@ -150,15 +178,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-20T17:32:45Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -264,15 +283,6 @@
 "camp": [
 "melenchon",
 "glucksmann"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-20T12:21:16Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1796,13 +1806,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: le dépôt d'une procuration désormais soumis à une date limite",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
-"d": "2026-12-18T07:43:53Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1813,11 +1816,11 @@
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 17,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T08:00:36Z"
+"maj": "2026-12-21T08:15:34Z"
 }
