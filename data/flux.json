@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/editorial-presidentielle-2027-la-prudence-commande-davancer-les-dates-de-lelection-dune-semaine-aux-11-et-25-avril-ca9de864-fc7d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-21T05:30:43Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : pourquoi le ton monte entre François Bayrou et David Lisnard",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-pourquoi-le-ton-monte-entre-francois-bayrou-et-david-lisnard-20261220",
@@ -365,6 +372,13 @@
 "qui": [
 "glucksmann"
 ]
+},
+{
+"t": "Présidentielle 2027 : « Faire reculer l’abstention », Bally Bagayoko lance une grande campagne pour inciter les habitants à s’inscrire sur les listes électorales",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/seine-saint-denis-93/faire-reculer-labstention-bally-bagayoko-lance-une-grande-campagne-pour-inciter-les-habitants-a-sinscrire-sur-les-listes-electorales-20-12-2026-EMVLOYZCOJFB7NZRBYT7CDE5MI.php",
+"d": "2026-12-20T12:00:00Z",
+"qui": []
 },
 {
 "t": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
@@ -1790,22 +1804,6 @@
 "u": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
 "d": "2026-12-18T05:41:45Z",
 "qui": []
-},
-{
-"t": "EN IMAGES – Sarkozy, Hollande, Montebourg, Macron, Glucksmann… Dix-huit ans de visites politiques chez ArcelorMittal",
-"s": "Libération",
-"u": "https://www.liberation.fr/culture/photographie/en-images-sarkozy-hollande-montebourg-macron-glucksmann-dix-huit-ans-de-visites-politiques-chez-arcelormittal-20261218_H6H7PFQ76FHYJIBJVDE6CBGONM/",
-"d": "2026-12-18T05:00:01Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : quelles sont les règles de l’Arcom pour le temps de parole des candidats dans les médias et sur les plateformes ?",
-"s": "Libération",
-"u": "https://www.liberation.fr/checknews/presidentielle-2027-quelles-sont-les-regles-de-larcom-pour-le-temps-de-parole-des-candidats-dans-les-medias-et-sur-les-plateformes-20261218_34RJCUTGIJF3FLSQSNWQPCE4XI/",
-"d": "2026-12-18T05:00:01Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1815,12 +1813,12 @@
 "Le Figaro": 10,
 "Le Parisien": 47,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 37,
 "RFI": 3
 },
-"maj": "2026-12-21T05:15:44Z"
+"maj": "2026-12-21T05:34:11Z"
 }
