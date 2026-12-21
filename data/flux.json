@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Lisnard talonne Mélenchon ; Kessaci dénonce l’accord des Écologistes avec LFI",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"d": "2026-12-21T16:23:53Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
+"d": "2026-12-21T16:19:08Z",
+"qui": []
+},
+{
 "t": "«L'ensemble de l'impôt sur le revenu sert à payer les intérêts de la dette», dénonce Valérie Boyer, sénatrice LR",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261221-l-ensemble-de-l-imp%C3%B4t-sur-le-revenu-sert-%C3%A0-payer-les-int%C3%A9r%C3%AAts-de-la-dette-d%C3%A9nonce-val%C3%A9rie-boyer-d%C3%A9put%C3%A9e-lr",
@@ -73,13 +90,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "EN DIRECT –  Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T13:15:54Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
@@ -200,16 +210,6 @@
 "d": "2026-12-21T10:57:27Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Lisnard talonne Mélenchon au premier tour ; LFI s’en prend à Nuñez",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
-"d": "2026-12-21T10:54:38Z",
-"qui": [
-"lisnard",
-"melenchon"
 ]
 },
 {
@@ -1818,7 +1818,7 @@
 "sources": {
 "Le Monde": 7,
 "franceinfo": 6,
-"Libération": 24,
+"Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 49,
 "20 Minutes": 11,
@@ -1829,5 +1829,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T16:15:35Z"
+"maj": "2026-12-21T16:30:33Z"
 }
