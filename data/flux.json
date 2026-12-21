@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : L’écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre?at_medium=display&at_campaign=149",
+"d": "2026-12-21T12:04:25Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
@@ -57,6 +67,15 @@
 "d": "2026-12-21T11:32:52Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Ne croyez pas tout ce que vous lisez »… Sur l’antisémitisme Le Pen peine à répondre à Marc Lévy",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271370-20261221-presidentielle-2027-croyez-tout-lisez-antisemitisme-pen-peine-repondre-marc-levy?at_medium=display&at_campaign=149",
+"d": "2026-12-21T11:15:24Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1791,24 +1810,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle : Retailleau désormais prêt à renoncer à sa candidature",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/",
-"d": "2026-12-18T10:45:30Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael",
-"d": "2026-12-18T10:43:02Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1817,13 +1818,13 @@
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
-"20 Minutes": 12,
+"20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 14,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T12:00:34Z"
+"maj": "2026-12-21T12:15:53Z"
 }
