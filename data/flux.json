@@ -2,10 +2,10 @@
 "v": 4,
 "items": [
 {
-"t": "Présidentielle 2027: face à David Lisnard, Marine Le Pen tire à boulet rouge",
+"t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T07:56:08Z",
+"d": "2026-12-21T08:00:36Z",
 "qui": [
 "lisnard"
 ]
@@ -55,24 +55,6 @@
 "u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
 "d": "2026-12-21T06:05:01Z",
 "qui": []
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-21T06:01:12Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-21T06:01:12Z",
-"qui": [
-"lepen"
-]
 },
 {
 "t": "ÉDITORIAL. Présidentielle 2027 : la prudence commande d’avancer les dates de l’élection d’une semaine, aux 11 et 25 avril",
@@ -168,6 +150,15 @@
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-20T17:32:45Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -273,6 +264,15 @@
 "camp": [
 "melenchon",
 "glucksmann"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-20T12:21:16Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -1813,11 +1813,11 @@
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 18,
+"BFMTV": 20,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T07:56:08Z"
+"maj": "2026-12-21T08:00:36Z"
 }
