@@ -4,6 +4,53 @@
   {
    "date": "2026-12-21",
    "qui": [
+    "melenchon"
+   ],
+   "texte": "Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l'accord du parti avec La France insoumise.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes-apres-laccord-du-parti-avec-lfi-8655054a-fd5c-11f1-ac39-07ca3283b1bc",
+   "parti": "Les Écologistes"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Selon Le Monde, Amine Kessaci se rapproche de Raphaël Glucksmann.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lepen",
+    "melenchon"
+   ],
+   "texte": "Après le projet d'attentat déjoué, La France insoumise accuse Laurent Nuñez de « minimiser » les menaces. Selon Marine Le Pen, « des personnalités du RN » étaient également visées.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Interrogée par l'écrivain Marc Levy sur les accusations d'antisémitisme au RN, Marine Le Pen répond : « Ne croyez pas tout ce que vous lisez ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ne-croyez-pas-tout-ce-que-vous-lisez-repond-marine-le-pen-interrogee-sur-les-accusations-dantisemitisme-au-rn-par-marc-levy-21-12-2026-ESLOQPDZW5FNBGR5P2PBZL6TCQ.php"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner reprend ses rendez-vous de campagne, après vingt jours sans événement à son agenda.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
     "lepen",
     "lisnard",
     "melenchon"
@@ -494,52 +541,6 @@
    "texte": "Laurent Nuñez « rendra compte dans les prochains jours » d'un possible changement des dates de l'élection.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-rendra-compte-dans-les-prochains-jours-dun-possible-changement-des-dates-de-lelection-17-12-2026-YTLO3MUVQJC45HUHFI3YR2GSAI.php"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "Dominique de Villepin reconnaît des erreurs passées (« J'ai fait une grosse bêtise ») et présente ses propositions pour les jeunes.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "polony"
-   ],
-   "texte": "Sur franceinfo, Natacha Polony défend un « projet gaulliste » et « l'indépendance de la nation par la production ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Le député Charles de Courson, doyen de l'Assemblée nationale, annonce son soutien à David Lisnard.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-depute-charles-de-courson-doyen-de-lassemblee-soutien-david-lisnard-17-12-2026-26HZSZKLJVBBVHQAHRHFJXXWX4.php"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "François Bayrou, président du MoDem, qualifie David Lisnard d'« ultra » qui veut « renverser le modèle français ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-est-un-ultra-qui-veut-renverser-le-modele-francais-juge-francois-bayrou-17-12-2026-G5XHQVRLIZBYBNCQ7Y7G47QJBE.php"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "attal",
-    "retailleau"
-   ],
-   "texte": "Renaud Muselier demande à Bruno Retailleau et à Gabriel Attal de se retirer de la course.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/sondages/video-presidentielle-2027-renaud-muselier-demande-a-bruno-retailleau-et-gabriel-attal-a-se-retirer-de-la-course_VN-202612170766.html"
   }
  ]
 }
