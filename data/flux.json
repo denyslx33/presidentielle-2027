@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T11:30:33Z",
+"d": "2026-12-21T11:45:49Z",
 "qui": [
 "lisnard"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T11:30:33Z",
+"d": "2026-12-21T11:45:49Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -24,12 +24,22 @@
 "t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
-"d": "2026-12-21T11:30:33Z",
+"d": "2026-12-21T11:45:49Z",
 "qui": [
 "lisnard"
 ],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Mélenchon, Marine Le Pen, David Lisnard… Le grand écart du vote entre jeunes et seniors atteint un niveau « jamais observé depuis 30 ans »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-grand-ecart-des-intentions-de-vote-entre-les-jeunes-et-les-seniors-a-un-niveau-jamais-observe-depuis-30-ans-selon-jerome-fourquet-21-12-2026-G5CG6SU34BCRBGJJQ2CNWZISJQ.php",
+"d": "2026-12-21T11:45:49Z",
+"qui": [
+"lisnard",
+"melenchon"
 ]
 },
 {
@@ -666,7 +676,7 @@
 ]
 },
 {
-"t": "Qui sera au départ ? La grande course à la présidentielle 2027",
+"t": "INFOGRAPHIE - Présidentielle 2027 : suivez la grande course des candidats",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/qui-sera-au-depart-la-grande-course-a-la-presidentielle-2027-20261220_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
 "d": "2026-12-20T11:00:00Z",
@@ -1798,33 +1808,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T10:38:15Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": "erreur: HTTPError",
 "Libération": 25,
 "Le Figaro": 10,
 "Le Parisien": 46,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 14,
-"France 24": 5,
+"France 24": "erreur: HTTPError",
 "La Croix": 29,
 "LCP": 39,
-"RFI": 3
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-21T11:30:33Z"
+"maj": "2026-12-21T11:45:49Z"
 }
