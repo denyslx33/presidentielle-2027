@@ -5,7 +5,27 @@
 "t": "Présidentielle 2027: face à David Lisnard, Marine Le Pen tire à boulet rouge",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T07:45:32Z",
+"d": "2026-12-21T07:56:08Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Édouard Philippe, comme Gabriel Attal et comme dans une certaine mesure Bruno Retailleau, souffre dans l'opinion d'être en permanence associé à l'expérience du pouvoir macronien\", affirme Jérôme Fourquet, directeur du département Opinion de l'Ifop",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-edouard-philippe-comme-gabriel-attal-et-comme-dans-une-certaine-mesure-bruno-retailleau-souffre-dans-l-opinion-d-etre-en-permanence-associe-a-l-experience-du-pouvoir-macronien-affirme-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210201.html",
+"d": "2026-12-21T07:53:52Z",
+"qui": [
+"attal",
+"philippe",
+"retailleau"
+]
+},
+{
+"t": "David Lisnard \"incarne une forme de renouvellement dans cet espace de la droite et du centre\", observe Jérôme Fourquet, directeur du département Opinion de ​l’Ifop",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-incarne-une-forme-de-renouvellement-dans-cet-espace-de-la-droite-et-du-centre-observe-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210198.html",
+"d": "2026-12-21T07:51:49Z",
 "qui": [
 "lisnard"
 ]
@@ -1783,27 +1803,6 @@
 "u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
 "d": "2026-12-18T07:43:53Z",
 "qui": []
-},
-{
-"t": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T06:03:04Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Eric Zemmour",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-"d": "2026-12-18T05:55:29Z",
-"qui": [
-"zemmour"
-]
 }
 ],
 "sources": {
@@ -1814,11 +1813,11 @@
 "Le Parisien": 48,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 19,
+"BFMTV": 18,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 38,
 "RFI": 3
 },
-"maj": "2026-12-21T07:45:32Z"
+"maj": "2026-12-21T07:56:08Z"
 }
