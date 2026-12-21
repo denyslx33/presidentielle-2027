@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : L’écrivain Pierre Lemaitre appelle les « boomers » à ne pas voter « contre les jeunes »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271429-20261221-presidentielle-2027-ecrivain-pierre-lemaitre-appelle-boomers-voter-contre-jeunes?at_medium=display&at_campaign=149",
+"d": "2026-12-21T14:16:32Z",
+"qui": []
+},
+{
 "t": "« J’étais fan du PSG avant qu’il soit champion d’Europe » : Raphaël Glucksmann dévoile sa passion adolescente pour le football",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/raphael-glucksmann/jetais-fan-du-psg-avant-quil-soit-champion-deurope-raphael-glucksmann-devoile-sa-passion-adolescente-pour-le-football-0e5a97d4-fd3a-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -69,6 +76,15 @@
 "d": "2026-12-21T12:00:00Z",
 "qui": [
 "polony"
+]
+},
+{
+"t": "Présidentielle 2027 : « Votre projet n’aime pas la démocratie », l’échange houleux entre François Bayrou et David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-votre-projet-naime-pas-la-democratie-lechange-houleux-entre-francois-bayrou-et-david-lisnard-21-12-2026-YYYOPYJKRFGWVDFFUUM3RGWYXA.php",
+"d": "2026-12-21T12:00:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1791,24 +1807,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027: Bernard Cazeneuve appelle à un \"large rassemblement\" derrière Raphaël Glucksmann qu'il espère \"voir gagner\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
-"d": "2026-12-18T11:01:13Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
-"d": "2026-12-18T11:00:25Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1816,8 +1814,8 @@
 "franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 10,
-"Le Parisien": 47,
-"20 Minutes": 12,
+"Le Parisien": 48,
+"20 Minutes": 11,
 "Ouest-France": 1,
 "BFMTV": 14,
 "France 24": 4,
@@ -1825,5 +1823,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T14:15:41Z"
+"maj": "2026-12-21T14:30:36Z"
 }
