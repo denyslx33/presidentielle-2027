@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+"d": "2026-12-21T15:30:13Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html",
+"d": "2026-12-21T15:27:03Z",
+"qui": [
+"lepen"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "« Je suis profondément choquée » : la tête de liste RN de Saint-Malo doit démissionner pour 40 € non déclarés de comptes de campagne",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/rassemblement-national/je-suis-profondement-choquee-la-tete-de-liste-rn-de-saint-malo-doit-demissionner-pour-40-euros-non-declares-de-comptes-de-campagne-952ddc24-fd41-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -161,7 +182,7 @@
 ]
 },
 {
-"t": "Mettre en concurrence l’Assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
+"t": "Mettre en concurrence l’assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
 "s": "Libération",
 "u": "https://www.liberation.fr/societe/sante/mettre-en-concurrence-lassurance-maladie-avec-le-prive-comme-le-propose-lisnard-sans-regulation-ca-ne-peut-que-creer-de-gros-degats-20261221_47NVVBMXANFQREHRWISPPFPC7E/",
 "d": "2026-12-21T10:40:27Z",
@@ -1793,28 +1814,10 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-dit-navoir-aucune-raison-de-retirer-son-pourvoi-en-cassation-pour-linstant-18-12-2026-R7VMNGFRKZHXNCUGMTJLRV2NN4.php",
 "d": "2026-12-18T12:00:00Z",
 "qui": []
-},
-{
-"t": "« Sa venue va nous aider avec l’électorat centriste » : Glucksmann décroche le soutien de Cazeneuve et appelle au rassemblement",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/sa-venue-va-nous-aider-avec-lelectorat-centriste-glucksmann-decroche-le-soutien-de-cazeneuve-et-appelle-au-rassemblement-18-12-2026-Y3KVWDAG3VBTFAAQOGS75RKWUA.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : avec plus de 37,7 millions de vues sur X, comment ce post sur Jean-Luc Mélenchon est devenu viral",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-avec-plus-de-377-millions-de-vues-sur-x-comment-ce-post-sur-jean-luc-melenchon-est-devenu-viral-18-12-2026-JU6KHINUYJEIVKBYSNFKKTCREQ.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 7,
 "franceinfo": 6,
 "Libération": 23,
 "Le Figaro": 10,
@@ -1827,5 +1830,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-21T15:24:05Z"
+"maj": "2026-12-21T15:30:34Z"
 }
