@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T20:46:08Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T20:44:43Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
@@ -67,15 +85,6 @@
 "qui": [
 "lepen",
 "lisnard"
-]
-},
-{
-"t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T19:50:50Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1806,30 +1815,21 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : \"Je propose que nous faisions le choix du progrès\", déclare Édouard Philippe, candidat Horizons à l'élection présidentielle, lors d'une réunion publique à Templeuve-en-Pévèle (Nord)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html",
-"d": "2026-12-19T15:45:22Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 5,
+"franceinfo": 6,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T20:45:36Z"
+"maj": "2026-12-22T21:00:34Z"
 }
