@@ -2,6 +2,43 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T15:56:56Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann ; Bruno Le Maire « pas candidat »",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
+"d": "2026-12-22T15:56:51Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027. Après l’alliance des Écologistes avec Jean-Luc Mélenchon, Amine Kessaci quitte le parti et soutient Raphaël Glucksmann",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-lalliance-des-ecologistes-avec-jean-luc-melenchon-amine-kessaci-quitte-le-parti-et-soutient-raphael-glucksmann-ba56d548-fe11-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-22T15:51:51Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_VN-202612220489.html",
+"d": "2026-12-22T15:44:59Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/",
@@ -20,6 +57,18 @@
 ]
 },
 {
+"t": "Opposé au ralliement des Écologistes à LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann",
+"d": "2026-12-22T15:17:44Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220465.html",
@@ -29,19 +78,10 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T15:06:52Z",
-"qui": [
-"philippe"
-]
-},
-{
 "t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
-"d": "2026-12-22T15:06:42Z",
+"d": "2026-12-22T15:06:40Z",
 "qui": [
 "glucksmann"
 ]
@@ -94,19 +134,10 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
 "d": "2026-12-22T14:19:47Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann ; Bruno Le Maire « pas candidat »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
-"d": "2026-12-22T14:19:15Z",
 "qui": [
 "glucksmann"
 ]
@@ -163,15 +194,6 @@
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-22T13:54:51Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_AV-202612220424.html",
 "d": "2026-12-22T13:54:51Z",
 "qui": [
 "glucksmann"
@@ -1803,24 +1825,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html",
-"d": "2026-12-19T01:30:06Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
-"d": "2026-12-18T23:54:13Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1830,12 +1834,12 @@
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 13,
-"Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 4,
+"Ouest-France": 1,
+"BFMTV": 23,
+"France 24": 5,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T15:45:35Z"
+"maj": "2026-12-22T16:00:35Z"
 }
