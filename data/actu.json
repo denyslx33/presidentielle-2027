@@ -4,6 +4,51 @@
   {
    "date": "2026-12-22",
    "qui": [
+    "melenchon"
+   ],
+   "texte": "Amine Kessaci annonce quitter Les Écologistes après l'accord du parti avec La France insoumise et évoque « des désaccords profonds » avec LFI.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
+   "parti": "Les Écologistes"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [],
+   "texte": "Selon le porte-parole du gouvernement, le choix des dates du scrutin sera connu « dans les prochains jours ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "attal",
+    "lisnard"
+   ],
+   "texte": "Xavier Iacovelli, soutien de Gabriel Attal, estime que les propositions de David Lisnard « risquent de mettre à mal l'accessibilité à la Sécurité sociale ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-propositions-de-david-lisnard-risquent-de-mettre-a-mal-l-accessibilite-a-la-securite-sociale-estime-xavier-iacovelli-soutien-de-gabriel-attal_VN-202612220240.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Après le projet d'attentat déjoué visant La France insoumise, Jean-Luc Mélenchon interpelle le ministre de l'Intérieur, Laurent Nuñez.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
     "lisnard"
    ],
    "texte": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
@@ -505,51 +550,6 @@
    "texte": "Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann et appelle à un « large rassemblement » derrière lui.",
    "source": "LCP",
    "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau se dit désormais prêt à renoncer à sa candidature.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/presidentielle-retailleau-desormais-pret-a-renoncer-a-sa-candidature-20261218_CU6YC7Y6NFALPEXZP5D3DYBSKY/"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "attal"
-   ],
-   "parti": true,
-   "texte": "Renaud Muselier quitte Renaissance et ne soutient plus Gabriel Attal.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "En Guadeloupe, Jean-Luc Mélenchon s'inquiète d'une élection « menacée de chaos » : « Quand est-ce qu'on vote ? On ne sait pas ».",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [],
-   "texte": "Yaël Braun-Pivet, présidente de l'Assemblée nationale, estime que sans changement démocratique « profond », le prochain président élu « n'y arrivera pas ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sans-changement-democratique-profond-le-prochain-candidat-elu-ny-arrivera-pas-met-en-garde-yael-braun-pivet-18-12-2026-BTZR4NFFLRFLVGIPSV4JS4BAZI.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lisnard",
-    "retailleau"
-   ],
-   "texte": "David Lisnard et Bruno Retailleau critiquent l'Élysée, qui a contacté l'influenceur Hamza « La Douane » au sujet de sa demande de stage.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php"
   }
  ]
 }
