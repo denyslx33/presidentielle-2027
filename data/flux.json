@@ -5,7 +5,7 @@
 "t": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
-"d": "2026-12-22T21:08:55Z",
+"d": "2026-12-22T21:08:53Z",
 "qui": [
 "glucksmann"
 ]
@@ -1828,10 +1828,10 @@
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 23,
-"France 24": "erreur: HTTPError",
+"France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T21:15:35Z"
+"maj": "2026-12-22T21:30:34Z"
 }
