@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, député de l'Yonne et porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
+"d": "2026-12-22T22:50:11Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Amine Kessaci avec Raphaël Glucksmann: \"Je me réjouis de ce choix de monsieur Kessaci de ne pas servir, comme d'autres chez les Verts, de serpillère biodégradable à la propagande de LFI\", lance Céline Imart, porte-parole de Bruno Retailleau",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-me-rejouis-de-ce-choix-de-monsieur-kessaci-de-ne-pas-servir-comme-d-autres-chez-les-verts-de-serpillere-biodegradable-a-la-propagande-de-lfi-lance-celine-imart-porte-parole-de-bruno-retailleau_VN-202612220717.html",
@@ -1817,15 +1829,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149",
-"d": "2026-12-20T05:26:06Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1842,5 +1845,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T22:45:32Z"
+"maj": "2026-12-22T23:00:37Z"
 }
