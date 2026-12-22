@@ -40,15 +40,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T19:21:55Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "\"David est d'extrême France\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-est-d-extreme-france-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_VN-202612220617.html",
@@ -133,6 +124,15 @@
 "qui": [
 "glucksmann",
 "lisnard"
+]
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T17:51:05Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -611,6 +611,16 @@
 "qui": [
 "attal",
 "lisnard"
+]
+},
+{
+"t": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html",
+"d": "2026-12-22T08:52:20Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1801,15 +1811,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : « On a le voile, ça ne vous dérange pas ? », quand Bruno Retailleau est l’invité surprise d’une famille d’origine algérienne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-le-voile-ca-ne-vous-derange-pas-quand-bruno-retailleau-est-linvite-surprise-dune-famille-dorigine-algerienne-19-12-2026-Q4ZBXJGFMVGUREYXSBXYJOWU54.php",
-"d": "2026-12-19T12:00:00Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1820,11 +1821,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 24,
-"France 24": "erreur: HTTPError",
+"BFMTV": 23,
+"France 24": 5,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T20:15:35Z"
+"maj": "2026-12-22T20:20:48Z"
 }
