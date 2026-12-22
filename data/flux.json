@@ -5,8 +5,35 @@
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T17:57:05Z",
+"d": "2026-12-22T18:07:47Z",
 "qui": []
+},
+{
+"t": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T18:05:08Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "David Lisnard veut réformer l'assurance-maladie: \"On voit que le système, aujourd'hui, ne fonctionne plus\", explique Florian Dussoulier, soutien de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-on-voit-que-le-systeme-aujourd-hui-ne-fonctionne-plus-explique-florian-dussoulier-soutien-de-david-lisnard_VN-202612220582.html",
+"d": "2026-12-22T18:00:47Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard veut réformer l'assurance-maladie: \"Cela pourrait créer un système à deux vitesses\", déclare Guilhem Carayon, vice-président délégué de l'UDR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-cela-pourrait-creer-un-systeme-a-deux-vitesses-declare-guilhem-carayon-vice-president-delegue-de-l-udr_VN-202612220579.html",
+"d": "2026-12-22T17:58:16Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "David Lisnard veut réformer l'assurance-maladie: \"Il y a des économies à faire dans la Sécurité sociale mais pas en changeant le mode de gestion\", affirme Jérôme Guedj, député PS de l’Essonne et porte-parole de Raphaël Glucksmann",
@@ -524,36 +551,6 @@
 "d": "2026-12-22T08:36:55Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "\"Je quitte les Écologistes\", annonce Amine Kessaci après l'accord entre les Écologistes et La France insoumise",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-quitte-les-ecologistes-annonce-amine-kessaci-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_VN-202612220223.html",
-"d": "2026-12-22T08:35:43Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"Je ne me retrouve pas dans ce combat que porte La France insoumise\", assure Amine Kessaci, ancien porte-parole des Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-me-retrouve-pas-dans-ce-combat-que-porte-la-france-insoumise-assure-amine-kessaci-ancien-porte-parole-des-ecologistes_VN-202612220222.html",
-"d": "2026-12-22T08:33:56Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "\"Jamais je ne pourrais militer pour LFI\", déclare Amine Kessaci",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jamais-je-ne-pourrais-militer-pour-lfi-declare-amine-kessaci_VN-202612220221.html",
-"d": "2026-12-22T08:31:55Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1826,17 +1823,17 @@
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 22,
 "Le Figaro": 9,
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 5,
-"La Croix": 31,
+"La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T18:00:33Z"
+"maj": "2026-12-22T18:15:37Z"
 }
