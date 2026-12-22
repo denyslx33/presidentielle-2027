@@ -1,6 +1,63 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "items": [
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Selon Le Parisien, Raphaël Glucksmann prépare sa rentrée, présentée comme « le début d'une deuxième campagne ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "glucksmann",
+    "philippe",
+    "retailleau"
+   ],
+   "texte": "Raphaël Glucksmann est attendu en déplacement à Marseille, Édouard Philippe et Bruno Retailleau en Alsace.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Le Monde détaille le programme de réforme de la police porté par La France insoumise pour la présidentielle, une réforme « de la cave au grenier ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "À La Réunion, une enquête est ouverte pour injures publiques racistes après la plainte d'une militante associative insultée en marge du déplacement de Marine Le Pen.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-une-enquete-pour-des-injures-publiques-racistes-en-marge-du-deplacement-de-marine-le-pen-9777bb22-fd5e-11f1-9174-017bc1fb2c8f"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe veut mener une campagne active sur les réseaux sociaux (sapin de Noël, gants de boxe, jeu).",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sapin-de-noel-gants-de-boxe-jeu-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-mener-une-campagne-active-sur-les-reseaux-sociaux_VN-202612210759.html"
+  },
+  {
+   "date": "2026-12-21",
+   "qui": [
+    "lisnard",
+    "lepen"
+   ],
+   "texte": "Laurent Jacobelli, porte-parole du RN, qualifie David Lisnard de « Macron bis » et juge son programme « un peu impraticable ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php"
+  },
   {
    "date": "2026-12-21",
    "qui": [
@@ -491,56 +548,6 @@
    "texte": "Sébastien Chenu, vice-président du RN, affirme que Marine Le Pen « est éligible » et « sera candidate », quelle que soit la décision de la Cour de cassation.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Marion Maréchal, présidente d'Identité-Libertés, estime que le RN pourrait gouverner avec David Lisnard.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-marion-marechal-presidente-du-parti-identite-libertes-confirme-que-le-rn-pourrait-gouverner-avec-david-lisnard_VN-202612180258.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "En Guadeloupe, Jean-Luc Mélenchon tient le dernier meeting de sa tournée aux Antilles et cible le RN : « À la fin ça se jouera entre eux et nous ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La France insoumise propose d'investir 2,3 milliards d'euros pour mettre fin à la crise de l'eau en Guadeloupe.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "En déplacement à Florange, Raphaël Glucksmann réclame une « loi Florange 2 beaucoup plus dure et ambitieuse » pour l'industrie.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-industrie-il-faut-une-loi-florange-2-beaucoup-plus-dure-et-ambitieuse-affirme-raphael-glucksmann-en-deplacement-a-florange_VN-202612170531.html"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [],
-   "texte": "Un décret fixe une date limite pour déposer une demande de procuration : il ne sera plus possible de le faire la veille du scrutin.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-il-ne-sera-plus-possible-de-faire-une-demande-de-procuration-la-veille-de-lelection-20261217_N5K3Q55ZMNCAVEO4XFKM5O7HIU/"
-  },
-  {
-   "date": "2026-12-17",
-   "qui": [],
-   "texte": "Laurent Nuñez « rendra compte dans les prochains jours » d'un possible changement des dates de l'élection.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-rendra-compte-dans-les-prochains-jours-dun-possible-changement-des-dates-de-lelection-17-12-2026-YTLO3MUVQJC45HUHFI3YR2GSAI.php"
   }
  ]
 }

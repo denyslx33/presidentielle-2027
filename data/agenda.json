@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -951,6 +951,33 @@
    "source": "Programme TV",
    "auto": true,
    "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/field_media_image-48061-00331750_P0224097.jpg?itok=9v73m5rL"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacement de Raphaël Glucksmann à Marseille",
+   "lieu": "Marseille (Bouches-du-Rhône)",
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+   "commune": "Marseille",
+   "dep": "13"
+  },
+  {
+   "date": "2026-12-22",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Déplacements d'Édouard Philippe et de Bruno Retailleau en Alsace",
+   "lieu": "Alsace",
+   "chaine": null,
+   "qui": [
+    "philippe",
+    "retailleau"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html"
   },
   {
    "date": "2026-12-23",
