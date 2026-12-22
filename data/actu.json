@@ -4,6 +4,17 @@
   {
    "date": "2026-12-22",
    "qui": [
+    "lisnard"
+   ],
+   "texte": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
+   "auto": true,
+   "titre": true
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
     "glucksmann"
    ],
    "texte": "Selon Le Parisien, Raphaël Glucksmann prépare sa rentrée, présentée comme « le début d'une deuxième campagne ».",
@@ -539,15 +550,6 @@
    "texte": "David Lisnard et Bruno Retailleau critiquent l'Élysée, qui a contacté l'influenceur Hamza « La Douane » au sujet de sa demande de stage.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/pathetique-honte-de-la-republique-lisnard-retailleau-ciotti-la-demande-de-stage-de-hamza-la-douane-a-lelysee-fait-reagir-18-12-2026-EVOUMQMDEBEF3P4PF7TUUGXNQE.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Sébastien Chenu, vice-président du RN, affirme que Marine Le Pen « est éligible » et « sera candidate », quelle que soit la décision de la Cour de cassation.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-depuis-la-guadeloupe-melenchon-sinquiete-de-la-bonne-tenue-de-la-presidentielle-18-12-2026-LHB55CPTKRCVXEENZZX7VMZ2WQ.php"
   }
  ]
 }
