@@ -581,6 +581,15 @@
 "qui": []
 },
 {
+"t": "Jean-Luc Mélenchon a « déclaré la guerre aux médias », accuse le directeur de Reporters sans frontières dans une tribune",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/societe/jean-luc-melenchon-a-declare-la-guerre-aux-medias-accuse-le-directeur-de-reporters-sans-frontieres-dans-une-tribune-22-12-2026-MHZMP63R55HEPNEUJ5D4YQRUUQ.php",
+"d": "2026-12-22T12:00:00Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
@@ -1809,15 +1818,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-19T19:27:39Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1825,14 +1825,14 @@
 "franceinfo": 7,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 53,
+"Le Parisien": 54,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T22:00:37Z"
+"maj": "2026-12-22T22:15:36Z"
 }
