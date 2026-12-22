@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
+"d": "2026-12-22T06:15:33Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Raphaël Glucksmann attendu à Marseille, Edouard Philippe et Bruno Retailleau en Alsace",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
@@ -364,7 +373,7 @@
 "qui": []
 },
 {
-"t": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne Teddy Riner",
+"t": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne de Teddy Riner",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/je-veux-tenir-mon-cap-a-paris-le-discret-deplacement-de-campagne-teddy-riner-21-12-2026-5IRVE54T2VHJNKI4KQK3MTTRYE.php",
 "d": "2026-12-21T12:00:00Z",
@@ -1799,33 +1808,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
-"d": "2026-12-18T13:46:05Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
 "franceinfo": 5,
-"Libération": 22,
+"Libération": 21,
 "Le Figaro": 8,
-"Le Parisien": 48,
+"Le Parisien": 49,
 "20 Minutes": 11,
-"Ouest-France": 2,
+"Ouest-France": 0,
 "BFMTV": 12,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T06:00:35Z"
+"maj": "2026-12-22T06:15:33Z"
 }
