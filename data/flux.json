@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T14:53:29Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
@@ -61,15 +70,6 @@
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
 "d": "2026-12-22T14:19:15Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T14:17:56Z",
 "qui": [
 "glucksmann"
 ]
@@ -228,13 +228,12 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
+"t": "Présidentielle 2027 : Amine Kessaci annonce quitter totalement Les Écologistes et rallier la candidature de Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
 "d": "2026-12-22T12:00:00Z",
-"qui": [],
-"camp": [
-"melenchon"
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -537,6 +536,16 @@
 "d": "2026-12-21T17:19:36Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "\"Je ne prends pas cette décision de gaieté de cœur\": Amine Kessaci démissionne de son poste de porte-parole des Écologistes après l'alliance avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/je-ne-prends-pas-cette-decision-de-gaiete-de-c-ur-amine-kessaci-demissionne-de-son-poste-de-porte-parole-des-ecologistes-apres-l-alliance-avec-lfi_AV-202612210557.html",
+"d": "2026-12-21T17:18:52Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1810,15 +1819,6 @@
 "u": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-18T22:27:44Z",
 "qui": []
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-18T21:28:39Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1829,11 +1829,11 @@
 "Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 5,
+"BFMTV": 15,
+"France 24": 4,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T14:45:51Z"
+"maj": "2026-12-22T15:00:37Z"
 }
