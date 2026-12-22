@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T19:21:55Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "\"David est d'extrême France\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-est-d-extreme-france-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_VN-202612220617.html",
+"d": "2026-12-22T19:21:19Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -77,15 +95,6 @@
 "qui": [
 "glucksmann",
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T17:51:05Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -573,16 +582,6 @@
 "qui": [
 "attal",
 "lisnard"
-]
-},
-{
-"t": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html",
-"d": "2026-12-22T08:52:20Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1819,11 +1818,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 5,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T19:30:34Z"
+"maj": "2026-12-22T19:45:36Z"
 }
