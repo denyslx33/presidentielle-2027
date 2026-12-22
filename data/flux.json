@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Raphaël Glucksmann attendu à Marseille, Edouard Philippe et Bruno Retailleau en Alsace",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T05:51:24Z",
+"qui": [
+"glucksmann",
+"philippe",
+"retailleau"
+]
+},
+{
 "t": "Présidentielle 2027 : sur les éoliennes en mer, la Bretagne au cœur du dilemme entre urgence énergétique et défiance locale",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-les-eoliennes-en-mer-la-bretagne-au-cur-du-dilemme-entre-urgence-energetique-et-defiance-locale-a103de70-f898-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1800,15 +1811,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
-"d": "2026-12-18T13:36:22Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1825,5 +1827,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T05:45:32Z"
+"maj": "2026-12-22T06:00:35Z"
 }
