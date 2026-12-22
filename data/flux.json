@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/",
+"d": "2026-12-22T15:26:37Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -85,7 +94,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
 "d": "2026-12-22T14:19:47Z",
@@ -277,6 +286,15 @@
 "t": "Présidentielle 2027 : « Tu es d’extrême France », Patrick Sébastien confirme son soutien à David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-tu-es-dextreme-france-patrick-sebastien-confirme-son-soutien-a-david-lisnard-22-12-2026-VUAVD3P7D5FEBOREB5T5SLKU6U.php",
+"d": "2026-12-22T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "« Fake news » : David Lisnard dément avoir fait nettoyer les plages de Cannes à la javel pour lutter contre le Covid",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/fake-news-david-lisnard-dement-avoir-fait-nettoyer-les-plages-de-cannes-a-la-javel-pour-lutter-contre-le-covid-22-12-2026-L4H2Q7UHUZFGLCKVZUQ3BTRVNU.php",
 "d": "2026-12-22T12:00:00Z",
 "qui": [
 "lisnard"
@@ -1803,24 +1821,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
-"d": "2026-12-18T23:48:55Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Présidentielle: \"Je propose un doublement du budget du ministère de la Justice\", déclare Nicolas Dupont-Aignan, candidat \"Debout la France\" à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html",
-"d": "2026-12-18T22:31:19Z",
-"qui": [
-"dupont-aignan"
-]
 }
 ],
 "sources": {
@@ -1831,11 +1831,11 @@
 "Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 20,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T15:30:51Z"
+"maj": "2026-12-22T15:45:35Z"
 }
