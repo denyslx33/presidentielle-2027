@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T09:30:36Z",
+"d": "2026-12-22T09:45:34Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "DIRECT. Présidentielle 2027 : le choix des dates du scrutin sera connu «dans les prochains jours», affirme le porte-parole du gouvernement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
-"d": "2026-12-22T09:30:36Z",
+"d": "2026-12-22T09:45:34Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
-"d": "2026-12-22T09:30:36Z",
+"d": "2026-12-22T09:45:34Z",
 "qui": [
 "lisnard"
 ]
@@ -30,7 +30,26 @@
 "t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
-"d": "2026-12-22T09:30:36Z",
+"d": "2026-12-22T09:45:34Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+"d": "2026-12-22T09:42:51Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-22T09:34:33Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -46,7 +65,16 @@
 ]
 },
 {
-"t": "Bruno Le Maire renonce à se présenter à la présidentielle et défend les positions de David Lisnard",
+"t": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T09:27:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-22T09:17:24Z",
@@ -61,16 +89,6 @@
 "d": "2026-12-22T09:07:56Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Raphaël Glucksmann attendu à Marseille avec Amine Kessaci, Edouard Philippe à Haguenau",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T09:06:17Z",
-"qui": [
-"glucksmann",
-"philippe"
 ]
 },
 {
@@ -1798,23 +1816,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen fixée avant le scrutin, Cazeneuve rejoint Glucksmann, le récap hebdo",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo",
-"d": "2026-12-18T16:45:30Z",
-"qui": [
-"glucksmann",
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : « La vie politique française a toujours été rythmée par l’art du mot offensif »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-la-vie-politique-francaise-a-toujours-ete-rythmee-par-l-art-du-mot-offensif_6822860_823448.html",
-"d": "2026-12-18T16:30:20Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1824,12 +1825,12 @@
 "Le Figaro": 8,
 "Le Parisien": 51,
 "20 Minutes": 12,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 16,
 "France 24": 4,
 "La Croix": 30,
-"LCP": 39,
+"LCP": 40,
 "RFI": 3
 },
-"maj": "2026-12-22T09:30:36Z"
+"maj": "2026-12-22T09:45:34Z"
 }
