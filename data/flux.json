@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Mélenchon a « déclaré la guerre aux médias », selon le directeur de RSF",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf?at_medium=display&at_campaign=149",
+"d": "2026-12-22T21:41:15Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
@@ -689,12 +698,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : C'est officiel, Amine Kessaci rallie Raphaël Glucksmann...",
+"t": "Présidentielle 2027 : Pour Glucksmann, la présence de Mélenchon au second tour « serait un marchepied pour l’extrême droite »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149",
 "d": "2026-12-22T06:03:27Z",
 "qui": [
-"glucksmann"
+"glucksmann",
+"melenchon"
 ]
 },
 {
@@ -1808,15 +1818,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Élargir les cas de déchéance de nationalité, décryptage de la proposition de David Lisnard",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/elargir-les-cas-de-decheance-de-nationalite-decryptage-de-la-proposition-de-david-lisnard-20261219",
-"d": "2026-12-19T17:02:38Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1825,13 +1826,13 @@
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 53,
-"20 Minutes": 14,
+"20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 22,
 "France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T21:37:58Z"
+"maj": "2026-12-22T21:45:36Z"
 }
