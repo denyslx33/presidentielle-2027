@@ -4,6 +4,93 @@
   {
    "date": "2026-12-22",
    "qui": [
+    "glucksmann"
+   ],
+   "texte": "À Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann, après avoir quitté Les Écologistes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [],
+   "texte": "Le ministre de l'Intérieur, Laurent Nuñez, demande aux préfets qu'« aucun déplacement » ni « aucune réunion politique » ne soient empêchés pendant la campagne.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Depuis Marseille, Raphaël Glucksmann promet : « On ira traquer les narcotrafiquants où qu'ils soient ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220465.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "glucksmann",
+    "melenchon"
+   ],
+   "texte": "Raphaël Glucksmann estime qu'une qualification de Jean-Luc Mélenchon au second tour « serait en fait un marchepied pour l'extrême droite ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-estime-que-la-qualification-de-jean-luc-melenchon-au-second-tour-de-la-presidentielle-serait-en-fait-un-marchepied-pour-l-extreme-droite_VN-202612220450.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon estime que la police « doit être profondément rééduquée ».",
+   "source": "LCP",
+   "url": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [],
+   "texte": "Selon Le Monde, les ministres sont priés de reporter après l'élection présidentielle les « engagements structurants » liés au budget 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "François Bayrou, président du MoDem, dit rechercher des « candidats nouveaux » et se pose en adversaire de David Lisnard.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Un faux « gouvernement » de Raphaël Glucksmann, avec Sébastien Lecornu et Gérald Darmanin, circule sur X.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271642-20261222-presidentielle-2027-lecornu-darmanin-faux-gouvernement-grossier-glucksmann-circule-x"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Après les propos de Marine Le Pen la qualifiant de « ramassis de gauchistes », la Ligue des droits de l'homme indique recevoir une vague d'adhésions.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard dément avoir fait nettoyer les plages de Cannes à la javel pendant l'épidémie de Covid et dénonce une « fake news ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/politique/fake-news-david-lisnard-dement-avoir-fait-nettoyer-les-plages-de-cannes-a-la-javel-pour-lutter-contre-le-covid-22-12-2026-L4H2Q7UHUZFGLCKVZUQ3BTRVNU.php"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
     "melenchon"
    ],
    "texte": "Amine Kessaci annonce quitter Les Écologistes après l'accord du parti avec La France insoumise et évoque « des désaccords profonds » avec LFI.",
@@ -461,95 +548,6 @@
    "texte": "L'ancien Premier ministre Jean-Pierre Raffarin affirme qu'il restera « fidèle » à Édouard Philippe.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/horizons/video-presidentielle-2027-je-resterai-fidele-a-edouard-philippe-confie-jean-pierre-raffarin-ancien-premier-ministre_VN-202612180793.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "À Nîmes, Bruno Retailleau présente son projet devant un public restreint.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-a-nimes-bruno-retailleau-presente-son-projet-en-petit-comite-mais-veut-encore-y-croire_6822874_823448.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "attal"
-   ],
-   "texte": "En visite en Ukraine, Gabriel Attal estime que « le souhait » de Vladimir Poutine est que Marine Le Pen soit élue.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-visite-en-ukraine-gabriel-attal-estime-que-le-souhait-de-vladimir-poutine-est-que-marine-le-pen-soit-elue-18-12-2026-MXMHSBE6GVDJZIZ4W7YDC4NJ24.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann défend l'idée d'un siège européen au Conseil de sécurité de l'ONU.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lepen",
-    "lisnard"
-   ],
-   "texte": "Marine Le Pen affirme que le projet de David Lisnard est « éloigné » de celui du RN.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/front-national/video-presidentielle-2027-marine-le-pen-affirme-que-le-projet-de-david-lisnard-est-eloigne-de-celui-du-rn_VN-202612180557.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À propos des mobilisations du 19 décembre, Marine Le Pen affirme que des « débordements » ont eu lieu « à chaque manifestation ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/front-national/video-mobilisations-du-19-decembre-marine-le-pen-candidate-rn-a-l-election-presidentielle-affirme-que-des-debordements-ont-eu-lieu-a-chaque-manifestation_VN-202612180552.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe lance une boutique de produits dérivés de campagne (gants de boxe, casquettes, chaussettes).",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-gants-de-boxe-casquettes-chaussettes-edouard-philippe-lance-sa-boutique-de-produits-derives-18-12-2026-FMYFZB4I35DCROUSJVWSMAT3KY.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [],
-   "texte": "La décision définitive sur les dates de l'élection sera prise « normalement avant la fin de l'année ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-decision-definitive-sur-les-dates-de-lelection-sera-prise-normalement-avant-la-fin-de-lannee-18-12-2026-T4WUSNMKIJGKZGIXZ4Y7ICASUY.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [],
-   "texte": "Yaël Braun-Pivet souhaite « un vrai candidat du centre » et exclut toute alliance avec le Rassemblement national.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann et appelle à un « large rassemblement » derrière lui.",
-   "source": "LCP",
-   "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
   }
  ]
 }
