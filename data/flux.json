@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T15:23:07Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220465.html",
@@ -11,30 +20,21 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T15:06:52Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
 "d": "2026-12-22T15:06:42Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T15:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T14:53:29Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1837,5 +1837,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T15:22:38Z"
+"maj": "2026-12-22T15:30:51Z"
 }
