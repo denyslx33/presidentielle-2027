@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Amine Kessaci avec Raphaël Glucksmann: \"Je me réjouis de ce choix de monsieur Kessaci de ne pas servir, comme d'autres chez les Verts, de serpillère biodégradable à la propagande de LFI\", lance Céline Imart, porte-parole de Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-me-rejouis-de-ce-choix-de-monsieur-kessaci-de-ne-pas-servir-comme-d-autres-chez-les-verts-de-serpillere-biodegradable-a-la-propagande-de-lfi-lance-celine-imart-porte-parole-de-bruno-retailleau_VN-202612220717.html",
+"d": "2026-12-22T22:38:13Z",
+"qui": [
+"glucksmann",
+"retailleau"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "David Lisnard veut réformer l'assurance-maladie: \"Ses solutions ne règlent aucun problème\", affirme Julien Odoul, député de l'Yonne et porte-parole du RN",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-ses-solutions-ne-reglent-aucun-probleme-affirme-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220716.html",
+"d": "2026-12-22T22:37:15Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "\"Je souhaiterais qu'il n'y ait plus que des Ehpad publics\", affirme François Kalfon, député européen PS-Place publique, soutien de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-je-souhaiterais-qu-il-n-y-ait-plus-que-des-ehpad-publics-affirme-francois-kalfon-depute-europeen-ps-place-publique-soutien-de-raphael-glucksmann_VN-202612220711.html",
@@ -1801,25 +1826,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-"d": "2026-12-20T05:00:21Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-"d": "2026-12-20T05:00:21Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1830,11 +1836,11 @@
 "Le Parisien": 54,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 25,
+"BFMTV": 26,
 "France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T22:24:55Z"
+"maj": "2026-12-22T22:45:32Z"
 }
