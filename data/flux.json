@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T18:43:33Z",
+"d": "2026-12-22T18:49:44Z",
 "qui": []
 },
 {
@@ -52,15 +52,6 @@
 "qui": [
 "glucksmann",
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T17:51:05Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -251,6 +242,15 @@
 "s": "LCP",
 "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
 "d": "2026-12-22T14:31:12Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T14:19:47Z",
 "qui": [
 "glucksmann"
 ]
@@ -567,6 +567,36 @@
 "d": "2026-12-22T08:36:55Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "\"Je quitte les Écologistes\", annonce Amine Kessaci après l'accord entre les Écologistes et La France insoumise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-quitte-les-ecologistes-annonce-amine-kessaci-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_VN-202612220223.html",
+"d": "2026-12-22T08:35:43Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Je ne me retrouve pas dans ce combat que porte La France insoumise\", assure Amine Kessaci, ancien porte-parole des Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-me-retrouve-pas-dans-ce-combat-que-porte-la-france-insoumise-assure-amine-kessaci-ancien-porte-parole-des-ecologistes_VN-202612220222.html",
+"d": "2026-12-22T08:33:56Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Jamais je ne pourrais militer pour LFI\", déclare Amine Kessaci",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jamais-je-ne-pourrais-militer-pour-lfi-declare-amine-kessaci_VN-202612220221.html",
+"d": "2026-12-22T08:31:55Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1784,31 +1814,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Lisnard, merde à Le Pen-Mélenchon, par Mathieu Lindon",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/opinions/lisnard-merde-a-le-pen-melenchon-par-mathieu-lindon-20261219_RK75M6OXHJDHDP537Z3KHATXDY/",
-"d": "2026-12-19T07:49:00Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
-"d": "2026-12-19T07:05:52Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : François Hollande dans un trou de souris",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/",
-"d": "2026-12-19T06:40:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1825,5 +1830,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T18:45:35Z"
+"maj": "2026-12-22T18:50:11Z"
 }
