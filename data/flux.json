@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T11:01:55Z",
+"d": "2026-12-22T11:30:33Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "DIRECT. Présidentielle 2027 : le choix des dates du scrutin sera connu «dans les prochains jours», affirme le porte-parole du gouvernement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
-"d": "2026-12-22T11:01:55Z",
+"d": "2026-12-22T11:30:33Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
-"d": "2026-12-22T11:01:55Z",
+"d": "2026-12-22T11:30:33Z",
 "qui": [
 "lisnard"
 ]
@@ -30,7 +30,17 @@
 "t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
-"d": "2026-12-22T11:01:55Z",
+"d": "2026-12-22T11:30:33Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
+"d": "2026-12-22T11:24:37Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -40,7 +50,7 @@
 "t": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T10:35:23Z",
+"d": "2026-12-22T11:11:13Z",
 "qui": [
 "melenchon"
 ]
@@ -221,13 +231,12 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Les Ecologistes se déchirent, LFI charge Laurent Nuñez",
+"t": "EN DIRECT Présidentielle 2027 : Bruno Le Maire renonce et flatte Lisnard, Amine Kessaci quitte totalement les Ecologistes…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149",
 "d": "2026-12-22T06:03:27Z",
-"qui": [],
-"camp": [
-"melenchon"
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1808,15 +1817,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "«On ne peut pas réduire l’autre à un animal» : une plainte pour injures racistes déposée contre une militante pro Le Pen à La Réunion",
-"s": "Libération",
-"u": "https://www.liberation.fr/societe/police-justice/on-ne-peut-pas-reduire-lautre-a-un-animal-une-plainte-pour-injures-racistes-deposee-contre-une-militante-pro-le-pen-a-la-reunion-20261218_E4OBU5EUWFBEDDZCNCPFNYNB2Q/",
-"d": "2026-12-18T18:04:32Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1824,14 +1824,14 @@
 "franceinfo": 3,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": "erreur: HTTPError",
-"20 Minutes": 12,
+"Le Parisien": 51,
+"20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 16,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 40,
 "RFI": 3
 },
-"maj": "2026-12-22T11:15:34Z"
+"maj": "2026-12-22T11:30:33Z"
 }
