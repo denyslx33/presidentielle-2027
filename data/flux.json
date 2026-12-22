@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T11:00:35Z",
+"d": "2026-12-22T11:01:55Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "DIRECT. Présidentielle 2027 : le choix des dates du scrutin sera connu «dans les prochains jours», affirme le porte-parole du gouvernement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
-"d": "2026-12-22T11:00:35Z",
+"d": "2026-12-22T11:01:55Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
-"d": "2026-12-22T11:00:35Z",
+"d": "2026-12-22T11:01:55Z",
 "qui": [
 "lisnard"
 ]
@@ -30,7 +30,7 @@
 "t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
-"d": "2026-12-22T11:00:35Z",
+"d": "2026-12-22T11:01:55Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -49,6 +49,15 @@
 "t": "\"J'espère que tu vas y arriver\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html",
+"d": "2026-12-22T10:22:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
 "d": "2026-12-22T10:22:18Z",
 "qui": [
 "lisnard"
@@ -163,6 +172,16 @@
 ]
 },
 {
+"t": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html",
+"d": "2026-12-22T08:52:20Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Amine Kessaci, ancien porte-parole des Écologistes, se dit \"ravi d'accueillir Raphaël Glucksmann à Marseille\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-ancien-porte-parole-des-ecologistes-se-dit-ravi-d-accueillir-raphael-glucksmann-a-marseille_VN-202612220224.html",
@@ -196,16 +215,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jamais-je-ne-pourrais-militer-pour-lfi-declare-amine-kessaci_VN-202612220221.html",
 "d": "2026-12-22T08:31:55Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "DIRECT. \"Jamais je ne pourrai militer pour LFI\": le militant anti-narcotrafic Amine Kessaci claque la porte des Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T08:26:32Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -348,15 +357,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1827,11 +1827,11 @@
 "Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 17,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 3
 },
-"maj": "2026-12-22T11:00:35Z"
+"maj": "2026-12-22T11:01:55Z"
 }
