@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T17:57:05Z",
+"qui": []
+},
+{
 "t": "David Lisnard veut réformer l'assurance-maladie: \"Il y a des économies à faire dans la Sécurité sociale mais pas en changeant le mode de gestion\", affirme Jérôme Guedj, député PS de l’Essonne et porte-parole de Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-il-y-a-des-economies-a-faire-dans-la-securite-sociale-mais-pas-en-changeant-le-mode-de-gestion-affirme-jerome-guedj-depute-ps-de-l-essonne-et-porte-parole-de-raphael-glucksmann_VN-202612220576.html",
@@ -10,13 +17,6 @@
 "glucksmann",
 "lisnard"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T17:54:56Z",
-"qui": []
 },
 {
 "t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
@@ -1838,5 +1838,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T17:59:58Z"
+"maj": "2026-12-22T18:00:33Z"
 }
