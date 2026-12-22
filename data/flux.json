@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Le dessin de Chaunu : dans les familles, la présidentielle va-t-elle gâcher les fêtes de fin d’année ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-22T04:45:11Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : IA, applications, QCM… Les candidats veulent s’inviter à votre table pour Noël",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149",
@@ -1804,15 +1811,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "ONU : Raphaël Glucksmann défend l’idée d’un siège européen au conseil de sécurité",
-"s": "Libération",
-"u": "https://www.liberation.fr/international/onu-raphael-glucksmann-defend-lidee-dun-siege-europeen-au-conseil-de-securite-20261218_DEEZ4QNVF5A2TO6IZFGWPNW2TA/",
-"d": "2026-12-18T12:50:12Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1822,12 +1820,12 @@
 "Le Figaro": 8,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 12,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T04:15:42Z"
+"maj": "2026-12-22T04:45:32Z"
 }
