@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : IA, applications, QCM… Les candidats veulent s’inviter à votre table pour Noël",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149",
+"d": "2026-12-22T04:02:37Z",
+"qui": []
+},
+{
 "t": "Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-sapin-de-noel-gants-de-boxe-jeu-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-mener-une-campagne-active-sur-les-reseaux-sociaux_VN-202612210759.html",
@@ -432,7 +439,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes...",
+"t": "Présidentielle 2027 : LFI accuse Nuñez de minimiser les menaces qui la concernent, le parquet antiterroriste s’est dessaisi du dossier",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
 "d": "2026-12-21T06:59:40Z",
@@ -1806,17 +1813,10 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Vous ne pourrez plus déposer votre demande de procuration au dernier moment",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment?at_medium=display&at_campaign=149",
-"d": "2026-12-18T12:42:36Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 4,
 "franceinfo": 5,
 "Libération": 22,
 "Le Figaro": 8,
@@ -1829,5 +1829,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T03:15:34Z"
+"maj": "2026-12-22T04:15:42Z"
 }
