@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
+"d": "2026-12-22T14:38:09Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl",
+"d": "2026-12-22T14:37:47Z",
+"qui": []
+},
+{
+"t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220447.html",
+"d": "2026-12-22T14:33:19Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
@@ -23,7 +48,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
 "d": "2026-12-22T14:19:47Z",
@@ -1794,34 +1819,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Gabriel Attal admet qu'\"avoir été aux responsabilités\" rend \"difficile d'incarner un changement crédible\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-admet-qu-avoir-ete-aux-responsabilites-rend-difficile-d-incarner-un-changement-credible_AV-202612180869.html",
-"d": "2026-12-18T21:28:39Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle 2027: \"Le fait d'avoir été aux responsabilités ces dernières années rend difficile, à première vue, d'incarner un changement crédible\", reconnaît Gabriel Attal, candidat Renaissance à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-fait-d-avoir-ete-aux-responsabilites-ces-dernieres-annees-rend-difficile-a-premiere-vue-d-incarner-un-changement-credible-reconnait-gabriel-attal-candidat-renaissance-a-l-election-presidentielle_VN-202612180863.html",
-"d": "2026-12-18T21:15:11Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Budget 2027 définitivement adopté : Sébastien Lecornu gagne son pari grâce au RN",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/",
-"d": "2026-12-18T20:43:08Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1832,11 +1829,11 @@
 "Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 19,
-"France 24": 4,
+"BFMTV": 20,
+"France 24": 5,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T14:33:22Z"
+"maj": "2026-12-22T14:45:51Z"
 }
