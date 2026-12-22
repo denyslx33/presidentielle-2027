@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
+"d": "2026-12-22T05:00:12Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
+"d": "2026-12-22T05:00:07Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Le dessin de Chaunu : dans les familles, la présidentielle va-t-elle gâcher les fêtes de fin d’année ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1791,30 +1811,10 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "« Le Rassemblement national a du mal à conserver son assise » : comment évolue l’image du parti à l’approche de la présidentielle ?",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/videos/video/2026/12/18/le-rassemblement-national-a-du-mal-a-conserver-son-assise-comment-evolue-l-image-du-parti-a-l-approche-de-la-presidentielle_6822827_1669088.html",
-"d": "2026-12-18T13:00:05Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen et Jean-Luc Mélenchon s'y sont pressés: avec 2 millions d'électeurs, pourquoi les Outre-mer pourraient faire basculer la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-et-jean-luc-melenchon-s-y-sont-presses-avec-2-millions-d-electeur-pourquoi-les-outre-mers-pourraient-faire-basculer-la-presidentielle_AN-202612180470.html",
-"d": "2026-12-18T12:57:10Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
 "Libération": 22,
 "Le Figaro": 8,
@@ -1827,5 +1827,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T04:45:32Z"
+"maj": "2026-12-22T05:15:55Z"
 }
