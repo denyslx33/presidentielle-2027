@@ -2,12 +2,49 @@
 "v": 4,
 "items": [
 {
+"t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220465.html",
+"d": "2026-12-22T15:10:40Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T14:53:29Z",
+"d": "2026-12-22T15:06:52Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
+"d": "2026-12-22T15:06:42Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "VIDEO. Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T15:00:00Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Raphaël Glucksmann estime que la qualification de Jean-Luc Mélenchon au second tour de la présidentielle “serait en fait un marchepied pour l’extrême droite”",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-estime-que-la-qualification-de-jean-luc-melenchon-au-second-tour-de-la-presidentielle-serait-en-fait-un-marchepied-pour-l-extreme-droite_VN-202612220450.html",
+"d": "2026-12-22T14:45:40Z",
+"qui": [
+"glucksmann",
+"melenchon"
 ]
 },
 {
@@ -25,15 +62,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl",
 "d": "2026-12-22T14:37:47Z",
 "qui": []
-},
-{
-"t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220447.html",
-"d": "2026-12-22T14:33:19Z",
-"qui": [
-"glucksmann"
-]
 },
 {
 "t": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
@@ -283,15 +311,6 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
-"d": "2026-12-22T09:57:47Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Faut-il climatiser massivement la France? Ce qu’en pensent les candidats à la présidentielle",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
@@ -536,16 +555,6 @@
 "d": "2026-12-21T17:19:36Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "\"Je ne prends pas cette décision de gaieté de cœur\": Amine Kessaci démissionne de son poste de porte-parole des Écologistes après l'alliance avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/je-ne-prends-pas-cette-decision-de-gaiete-de-c-ur-amine-kessaci-demissionne-de-son-poste-de-porte-parole-des-ecologistes-apres-l-alliance-avec-lfi_AV-202612210557.html",
-"d": "2026-12-21T17:18:52Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1812,28 +1821,21 @@
 "qui": [
 "dupont-aignan"
 ]
-},
-{
-"t": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T22:27:44Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 22,
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 22,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T15:00:37Z"
+"maj": "2026-12-22T15:15:34Z"
 }
