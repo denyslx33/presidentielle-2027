@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T10:30:51Z",
+"d": "2026-12-22T10:45:35Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,14 +14,14 @@
 "t": "DIRECT. Présidentielle 2027 : le choix des dates du scrutin sera connu «dans les prochains jours», affirme le porte-parole du gouvernement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
-"d": "2026-12-22T10:30:51Z",
+"d": "2026-12-22T10:45:35Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
-"d": "2026-12-22T10:30:51Z",
+"d": "2026-12-22T10:45:35Z",
 "qui": [
 "lisnard"
 ]
@@ -30,7 +30,7 @@
 "t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
-"d": "2026-12-22T10:30:51Z",
+"d": "2026-12-22T10:45:35Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -40,9 +40,27 @@
 "t": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T10:19:38Z",
+"d": "2026-12-22T10:35:23Z",
 "qui": [
 "melenchon"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-22T10:22:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"J'espère que tu vas y arriver\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html",
+"d": "2026-12-22T10:22:18Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -348,15 +366,6 @@
 "d": "2026-12-21T17:01:44Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1808,16 +1817,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Budget 2027: à l'Assemblée, Éric Coquerel (LFI) dénonce \"l'arnaque du macronisme\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-budget-2027-a-l-assemblee-eric-coquerel-lfi-denonce-l-arnaque-du-macronisme_VN-202612180735.html",
-"d": "2026-12-18T17:57:37Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1834,5 +1833,5 @@
 "LCP": 41,
 "RFI": 3
 },
-"maj": "2026-12-22T10:30:51Z"
+"maj": "2026-12-22T10:45:35Z"
 }
