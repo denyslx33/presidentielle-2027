@@ -1824,14 +1824,14 @@
 "franceinfo": 3,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 51,
+"Le Parisien": "erreur: HTTPError",
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 17,
 "France 24": 4,
 "La Croix": 30,
-"LCP": 41,
+"LCP": 40,
 "RFI": 3
 },
-"maj": "2026-12-22T11:01:55Z"
+"maj": "2026-12-22T11:15:34Z"
 }
