@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T13:42:38Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
+"d": "2026-12-22T13:40:33Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Raphaël Glucksmann en visite à Marseille avec Amine Kessaci après l'annonce de son départ des Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-raphael-glucksmann-en-visite-a-marseille-avec-amine-kessaci-apres-l-annonce-de-son-depart-des-ecologistes_VN-202612220403.html",
@@ -1798,24 +1817,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Menace de bracelet électronique en cas de condamnation de Marine Le Pen: \"Je ne la vois pas être empêchée de participer à certains événements\", estime Charles Alloncle, porte-parole de la candidate",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-menace-de-bracelet-electronique-en-cas-de-condamnation-de-marine-le-pen-je-ne-la-vois-pas-etre-empechee-de-participer-a-certains-evenements-estime-charles-alloncle-porte-parole-de-la-candidate_VN-202612180822.html",
-"d": "2026-12-18T19:29:54Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Hommage à Ginette Kolinka: \"Un hommage national est un hommage qui doit rassembler\", estime Charles Alloncle, porte-parole de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/front-national/video-hommage-a-ginette-kolinka-un-hommage-national-est-un-hommage-qui-doit-rassembler-estime-charles-alloncle-porte-parole-de-marine-le-pen_VN-202612180817.html",
-"d": "2026-12-18T19:19:15Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1826,11 +1827,11 @@
 "Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 40,
-"RFI": 2
+"RFI": 3
 },
-"maj": "2026-12-22T13:30:35Z"
+"maj": "2026-12-22T13:45:33Z"
 }
