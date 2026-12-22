@@ -2,13 +2,20 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : en déplacement dans le Bas-Rhin, Edouard Philippe soutient \"le vignoble alsacien\", \"qui investit et fait rayonner nos territoires\"",
+"t": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+"d": "2026-12-22T16:19:08Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T16:09:27Z",
-"qui": [
-"philippe"
-]
+"d": "2026-12-22T16:14:44Z",
+"qui": []
 },
 {
 "t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
@@ -1815,16 +1822,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
-"d": "2026-12-19T04:00:13Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1841,5 +1838,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T16:15:33Z"
+"maj": "2026-12-22T16:24:38Z"
 }
