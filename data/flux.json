@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
+"d": "2026-12-22T14:31:13Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+"d": "2026-12-22T14:31:12Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
@@ -1801,22 +1822,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann… Le résumé de ce vendredi 18 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-"d": "2026-12-18T20:31:23Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 | L’Assemblée adopte définitivement les budgets de l’Etat et de la Sécurité sociale, retrouvez l’actualité politique du vendredi 18 décembre",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
-"d": "2026-12-18T20:26:39Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1826,12 +1831,12 @@
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 13,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 19,
 "France 24": 4,
 "La Croix": 30,
-"LCP": 40,
-"RFI": 3
+"LCP": 41,
+"RFI": 4
 },
-"maj": "2026-12-22T14:30:34Z"
+"maj": "2026-12-22T14:33:22Z"
 }
