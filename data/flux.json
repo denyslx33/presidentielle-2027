@@ -152,6 +152,16 @@
 ]
 },
 {
+"t": "«L'ensemble de l'impôt sur le revenu sert à payer les intérêts de la dette», dénonce Valérie Boyer, sénatrice LR",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261221-l-ensemble-de-l-imp%C3%B4t-sur-le-revenu-sert-%C3%A0-payer-les-int%C3%A9r%C3%AAts-de-la-dette-d%C3%A9nonce-val%C3%A9rie-boyer-d%C3%A9put%C3%A9e-lr",
+"d": "2026-12-21T16:13:04Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "Budget 2027 : Pourquoi la droite et la gauche parlementaires saisissent le Conseil constitutionnel",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
@@ -1803,28 +1813,21 @@
 "u": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment?at_medium=display&at_campaign=149",
 "d": "2026-12-18T12:42:36Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : en Alsace, Marine Le Pen termine l’année sur une carte postale de Noël",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-alsace-marine-le-pen-termine-lannee-sur-une-carte-postale-de-noel-18-12-2026-LWONNG4ED5GCBDUMTZJ3ISIRIA.php",
-"d": "2026-12-18T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 5,
 "Libération": 22,
 "Le Figaro": 8,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 12,
-"France 24": "erreur: HTTPError",
+"France 24": 4,
 "La Croix": 29,
 "LCP": 39,
-"RFI": "erreur: HTTPError"
+"RFI": 3
 },
-"maj": "2026-12-22T03:00:41Z"
+"maj": "2026-12-22T03:15:34Z"
 }
