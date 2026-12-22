@@ -2,6 +2,27 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
+"d": "2026-12-22T20:36:18Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-parrainages-du-rn-david-lisnard-charles-alloncle-porte-parole-de-la-campagne-du-rn-s-exprime_VN-202612220654.html",
+"d": "2026-12-22T20:27:20Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Michel Sardou, Patrick Sébastien, Yanns... \"Je trouve ça assez courageux que quelques artistes s'affichent avec des personnalités de droite\", déclare Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-michel-sardou-patrick-sebastien-yanns-je-trouve-ca-assez-courageux-que-quelques-artistes-s-affichent-avec-des-personnalites-de-droite-declare-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220650.html",
@@ -1794,30 +1815,14 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
-"d": "2026-12-19T13:34:17Z",
-"qui": [
-"retailleau"
-]
-},
-{
-"t": "Cyclisme. Paris-Roubaix pourrait être menacé de report en raison de l’élection présidentielle",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/cyclisme-paris-roubaix-pourrait-etre-menace-de-report-en-raison-de-lelection-presidentielle-bed968fa-fbab-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-19T13:14:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 9,
-"Le Parisien": 54,
+"Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 24,
@@ -1826,5 +1831,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T20:30:36Z"
+"maj": "2026-12-22T20:45:36Z"
 }
