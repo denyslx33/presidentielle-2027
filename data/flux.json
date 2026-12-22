@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : « Un timide retour à la raison s’est emparé de la représentation politique quatre mois avant l’élection présidentielle »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html",
+"d": "2026-12-22T12:00:03Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
@@ -34,6 +41,15 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : « On a envie d’un côté Chirac, plus tactile », Édouard Philippe sur la corde raide",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-envie-dun-cote-chirac-plus-tactile-edouard-philippe-sur-la-corde-raide-22-12-2026-6R42DYSMPJGQRE3BUNSYYOCIG4.php",
+"d": "2026-12-22T12:00:00Z",
+"qui": [
+"philippe"
 ]
 },
 {
@@ -741,16 +757,6 @@
 "d": "2026-12-21T05:00:17Z",
 "qui": [
 "lisnard"
-]
-},
-{
-"t": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
-"d": "2026-12-21T05:00:02Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -1808,15 +1814,6 @@
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
 "d": "2026-12-18T18:32:16Z",
 "qui": []
-},
-{
-"t": "Candidature de David Lisnard: \"C'est la fin de la droite la plus bête du monde, je l'espère\", affirme Frank Tapiro, communicant et soutien du candidat",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/les-republicains/video-candidature-de-david-lisnard-c-est-la-fin-de-la-droite-la-plus-bete-du-monde-je-l-espere-affirme-frank-tapiro-communicant-et-soutien-du-candidat_VN-202612180768.html",
-"d": "2026-12-18T18:27:49Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1824,7 +1821,7 @@
 "franceinfo": 3,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 51,
+"Le Parisien": 52,
 "20 Minutes": 13,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1833,5 +1830,5 @@
 "LCP": 40,
 "RFI": 3
 },
-"maj": "2026-12-22T12:00:34Z"
+"maj": "2026-12-22T12:15:34Z"
 }
