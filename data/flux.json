@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/",
+"d": "2026-12-22T18:18:19Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -46,15 +55,6 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T17:51:05Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-c-est-aussi-courageux-de-rallier-le-projet-de-jean-luc-melenchon-que-celui-de-raphael-glucksmann-pointe-benoit-biteau-depute-ecologiste-et-social_VN-202612220562.html",
@@ -62,6 +62,15 @@
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T17:21:37Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -427,6 +436,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : avec le départ d’Amine Kessaci, la fuite des Écologistes se poursuit",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-avec-le-depart-damine-kessaci-la-fuite-des-ecologistes-se-poursuit-22-12-2026-FVDQETXBCFFZ3AFXPXLFMAJ6FQ.php",
+"d": "2026-12-22T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
@@ -551,6 +567,36 @@
 "d": "2026-12-22T08:36:55Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "\"Je quitte les Écologistes\", annonce Amine Kessaci après l'accord entre les Écologistes et La France insoumise",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-quitte-les-ecologistes-annonce-amine-kessaci-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_VN-202612220223.html",
+"d": "2026-12-22T08:35:43Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Je ne me retrouve pas dans ce combat que porte La France insoumise\", assure Amine Kessaci, ancien porte-parole des Écologistes",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-ne-me-retrouve-pas-dans-ce-combat-que-porte-la-france-insoumise-assure-amine-kessaci-ancien-porte-parole-des-ecologistes_VN-202612220222.html",
+"d": "2026-12-22T08:33:56Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "\"Jamais je ne pourrais militer pour LFI\", déclare Amine Kessaci",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-jamais-je-ne-pourrais-militer-pour-lfi-declare-amine-kessaci_VN-202612220221.html",
+"d": "2026-12-22T08:31:55Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1768,65 +1814,14 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
-"d": "2026-12-19T10:30:06Z",
-"qui": [
-"villepin"
-]
-},
-{
-"t": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-19T08:36:04Z",
-"qui": [
-"attal",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : « Une fois qu’on a renversé la table, il faut savoir où est-ce qu’on mange » pour Édouard Philippe",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu?at_medium=display&at_campaign=149",
-"d": "2026-12-19T08:07:48Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Lisnard, merde à Le Pen-Mélenchon, par Mathieu Lindon",
-"s": "Libération",
-"u": "https://www.liberation.fr/idees-et-debats/opinions/lisnard-merde-a-le-pen-melenchon-par-mathieu-lindon-20261219_RK75M6OXHJDHDP537Z3KHATXDY/",
-"d": "2026-12-19T07:49:00Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
-},
-{
-"t": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-19T07:39:55Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 6,
-"franceinfo": 5,
+"franceinfo": "erreur: HTTPError",
 "Libération": 22,
 "Le Figaro": 9,
-"Le Parisien": 53,
+"Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 23,
@@ -1835,5 +1830,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T18:15:37Z"
+"maj": "2026-12-22T18:30:35Z"
 }
