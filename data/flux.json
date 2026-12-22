@@ -5,9 +5,28 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T08:15:34Z",
+"d": "2026-12-22T08:30:06Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann attendu à Marseille, les dates du scrutin seront connues «dans les prochains jours»",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
+"d": "2026-12-22T08:30:06Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Raphaël Glucksmann attendu à Marseille avec Amine Kessaci, Edouard Philippe à Haguenau",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T08:21:38Z",
+"qui": [
+"glucksmann",
+"philippe"
 ]
 },
 {
@@ -1789,33 +1808,14 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
-"d": "2026-12-18T14:15:10Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-bernard-cazeneuve-s-affiche-aux-cotes-de-raphael-glucksmann-pour-2027_VN-202612180531.html",
-"d": "2026-12-18T14:09:52Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 3,
-"Libération": 21,
+"franceinfo": 2,
+"Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 49,
+"Le Parisien": 50,
 "20 Minutes": 11,
 "Ouest-France": 0,
 "BFMTV": 11,
@@ -1824,5 +1824,5 @@
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T08:15:34Z"
+"maj": "2026-12-22T08:30:06Z"
 }
