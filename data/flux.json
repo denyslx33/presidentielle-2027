@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T21:58:57Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Mélenchon a « déclaré la guerre aux médias », selon le directeur de RSF",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-medias-selon-directeur-rsf?at_medium=display&at_campaign=149",
@@ -131,13 +138,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T19:15:04Z",
-"qui": []
 },
 {
 "t": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
@@ -1834,5 +1834,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T21:45:36Z"
+"maj": "2026-12-22T22:00:37Z"
 }
