@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+"d": "2026-12-22T21:08:55Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T21:06:17Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -17,15 +35,6 @@
 "d": "2026-12-22T20:46:08Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T20:44:43Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1808,17 +1817,10 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
-"d": "2026-12-19T16:00:06Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 7,
 "Libération": 23,
 "Le Figaro": 9,
@@ -1826,10 +1828,10 @@
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 23,
-"France 24": 5,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T21:03:13Z"
+"maj": "2026-12-22T21:15:35Z"
 }
