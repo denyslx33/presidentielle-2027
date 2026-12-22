@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
+"d": "2026-12-22T16:30:20Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après la présidentielle",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+"d": "2026-12-22T16:23:24Z",
+"qui": []
+},
+{
 "t": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
 "s": "LCP",
 "u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
@@ -1803,25 +1819,6 @@
 "u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/19/presidentielle-2027-pourquoi-les-outre-mer-sont-ils-au-c-ur-de-la-campagne-comprendre-en-trois-minutes_6823353_6176282.html",
 "d": "2026-12-19T05:00:32Z",
 "qui": []
-},
-{
-"t": "«Il y a vraiment quelque chose qui se passe» : à Mayotte, derrière le succès de Le Pen, la nouvelle audience de Mélenchon",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/il-y-a-vraiment-quelque-chose-qui-se-passe-a-mayotte-derriere-le-succes-de-le-pen-la-nouvelle-audience-de-melenchon-20261219_YS5YXR5PMZG3JBHQQETWUBEXHA/",
-"d": "2026-12-19T05:00:01Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
-"d": "2026-12-19T04:30:06Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1831,12 +1828,12 @@
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 14,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 23,
 "France 24": 5,
-"La Croix": 30,
+"La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T16:24:38Z"
+"maj": "2026-12-22T16:30:34Z"
 }
