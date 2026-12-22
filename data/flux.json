@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : sur les éoliennes en mer, la Bretagne au cœur du dilemme entre urgence énergétique et défiance locale",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-les-eoliennes-en-mer-la-bretagne-au-cur-du-dilemme-entre-urgence-energetique-et-defiance-locale-a103de70-f898-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-22T05:45:09Z",
+"qui": []
+},
+{
 "t": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
@@ -1802,15 +1809,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T13:32:53Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1820,12 +1818,12 @@
 "Le Figaro": 8,
 "Le Parisien": 48,
 "20 Minutes": 11,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 12,
 "France 24": 4,
 "La Croix": 29,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T05:15:55Z"
+"maj": "2026-12-22T05:45:32Z"
 }
