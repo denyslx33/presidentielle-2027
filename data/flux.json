@@ -2,10 +2,10 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T19:21:55Z",
+"t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T19:50:50Z",
 "qui": [
 "glucksmann"
 ]
@@ -98,6 +98,15 @@
 ]
 },
 {
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T17:51:05Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-c-est-aussi-courageux-de-rallier-le-projet-de-jean-luc-melenchon-que-celui-de-raphael-glucksmann-pointe-benoit-biteau-depute-ecologiste-et-social_VN-202612220562.html",
@@ -146,15 +155,6 @@
 "d": "2026-12-22T16:19:08Z",
 "qui": [
 "melenchon"
-]
-},
-{
-"t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T16:05:40Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -582,6 +582,16 @@
 "qui": [
 "attal",
 "lisnard"
+]
+},
+{
+"t": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html",
+"d": "2026-12-22T08:52:20Z",
+"qui": [],
+"camp": [
+"melenchon"
 ]
 },
 {
@@ -1799,15 +1809,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Les amitiés qu’on forge quand c’est difficile durent longtemps », la réponse d’Édouard Philippe aux soutiens qui le critiquent",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-amities-quon-forge-quand-cest-difficile-durent-longtemps-la-reponse-dedouard-philippe-aux-soutiens-qui-le-critiquent-19-12-2026-426EPWU25ZCLXFUDA4NUFENVLY.php",
-"d": "2026-12-19T12:00:00Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1818,11 +1819,11 @@
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 5,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T19:45:36Z"
+"maj": "2026-12-22T20:00:35Z"
 }
