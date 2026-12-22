@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
+"d": "2026-12-22T16:31:55Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
@@ -1812,13 +1819,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : pourquoi les outre-mer sont-ils au cœur de la campagne ? Comprendre en trois minutes",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/19/presidentielle-2027-pourquoi-les-outre-mer-sont-ils-au-c-ur-de-la-campagne-comprendre-en-trois-minutes_6823353_6176282.html",
-"d": "2026-12-19T05:00:32Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1835,5 +1835,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T16:30:34Z"
+"maj": "2026-12-22T16:45:35Z"
 }
