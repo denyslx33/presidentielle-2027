@@ -2,11 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard veut réformer l'assurance-maladie: \"Il y a des économies à faire dans la Sécurité sociale mais pas en changeant le mode de gestion\", affirme Jérôme Guedj, député PS de l’Essonne et porte-parole de Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-il-y-a-des-economies-a-faire-dans-la-securite-sociale-mais-pas-en-changeant-le-mode-de-gestion-affirme-jerome-guedj-depute-ps-de-l-essonne-et-porte-parole-de-raphael-glucksmann_VN-202612220576.html",
+"d": "2026-12-22T17:56:55Z",
+"qui": [
+"glucksmann",
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T17:41:55Z",
+"d": "2026-12-22T17:54:56Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T17:51:05Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
@@ -16,15 +35,6 @@
 "qui": [
 "glucksmann",
 "melenchon"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T17:21:37Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1812,18 +1822,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "L'ÉDITO POLITIQUE - Présidentielle: Marine Le Pen lance sa bataille de Noël en s'attaquant à LFI en déplacement à Colmar",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-marine-le-pen-lance-sa-bataille-de-noel-en-s-attaquant-a-lfi-en-deplacement-a-colmar_VN-202612190124.html",
-"d": "2026-12-19T07:16:04Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1834,11 +1832,11 @@
 "Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 5,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T17:45:34Z"
+"maj": "2026-12-22T17:59:58Z"
 }
