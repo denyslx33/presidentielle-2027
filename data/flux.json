@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T17:11:11Z",
+"qui": []
+},
+{
+"t": "Amine Kessaci rejoint Raphaël Glucksmann: \"Il prend ses responsabilités\", estime Jérôme Guedj, député PS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-il-prend-ses-responsabilites-estime-jerome-guedj-depute-ps_VN-202612220539.html",
+"d": "2026-12-22T17:06:42Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
@@ -32,13 +48,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T16:14:44Z",
-"qui": []
 },
 {
 "t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
@@ -1810,15 +1819,6 @@
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/",
 "d": "2026-12-19T06:40:00Z",
 "qui": []
-},
-{
-"t": "Dans l’œil du dessinateur Frap. Marine Tondelier fait les gros yeux à Mélenchon",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/actualite-en-continu/dans-lil-du-dessinateur-frap-marine-tondelier-fait-les-gros-yeux-a-melenchon-409ad850-facc-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-19T05:36:03Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1835,5 +1835,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T17:00:34Z"
+"maj": "2026-12-22T17:15:33Z"
 }
