@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T21:00:16Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1806,20 +1815,11 @@
 "u": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
 "d": "2026-12-19T16:00:06Z",
 "qui": []
-},
-{
-"t": "\"Il ne faut pas casser l’école\", Édouard Philippe, candidat Horizons à l'élection présidentielle, s’exprime sur sa vision de l’éducation",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html",
-"d": "2026-12-19T15:47:02Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 6,
+"franceinfo": 7,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 53,
@@ -1831,5 +1831,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T21:00:34Z"
+"maj": "2026-12-22T21:03:13Z"
 }
