@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php",
-"d": "2026-12-22T09:20:50Z",
+"d": "2026-12-22T09:30:36Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,8 +14,45 @@
 "t": "DIRECT. Présidentielle 2027 : le choix des dates du scrutin sera connu «dans les prochains jours», affirme le porte-parole du gouvernement",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
-"d": "2026-12-22T09:20:50Z",
+"d": "2026-12-22T09:30:36Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
+"d": "2026-12-22T09:30:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : « Jamais je ne pourrai militer pour LFI », Amine Kessaci annonce quitter totalement Les Écologistes",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
+"d": "2026-12-22T09:30:36Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes ; Édouard Philippe optimiste malgré tout",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
+"d": "2026-12-22T09:30:29Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Bruno Le Maire renonce à se présenter à la présidentielle et défend les positions de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-22T09:17:24Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Florange s’est-il vraiment moins bien porté sous le mandat de François Hollande, comme l'affirme Raphaël Glucksmann ?",
@@ -41,15 +78,6 @@
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-22T09:00:16Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Bruno Le Maire renonce à la présidentielle et défend les positions de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T08:57:40Z",
 "qui": [
 "lisnard"
 ]
@@ -1787,33 +1815,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-la-vie-politique-francaise-a-toujours-ete-rythmee-par-l-art-du-mot-offensif_6822860_823448.html",
 "d": "2026-12-18T16:30:20Z",
 "qui": []
-},
-{
-"t": "Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation?at_medium=display&at_campaign=149",
-"d": "2026-12-18T16:05:02Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-18T15:57:57Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "«Je suis là pour vous aider» : Bernard Cazeneuve soutient Raphaël Glucksmann à la présidentielle",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/je-suis-la-pour-vous-aider-bernard-cazeneuve-soutient-raphael-glucksmann-a-la-presidentielle-20261218_4GLLHC45X5D7DNEVV4TRAXQBPY/",
-"d": "2026-12-18T15:42:48Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1821,14 +1822,14 @@
 "franceinfo": 3,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 50,
+"Le Parisien": 51,
 "20 Minutes": 12,
 "Ouest-France": 0,
 "BFMTV": 16,
 "France 24": 4,
-"La Croix": 29,
+"La Croix": 30,
 "LCP": 39,
 "RFI": 3
 },
-"maj": "2026-12-22T09:20:50Z"
+"maj": "2026-12-22T09:30:36Z"
 }
