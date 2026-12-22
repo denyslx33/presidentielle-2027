@@ -5,8 +5,18 @@
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T17:21:37Z",
+"d": "2026-12-22T17:41:55Z",
 "qui": []
+},
+{
+"t": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-c-est-aussi-courageux-de-rallier-le-projet-de-jean-luc-melenchon-que-celui-de-raphael-glucksmann-pointe-benoit-biteau-depute-ecologiste-et-social_VN-202612220562.html",
+"d": "2026-12-22T17:33:34Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
 },
 {
 "t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
@@ -365,6 +375,15 @@
 "t": "« Fake news » : David Lisnard dément avoir fait nettoyer les plages de Cannes à la javel pour lutter contre le Covid",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/fake-news-david-lisnard-dement-avoir-fait-nettoyer-les-plages-de-cannes-a-la-javel-pour-lutter-contre-le-covid-22-12-2026-L4H2Q7UHUZFGLCKVZUQ3BTRVNU.php",
+"d": "2026-12-22T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "« Rien de pire que son soutien » : pourquoi le pas de Bruno Le Maire vers David Lisnard sème déjà la zizanie à droite",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/rien-de-pire-que-son-soutien-pourquoi-le-pas-de-bruno-le-maire-vers-david-lisnard-seme-deja-la-zizanie-a-droite-22-12-2026-3W5AVKXEZJDOPH4HZYUFG3EFBM.php",
 "d": "2026-12-22T12:00:00Z",
 "qui": [
 "lisnard"
@@ -1805,20 +1824,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
-"d": "2026-12-19T07:05:52Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : François Hollande dans un trou de souris",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/",
-"d": "2026-12-19T06:40:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1826,7 +1831,7 @@
 "franceinfo": 4,
 "Libération": 22,
 "Le Figaro": 9,
-"Le Parisien": 52,
+"Le Parisien": 53,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 23,
@@ -1835,5 +1840,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T17:30:36Z"
+"maj": "2026-12-22T17:45:34Z"
 }
