@@ -2,10 +2,48 @@
 "v": 4,
 "items": [
 {
+"t": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
+"d": "2026-12-22T20:08:46Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Programme politique de David Lisnard: \"Aujourd'hui, il n'est pas chiffré\", lance Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html",
+"d": "2026-12-22T19:59:04Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
+"t": "Présidentielle: “Il y a un flou manifeste”, réagit Charles Alloncle, porte-parole de la campagne de Marine Le Pen, à propos de la candidature de David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-il-y-a-un-flou-manifeste-reagit-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen-a-propos-de-la-candidature-de-david-lisnard_VN-202612220632.html",
+"d": "2026-12-22T19:58:22Z",
+"qui": [
+"lepen",
+"lisnard"
+]
+},
+{
 "t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
 "d": "2026-12-22T19:50:50Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T19:21:55Z",
 "qui": [
 "glucksmann"
 ]
@@ -95,15 +133,6 @@
 "qui": [
 "glucksmann",
 "lisnard"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T17:51:05Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -582,16 +611,6 @@
 "qui": [
 "attal",
 "lisnard"
-]
-},
-{
-"t": "Amine Kessaci annonce quitter le parti des Écologistes après l'accord signé avec LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-annonce-quitter-le-parti-des-ecologistes-apres-l-accord-signe-avec-lfi_VN-202612220243.html",
-"d": "2026-12-22T08:52:20Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -1791,39 +1810,21 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Il faut partir maintenant »… David Lisnard répond à François Bayrou et l’invite à ne plus « squatter la République »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-critique-par-francois-bayrou-david-lisnard-invite-lex-premier-ministre-a-partir-et-ne-plus-squatter-la-republique-19-12-2026-7I7RNGJ5TNHGVJLLYNDTYDOSAA.php",
-"d": "2026-12-19T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : Bayrou s’accroche à faire émerger un nouveau candidat et s’en prend à Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bayrou-saccroche-a-faire-emerger-un-nouveau-candidat-et-sen-prend-a-lisnard-19-12-2026-K2NNKDE7FFFI5K73JMFWFQRKDA.php",
-"d": "2026-12-19T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
 "franceinfo": 5,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 54,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 23,
-"France 24": 5,
+"BFMTV": 24,
+"France 24": "erreur: HTTPError",
 "La Croix": 30,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T20:00:35Z"
+"maj": "2026-12-22T20:15:35Z"
 }
