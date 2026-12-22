@@ -2,6 +2,54 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord avec LFI et soutient Raphaël Glucksmann",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-22T13:58:26Z",
+"qui": [
+"glucksmann"
+],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-22T13:54:51Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_AV-202612220424.html",
+"d": "2026-12-22T13:54:51Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+"d": "2026-12-22T13:52:46Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: \"Je suis très fier de rejoindre Raphaël Glucksmann\", annonce Amine Kessaci",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-suis-tres-fier-de-rejoindre-raphael-glucksmann-annonce-amine-kessaci_VN-202612220422.html",
+"d": "2026-12-22T13:52:31Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "DIRECT. Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
@@ -27,15 +75,6 @@
 "d": "2026-12-22T13:23:23Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Projet d’attentat déjoué contre LFI : Jean-Luc Mélenchon met la pression sur Laurent Nuñez",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T13:19:58Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -80,7 +119,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann aux côtés d’Amine Kessaci à Marseille, après le départ du militant du parti Écologiste",
+"t": "DIRECT. Présidentielle 2027 : le militant marseillais Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
 "d": "2026-12-22T12:00:00Z",
@@ -194,16 +233,6 @@
 "d": "2026-12-22T09:42:51Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-22T09:34:33Z",
-"qui": [],
-"camp": [
-"melenchon"
 ]
 },
 {
@@ -437,15 +466,6 @@
 "d": "2026-12-21T17:01:44Z",
 "qui": [
 "roussel"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1799,24 +1819,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Guerre en Ukraine: \"Ce qui se joue ici, ça nous impacte très directement\", estime Gabriel Attal, candidat Renaissance à l'élection présidentielle en déplacement à Kiev",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-ce-qui-se-joue-ici-ca-nous-impacte-tres-directement-estime-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-en-deplacement-a-kiev_VN-202612180827.html",
-"d": "2026-12-18T19:45:49Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Marine Le Pen souhaite \"défendre et faire vivre\" la \"tradition\" des banquets en France",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-souhaite-defendre-et-faire-vivre-la-tradition-des-banquets-en-france_VN-202612180823.html",
-"d": "2026-12-18T19:38:20Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1826,12 +1828,12 @@
 "Le Figaro": 9,
 "Le Parisien": 52,
 "20 Minutes": 13,
-"Ouest-France": 0,
-"BFMTV": 16,
+"Ouest-France": 1,
+"BFMTV": 18,
 "France 24": 4,
 "La Croix": 30,
 "LCP": 40,
 "RFI": 3
 },
-"maj": "2026-12-22T13:45:33Z"
+"maj": "2026-12-22T14:00:37Z"
 }
