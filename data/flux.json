@@ -5,8 +5,17 @@
 "t": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T17:16:26Z",
+"d": "2026-12-22T17:21:37Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+"d": "2026-12-22T17:21:37Z",
+"qui": [
+"glucksmann"
+]
 },
 {
 "t": "Amine Kessaci rejoint Raphaël Glucksmann: \"Il prend ses responsabilités\", estime Jérôme Guedj, député PS",
@@ -186,15 +195,6 @@
 "s": "LCP",
 "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
 "d": "2026-12-22T14:31:12Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "DIRECT. Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
-"d": "2026-12-22T14:19:47Z",
 "qui": [
 "glucksmann"
 ]
@@ -1835,5 +1835,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T17:20:47Z"
+"maj": "2026-12-22T17:30:36Z"
 }
