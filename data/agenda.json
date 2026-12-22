@@ -1193,6 +1193,18 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "18h",
+   "type": "emission",
+   "titre": "Le grand oral 2027",
+   "lieu": null,
+   "chaine": "BFMTV",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
