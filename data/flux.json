@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-23T13:58:00Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "EN DIRECT – Budget 2027 : après les sénateurs de droite, les députés de gauche et Lecornu, le RN annonce saisir le Conseil constitutionnel",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
@@ -19,7 +28,7 @@
 "qui": []
 },
 {
-"t": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
+"t": "Budget 2027 : Le RN saisit à son tour le Conseil constitutionnel",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
 "d": "2026-12-23T12:25:38Z",
@@ -1818,15 +1827,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Acronyme \"ACAB\" : \"All communists are beautiful” (Tous les communistes sont beaux), lance Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-acronyme-acab-all-communists-are-beautiful-tous-les-communistes-sont-beaux-lance-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200181.html",
-"d": "2026-12-20T11:40:28Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1836,12 +1836,12 @@
 "Le Figaro": 8,
 "Le Parisien": 56,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 17,
 "France 24": 5,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T13:15:34Z"
+"maj": "2026-12-23T14:00:32Z"
 }
