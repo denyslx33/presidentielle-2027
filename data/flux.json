@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
-"d": "2026-12-23T11:45:34Z",
+"d": "2026-12-23T12:00:00Z",
 "qui": []
 },
 {
@@ -1827,7 +1827,7 @@
 }
 ],
 "sources": {
-"Le Monde": 10,
+"Le Monde": 9,
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 8,
@@ -1835,10 +1835,10 @@
 "20 Minutes": 14,
 "Ouest-France": 1,
 "BFMTV": 18,
-"France 24": 5,
+"France 24": "erreur: HTTPError",
 "La Croix": 32,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-23T11:45:34Z"
+"maj": "2026-12-23T12:00:34Z"
 }
