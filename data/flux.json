@@ -2,11 +2,38 @@
 "v": 4,
 "items": [
 {
+"t": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
+"d": "2026-12-23T12:25:38Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027: calendrier et mode d’emploi",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-2027-calendrier-et-mode-d-emploi",
+"d": "2026-12-23T12:21:31Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
+},
+{
+"t": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
@@ -31,6 +58,16 @@
 "d": "2026-12-23T11:33:05Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027 : « Le Pen et Mélenchon sont les deux favoris de Poutine », Garry Kasparov en est « convaincu »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu?at_medium=display&at_campaign=149",
+"d": "2026-12-23T10:58:47Z",
+"qui": [
+"lepen",
+"melenchon"
 ]
 },
 {
@@ -1788,42 +1825,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Manifestations : Fabien Roussel, candidat PCF à l’élection présidentielle, demande l'amnistie des jeunes \"qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-manifestations-fabien-roussel-candidat-pcf-a-l-election-presidentielle-demande-l-amnistie-des-jeunes-qui-n-ont-pas-ete-pris-en-train-de-piller-ou-d-agresser-des-forces-de-l-ordre_VN-202612200176.html",
-"d": "2026-12-20T11:26:25Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Colère sociale : \"J'ai entendu beaucoup de personnes ayant eu peur d'aller manifester\", déplore Fabien Roussel, candidat PCF à l’élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-j-ai-entendu-beaucoup-de-personnes-ayant-eu-peur-d-aller-manifester-deplore-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612200174.html",
-"d": "2026-12-20T11:13:24Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » à gauche autour de Jean-Luc Mélenchon",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-20T11:11:37Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle: Matthieu Pigasse renonce à se présenter et prône une \"coalition\" autour de Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_AD-202612200160.html",
-"d": "2026-12-20T10:46:16Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1831,14 +1832,14 @@
 "franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 8,
-"Le Parisien": 55,
-"20 Minutes": 14,
+"Le Parisien": 56,
+"20 Minutes": 16,
 "Ouest-France": 1,
-"BFMTV": 20,
+"BFMTV": 17,
 "France 24": 5,
 "La Croix": 32,
 "LCP": 39,
-"RFI": 5
+"RFI": 6
 },
-"maj": "2026-12-23T12:15:52Z"
+"maj": "2026-12-23T12:27:33Z"
 }
