@@ -2,6 +2,25 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann… Le résumé de ce mardi 22 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
+"d": "2026-12-23T14:35:19Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Budget 2027 : après les sénateurs de droite, les députés de gauche et Lecornu, le RN annonce saisir le Conseil constitutionnel",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T14:29:38Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "INFO BFMTV. Teddy Riner va se rendre en Outre-mer pour faire campagne à partir de samedi",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html",
@@ -16,16 +35,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-23T13:58:00Z",
 "qui": [
-"lepen"
-]
-},
-{
-"t": "EN DIRECT – Budget 2027 : après les sénateurs de droite, les députés de gauche et Lecornu, le RN annonce saisir le Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T13:09:00Z",
-"qui": [],
-"camp": [
 "lepen"
 ]
 },
@@ -519,15 +528,6 @@
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann?at_medium=display&at_campaign=149",
 "d": "2026-12-22T16:01:39Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann ; Bruno Le Maire « pas candidat »",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
-"d": "2026-12-22T15:56:51Z",
 "qui": [
 "glucksmann"
 ]
@@ -1840,5 +1840,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T14:15:33Z"
+"maj": "2026-12-23T14:45:35Z"
 }
