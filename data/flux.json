@@ -2,22 +2,29 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T16:08:03Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 :  Le premier tour avancé au 11 avril, le second tour au 25 avril",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+"d": "2026-12-23T16:00:14Z",
+"qui": []
+},
+{
 "t": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et directeur adjoint de la campagne de Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
 "d": "2026-12-23T15:55:08Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : les deux tours de l’élection avancés d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T15:51:26Z",
-"qui": [
-"glucksmann",
-"melenchon"
 ]
 },
 {
@@ -460,11 +467,13 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour aura lieu le 25 avril, annonce l'Elysée…",
+"t": "EN DIRECT Présidentielle 2027 : Le scrutin avancé d'une semaine, « une situation insupportable », réagit Mélenchon...",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
 "d": "2026-12-23T05:59:08Z",
-"qui": []
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : pourquoi l’état de droit devient la cible des candidats",
@@ -1777,15 +1786,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Projet d'attentat déjoué, LFI parmi les cibles: \"Encore une tentative de meurtre contre les insoumis\", réagit Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html",
-"d": "2026-12-20T15:24:59Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1794,13 +1794,13 @@
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 58,
-"20 Minutes": 17,
+"20 Minutes": 16,
 "Ouest-France": 0,
 "BFMTV": 24,
-"France 24": "erreur: HTTPError",
+"France 24": 6,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 7
 },
-"maj": "2026-12-23T16:00:41Z"
+"maj": "2026-12-23T16:15:34Z"
 }
