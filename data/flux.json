@@ -2,10 +2,65 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: le changement de dates acté par l'Élysée \"après nouvelle consultation des forces politiques\"",
+"t": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et directeur adjoint de la campagne de Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
+"d": "2026-12-23T15:55:08Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : les deux tours de l’élection avancés d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T15:51:26Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
+"d": "2026-12-23T15:49:37Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: Jean-Luc Mélenchon parle d'\"une situation insupportable\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-jean-luc-melenchon-parle-d-une-situation-insupportable_VN-202612230486.html",
+"d": "2026-12-23T15:48:50Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Mieux vaut tard que jamais\": Bruno Retailleau, candidat LR, salue le changement des dates de la présidentielle 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html",
+"d": "2026-12-23T15:47:51Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T15:44:12Z",
+"d": "2026-12-23T15:47:11Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : les dates de l’élection avancées d’une semaine, les 11 et 25 avril",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-dates-de-lelection-avancees-dune-semaine-les-11-et-25-avril-20261223_KSCHZGF7MRFFDBFLM2L7FQF2AQ/",
+"d": "2026-12-23T15:44:49Z",
 "qui": []
 },
 {
@@ -24,13 +79,6 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : l’élection finalement avancée d’une semaine les 11 et 25 avril, annonce l’Elysée",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T15:39:56Z",
-"qui": []
 },
 {
 "t": "Dates de la présidentielle: \"Un tel changement de dernière minute est la marque d’un mépris pour nos règles démocratiques\", réagit Manuel Bompard, coordinateur national de LFI",
@@ -1738,45 +1786,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
-"d": "2026-12-20T14:19:18Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
-"d": "2026-12-20T14:07:55Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : la proposition originale du centriste Hervé Marseille pour permettre à tous de voter si les dates sont décalées",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-20T13:55:25Z",
-"qui": []
-},
-{
-"t": "“Il y a une certaine forme de rupture qui plaît”: Hervé Marseille, président de l’UDI, n’exclut pas de soutenir David Lisnard pour la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-de-l-udi-n-exclut-pas-de-soutenir-david-lisnard-pour-la-presidentielle_AN-202612200241.html",
-"d": "2026-12-20T13:41:20Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : la décision sur les dates de l’élection sera prise « dans les jours qui viennent », annonce Laurent Nuñez",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-20T13:37:59Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1786,12 +1795,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
-"Ouest-France": 1,
-"BFMTV": 22,
-"France 24": 6,
+"Ouest-France": 0,
+"BFMTV": 24,
+"France 24": "erreur: HTTPError",
 "La Croix": 32,
 "LCP": 39,
-"RFI": 6
+"RFI": 7
 },
-"maj": "2026-12-23T15:45:36Z"
+"maj": "2026-12-23T16:00:41Z"
 }
