@@ -2,7 +2,14 @@
 "v": 4,
 "items": [
 {
-"t": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
+"t": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
+"d": "2026-12-23T12:51:45Z",
+"qui": []
+},
+{
+"t": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
 "d": "2026-12-23T12:25:38Z",
@@ -146,12 +153,15 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Amine Kessaci rejoint Glucksmann, Nuñez veut protéger la campagne et la liberté de réunion…",
+"t": "EN DIRECT Présidentielle 2027 : Lisnard dit non Bercy à Le Maire, le RN saisit les Sages sur le budget…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
 "d": "2026-12-23T05:59:08Z",
 "qui": [
-"glucksmann"
+"lisnard"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1816,15 +1826,6 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF: \"Nous soutenons les commerçants\", qui subissent aussi \"la perte de pouvoir d'achat\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf-nous-soutenons-les-commercants-qui-subissent-aussi-la-perte-de-pouvoir-d-achat_VN-202612200178.html",
-"d": "2026-12-20T11:30:44Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
@@ -1841,5 +1842,5 @@
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T12:45:33Z"
+"maj": "2026-12-23T13:00:33Z"
 }
