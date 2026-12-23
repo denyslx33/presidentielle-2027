@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T19:08:25Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "Paris-Roubaix, 24 Heures moto… Quels événements sportifs ont lieu en même temps que les nouvelles dates de l’élection présidentielle ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/paris-roubaix-24-heures-moto-quels-evenements-sportifs-ont-lieu-en-meme-temps-que-les-nouvelles-dates-de-lelection-presidentielle-0fa7b866-ff00-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -9,12 +19,18 @@
 "qui": []
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T19:01:54Z",
+"t": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
+"d": "2026-12-23T18:56:00Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T18:27:27Z",
 "qui": [
-"glucksmann",
 "melenchon"
 ]
 },
@@ -79,15 +95,6 @@
 "u": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date?at_medium=display&at_campaign=149",
 "d": "2026-12-23T17:35:07Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T17:34:16Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 : « Un lissage brésilien à 200 euros »… Le camp de Lisnard dénonce des propos d’un sympathisant",
@@ -189,7 +196,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : les dates de l’élection avancées d’une semaine, les 11 et 25 avril",
+"t": "Présidentielle 2027 : les dates du vote avancées, une décision encore contestée",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-dates-de-lelection-avancees-dune-semaine-les-11-et-25-avril-20261223_KSCHZGF7MRFFDBFLM2L7FQF2AQ/",
 "d": "2026-12-23T15:44:49Z",
@@ -503,6 +510,20 @@
 "t": "Présidentielle 2027 : Laurent Nuñez exige qu’« aucun déplacement, aucune réunion politique », ne soit empêché durant la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-exige-qu-aucun-deplacement-aucune-reunion-politique-ne-soit-empeche-durant-la-campagne-23-12-2026-VXNWQ74FJBAXTETBVNMSETFARA.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
+},
+{
+"t": "« Insupportable », « pertinent », « plaisanterie »… Le changement des dates de l’élection présidentielle de 2027 agite la classe politique",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/insupportable-pertinent-plaisanterie-le-changement-des-dates-de-lelection-presidentielle-de-2027-agite-la-classe-politique-23-12-2026-RIPB4I4TQVCARB534BA6SKY57I.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : le marathon de Nantes contraint de reporter sa 45e édition en raison du changement des dates du scrutin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/sports/running/presidentielle-2027-le-marathon-de-nantes-contraint-de-reporter-sa-45e-edition-en-raison-du-changement-des-dates-du-scrutin-23-12-2026-CINZSEZHHJET3C2JJQ4VLKGEZU.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
 },
@@ -1731,36 +1752,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-21T09:42:46Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Projet d'attentat déjoué : \"Jean-Luc Mélenchon devrait être plutôt reconnaissant envers ceux qui l'ont protégé\", estime la ministre Éléonore Caroit",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-21-decembre-2026_8307786.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-21T09:22:02Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Attaque terroriste déjouée, pourvoi en cassation de Marine Le Pen, David Lisnard... \"Le 8h30 franceinfo\" de Julien Odoul",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/attaque-terroriste-dejouee-pourvoi-en-cassation-de-marine-le-pen-david-lisnard-le-8h30-franceinfo-de-julien-odoul_8314641.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-21T09:13:24Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1771,11 +1762,11 @@
 "Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T19:15:36Z"
+"maj": "2026-12-23T19:30:33Z"
 }
