@@ -2,11 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T20:16:27Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-23T20:03:18Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T19:33:36Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
@@ -16,16 +35,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T19:08:25Z",
-"qui": [
-"glucksmann",
-"melenchon"
 ]
 },
 {
@@ -41,15 +50,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
 "d": "2026-12-23T18:56:00Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T18:27:27Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
@@ -1765,5 +1765,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T20:15:34Z"
+"maj": "2026-12-23T20:30:34Z"
 }
