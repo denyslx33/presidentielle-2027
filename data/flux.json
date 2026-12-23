@@ -2,13 +2,11 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T19:33:36Z",
-"qui": [
-"melenchon"
-]
+"t": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T20:03:18Z",
+"qui": []
 },
 {
 "t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
@@ -43,6 +41,15 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
 "d": "2026-12-23T18:56:00Z",
 "qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T18:27:27Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
@@ -128,6 +135,16 @@
 "u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
 "d": "2026-12-23T16:58:51Z",
 "qui": []
+},
+{
+"t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\",  déclare Agnès Pannier-Runacher",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T16:47:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Les dates importantes de l’élection présidentielle 2027",
@@ -1732,38 +1749,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Voter sur son lieu de vacances ? Les sénateurs centristes planchent sur un projet de loi",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi?at_medium=display&at_campaign=149",
-"d": "2026-12-21T10:09:44Z",
-"qui": []
-},
-{
-"t": "Projet terroriste contre le siège de La France insoumise: quels dispositifs de protection pour nos responsables politiques?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-"d": "2026-12-21T10:09:42Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 59,
 "20 Minutes": 17,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T20:00:45Z"
+"maj": "2026-12-23T20:15:34Z"
 }
