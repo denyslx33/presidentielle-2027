@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T19:31:33Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
@@ -524,6 +534,13 @@
 "t": "Présidentielle 2027 : le marathon de Nantes contraint de reporter sa 45e édition en raison du changement des dates du scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/sports/running/presidentielle-2027-le-marathon-de-nantes-contraint-de-reporter-sa-45e-edition-en-raison-du-changement-des-dates-du-scrutin-23-12-2026-CINZSEZHHJET3C2JJQ4VLKGEZU.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
+},
+{
+"t": "Paris-Roubaix : les organisateurs s’activent pour « trouver la meilleure solution possible » après le changement des dates de la présidentielle 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/sports/cyclisme/paris-roubaix/paris-roubaix-les-organisateurs-sactivent-pour-trouver-la-meilleure-solution-possible-apres-le-changement-des-dates-de-la-presidentielle-2027-23-12-2026-6FUIX7DCJNCXTG2HRPUU566MBE.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
 },
@@ -1732,34 +1749,14 @@
 "u": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi?at_medium=display&at_campaign=149",
 "d": "2026-12-21T10:09:44Z",
 "qui": []
-},
-{
-"t": "Projet terroriste contre le siège de La France insoumise: quels dispositifs de protection pour nos responsables politiques?",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-"d": "2026-12-21T10:09:42Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Frédéric Chatillon a travaillé pour la campagne européenne de Jordan Bardella, malgré les promesses de Marine Le Pen",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/frederic-chatillon-a-travaille-pour-la-campagne-europeenne-de-jordan-bardella-20261221_C2OTLHCFU5ADRE7CMM56H427IQ/",
-"d": "2026-12-21T09:48:56Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 11,
+"franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 58,
+"Le Parisien": 59,
 "20 Minutes": 17,
 "Ouest-France": 1,
 "BFMTV": 23,
@@ -1768,5 +1765,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T19:30:33Z"
+"maj": "2026-12-23T19:45:33Z"
 }
