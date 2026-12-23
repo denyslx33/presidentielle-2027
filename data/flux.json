@@ -19,6 +19,15 @@
 "qui": []
 },
 {
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T19:33:36Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -41,15 +50,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
 "d": "2026-12-23T18:56:00Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T18:27:27Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
@@ -1765,5 +1765,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T21:30:33Z"
+"maj": "2026-12-23T21:45:35Z"
 }
