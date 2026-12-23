@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Edouard Philippe, rattrappé par un conflit social au Havre, tente de reprendre la main",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+"d": "2026-12-23T08:25:16Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle en France: à Marseille, Raphaël Glucksmann place la lutte contre le narcotrafic au cœur de sa campagne",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-%C3%A0-marseille-rapha%C3%ABl-glucksmann-place-la-lutte-contre-le-narcotrafic-au-c%C5%93ur-de-sa-campagne",
@@ -1819,20 +1828,10 @@
 "lisnard",
 "philippe"
 ]
-},
-{
-"t": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-20T09:00:52Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 10,
 "franceinfo": 9,
 "Libération": 23,
 "Le Figaro": 8,
@@ -1845,5 +1844,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-23T08:15:33Z"
+"maj": "2026-12-23T08:30:33Z"
 }
