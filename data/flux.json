@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T06:52:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : pourquoi l’état de droit devient la cible des candidats",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-pourquoi-l-etat-de-droit-devient-la-cible-des-candidats-20261222",
@@ -1820,18 +1829,11 @@
 "u": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
 "d": "2026-12-20T07:05:02Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027. Élection reportée ou recommencée… Que se passe-t-il en cas de décès ou d’empêchement d’un candidat ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-election-reportee-ou-recommencee-que-se-passe-t-il-en-cas-de-deces-ou-dempechement-dun-candidat-e6d5b094-ee35-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-20T07:02:12Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 54,
@@ -1843,5 +1845,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-23T05:45:33Z"
+"maj": "2026-12-23T07:15:34Z"
 }
