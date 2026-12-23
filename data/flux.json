@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle en France: à Marseille, Raphaël Glucksmann place la lutte contre le narcotrafic au cœur de sa campagne",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-%C3%A0-marseille-rapha%C3%ABl-glucksmann-place-la-lutte-contre-le-narcotrafic-au-c%C5%93ur-de-sa-campagne",
+"d": "2026-12-23T08:11:26Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Présidentielle 2027: \"Je continue à dire qu'il faut un candidat de la droite et du centre\", indique Catherine Vautrin, ministre des Armées",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-continue-a-dire-qu-il-faut-un-candidat-de-la-droite-et-du-centre-indique-catherine-vautrin-ministre-des-armees_VN-202612230217.html",
+"d": "2026-12-23T08:00:25Z",
+"qui": []
+},
+{
 "t": "L'ÉDITO POLITIQUE - Le changement des dates de l'élection présidentielle est la \"piste privilégiée\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html",
@@ -1813,22 +1829,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : autour du libéral David Lisnard, la reconstitution des réseaux Madelin",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-autour-du-liberal-david-lisnard-la-reconstitution-des-reseaux-madelin_6823722_823448.html",
-"d": "2026-12-20T08:30:04Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : La décision sur les dates de l’élection présidentielle « sera prise dans les jours qui viennent »…",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149",
-"d": "2026-12-20T07:54:33Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1839,11 +1839,11 @@
 "Le Parisien": 54,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": 5,
 "La Croix": 32,
 "LCP": 40,
-"RFI": 4
+"RFI": 5
 },
-"maj": "2026-12-23T08:00:34Z"
+"maj": "2026-12-23T08:15:33Z"
 }
