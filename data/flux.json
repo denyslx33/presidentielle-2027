@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "INFO BFMTV. Teddy Riner va se rendre en Outre-mer pour faire campagne à partir de samedi",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html",
+"d": "2026-12-23T14:03:04Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1815,33 +1824,21 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Budget : le Rassemblement national \"protège le gouvernement\" en ne votant pas la censure, estime Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-le-rassemblement-national-protege-le-gouvernement-en-ne-votant-pas-la-censure-estime-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200182.html",
-"d": "2026-12-20T11:41:22Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 8,
 "Le Parisien": 56,
 "20 Minutes": 16,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 17,
 "France 24": 5,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T14:00:32Z"
+"maj": "2026-12-23T14:15:33Z"
 }
