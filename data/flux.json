@@ -2,11 +2,38 @@
 "v": 4,
 "items": [
 {
+"t": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
+"d": "2026-12-23T22:55:52Z",
+"qui": [
+"attal",
+"lepen",
+"philippe"
+]
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: \"Ce qui est inquiétant dans une grande démocratie comme la France, c'est qu'on se pose la question le 23 décembre de changer les dates\", lance Guillaume Lacroix, président du Parti radical de gauche",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-ce-qui-est-inquietant-dans-une-grande-democratie-comme-la-france-c-est-qu-on-se-pose-la-question-le-23-decembre-de-changer-les-dates-lance-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612230669.html",
+"d": "2026-12-23T22:47:15Z",
+"qui": []
+},
+{
 "t": "Présidentielle avancée aux 11 et 25 avril: \"Je pense que c'est une bonne décision\", déclare Marc Ferracci, député EPR",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-je-pense-que-c-est-une-bonne-decision-declare-marc-ferracci-depute-epr_VN-202612230664.html",
 "d": "2026-12-23T22:40:12Z",
 "qui": []
+},
+{
+"t": "Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T22:38:04Z",
+"qui": [
+"melenchon"
+]
 },
 {
 "t": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
@@ -24,15 +51,6 @@
 "u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-23T20:03:18Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T19:33:36Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
@@ -1729,24 +1747,6 @@
 "u": "https://www.liberation.fr/politique/elections/infographie-presidentielle-2027-suivez-la-grande-course-des-candidats-20261221_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
 "d": "2026-12-21T11:53:59Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : « Ne croyez pas tout ce que vous lisez »… Sur l’antisémitisme Le Pen peine à répondre à Marc Lévy",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271370-20261221-presidentielle-2027-croyez-tout-lisez-antisemitisme-pen-peine-repondre-marc-levy?at_medium=display&at_campaign=149",
-"d": "2026-12-21T11:15:24Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "ÉDITO. Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/marine-le-pen/edito-marine-le-pen-veut-elle-un-traitement-de-faveur-judiciaire_8338508.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-21T10:57:27Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1757,11 +1757,11 @@
 "Le Parisien": 59,
 "20 Minutes": 17,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T23:00:35Z"
+"maj": "2026-12-23T23:13:17Z"
 }
