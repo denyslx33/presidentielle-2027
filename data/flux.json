@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "L'ÉDITO POLITIQUE - Le changement des dates de l'élection présidentielle est la \"piste privilégiée\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html",
+"d": "2026-12-23T07:31:33Z",
+"qui": []
+},
+{
 "t": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -116,7 +123,7 @@
 ]
 },
 {
-"t": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+"t": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
 "d": "2026-12-22T21:08:53Z",
@@ -1822,13 +1829,6 @@
 "u": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149",
 "d": "2026-12-20T07:54:33Z",
 "qui": []
-},
-{
-"t": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
-"d": "2026-12-20T07:05:02Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1845,5 +1845,5 @@
 "LCP": 40,
 "RFI": 4
 },
-"maj": "2026-12-23T07:30:34Z"
+"maj": "2026-12-23T07:36:35Z"
 }
