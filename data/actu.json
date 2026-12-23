@@ -4,6 +4,39 @@
   {
    "date": "2026-12-23",
    "qui": [],
+   "texte": "Olivier Becht, candidat indépendant, dit avoir entre « 200 et 250 » promesses de parrainage, en plein tour de France.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "attal",
+    "lisnard"
+   ],
+   "texte": "Sur franceinfo, Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, dit se méfier de David Lisnard et de ses « ambiguïtés » avec l'extrême droite.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Selon Le Monde, Édouard Philippe est confronté à un conflit social au Havre, dont il est maire.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [],
+   "texte": "La ministre des Armées, Catherine Vautrin, répète qu'« il faut un candidat de la droite et du centre ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-continue-a-dire-qu-il-faut-un-candidat-de-la-droite-et-du-centre-indique-catherine-vautrin-ministre-des-armees_VN-202612230217.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [],
    "texte": "Selon un éditorial de BFMTV, le changement des dates de l'élection présidentielle est la « piste privilégiée ». Aucune décision officielle n'a encore été annoncée.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html"
@@ -512,41 +545,6 @@
    "texte": "Critiqué par François Bayrou, David Lisnard invite l'ancien Premier ministre à « partir » et à ne plus « squatter la République ».",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/politique/presidentielle-2027-critique-par-francois-bayrou-david-lisnard-invite-lex-premier-ministre-a-partir-et-ne-plus-squatter-la-republique-19-12-2026-7I7RNGJ5TNHGVJLLYNDTYDOSAA.php"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "attal",
-    "lisnard"
-   ],
-   "texte": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, qualifie David Lisnard de candidat « extrêmement ambigu ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [],
-   "texte": "La course cycliste Paris-Roubaix pourrait être reportée en raison du calendrier de l'élection présidentielle.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/cyclisme-paris-roubaix-pourrait-etre-menace-de-report-en-raison-de-lelection-presidentielle-bed968fa-fbab-11f1-ac39-07ca3283b1bc"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "villepin"
-   ],
-   "texte": "En déplacement en Martinique les 18 et 19 décembre, Dominique de Villepin présente ses premières orientations pour les outre-mer, dont leur rattachement direct à l'Élysée, et cherche des parrainages.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Raphaël Glucksmann lance un « cahier de Noël » (jeux, bingo, mots croisés) pour que la campagne s'invite aux repas des fêtes.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jeux-bingo-mots-croises-pour-les-fetes-raphael-glucksmann-lance-un-cahier-de-noel-18-12-2026-D7654NKJV5BHLMJ4SYERWY4PJU.php"
   }
  ]
 }
