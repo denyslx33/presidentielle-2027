@@ -9,6 +9,15 @@
 "qui": []
 },
 {
+"t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T11:56:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Budget 2027 : le gouvernement renforce le gel de crédits des ministères avant l’élection présidentielle",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-gouvernement-renforce-le-gel-de-credits-des-ministeres-avant-lelection-presidentielle-f0e8b616-fec1-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -22,15 +31,6 @@
 "d": "2026-12-23T11:33:05Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T11:20:31Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1834,11 +1834,11 @@
 "Le Parisien": 55,
 "20 Minutes": 14,
 "Ouest-France": 1,
-"BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"BFMTV": 20,
+"France 24": 5,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-23T12:00:34Z"
+"maj": "2026-12-23T12:15:52Z"
 }
