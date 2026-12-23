@@ -1,6 +1,50 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-23",
+   "qui": [],
+   "texte": "Selon un éditorial de BFMTV, le changement des dates de l'élection présidentielle est la « piste privilégiée ». Aucune décision officielle n'a encore été annoncée.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Selon Le Monde, Marine Le Pen réfléchit au retrait de son pourvoi en cassation, ce qui rendrait sa condamnation définitive.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon détaille son projet institutionnel : Constituante, Banque de France, « rétropantouflage », autonomie de la Corse.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/"
+  },
+  {
+   "date": "2026-12-22",
+   "qui": [
+    "lepen",
+    "lisnard"
+   ],
+   "texte": "Charles Alloncle, porte-parole de la campagne de Marine Le Pen, estime que le programme de David Lisnard « n'est pas chiffré ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html"
+  },
   {
    "date": "2026-12-22",
    "qui": [
@@ -503,51 +547,6 @@
    "texte": "Raphaël Glucksmann lance un « cahier de Noël » (jeux, bingo, mots croisés) pour que la campagne s'invite aux repas des fêtes.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jeux-bingo-mots-croises-pour-les-fetes-raphael-glucksmann-lance-un-cahier-de-noel-18-12-2026-D7654NKJV5BHLMJ4SYERWY4PJU.php"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À Colmar, Marine Le Pen organise un « Grand banquet de Noël ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-%5Bpolitique%5D"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "dupont-aignan"
-   ],
-   "texte": "Sur BFMTV, Nicolas Dupont-Aignan propose de doubler le budget du ministère de la Justice.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "attal"
-   ],
-   "texte": "Gabriel Attal reconnaît que le fait d'« avoir été aux responsabilités » rend « difficile d'incarner un changement crédible ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/gabriel-attal-admet-qu-avoir-ete-aux-responsabilites-rend-difficile-d-incarner-un-changement-credible_AV-202612180869.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau est l'invité surprise d'une famille d'origine algérienne de Marseille dans l'émission « Devine qui vient dîner » de David Pujadas.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html"
-  },
-  {
-   "date": "2026-12-18",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "L'ancien Premier ministre Jean-Pierre Raffarin affirme qu'il restera « fidèle » à Édouard Philippe.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/horizons/video-presidentielle-2027-je-resterai-fidele-a-edouard-philippe-confie-jean-pierre-raffarin-ancien-premier-ministre_VN-202612180793.html"
   }
  ]
 }
