@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
-"d": "2026-12-23T11:15:51Z",
+"d": "2026-12-23T11:30:34Z",
 "qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T11:20:31Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "ÉDITO. David Lisnard : le casting de ses soutiens",
@@ -23,15 +32,6 @@
 "u": "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027?at_medium=display&at_campaign=149",
 "d": "2026-12-23T10:02:36Z",
 "qui": []
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T09:57:25Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "Budget, calendrier présidentiel, David Lisnard... Le \"8h30 franceinfo\" d''Agnès Pannier-Runacher",
@@ -1840,5 +1840,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-23T11:15:51Z"
+"maj": "2026-12-23T11:30:34Z"
 }
