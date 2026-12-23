@@ -764,7 +764,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : le militant marseillais Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+"t": "Présidentielle 2027 : le militant marseillais Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php",
 "d": "2026-12-22T12:00:00Z",
@@ -1831,14 +1831,14 @@
 "franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 56,
+"Le Parisien": 55,
 "20 Minutes": 16,
 "Ouest-France": 0,
 "BFMTV": 17,
-"France 24": 5,
+"France 24": "erreur: HTTPError",
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T14:45:35Z"
+"maj": "2026-12-23T15:00:38Z"
 }
