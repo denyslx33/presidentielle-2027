@@ -25,15 +25,6 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T17:34:16Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Présidentielle 2027 : « Un lissage brésilien à 200 euros »… Le camp de Lisnard dénonce des propos d’un sympathisant",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant?at_medium=display&at_campaign=149",
@@ -64,6 +55,15 @@
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T16:34:02Z",
+"qui": [
+"melenchon"
 ]
 },
 {
@@ -1777,12 +1777,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 24,
-"France 24": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T17:45:33Z"
+"maj": "2026-12-23T18:00:36Z"
 }
