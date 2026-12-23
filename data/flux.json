@@ -2,6 +2,45 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T18:27:27Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-marine-le-pen-pourra-t-elle-se-presenter-apres-cette-modification-de-dates_VN-202612230583.html",
+"d": "2026-12-23T18:25:31Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
+"d": "2026-12-23T18:21:16Z",
+"qui": []
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: \"Il semble qu'une large majorité de candidats considèrent que ce sont de meilleures dates\", dit Jean-Didier Berger, ministre délégué auprès du ministre de l’Intérieur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-il-semble-qu-une-large-majorite-de-candidats-considerent-que-ce-sont-de-meilleures-dates-dit-jean-didier-berger-ministre-delegue-aupres-du-ministre-de-l-interieur_VN-202612230578.html",
+"d": "2026-12-23T18:15:29Z",
+"qui": []
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: \"Il semble que ces dates soient les moins mauvaises pour voter de façon sereine\", défend Jean-Didier Berger, ministre délégué auprès du ministre de l’Intérieur",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-il-semble-que-ces-dates-soient-les-moins-mauvaises-pour-voter-de-facon-sereine-defend-jean-didier-berger-ministre-delegue-aupres-du-ministre-de-l-interieur_VN-202612230577.html",
+"d": "2026-12-23T18:14:18Z",
+"qui": []
+},
+{
 "t": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/modification-des-dates-de-la-presidentielle-la-plupart-des-candidats-saluent-le-changement-jean-luc-melenchon-denonce-une-situation-insupportable_AV-202612230567.html",
@@ -48,15 +87,6 @@
 "u": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/avance-au-samedi-inversion-dune-semaine-paris-roubaix-devrait-etre-reporte-apres-le-changement-de-date-de-lelection-presidentielle-2b032e7e-fee2-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-23T17:13:56Z",
 "qui": []
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T17:12:06Z",
-"qui": [
-"melenchon"
-]
 },
 {
 "t": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
@@ -1735,56 +1765,21 @@
 "philippe",
 "retailleau"
 ]
-},
-{
-"t": "David Lisnard \"incarne une forme de renouvellement dans cet espace de la droite et du centre\", observe Jérôme Fourquet, directeur du département Opinion de ​l’Ifop",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-incarne-une-forme-de-renouvellement-dans-cet-espace-de-la-droite-et-du-centre-observe-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210198.html",
-"d": "2026-12-21T07:51:49Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : LFI accuse Nuñez de minimiser les menaces qui la concernent, le parquet antiterroriste s’est dessaisi du dossier",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271200-20261221-direct-presidentielle-2027-melenchon-lisnard-bord-bord-selon-dernier-sondage?at_medium=display&at_campaign=149",
-"d": "2026-12-21T06:59:40Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-21T06:08:20Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
-"d": "2026-12-21T06:05:01Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
+"franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T18:16:58Z"
+"maj": "2026-12-23T18:30:33Z"
 }
