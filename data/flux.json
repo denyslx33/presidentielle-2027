@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T18:43:08Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
@@ -103,16 +113,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T16:28:43Z",
-"qui": [
-"glucksmann",
-"melenchon"
 ]
 },
 {
@@ -477,7 +477,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : « Cette situation est insupportable », s'indigne Jean-Luc Mélenchon après le changement des dates du scrutin",
+"t": "Présidentielle 2027 : « Cette situation est insupportable », s'indigne Jean-Luc Mélenchon après le changement des dates du scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-lelection-presidentielle-avancees-dune-semaine-annonce-lelysee-23-12-2026-Q33SCV2WBFFNTHBIRM4WQM3AP4.php",
 "d": "2026-12-23T12:00:00Z",
@@ -1781,5 +1781,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T18:30:33Z"
+"maj": "2026-12-23T18:45:33Z"
 }
