@@ -4,6 +4,77 @@
   {
    "date": "2026-12-23",
    "qui": [],
+   "texte": "L'Élysée annonce que les deux tours de l'élection présidentielle sont avancés d'une semaine : le premier tour aura lieu le 11 avril 2027 et le second le 25 avril 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon qualifie de « situation insupportable » le changement des dates de l'élection présidentielle.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-jean-luc-melenchon-parle-d-une-situation-insupportable_VN-202612230486.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Manuel Bompard, coordinateur national de La France insoumise, estime qu'« un tel changement de dernière minute est la marque d'un mépris pour nos règles démocratiques ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-un-tel-changement-de-derniere-minute-est-la-marque-d-un-mepris-pour-nos-regles-democratiques-reagit-manuel-bompard-coordinateur-national-de-lfi_VN-202612230474.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "Bruno Retailleau salue le changement des dates de l'élection présidentielle : « Mieux vaut tard que jamais ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen, estime à propos des nouvelles dates que « le gouvernement a fait preuve, une fois de plus, de naïveté ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Selon BFMTV, Teddy Riner se rendra en Outre-mer pour faire campagne à partir du samedi 26 décembre.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "L'équipe de campagne de David Lisnard dénonce les propos d'un de ses sympathisants.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "À Mayotte, Marine Le Pen conteste de nouveau le recensement de la population, comme plusieurs élus locaux.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [],
    "texte": "Olivier Becht, candidat indépendant, dit avoir entre « 200 et 250 » promesses de parrainage, en plein tour de France.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php"
@@ -470,81 +541,6 @@
    "texte": "À propos des dates de l'élection présidentielle, Fabien Roussel dit souhaiter « un consensus ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Édouard Philippe affirme que « tout est loin d'être terminé » et se laisse « trois mois pour démontrer sa capacité à rompre ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/tout-est-loin-d-etre-termine-edouard-philippe-se-laisse-trois-mois-pour-demontrer-sa-capacite-a-rompre_AN-202612200126.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "lepen",
-    "melenchon"
-   ],
-   "texte": "Le Haut-commissaire au Plan, Clément Beaune, annonce qu'il démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "François Bayrou accuse David Lisnard de vouloir donner le « pouvoir » à « l'argent ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Sur BFMTV, Édouard Philippe présente sa vision de l'éducation : « Il ne faut pas casser l'école ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-il-ne-faut-pas-casser-l-ecole-edouard-philippe-candidat-horizons-a-l-election-presidentielle-s-exprime-sur-sa-vision-de-l-education_VN-202612190287.html"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Lors d'une réunion publique à Templeuve-en-Pévèle (Nord), Édouard Philippe propose de « faire le choix du progrès ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-je-propose-que-nous-faisions-le-choix-du-progres-declare-edouard-philippe-candidat-horizons-a-l-election-presidentielle-lors-d-une-reunion-publique-a-templeuve-en-pevele-nord_VN-202612190285.html"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Dans un entretien au Grand Continent, Raphaël Glucksmann détaille son projet institutionnel, dont une proportionnelle par scrutin régional et un « saut fédéral » européen.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/"
-  },
-  {
-   "date": "2026-12-19",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Critiqué par François Bayrou, David Lisnard invite l'ancien Premier ministre à « partir » et à ne plus « squatter la République ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/politique/presidentielle-2027-critique-par-francois-bayrou-david-lisnard-invite-lex-premier-ministre-a-partir-et-ne-plus-squatter-la-republique-19-12-2026-7I7RNGJ5TNHGVJLLYNDTYDOSAA.php"
   }
  ]
 }

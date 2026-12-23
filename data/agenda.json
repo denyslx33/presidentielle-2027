@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -992,6 +992,18 @@
    "auto": true
   },
   {
+   "date": "2026-12-26",
+   "heure": null,
+   "type": "evenement",
+   "titre": "Teddy Riner commence une tournée de campagne en Outre-mer",
+   "lieu": "Outre-mer",
+   "chaine": null,
+   "qui": [
+    "riner"
+   ],
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html"
+  },
+  {
    "date": "2026-12-27",
    "heure": "18h",
    "type": "emission",
@@ -1121,7 +1133,7 @@
    "date": "2027-02-07",
    "heure": null,
    "type": "cle",
-   "titre": "Au plus tard : décret de convocation des électeurs, début officiel de la collecte des parrainages",
+   "titre": "Au plus tard : décret de convocation des électeurs, début officiel de la collecte des parrainages (date fixée avant l'avancement du scrutin, à confirmer)",
    "lieu": null,
    "chaine": null,
    "qui": [],
@@ -1171,7 +1183,7 @@
    "date": "2027-03-12",
    "heure": null,
    "type": "cle",
-   "titre": "Fin de la collecte des parrainages",
+   "titre": "Fin de la collecte des parrainages (date fixée avant l'avancement du scrutin, à confirmer)",
    "lieu": null,
    "chaine": null,
    "qui": [],
@@ -1181,7 +1193,7 @@
    "date": "2027-03-26",
    "heure": null,
    "type": "cle",
-   "titre": "Au plus tard : publication de la liste officielle des candidats",
+   "titre": "Au plus tard : publication de la liste officielle des candidats (date fixée avant l'avancement du scrutin, à confirmer)",
    "lieu": null,
    "chaine": null,
    "qui": [],
@@ -1201,24 +1213,24 @@
    "date_texte": "Début avril 2027"
   },
   {
-   "date": "2027-04-18",
+   "date": "2027-04-11",
    "heure": null,
    "type": "cle",
    "titre": "Premier tour de l'élection présidentielle",
    "lieu": null,
    "chaine": null,
    "qui": [],
-   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
   },
   {
-   "date": "2027-05-02",
+   "date": "2027-04-25",
    "heure": null,
    "type": "cle",
    "titre": "Second tour de l'élection présidentielle",
    "lieu": null,
    "chaine": null,
    "qui": [],
-   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
   }
  ],
  "rendezvous": [
