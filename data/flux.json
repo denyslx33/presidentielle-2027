@@ -2,10 +2,131 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. L’Elysée annonce que les dates du premier et second tours sont avancées d’une semaine",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-annonce-que-les-dates-du-premier-et-second-tours-sont-avancees-dune-semaine-2e2daa92-fee3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-23T15:25:48Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Le premier tour avance au 11 avril, le second aura lieu le 25 avril",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril?at_medium=display&at_campaign=149",
+"d": "2026-12-23T15:25:37Z",
+"qui": []
+},
+{
+"t": "Nouvelles dates de l'élection présidentielle: \"Je pense qu'il n'y avait pas d'enjeux à les décaler\", déclare Roubaud Quashie, porte-parole du PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvelles-dates-de-l-election-presidentielle-je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-roubaud-quashie-porte-parole-du-pcf_VN-202612230465.html",
+"d": "2026-12-23T15:24:12Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Fabien Roussel",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"roussel"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Marine Le Pen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "Gabriel Attal",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "Edouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"philippe"
+]
+},
+{
+"t": "Nathalie Arthaud",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"arthaud"
+]
+},
+{
+"t": "Eric Zemmour",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+"d": "2026-12-23T15:23:12Z",
+"qui": [
+"zemmour"
+]
+},
+{
 "t": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril",
 "s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_VN-202612230459.html",
-"d": "2026-12-23T15:17:05Z",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_VN-202612230466.html",
+"d": "2026-12-23T15:21:35Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T15:17:57Z",
 "qui": []
 },
 {
@@ -13,6 +134,13 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-pourquoi-les-dates-du-scrutin-ont-ete-avancees_VN-202612230456.html",
 "d": "2026-12-23T15:14:01Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle: le changement de dates acté par l'Élysée \"après nouvelle consultation des forces politiques\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T15:12:00Z",
 "qui": []
 },
 {
@@ -149,11 +277,14 @@
 "qui": []
 },
 {
-"t": "DIRECT. Présidentielle 2027 : les dates de l’élection présidentielle avancées d’une semaine annonce l’Élysée",
+"t": "DIRECT. Présidentielle 2027 : après le changement de dates, Manuel Bompard (LFI) dénonce « un amateurisme inédit » et demande une campagne d'information",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-lelection-presidentielle-avancees-dune-semaine-annonce-lelysee-23-12-2026-Q33SCV2WBFFNTHBIRM4WQM3AP4.php",
 "d": "2026-12-23T12:00:00Z",
-"qui": []
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "Budget 2027 : le gouvernement renforce le gel de crédits des ministères avant l’élection présidentielle",
@@ -248,16 +379,11 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard dit non Bercy à Le Maire, le RN saisit les Sages sur le budget…",
+"t": "EN DIRECT Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour aura lieu le 25 avril, annonce l'Elysée…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
 "d": "2026-12-23T05:59:08Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : pourquoi l’état de droit devient la cible des candidats",
@@ -753,15 +879,6 @@
 ]
 },
 {
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-22T13:54:51Z",
-"qui": [
-"glucksmann"
-]
-},
-{
 "t": "Présidentielle 2027: \"Je suis très fier de rejoindre Raphaël Glucksmann\", annonce Amine Kessaci",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-suis-tres-fier-de-rejoindre-raphael-glucksmann-annonce-amine-kessaci_VN-202612220422.html",
@@ -923,15 +1040,6 @@
 "t": "\"J'espère que tu vas y arriver\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html",
-"d": "2026-12-22T10:22:18Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
 "d": "2026-12-22T10:22:18Z",
 "qui": [
 "lisnard"
@@ -1153,33 +1261,6 @@
 "qui": [],
 "camp": [
 "melenchon"
-]
-},
-{
-"t": "Fabien Roussel",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-"d": "2026-12-21T17:01:44Z",
-"qui": [
-"lepen"
 ]
 },
 {
@@ -1705,121 +1786,21 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "Présence du RN à l’hommage national à Ginette Kolinka: elle ne voulait pas \"des héritiers du Front national\", un parti \"crée par des Waffen-SS\", affirme Fabien Roussel (PCF)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-elle-ne-voulait-pas-des-heritiers-du-front-national-un-parti-cree-par-des-waffen-ss-affirme-fabien-roussel-pcf_VN-202612200209.html",
-"d": "2026-12-20T12:18:56Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Chanson d'Aldebert dans une école: \"Si Marine Le Pen est présidente, j'aimerais qu'elle nous dise ce qu'elle va interdire\", interroge Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-chanson-d-aldebert-dans-une-ecole-si-marine-le-pen-est-presidente-j-aimerais-qu-elle-nous-dise-ce-qu-elle-va-interdire-interroge-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200207.html",
-"d": "2026-12-20T12:15:57Z",
-"qui": [
-"lepen",
-"roussel"
-]
-},
-{
-"t": "Droit de vote à 16 ans: \"Que l'on puisse voter à 16 ans, pourquoi pas, mais que l'on puisse baisser la majorité à 16 ans, ça me gêne\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html",
-"d": "2026-12-20T12:14:05Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html",
-"d": "2026-12-20T12:13:26Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel: \"Moi président de la République, je ne mettrai pas fin aux investissements annoncés\" sur le nucléaire",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-moi-president-de-la-republique-je-ne-mettrai-pas-fin-aux-investissements-annonces-sur-le-nucleaire_VN-202612200204.html",
-"d": "2026-12-20T12:12:52Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Florange: \"Un des symboles du renoncement\" selon Fabien Roussel, candidat PCF à la présidentielle, qui plaide pour \"la reconstruction d’une véritable filière industrielle\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-florange-un-des-symboles-du-renoncement-selon-fabien-roussel-candidat-pcf-a-la-presidentielle-qui-plaide-pour-la-reconstruction-d-une-veritable-filiere-industrielle_VN-202612200203.html",
-"d": "2026-12-20T12:11:36Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel: Raphaël Glucksmann fait \"un choix de campagne avec des propositions qui s’éloignent de la gauche, et c’est regrettable”, “on ne peut pas faire du en même temps”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-raphael-glucksmann-fait-un-choix-de-campagne-avec-des-propositions-qui-s-eloignent-de-la-gauche-et-c-est-regrettable-on-ne-peut-pas-faire-du-en-meme-temps_VN-202612200202.html",
-"d": "2026-12-20T12:09:41Z",
-"qui": [
-"glucksmann",
-"roussel"
-]
-},
-{
-"t": "Coalition entre Les Écologistes et LFI: \"Je ne veux pas m'en mêler pas\", balaie Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-entre-les-ecologistes-et-lfi-je-ne-veux-pas-m-en-meler-pas-balaie-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200201.html",
-"d": "2026-12-20T12:08:14Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Être le \"David Lisnard de gauche\" pour la présidentielle? : \"Je le souhaite, répond Fabien Roussel, candidat PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-etre-le-david-lisnard-de-gauche-pour-la-presidentielle-je-le-souhaite-repond-fabien-roussel-candidat-pcf_VN-202612200199.html",
-"d": "2026-12-20T12:07:15Z",
-"qui": [
-"lisnard",
-"roussel"
-]
-},
-{
-"t": "Présidentielle: \"Je suis différent de Jean-Luc Mélenchon\", affirme Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-suis-different-de-jean-luc-melenchon-affirme-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200195.html",
-"d": "2026-12-20T12:00:20Z",
-"qui": [
-"melenchon",
-"roussel"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 12,
+"franceinfo": 13,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 57,
-"20 Minutes": 16,
-"Ouest-France": 1,
-"BFMTV": 18,
+"20 Minutes": 17,
+"Ouest-France": 2,
+"BFMTV": 19,
 "France 24": 6,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T15:23:08Z"
+"maj": "2026-12-23T15:30:33Z"
 }
