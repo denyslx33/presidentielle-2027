@@ -2,6 +2,54 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle: le changement de dates acté par l'Élysée \"après nouvelle consultation des forces politiques\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T15:44:12Z",
+"qui": []
+},
+{
+"t": "Élection présidentielle de 2027 avancée: \"Ça donne l'impression d'avoir cédé à certains partis et pas à d'autres\", observe John-Christopher Rolland, constitutionnaliste",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-de-2027-avancee-ca-donne-l-impression-d-avoir-cede-a-certains-partis-et-pas-a-d-autres-observe-john-christopher-rolland-constitutionnaliste_VN-202612230479.html",
+"d": "2026-12-23T15:42:11Z",
+"qui": []
+},
+{
+"t": "Présidentielle avancée aux 11 et 25 avril: \"La responsabilité de l'État, c'est de communiquer massivement sur ces dates\", affirme Arthur Delaporte (député PS)",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
+"d": "2026-12-23T15:40:11Z",
+"qui": [],
+"camp": [
+"glucksmann"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : l’élection finalement avancée d’une semaine les 11 et 25 avril, annonce l’Elysée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T15:39:56Z",
+"qui": []
+},
+{
+"t": "Dates de la présidentielle: \"Un tel changement de dernière minute est la marque d’un mépris pour nos règles démocratiques\", réagit Manuel Bompard, coordinateur national de LFI",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-un-tel-changement-de-derniere-minute-est-la-marque-d-un-mepris-pour-nos-regles-democratiques-reagit-manuel-bompard-coordinateur-national-de-lfi_VN-202612230474.html",
+"d": "2026-12-23T15:37:15Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+"d": "2026-12-23T15:34:41Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027. L’Elysée annonce que les dates du premier et second tours sont avancées d’une semaine",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-annonce-que-les-dates-du-premier-et-second-tours-sont-avancees-dune-semaine-2e2daa92-fee3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -123,7 +171,7 @@
 "qui": []
 },
 {
-"t": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
+"t": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-23T15:17:57Z",
@@ -134,13 +182,6 @@
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-pourquoi-les-dates-du-scrutin-ont-ete-avancees_VN-202612230456.html",
 "d": "2026-12-23T15:14:01Z",
-"qui": []
-},
-{
-"t": "DIRECT. Présidentielle: le changement de dates acté par l'Élysée \"après nouvelle consultation des forces politiques\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T15:12:00Z",
 "qui": []
 },
 {
@@ -162,13 +203,6 @@
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
 "d": "2026-12-23T15:09:36Z",
-"qui": []
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : l’élection finalement avancée d’une semaine les 11 et 25 avril, annonce l’Elysée",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T15:09:09Z",
 "qui": []
 },
 {
@@ -270,21 +304,20 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril, annonce l’Élysée",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-avancees-aux-11-et-25-avril-annonce-lelysee-23-12-2026-W7SOADSFQ5BJ5MDDLIBCTRASPQ.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
-},
-{
-"t": "DIRECT. Présidentielle 2027 : après le changement de dates, Manuel Bompard (LFI) dénonce « un amateurisme inédit » et demande une campagne d'information",
+"t": "DIRECT. Présidentielle 2027 : « Cette situation est insupportable », s'indigne Jean-Luc Mélenchon après le changement des dates du scrutin",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-lelection-presidentielle-avancees-dune-semaine-annonce-lelysee-23-12-2026-Q33SCV2WBFFNTHBIRM4WQM3AP4.php",
 "d": "2026-12-23T12:00:00Z",
-"qui": [],
-"camp": [
+"qui": [
 "melenchon"
 ]
+},
+{
+"t": "Présidentielle 2027 : parrainages, inscription sur les listes électorales… Quelles sont les conséquences du changement des dates sur le calendrier ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-parrainages-inscription-sur-les-listes-electorales-quelles-sont-les-consequences-du-changement-des-dates-sur-le-calendrier-23-12-2026-RWENVPPVNVC75AIB7NRLIV3HYY.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
 },
 {
 "t": "Budget 2027 : le gouvernement renforce le gel de crédits des ministères avant l’élection présidentielle",
@@ -1744,63 +1777,21 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-decision-sur-les-dates-de-lelection-sera-prise-dans-les-jours-qui-viennent-annonce-laurent-nunez-d24106c6-fc75-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-20T13:37:59Z",
 "qui": []
-},
-{
-"t": "François Bayrou refuse d’«abandonner le terrain» à David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/",
-"d": "2026-12-20T13:32:06Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle : être le “David Lisnard de gauche?\": “Je le souhaite”, répond Fabien Roussel (PCF)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-etre-le-david-lisnard-de-gauche-je-le-souhaite-repond-fabien-roussel-pcf_VN-202612200229.html",
-"d": "2026-12-20T13:23:03Z",
-"qui": [
-"lisnard",
-"roussel"
-]
-},
-{
-"t": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-pcf-souhaite-parler-a-ceux-qui-ne-se-retrouvent-pas-dans-la-candidature-lfi-ou-ps_VN-202612200215.html",
-"d": "2026-12-20T12:26:34Z",
-"qui": [
-"roussel"
-],
-"camp": [
-"melenchon",
-"glucksmann"
-]
-},
-{
-"t": "\"C'est logique\": en cas de victoire de Marine Le Pen ou de Jean-Luc Mélenchon à la présidentielle, le Haut-commissaire au Plan Clément Beaune démissionnera",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/c-est-logique-en-cas-de-victoire-de-marine-le-pen-ou-de-jean-luc-melenchon-a-la-presidentielle-le-haut-commissaire-au-plan-clement-beaune-demissionnera_AN-202612200210.html",
-"d": "2026-12-20T12:21:16Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
 "franceinfo": 13,
-"Libération": 22,
+"Libération": 21,
 "Le Figaro": 7,
-"Le Parisien": 57,
+"Le Parisien": 58,
 "20 Minutes": 17,
-"Ouest-France": 2,
-"BFMTV": 19,
+"Ouest-France": 1,
+"BFMTV": 22,
 "France 24": 6,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T15:30:33Z"
+"maj": "2026-12-23T15:45:36Z"
 }
