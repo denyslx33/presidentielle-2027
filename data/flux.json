@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Avancé au samedi, inversion d’une semaine ? Paris - Roubaix devrait être reporté après le changement de date de l’élection présidentielle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/sport/cyclisme/paris-roubaix/avance-au-samedi-inversion-dune-semaine-paris-roubaix-devrait-etre-reporte-apres-le-changement-de-date-de-lelection-presidentielle-2b032e7e-fee2-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-23T17:13:56Z",
+"qui": []
+},
+{
+"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+"d": "2026-12-23T17:12:06Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
@@ -16,15 +32,6 @@
 "qui": [],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T16:34:02Z",
-"qui": [
-"melenchon"
 ]
 },
 {
@@ -1765,30 +1772,21 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Natacha Polony, candidate à l'élection présidentielle, veut \"imposer un rapport de force\" avec l'Union européenne",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-natacha-polony-candidate-a-l-election-presidentielle-veut-imposer-un-rapport-de-force-avec-l-union-europeenne_VN-202612200378.html",
-"d": "2026-12-20T22:02:28Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 12,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 24,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T17:00:35Z"
+"maj": "2026-12-23T17:15:34Z"
 }
