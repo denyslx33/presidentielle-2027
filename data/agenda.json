@@ -1205,6 +1205,20 @@
    "url": null,
    "source": "Programme TV",
    "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "10h32",
+   "type": "emission",
+   "titre": "Conversation française : Dominique de Villepin et François-Henri Désérable",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "villepin"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
