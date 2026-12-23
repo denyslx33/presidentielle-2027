@@ -1130,14 +1130,15 @@
    "dep": "31"
   },
   {
-   "date": "2027-02-07",
+   "date": "2027-01-31",
    "heure": null,
    "type": "cle",
-   "titre": "Au plus tard : décret de convocation des électeurs, début officiel de la collecte des parrainages (date fixée avant l'avancement du scrutin, à confirmer)",
+   "titre": "Au plus tard : décret de convocation des électeurs, début officiel de la collecte des parrainages",
    "lieu": null,
    "chaine": null,
    "qui": [],
-   "url": "https://www.amf.asso.fr/documents-parrainage-candidats-election-presidentielle-amf-demande-anonymat/43305"
+   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+   "date_texte": "Fin janvier 2027"
   },
   {
    "date": "2027-02-18",
@@ -1180,20 +1181,20 @@
    "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html"
   },
   {
-   "date": "2027-03-12",
+   "date": "2027-03-05",
    "heure": null,
    "type": "cle",
-   "titre": "Fin de la collecte des parrainages (date fixée avant l'avancement du scrutin, à confirmer)",
+   "titre": "Fin de la collecte des parrainages et des inscriptions sur les listes électorales",
    "lieu": null,
    "chaine": null,
    "qui": [],
    "url": "https://www.amf.asso.fr/documents-parrainage-candidats-election-presidentielle-amf-demande-anonymat/43305"
   },
   {
-   "date": "2027-03-26",
+   "date": "2027-03-19",
    "heure": null,
    "type": "cle",
-   "titre": "Au plus tard : publication de la liste officielle des candidats (date fixée avant l'avancement du scrutin, à confirmer)",
+   "titre": "Publication de la liste officielle des candidats (date indicative, fixée par le décret)",
    "lieu": null,
    "chaine": null,
    "qui": [],
@@ -1220,7 +1221,7 @@
    "lieu": null,
    "chaine": null,
    "qui": [],
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
   },
   {
    "date": "2027-04-25",
@@ -1230,7 +1231,7 @@
    "lieu": null,
    "chaine": null,
    "qui": [],
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
   }
  ],
  "rendezvous": [
