@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : pourquoi l’état de droit devient la cible des candidats",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-pourquoi-l-etat-de-droit-devient-la-cible-des-candidats-20261222",
+"d": "2026-12-23T05:31:14Z",
+"qui": []
+},
+{
 "t": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1820,15 +1827,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-election-reportee-ou-recommencee-que-se-passe-t-il-en-cas-de-deces-ou-dempechement-dun-candidat-e6d5b094-ee35-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-20T07:02:12Z",
 "qui": []
-},
-{
-"t": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-20T06:03:29Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1841,9 +1839,9 @@
 "Ouest-France": 0,
 "BFMTV": 26,
 "France 24": 5,
-"La Croix": 31,
+"La Croix": 32,
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-23T05:15:34Z"
+"maj": "2026-12-23T05:45:33Z"
 }
