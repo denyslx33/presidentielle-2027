@@ -2,10 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
+"d": "2026-12-23T10:00:36Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T09:22:33Z",
+"d": "2026-12-23T09:57:25Z",
 "qui": [
 "lisnard"
 ]
@@ -1817,16 +1824,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-quelle-retraite-aura-droit-emmanuel-macron-a-sa-sortie-de-lelysee-a-49-ans-seulement-ouest-france-vous-repond-1e854070-e96f-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-20T10:00:14Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : bousculé par la percée de David Lisnard, Edouard Philippe continue de faire le pari du sérieux",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-face-a-la-percee-de-david-lisnard-edouard-philippe-continue-de-faire-le-pari-du-serieux_6823729_823448.html",
-"d": "2026-12-20T09:58:55Z",
-"qui": [
-"lisnard",
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1834,7 +1831,7 @@
 "franceinfo": 10,
 "Libération": 23,
 "Le Figaro": 8,
-"Le Parisien": 54,
+"Le Parisien": 55,
 "20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 18,
@@ -1843,5 +1840,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-23T09:30:36Z"
+"maj": "2026-12-23T10:00:36Z"
 }
