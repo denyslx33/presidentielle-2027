@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
+"d": "2026-12-23T16:19:12Z",
+"qui": [
+"glucksmann"
+]
+},
+{
+"t": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
+"d": "2026-12-23T16:17:36Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
@@ -371,6 +387,13 @@
 "t": "Présidentielle 2027 : parrainages, inscription sur les listes électorales… Quelles sont les conséquences du changement des dates sur le calendrier ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-parrainages-inscription-sur-les-listes-electorales-quelles-sont-les-consequences-du-changement-des-dates-sur-le-calendrier-23-12-2026-RWENVPPVNVC75AIB7NRLIV3HYY.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Laurent Nuñez exige qu’« aucun déplacement, aucune réunion politique », ne soit empêché durant la campagne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-exige-qu-aucun-deplacement-aucune-reunion-politique-ne-soit-empeche-durant-la-campagne-23-12-2026-VXNWQ74FJBAXTETBVNMSETFARA.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
 },
@@ -1761,31 +1784,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
-"d": "2026-12-20T17:00:12Z",
-"qui": []
-},
-{
-"t": "« C’est moins sérieux que le tractage et ça soude l’équipe » : dimanche à Rennes, ils étaient 80 à courir pour David Lisnard",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/bretagne/rennes-35000/cest-moins-serieux-que-le-tractage-et-ca-soude-lequipe-dimanche-a-rennes-ils-etaient-80-a-courir-pour-david-lisnard-db662982-fc86-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-20T16:48:53Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Projet d'action violente déjoué, LFI parmi les cibles: sur X, Jean-Luc Mélenchon remercie \"le FBI et le renseignement français\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-sur-x-jean-luc-melenchon-remercie-le-fbi-et-le-renseignement-francais_VN-202612200285.html",
-"d": "2026-12-20T16:26:24Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1800,7 +1798,7 @@
 "France 24": 6,
 "La Croix": 32,
 "LCP": 39,
-"RFI": 7
+"RFI": 8
 },
-"maj": "2026-12-23T16:15:34Z"
+"maj": "2026-12-23T16:23:10Z"
 }
