@@ -5,8 +5,17 @@
 "t": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
-"d": "2026-12-23T10:45:34Z",
+"d": "2026-12-23T11:00:33Z",
 "qui": []
+},
+{
+"t": "ÉDITO. David Lisnard : le casting de ses soutiens",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T10:46:12Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "Ho ho ho, le bingo de Noël de la présidentielle 2027",
@@ -34,7 +43,7 @@
 ]
 },
 {
-"t": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+"t": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
 "d": "2026-12-23T08:25:15Z",
@@ -1815,20 +1824,11 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lancien-patron-du-monde-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-forme-de-coalition-de-la-gauche-4905ca36-fc5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-20T10:22:49Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-20T10:09:20Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 10,
-"franceinfo": 10,
+"franceinfo": 11,
 "Libération": 23,
 "Le Figaro": 8,
 "Le Parisien": 55,
@@ -1840,5 +1840,5 @@
 "LCP": 39,
 "RFI": 5
 },
-"maj": "2026-12-23T10:45:34Z"
+"maj": "2026-12-23T11:00:33Z"
 }
