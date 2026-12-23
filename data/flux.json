@@ -2,6 +2,30 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T16:28:43Z",
+"qui": [
+"glucksmann",
+"melenchon"
+]
+},
+{
+"t": "Les dates importantes de l’élection présidentielle 2027",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM/",
+"d": "2026-12-23T16:25:26Z",
+"qui": []
+},
+{
+"t": "Présidentielle en 2027 : les dates avancées par l'Élysée",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
+"d": "2026-12-23T16:24:36Z",
+"qui": []
+},
+{
 "t": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
@@ -16,16 +40,6 @@
 "u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
 "d": "2026-12-23T16:17:36Z",
 "qui": []
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T16:08:03Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 },
 {
 "t": "Présidentielle 2027 :  Le premier tour avancé au 11 avril, le second tour au 25 avril",
@@ -1759,31 +1773,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Projet d'action violente déjoué, LFI parmi les cibles: \"Nous voyons tous le climat politique délétère dans lequel nous sommes\", déclare Natacha Polony, candidate à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-nous-voyons-tous-le-climat-politique-deletere-dans-lequel-nous-sommes-declare-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200375.html",
-"d": "2026-12-20T22:01:12Z",
-"qui": [
-"polony"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149",
-"d": "2026-12-20T20:04:09Z",
-"qui": [
-"lisnard",
-"melenchon"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1795,10 +1784,10 @@
 "20 Minutes": 16,
 "Ouest-France": 0,
 "BFMTV": 24,
-"France 24": 6,
+"France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T16:23:10Z"
+"maj": "2026-12-23T16:30:36Z"
 }
