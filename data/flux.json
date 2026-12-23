@@ -2,10 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Paris-Roubaix, 24 Heures moto… Quels événements sportifs ont lieu en même temps que les nouvelles dates de l’élection présidentielle ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/sport/paris-roubaix-24-heures-moto-quels-evenements-sportifs-ont-lieu-en-meme-temps-que-les-nouvelles-dates-de-lelection-presidentielle-0fa7b866-ff00-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-23T19:06:11Z",
+"qui": []
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T18:43:08Z",
+"d": "2026-12-23T19:01:54Z",
 "qui": [
 "glucksmann",
 "melenchon"
@@ -1754,17 +1761,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "\"Édouard Philippe, comme Gabriel Attal et comme dans une certaine mesure Bruno Retailleau, souffre dans l'opinion d'être en permanence associé à l'expérience du pouvoir macronien\", affirme Jérôme Fourquet, directeur du département Opinion de l'Ifop",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-edouard-philippe-comme-gabriel-attal-et-comme-dans-une-certaine-mesure-bruno-retailleau-souffre-dans-l-opinion-d-etre-en-permanence-associe-a-l-experience-du-pouvoir-macronien-affirme-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210201.html",
-"d": "2026-12-21T07:53:52Z",
-"qui": [
-"attal",
-"philippe",
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1775,11 +1771,11 @@
 "Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 1,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T19:00:38Z"
+"maj": "2026-12-23T19:15:36Z"
 }
