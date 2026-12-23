@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T04:57:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, député de l'Yonne et porte-parole du RN",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
@@ -1820,20 +1829,11 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "L'ÉDITO POLITIQUE - Présidentielle: vive passe d’armes entre François Bayrou et David Lisnard sur les réseaux sociaux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-vive-passe-d-armes-entre-francois-bayrou-et-david-lisnard-sur-les-reseaux-sociaux_VN-202612200058.html",
-"d": "2026-12-20T05:58:05Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 9,
-"franceinfo": 7,
+"franceinfo": 8,
 "Libération": 23,
 "Le Figaro": 9,
 "Le Parisien": 54,
@@ -1845,5 +1845,5 @@
 "LCP": 41,
 "RFI": 4
 },
-"maj": "2026-12-22T23:15:33Z"
+"maj": "2026-12-23T05:15:34Z"
 }
