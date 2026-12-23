@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambigüités» avec l’extrême droite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T08:45:07Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Edouard Philippe, rattrappé par un conflit social au Havre, tente de reprendre la main",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
@@ -1818,15 +1827,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "\"Tout est loin d'être terminé\": Édouard Philippe se laisse \"trois mois pour démontrer sa capacité à rompre\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/tout-est-loin-d-etre-termine-edouard-philippe-se-laisse-trois-mois-pour-demontrer-sa-capacite-a-rompre_AN-202612200126.html",
-"d": "2026-12-20T09:23:18Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1835,7 +1835,7 @@
 "Libération": 23,
 "Le Figaro": 8,
 "Le Parisien": 54,
-"20 Minutes": 15,
+"20 Minutes": 14,
 "Ouest-France": 0,
 "BFMTV": 20,
 "France 24": 5,
@@ -1843,5 +1843,5 @@
 "LCP": 40,
 "RFI": 5
 },
-"maj": "2026-12-23T08:45:32Z"
+"maj": "2026-12-23T09:00:34Z"
 }
