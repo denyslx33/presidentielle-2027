@@ -2,22 +2,68 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+"d": "2026-12-23T15:11:08Z",
+"qui": []
+},
+{
+"t": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+"d": "2026-12-23T15:09:36Z",
+"qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : l’élection finalement avancée d’une semaine les 11 et 25 avril, annonce l’Elysée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+"d": "2026-12-23T15:09:09Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-les-dates-de-l-election-avancees-au-11-et-25-avril-20261223",
+"d": "2026-12-23T15:09:01Z",
+"qui": []
+},
+{
+"t": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+"d": "2026-12-23T15:07:33Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027: l'Élysée avance d'une semaine les dates du scrutin aux 11 et 25 avril 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-l-elysee-avance-d-une-semaine-les-dates-du-scrutin-aux-11-et-25-avril-2027_VN-202612230450.html",
+"d": "2026-12-23T15:03:49Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : les dates de l’élection vont changer, le scrutin avancé aux dimanches 11 et 25 avril",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-23T15:03:34Z",
+"qui": []
+},
+{
+"t": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T15:00:42Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann… Le résumé de ce mardi 22 décembre",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
 "d": "2026-12-23T14:35:19Z",
 "qui": [
 "glucksmann"
-]
-},
-{
-"t": "EN DIRECT – Budget 2027 : après les sénateurs de droite, les députés de gauche et Lecornu, le RN annonce saisir le Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-"d": "2026-12-23T14:29:38Z",
-"qui": [],
-"camp": [
-"lepen"
 ]
 },
 {
@@ -87,6 +133,13 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : les dates de l’élection avancées aux 11 et 25 avril, annonce l’Élysée",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-avancees-aux-11-et-25-avril-annonce-lelysee-23-12-2026-W7SOADSFQ5BJ5MDDLIBCTRASPQ.php",
+"d": "2026-12-23T12:00:00Z",
+"qui": []
 },
 {
 "t": "Budget 2027 : le gouvernement renforce le gel de crédits des ministères avant l’élection présidentielle",
@@ -1754,91 +1807,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-decision-sur-la-date-du-scrutin-sera-prise-dans-les-jours-qui-viennent-promet-laurent-nunez-20-12-2026-VWQZILFK65AMXKQ42QG3P2QQSY.php",
 "d": "2026-12-20T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Mélenchon, les vertiges d’une dernière campagne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-melenchon-les-vertiges-dune-derniere-campagne-20-12-2026-PK4XVPL4LVCHBGJOIQL76RD5DI.php",
-"d": "2026-12-20T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : « Ça apporte des solutions », le président de l’UDI Hervé Marseille n’exclut pas de soutenir David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-apporte-des-solutions-le-president-de-ludi-herve-marseille-nexclut-pas-de-soutenir-david-lisnard-20-12-2026-UU3SLFGWHFBBFFT5QM2LBTVA6Q.php",
-"d": "2026-12-20T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "« L’acmé de mon adolescence » : fan du PSG, Raphaël Glucksmann marqué par le but d’Antoine Kombouaré face au Real Madrid",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/lacme-de-mon-adolescence-fan-du-psg-raphael-glucksmann-marque-par-le-but-dantoine-kombouare-face-au-real-madrid-20-12-2026-KEW3FFRGNJH5XKRMGTEPPXTDEA.php",
-"d": "2026-12-20T12:00:00Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : « Faire reculer l’abstention », Bally Bagayoko lance une grande campagne pour inciter les habitants à s’inscrire sur les listes électorales",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/seine-saint-denis-93/faire-reculer-labstention-bally-bagayoko-lance-une-grande-campagne-pour-inciter-les-habitants-a-sinscrire-sur-les-listes-electorales-20-12-2026-EMVLOYZCOJFB7NZRBYT7CDE5MI.php",
-"d": "2026-12-20T12:00:00Z",
-"qui": []
-},
-{
-"t": "Dates de la présidentielle: \"Je souhaite qu'il y ait un consensus\", affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html",
-"d": "2026-12-20T11:57:58Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Budget: \"C'est toujours aux même qu'on demande de payer\", fustige Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-c-est-toujours-aux-meme-qu-on-demande-de-payer-fustige-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200191.html",
-"d": "2026-12-20T11:56:45Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Budget : “La santé n’a pas de prix”, affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-la-sante-n-a-pas-de-prix-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200190.html",
-"d": "2026-12-20T11:55:04Z",
-"qui": [
-"roussel"
-]
-},
-{
-"t": "Patients en affection longue durée imposés: \"S'en prendre aux malades du cancer, c'est indigne\", déplore Fabien Roussel, candidat PCF à la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-patients-en-affection-longue-duree-imposes-s-en-prendre-aux-malades-du-cancer-c-est-indigne-deplore-fabien-roussel-candidat-pcf-a-la-presidentielle_VN-202612200183.html",
-"d": "2026-12-20T11:45:36Z",
-"qui": [
-"roussel"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
-"franceinfo": 11,
+"Le Monde": 9,
+"franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 8,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 16,
-"Ouest-France": 0,
-"BFMTV": 17,
-"France 24": "erreur: HTTPError",
+"Ouest-France": 1,
+"BFMTV": 18,
+"France 24": 6,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 6
 },
-"maj": "2026-12-23T15:00:38Z"
+"maj": "2026-12-23T15:15:35Z"
 }
