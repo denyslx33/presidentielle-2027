@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
+"d": "2026-12-23T16:58:51Z",
+"qui": []
+},
+{
+"t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\",  déclare Agnès Pannier-Runacher",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T16:47:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "DIRECT. Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
@@ -42,13 +59,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Dates de la présidentielle 2027 : comment les candidats réagissent au changement du calendrier",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
-"d": "2026-12-23T16:17:36Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 :  Le premier tour avancé au 11 avril, le second tour au 25 avril",
@@ -1764,15 +1774,6 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "\"Le débat que nous devons avoir dans cette campagne c'est à quoi ça sert un État et qu'est-ce que c'est qu'une nation\", déclare Natacha Polony, candidate à l'élection présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-debat-que-nous-devons-avoir-dans-cette-campagne-c-est-a-quoi-ca-sert-un-etat-et-qu-est-ce-que-c-est-qu-une-nation-declare-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200376.html",
-"d": "2026-12-20T22:01:42Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1789,5 +1790,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T16:45:34Z"
+"maj": "2026-12-23T17:00:35Z"
 }
