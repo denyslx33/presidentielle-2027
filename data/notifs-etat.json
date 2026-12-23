@@ -73,7 +73,9 @@
 "IFOP|2026-12-16",
 "Harris Interactive|2026-12-17"
 ],
-"actu": [],
+"actu": [
+"https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html"
+],
 "tv": [],
 "fav": {
 "lepen": {
@@ -287,8 +289,8 @@
 },
 "maj": {
 "d": "2026-12-23",
-"n": 1,
-"t": "2026-12-23T14:16+01:00",
+"n": 2,
+"t": "2026-12-23T20:49+01:00",
 "w": [
 [
 "annonce",
@@ -303,6 +305,17 @@
 "lecornu",
 "saisir",
 "senateurs"
+],
+[
+"annonce",
+"avances",
+"avril",
+"election",
+"elysee",
+"premier",
+"second",
+"semaine",
+"tours"
 ]
 ]
 },
