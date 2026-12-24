@@ -5,11 +5,18 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T08:15:32Z",
+"d": "2026-12-24T08:30:46Z",
 "qui": [],
 "camp": [
 "lepen"
 ]
+},
+{
+"t": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique",
+"d": "2026-12-24T08:16:00Z",
+"qui": []
 },
 {
 "t": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
@@ -1739,15 +1746,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Ma candidature ne clive pas » assure Natacha Polony, qui revendique déjà 324 parrainages",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ma-candidature-ne-clive-pas-assure-natacha-polony-qui-revendique-deja-324-parrainages-21-12-2026-ZLTM74B2HNHEBGCSX2H55EV77I.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1755,14 +1753,14 @@
 "franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 58,
+"Le Parisien": 57,
 "20 Minutes": 17,
 "Ouest-France": 0,
 "BFMTV": 22,
 "France 24": 6,
 "La Croix": 32,
-"LCP": 40,
-"RFI": 8
+"LCP": "erreur: TimeoutError",
+"RFI": 9
 },
-"maj": "2026-12-24T08:15:32Z"
+"maj": "2026-12-24T08:30:46Z"
 }
