@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
+"s": "France 24",
+"u": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+"d": "2026-12-24T14:32:03Z",
+"qui": []
+},
+{
 "t": "Présidentielle française avancée d'une semaine, des réactions mitigées",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
@@ -63,6 +70,16 @@
 "d": "2026-12-24T12:00:00Z",
 "qui": [],
 "camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : plusieurs cadres marseillais du parti d’Emmanuel Maurel lâchent Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plusieurs-cadres-marseillais-du-parti-demmanuel-maurel-lachent-raphael-glucksmann-et-rejoignent-jean-luc-melenchon-24-12-2026-FJP52ZR3PNEUTAUMH6MNM423BU.php",
+"d": "2026-12-24T12:00:00Z",
+"qui": [
+"glucksmann",
 "melenchon"
 ]
 },
@@ -1709,25 +1726,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Projet d'attentat: \"La violence est telle en France qu'on en vient à réfléchir quant à la modification des dates de l'élection présidentielle\", réagit Edwige Diaz (RN)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-projet-d-attentat-la-violence-est-telle-en-france-qu-on-en-vient-a-reflechir-quant-a-la-modification-des-dates-de-l-election-presidentielle-reagit-edwige-diaz-rn_VN-202612210656.html",
-"d": "2026-12-21T20:01:39Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
-"d": "2026-12-21T18:18:58Z",
-"qui": [
-"polony"
-]
 }
 ],
 "sources": {
@@ -1735,14 +1733,14 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 55,
+"Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 22,
-"France 24": 8,
+"BFMTV": 23,
+"France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T14:30:34Z"
+"maj": "2026-12-24T14:45:39Z"
 }
