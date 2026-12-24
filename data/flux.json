@@ -2,20 +2,19 @@
 "v": 4,
 "items": [
 {
-"t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
+"t": "DIRECT. Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T11:00:34Z",
-"qui": [],
-"camp": [
-"lepen"
+"d": "2026-12-24T11:15:47Z",
+"qui": [
+"riner"
 ]
 },
 {
 "t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-"d": "2026-12-24T11:00:34Z",
+"d": "2026-12-24T11:15:47Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +23,17 @@
 "t": "Présidentielle 2027 : ce que les candidats vont faire pendant la pause des fêtes de fin d’année",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-que-les-candidats-vont-faire-pendant-la-pause-des-fetes-de-fin-dannee-24-12-2026-LN3B36YGE5HSTGLOZCCQW4GWTQ.php",
-"d": "2026-12-24T11:00:34Z",
+"d": "2026-12-24T11:15:47Z",
 "qui": []
+},
+{
+"t": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+"d": "2026-12-24T11:00:10Z",
+"qui": [
+"lisnard"
+]
 },
 {
 "t": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
@@ -1726,20 +1734,10 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "«L'ensemble de l'impôt sur le revenu sert à payer les intérêts de la dette», dénonce Valérie Boyer, sénatrice LR",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261221-l-ensemble-de-l-imp%C3%B4t-sur-le-revenu-sert-%C3%A0-payer-les-int%C3%A9r%C3%AAts-de-la-dette-d%C3%A9nonce-val%C3%A9rie-boyer-d%C3%A9put%C3%A9e-lr",
-"d": "2026-12-21T16:13:04Z",
-"qui": [],
-"camp": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1752,5 +1750,5 @@
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T11:00:34Z"
+"maj": "2026-12-24T11:15:47Z"
 }
