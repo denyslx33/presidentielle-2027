@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
+"d": "2026-12-24T12:03:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "DIRECT. Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
@@ -23,6 +32,13 @@
 "t": "Présidentielle 2027 : ce que les candidats vont faire pendant la pause des fêtes de fin d’année",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-que-les-candidats-vont-faire-pendant-la-pause-des-fetes-de-fin-dannee-24-12-2026-LN3B36YGE5HSTGLOZCCQW4GWTQ.php",
+"d": "2026-12-24T12:00:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : le changement de dates du scrutin peut-il perturber les élections législatives ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-changement-de-dates-du-scrutin-peut-il-perturber-les-elections-legislatives-24-12-2026-7GGF5MX4JJGCNOZ2EXQTS4AJAQ.php",
 "d": "2026-12-24T12:00:00Z",
 "qui": []
 },
@@ -1717,38 +1733,21 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "EN DIRECT – Budget 2027 : des sénateurs de droite et les députés de gauche saisissent le Conseil constitutionnel",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-"d": "2026-12-21T16:57:34Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci annonce quitter ses fonctions de porte-parole des Écologistes après l’accord du parti avec LFI",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes-apres-laccord-du-parti-avec-lfi-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-21T16:53:03Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 10,
+"franceinfo": 9,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 56,
 "20 Minutes": 18,
-"Ouest-France": 0,
+"Ouest-France": "erreur: TimeoutError",
 "BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T12:00:34Z"
+"maj": "2026-12-24T12:15:34Z"
 }
