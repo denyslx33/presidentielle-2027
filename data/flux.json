@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html",
+"d": "2026-12-24T20:32:55Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Dates de l'élection présidentielle modifiées: LFI évalue un surcoût pour sa campagne présidentielle entre 1,4 et 2 millions d'euros",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-lfi-evalue-un-surcout-pour-sa-campagne-presidentielle-entre-1-4-et-2-millions-d-euros_VN-202612240480.html",
@@ -1717,13 +1727,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : sur les éoliennes en mer, la Bretagne au cœur du dilemme entre urgence énergétique et défiance locale",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-les-eoliennes-en-mer-la-bretagne-au-cur-du-dilemme-entre-urgence-energetique-et-defiance-locale-a103de70-f898-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-22T05:45:09Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1734,11 +1737,11 @@
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 19,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-24T20:30:32Z"
+"maj": "2026-12-24T20:45:33Z"
 }
