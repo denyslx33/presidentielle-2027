@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+"d": "2026-12-24T15:10:42Z",
+"qui": []
+},
+{
 "t": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
 "s": "France 24",
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
@@ -1717,16 +1724,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : Kessaci dénonce l’accord avec LFI… Le résumé de ce lundi 21 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
-"d": "2026-12-21T20:19:11Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1743,5 +1740,5 @@
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T15:00:32Z"
+"maj": "2026-12-24T15:15:47Z"
 }
