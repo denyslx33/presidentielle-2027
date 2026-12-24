@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-24T16:49:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "EN DIRECT – Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
@@ -1713,30 +1722,21 @@
 "u": "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149",
 "d": "2026-12-22T04:02:37Z",
 "qui": []
-},
-{
-"t": "Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-sapin-de-noel-gants-de-boxe-jeu-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-mener-une-campagne-active-sur-les-reseaux-sociaux_VN-202612210759.html",
-"d": "2026-12-21T23:04:07Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 8,
+"franceinfo": 9,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 22,
-"France 24": 9,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-24T16:15:33Z"
+"maj": "2026-12-24T17:00:34Z"
 }
