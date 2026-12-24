@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T10:15:35Z",
+"d": "2026-12-24T10:30:33Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,10 +15,24 @@
 "t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-"d": "2026-12-24T10:15:35Z",
+"d": "2026-12-24T10:30:33Z",
 "qui": [
 "riner"
 ]
+},
+{
+"t": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+"d": "2026-12-24T10:28:14Z",
+"qui": []
+},
+{
+"t": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+"d": "2026-12-24T10:24:59Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Les nouvelles dates ont-elles une conséquence sur la décision de justice de Marine Le Pen ?",
@@ -1722,32 +1736,10 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html",
-"d": "2026-12-21T15:27:01Z",
-"qui": [
-"lepen"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "« Je suis profondément choquée » : la tête de liste RN de Saint-Malo doit démissionner pour 40 € non déclarés de comptes de campagne",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/rassemblement-national/je-suis-profondement-choquee-la-tete-de-liste-rn-de-saint-malo-doit-demissionner-pour-40-euros-non-declares-de-comptes-de-campagne-952ddc24-fd41-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-21T14:45:05Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 8,
 "franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1760,5 +1752,5 @@
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T10:15:35Z"
+"maj": "2026-12-24T10:30:33Z"
 }
