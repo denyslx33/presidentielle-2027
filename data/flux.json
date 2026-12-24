@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T09:45:34Z",
+"d": "2026-12-24T10:00:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,9 +15,18 @@
 "t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-"d": "2026-12-24T09:45:34Z",
+"d": "2026-12-24T10:00:34Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : Les nouvelles dates ont-elles une conséquence sur la décision de justice de Marine Le Pen ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen?at_medium=display&at_campaign=149",
+"d": "2026-12-24T09:54:01Z",
+"qui": [
+"lepen"
 ]
 },
 {
@@ -80,6 +89,16 @@
 "u": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
 "d": "2026-12-24T07:20:13Z",
 "qui": []
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
+"d": "2026-12-24T06:07:35Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
 },
 {
 "t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
@@ -1725,22 +1744,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : après un trou de vingt jours dans son agenda, le candidat Teddy Riner de retour dans les écrans radar",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-21T14:32:13Z",
-"qui": [
-"riner"
-]
-},
-{
-"t": "Présidentielle 2027 : L’écrivain Pierre Lemaitre appelle les « boomers » à ne pas voter « contre les jeunes »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271429-20261221-presidentielle-2027-ecrivain-pierre-lemaitre-appelle-boomers-voter-contre-jeunes?at_medium=display&at_campaign=149",
-"d": "2026-12-21T14:16:32Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1749,13 +1752,13 @@
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 56,
-"20 Minutes": 17,
+"20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T09:45:34Z"
+"maj": "2026-12-24T10:00:34Z"
 }
