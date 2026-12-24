@@ -5,10 +5,19 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T09:30:44Z",
+"d": "2026-12-24T09:45:34Z",
 "qui": [],
 "camp": [
 "lepen"
+]
+},
+{
+"t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
+"d": "2026-12-24T09:45:34Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -73,7 +82,7 @@
 "qui": []
 },
 {
-"t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
+"t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
 "d": "2026-12-24T05:30:08Z",
@@ -1732,30 +1741,21 @@
 "u": "https://www.20minutes.fr/politique/4271429-20261221-presidentielle-2027-ecrivain-pierre-lemaitre-appelle-boomers-voter-contre-jeunes?at_medium=display&at_campaign=149",
 "d": "2026-12-21T14:16:32Z",
 "qui": []
-},
-{
-"t": "« J’étais fan du PSG avant qu’il soit champion d’Europe » : Raphaël Glucksmann dévoile sa passion adolescente pour le football",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/politique/raphael-glucksmann/jetais-fan-du-psg-avant-quil-soit-champion-deurope-raphael-glucksmann-devoile-sa-passion-adolescente-pour-le-football-0e5a97d4-fd3a-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-21T13:58:23Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 56,
 "20 Minutes": 17,
-"Ouest-France": "erreur: HTTPError",
-"BFMTV": 24,
+"Ouest-France": 0,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T09:30:44Z"
+"maj": "2026-12-24T09:45:34Z"
 }
