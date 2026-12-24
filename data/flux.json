@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224",
+"d": "2026-12-24T17:10:21Z",
+"qui": []
+},
+{
+"t": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
+"d": "2026-12-24T17:00:32Z",
+"qui": [
+"retailleau"
+]
+},
+{
 "t": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1708,20 +1724,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Le dessin de Chaunu : dans les familles, la présidentielle va-t-elle gâcher les fêtes de fin d’année ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-dans-les-familles-la-presidentielle-va-t-elle-gacher-les-fetes-de-fin-dannee-e7a9a274-fd75-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-22T04:45:11Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : IA, applications, QCM… Les candidats veulent s’inviter à votre table pour Noël",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149",
-"d": "2026-12-22T04:02:37Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1732,11 +1734,11 @@
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 20,
 "France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-24T17:00:34Z"
+"maj": "2026-12-24T17:15:34Z"
 }
