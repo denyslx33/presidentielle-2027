@@ -2,10 +2,19 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Présidentielle 2027 : les dates du scrutin avancées, Jean-Luc Mélenchon fustige une « situation insupportable »",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
+"d": "2026-12-24T06:30:47Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-"d": "2026-12-24T05:30:10Z",
+"d": "2026-12-24T05:30:08Z",
 "qui": [
 "melenchon"
 ]
@@ -1740,16 +1749,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Ne croyez pas tout ce que vous lisez », répond Marine Le Pen à Marc Levy sur les accusations d’antisémitisme au RN",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ne-croyez-pas-tout-ce-que-vous-lisez-repond-marine-le-pen-interrogee-sur-les-accusations-dantisemitisme-au-rn-par-marc-levy-21-12-2026-ESLOQPDZW5FNBGR5P2PBZL6TCQ.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1760,11 +1759,11 @@
 "Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-24T06:00:35Z"
+"maj": "2026-12-24T06:30:47Z"
 }
