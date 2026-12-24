@@ -2,6 +2,26 @@
 "v": 4,
 "items": [
 {
+"t": "Dates de l'élection présidentielle modifiées: LFI évalue un surcoût pour sa campagne présidentielle entre 1,4 et 2 millions d'euros",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-lfi-evalue-un-surcout-pour-sa-campagne-presidentielle-entre-1-4-et-2-millions-d-euros_VN-202612240480.html",
+"d": "2026-12-24T18:38:39Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Dates de l'élection présidentielle modifiées: \"Je pense que les politiques peuvent aussi s'organiser, ce n'est pas un meeting de moins qui va changer l'élection\", lance Laurence Sailliet, ancienne eurodéputée LR",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-je-pense-que-les-politiques-peuvent-aussi-s-organiser-ce-n-est-pas-un-meeting-de-moins-qui-va-changer-l-election-lance-laurence-sailliet-ancienne-eurodeputee-lr_VN-202612240477.html",
+"d": "2026-12-24T18:35:32Z",
+"qui": [],
+"camp": [
+"retailleau"
+]
+},
+{
 "t": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
 "s": "franceinfo",
 "u": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -1704,26 +1724,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-sur-les-eoliennes-en-mer-la-bretagne-au-cur-du-dilemme-entre-urgence-energetique-et-defiance-locale-a103de70-f898-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-22T05:45:09Z",
 "qui": []
-},
-{
-"t": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
-"d": "2026-12-22T05:00:04Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
-"d": "2026-12-22T05:00:04Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1734,11 +1734,11 @@
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 20,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-24T18:45:35Z"
+"maj": "2026-12-24T19:00:33Z"
 }
