@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T10:30:33Z",
+"d": "2026-12-24T10:45:34Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,10 +15,24 @@
 "t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-"d": "2026-12-24T10:30:33Z",
+"d": "2026-12-24T10:45:34Z",
 "qui": [
 "riner"
 ]
+},
+{
+"t": "Présidentielle 2027 : ce que les candidats vont faire pendant la pause des fêtes de fin d’année",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-que-les-candidats-vont-faire-pendant-la-pause-des-fetes-de-fin-dannee-24-12-2026-LN3B36YGE5HSTGLOZCCQW4GWTQ.php",
+"d": "2026-12-24T10:45:34Z",
+"qui": []
+},
+{
+"t": "Le changement de dates de la présidentielle pourrait remettre en cause la tenue du Paris-Roubaix le 11 avril prochain",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-changement-de-dates-de-la-presidentielle-pourrait-remettre-en-cause-la-tenue-du-paris-roubaix-le-11-avril-prochain_VN-202612240279.html",
+"d": "2026-12-24T10:39:18Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
@@ -1720,22 +1734,6 @@
 "camp": [
 "retailleau"
 ]
-},
-{
-"t": "Budget 2027 : Pourquoi la droite et la gauche parlementaires saisissent le Conseil constitutionnel",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271468-20261221-budget-2027-pourquoi-droite-gauche-parlementaires-saisissent-conseil-constitutionnel?at_medium=display&at_campaign=149",
-"d": "2026-12-21T15:47:14Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-"d": "2026-12-21T15:30:07Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1746,11 +1744,11 @@
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T10:30:33Z"
+"maj": "2026-12-24T10:45:34Z"
 }
