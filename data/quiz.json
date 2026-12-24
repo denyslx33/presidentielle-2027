@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-24",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -2216,6 +2216,21 @@
     "soc",
     1
    ]
+  },
+  {
+   "theme": "Institutions",
+   "q": "Il faut inscrire les racines judéo-chrétiennes de la France dans la Constitution.",
+   "pos": {
+    "retailleau": 1
+   },
+   "src": {
+    "retailleau": "Inscrire « nos racines judéo-chrétiennes » dans la Constitution"
+   },
+   "srcu": {
+    "retailleau": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html"
+   },
+   "id": "q134",
+   "exp": "L'article 1er de la Constitution de 1958 définit la France comme une République laïque qui respecte toutes les croyances. Le texte ne fait référence à aucune religion ni à aucun héritage religieux. Ajouter une telle mention demanderait une révision de la Constitution."
   }
  ],
  "axes": [

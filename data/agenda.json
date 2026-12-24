@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -994,14 +994,14 @@
   {
    "date": "2026-12-26",
    "heure": null,
-   "type": "evenement",
-   "titre": "Teddy Riner commence une tournée de campagne en Outre-mer",
-   "lieu": "Outre-mer",
+   "type": "meeting",
+   "titre": "Premier meeting de campagne de Teddy Riner, au début d'une tournée en Guadeloupe, Martinique et Guyane",
+   "lieu": "Guadeloupe",
    "chaine": null,
    "qui": [
     "riner"
    ],
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html"
+   "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html"
   },
   {
    "date": "2026-12-27",
