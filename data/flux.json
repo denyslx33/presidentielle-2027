@@ -5,7 +5,7 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T10:45:34Z",
+"d": "2026-12-24T10:51:58Z",
 "qui": [],
 "camp": [
 "lepen"
@@ -15,7 +15,7 @@
 "t": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-"d": "2026-12-24T10:45:34Z",
+"d": "2026-12-24T10:51:58Z",
 "qui": [
 "riner"
 ]
@@ -24,8 +24,17 @@
 "t": "Présidentielle 2027 : ce que les candidats vont faire pendant la pause des fêtes de fin d’année",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ce-que-les-candidats-vont-faire-pendant-la-pause-des-fetes-de-fin-dannee-24-12-2026-LN3B36YGE5HSTGLOZCCQW4GWTQ.php",
-"d": "2026-12-24T10:45:34Z",
+"d": "2026-12-24T10:51:58Z",
 "qui": []
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+"d": "2026-12-24T10:40:23Z",
+"qui": [
+"riner"
+]
 },
 {
 "t": "Le changement de dates de la présidentielle pourrait remettre en cause la tenue du Paris-Roubaix le 11 avril prochain",
@@ -87,13 +96,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "EN DIRECT – Présidentielle 2027 : le gouvernement pronostique un «taux record de participation» malgré les vacances",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
-"d": "2026-12-24T08:43:00Z",
-"qui": []
 },
 {
 "t": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
@@ -1737,18 +1739,18 @@
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 7,
 "franceinfo": 10,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T10:45:34Z"
+"maj": "2026-12-24T10:51:58Z"
 }
