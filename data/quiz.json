@@ -2231,6 +2231,25 @@
    },
    "id": "q134",
    "exp": "L'article 1er de la Constitution de 1958 définit la France comme une République laïque qui respecte toutes les croyances. Le texte ne fait référence à aucune religion ni à aucun héritage religieux. Ajouter une telle mention demanderait une révision de la Constitution."
+  },
+  {
+   "theme": "Sécurité et justice",
+   "q": "Il faut pouvoir expulser de leur logement social les familles de délinquants.",
+   "pos": {
+    "lisnard": 1
+   },
+   "src": {
+    "lisnard": "Expulser des logements sociaux les familles de délinquants"
+   },
+   "srcu": {
+    "lisnard": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants"
+   },
+   "id": "q135",
+   "exp": "Un bail de logement social peut déjà être résilié par un juge en cas de troubles graves causés par le locataire ou les personnes qui vivent avec lui. La proposition vise à rendre l'expulsion possible quand un membre de la famille a commis des délits.",
+   "axe": [
+    "soc",
+    1
+   ]
   }
  ],
  "axes": [
