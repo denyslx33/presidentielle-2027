@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : C’est quoi la « théorie de la dinde » qui annonce la période de Noël comme décisive pour le vote ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
+"d": "2026-12-24T05:02:36Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
@@ -676,12 +683,15 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Le scrutin avancé d'une semaine, « une situation insupportable », réagit Mélenchon...",
+"t": "Présidentielle 2027 : Le scrutin avancé d’une semaine, « insupportable » pour Mélenchon, « incompétence » pour le RN",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
 "d": "2026-12-23T05:59:08Z",
 "qui": [
 "melenchon"
+],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1738,30 +1748,21 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourra-t-on-voter-depuis-son-lieu-de-vacances-le-senateur-udi-herve-marseille-declare-travailler-sur-un-texte-de-loi-21-12-2026-HPNL2VDO3JHT7P73RAWUKZRTEI.php",
 "d": "2026-12-21T12:00:00Z",
 "qui": []
-},
-{
-"t": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne de Teddy Riner",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/je-veux-tenir-mon-cap-a-paris-le-discret-deplacement-de-campagne-teddy-riner-21-12-2026-5IRVE54T2VHJNKI4KQK3MTTRYE.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
-"Le Monde": 9,
+"Le Monde": 8,
 "franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-24T05:00:36Z"
+"maj": "2026-12-24T05:15:32Z"
 }
