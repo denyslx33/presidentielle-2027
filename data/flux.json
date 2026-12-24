@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
+"d": "2026-12-24T04:30:17Z",
+"qui": []
+},
+{
 "t": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
@@ -1740,28 +1747,21 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "INFOGRAPHIE – Présidentielle 2027 : suivez la grande course des candidats",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/infographie-presidentielle-2027-suivez-la-grande-course-des-candidats-20261221_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
-"d": "2026-12-21T11:53:59Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 8,
+"Le Monde": 9,
 "franceinfo": 12,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 59,
+"Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 0,
-"BFMTV": 24,
+"BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-23T23:13:17Z"
+"maj": "2026-12-24T04:45:45Z"
 }
