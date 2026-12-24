@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "EN DIRECT – Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+"d": "2026-12-24T16:07:31Z",
+"qui": []
+},
+{
 "t": "Dates de la présidentielle: «Le président a cédé à la pression de la droite et de l’extrême droite », dénonce Gabrielle Cathala, députée LFI",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261224-dates-de-la-pr%C3%A9sidentielle-le-pr%C3%A9sident-a-c%C3%A9d%C3%A9-%C3%A0-la-pression-de-la-droite-et-de-l-extr%C3%AAme-droite-d%C3%A9nonce-gabrielle-cathala-d%C3%A9put%C3%A9e-lfi",
@@ -33,13 +40,6 @@
 "qui": []
 },
 {
-"t": "EN DIRECT – Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
-"d": "2026-12-24T13:14:56Z",
-"qui": []
-},
-{
 "t": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
@@ -49,7 +49,7 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : après l’attaque raciste de Lisieux, Mélenchon promet de poursuivre le racisme «sans faiblesse» s’il est élu",
+"t": "Présidentielle 2027 : après l’attaque raciste de Lisieux, Mélenchon promet de poursuivre le racisme «sans faiblesse» s’il est élu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
 "d": "2026-12-24T12:00:00Z",
@@ -1732,11 +1732,11 @@
 "Le Parisien": 56,
 "20 Minutes": 18,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 22,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-24T15:45:36Z"
+"maj": "2026-12-24T16:15:33Z"
 }
