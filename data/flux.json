@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+"d": "2026-12-24T05:30:10Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : C’est quoi la « théorie de la dinde » qui annonce la période de Noël comme décisive pour le vote ?",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
@@ -1741,13 +1750,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : pourra-t-on voter depuis son lieu de vacances ? Le sénateur UDI Hervé Marseille déclare travailler sur un texte de loi",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourra-t-on-voter-depuis-son-lieu-de-vacances-le-senateur-udi-herve-marseille-declare-travailler-sur-un-texte-de-loi-21-12-2026-HPNL2VDO3JHT7P73RAWUKZRTEI.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1764,5 +1766,5 @@
 "LCP": 39,
 "RFI": 8
 },
-"maj": "2026-12-24T05:15:32Z"
+"maj": "2026-12-24T05:30:34Z"
 }
