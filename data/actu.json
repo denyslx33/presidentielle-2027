@@ -1,6 +1,61 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-24",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le Rassemblement national demande que les frais de campagne liés au changement des dates du scrutin « soient pris en charge par l'État ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
+   "parti": true
+  },
+  {
+   "date": "2026-12-24",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Selon Le Monde, Jean-Luc Mélenchon assume, pour passer à la VIe République, de passer outre l'avis du Conseil constitutionnel.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-critique-ceux-dont-il-combat-la-politique-et-qui-desormais-regardent-vers-moi-23-12-2026-34CQOH6PRVFXTJIK6PUKNU3TCM.php"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "roussel"
+   ],
+   "texte": "Roubaud Quashie, porte-parole du PCF, estime à propos des nouvelles dates qu'« il n'y avait pas d'enjeux à les décaler ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvelles-dates-de-l-election-presidentielle-je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-roubaud-quashie-porte-parole-du-pcf_VN-202612230465.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Arthur Delaporte, député PS, estime que « la responsabilité de l'État, c'est de communiquer massivement » sur les nouvelles dates du scrutin.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
+   "parti": "Parti socialiste"
+  },
+  {
+   "date": "2026-12-23",
+   "qui": [],
+   "texte": "Le marathon de Nantes reporte sa 45e édition en raison du changement des dates de l'élection présidentielle.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/sports/running/presidentielle-2027-le-marathon-de-nantes-contraint-de-reporter-sa-45e-edition-en-raison-du-changement-des-dates-du-scrutin-23-12-2026-CINZSEZHHJET3C2JJQ4VLKGEZU.php"
+  },
   {
    "date": "2026-12-23",
    "qui": [],
@@ -487,61 +542,6 @@
    "texte": "Après un projet d'attentat déjoué dont La France insoumise faisait partie des cibles, Jean-Luc Mélenchon dénonce « encore une tentative de meurtre contre les insoumis » et remercie « le FBI et le renseignement français ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-projet-d-attentat-dejoue-lfi-parmi-les-cibles-encore-une-tentative-de-meurtre-contre-les-insoumis-reagit-jean-luc-melenchon_VN-202612200266.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "François Bayrou, président du MoDem, refuse d'« abandonner le terrain » à David Lisnard.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/francois-bayrou-refuse-dabandonner-le-terrain-a-david-lisnard-20261220_5EDYQDXMHVHMTO77DTB7BNO2PM/"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [],
-   "texte": "Hervé Marseille, président de l'UDI, formule une proposition pour permettre à tous les électeurs de voter si les dates de l'élection sont décalées.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "roussel",
-    "lisnard"
-   ],
-   "texte": "Sur BFMTV, Fabien Roussel dit souhaiter être « le David Lisnard de gauche » et s'engage à ne pas mettre fin aux investissements annoncés dans le nucléaire.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-etre-le-david-lisnard-de-gauche-pour-la-presidentielle-je-le-souhaite-repond-fabien-roussel-candidat-pcf_VN-202612200199.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Sur BFMTV, Fabien Roussel demande l'amnistie des jeunes manifestants « qui n'ont pas été pris en train de piller ou d'agresser des forces de l'ordre » et affirme être « différent » de Jean-Luc Mélenchon.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-manifestations-fabien-roussel-candidat-pcf-a-l-election-presidentielle-demande-l-amnistie-des-jeunes-qui-n-ont-pas-ete-pris-en-train-de-piller-ou-d-agresser-des-forces-de-l-ordre_VN-202612200176.html"
-  },
-  {
-   "date": "2026-12-20",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "À propos des dates de l'élection présidentielle, Fabien Roussel dit souhaiter « un consensus ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-je-souhaite-qu-il-y-ait-un-consensus-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200192.html"
   }
  ]
 }
