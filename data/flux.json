@@ -5,9 +5,46 @@
 "t": "DIRECT. Présidentielle 2027 : le RN demande à ce que les frais de campagne liés au changement de dates du scrutin « soient pris en charge par l’État »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T08:45:32Z",
+"d": "2026-12-24T09:00:34Z",
 "qui": [],
 "camp": [
+"lepen"
+]
+},
+{
+"t": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
+"d": "2026-12-24T08:47:10Z",
+"qui": [
+"retailleau"
+],
+"camp": [
+"roussel"
+]
+},
+{
+"t": "Présidentielle 2027: Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que \"le changement de date ne provoquera pas un désintérêt\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-charles-orsucci-porte-parole-de-gabriel-attal-espere-que-le-changement-de-date-ne-provoquera-pas-un-desinteret_VN-202612240211.html",
+"d": "2026-12-24T08:43:44Z",
+"qui": [
+"attal"
+]
+},
+{
+"t": "EN DIRECT – Présidentielle 2027 : le gouvernement pronostique un «taux record de participation» malgré les vacances",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+"d": "2026-12-24T08:43:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-24T08:41:40Z",
+"qui": [
 "lepen"
 ]
 },
@@ -1704,48 +1741,6 @@
 "lisnard",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : face à David Lisnard, Marine Le Pen tire à boulets rouges",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-face-a-david-lisnard-marine-le-pen-tire-a-boulet-rouge-21-12-2026-4NW57POBQ5HJPHS35CTNGVXHQA.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle 2027 : le RN espère un changement de dates et redoute une « désorganisation financière » des partis",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-espere-un-changement-de-dates-et-redoute-une-desorganisation-financiere-des-partis-21-12-2026-KZGHMR7UKJCEJCJ7FJSEVZHVFU.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : « Monsieur Lisnard est un Macron bis », tacle le porte-parole du Rassemblement national",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-monsieur-lisnard-est-un-macron-bis-tacle-le-porte-parole-du-rassemblement-national-21-12-2026-F5HQXZMMLVD5DEX7S4SY6M3R7Y.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard… Le grand écart du vote entre jeunes et seniors à un niveau « jamais observé depuis 30 ans »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-grand-ecart-des-intentions-de-vote-entre-les-jeunes-et-les-seniors-a-un-niveau-jamais-observe-depuis-30-ans-selon-jerome-fourquet-21-12-2026-G5CG6SU34BCRBGJJQ2CNWZISJQ.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"lepen",
-"lisnard",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1762,5 +1757,5 @@
 "LCP": "erreur: TimeoutError",
 "RFI": 9
 },
-"maj": "2026-12-24T08:45:32Z"
+"maj": "2026-12-24T09:00:34Z"
 }
