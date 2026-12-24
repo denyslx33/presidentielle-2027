@@ -32,12 +32,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : Raphaël Glucksmann dénonce des «attaques abjectes» contre son soutien Amine Kessaci",
+"t": "DIRECT. Présidentielle 2027 : après l’attaque raciste de Lisieux, Mélenchon promet de poursuivre le racisme «sans faiblesse» s’il est élu",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
 "d": "2026-12-24T12:00:00Z",
 "qui": [
-"glucksmann"
+"melenchon"
 ]
 },
 {
@@ -81,6 +81,16 @@
 "qui": [
 "glucksmann",
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : le RN favorable à « une prise en charge par l’État » des frais liés au changement de dates",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-rn-favorable-a-une-prise-en-charge-par-letat-des-frais-lies-au-changement-de-dates-24-12-2026-QKZRKWE7AJEENOI3IJCJRRZJQE.php",
+"d": "2026-12-24T12:00:00Z",
+"qui": [],
+"camp": [
+"lepen"
 ]
 },
 {
@@ -1717,15 +1727,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027. À La Réunion, une enquête pour des injures publiques racistes en marge du déplacement de Marine Le Pen",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-la-reunion-une-enquete-pour-des-injures-publiques-racistes-en-marge-du-deplacement-de-marine-le-pen-9777bb22-fd5e-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-21T20:15:37Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1742,5 +1743,5 @@
 "LCP": 40,
 "RFI": 9
 },
-"maj": "2026-12-24T14:45:39Z"
+"maj": "2026-12-24T15:00:32Z"
 }
