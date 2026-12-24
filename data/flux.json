@@ -5,10 +5,17 @@
 "t": "DIRECT. Présidentielle 2027 : les dates du scrutin avancées, Jean-Luc Mélenchon fustige une « situation insupportable »",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-"d": "2026-12-24T07:15:35Z",
+"d": "2026-12-24T07:30:34Z",
 "qui": [
 "melenchon"
 ]
+},
+{
+"t": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+"d": "2026-12-24T07:20:13Z",
+"qui": []
 },
 {
 "t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
@@ -1740,20 +1747,11 @@
 "qui": [
 "polony"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Votre projet n’aime pas la démocratie », l’échange houleux entre François Bayrou et David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-votre-projet-naime-pas-la-democratie-lechange-houleux-entre-francois-bayrou-et-david-lisnard-21-12-2026-YYYOPYJKRFGWVDFFUUM3RGWYXA.php",
-"d": "2026-12-21T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 8,
-"franceinfo": 12,
+"franceinfo": 11,
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 58,
@@ -1762,8 +1760,8 @@
 "BFMTV": 23,
 "France 24": 7,
 "La Croix": 32,
-"LCP": 39,
+"LCP": 40,
 "RFI": 8
 },
-"maj": "2026-12-24T07:15:35Z"
+"maj": "2026-12-24T07:30:34Z"
 }
