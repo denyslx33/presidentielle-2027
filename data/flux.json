@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php",
-"d": "2026-12-25T10:00:38Z",
+"d": "2026-12-25T10:15:34Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,11 +14,18 @@
 "t": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
-"d": "2026-12-25T10:00:38Z",
+"d": "2026-12-25T10:15:34Z",
 "qui": [],
 "camp": [
 "melenchon"
 ]
+},
+{
+"t": "Inscription, procuration, parrainage : ce qu’il faut savoir sur les nouvelles dates de l’élection présidentielle",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/inscription-procuration-parrainage-ce-quil-faut-savoir-sur-les-nouvelles-dates-de-lelection-presidentielle-f2459858-0042-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-25T10:00:32Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Faire du chantage affectif à Noël « est une stratégie risquée »",
@@ -1715,15 +1722,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Narcotrafic, prix des carburants, dates de la présidentielle, David Lisnard... Le \"8h30 franceinfo\" de Mathieu Lefèvre",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/narcotrafic-prix-des-carburants-dates-de-la-presidentielle-david-lisnard-le-8h30-franceinfo-de-mathieu-lefevre_8314638.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T09:00:16Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1733,12 +1731,12 @@
 "Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 18,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 1,
 "BFMTV": 16,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T10:00:38Z"
+"maj": "2026-12-25T10:15:34Z"
 }
