@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Teddy Riner s’interpose entre deux hommes lors dune bagarre dans la rue : « Il y a autre chose à faire que la violence »",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/sport/judo/teddy-riner/teddy-riner-sinterpose-entre-deux-hommes-lors-dune-bagarre-dans-la-rue-il-y-a-autre-chose-a-faire-que-la-violence-22c4d19e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-25T20:45:17Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Élection présidentielle, colère sociale: \"La vie démocratique passe aussi par les mobilisations\", explique Guillaume Roubaud-Quashie, porte-parole du PCF",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html",
@@ -1708,15 +1717,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Bruno Le Maire renonce à se présenter et assure partager « le même diagnostic » que David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-renonce-a-se-presenter-et-assure-partager-le-meme-diagnostic-que-david-lisnard-22-12-2026-UP4GY2RB3NCB3FEZ2U3MYQGYA4.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1726,12 +1726,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 18,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-25T19:45:35Z"
+"maj": "2026-12-25T20:45:34Z"
 }
