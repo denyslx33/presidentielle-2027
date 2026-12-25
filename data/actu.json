@@ -1,6 +1,13 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "items": [
+  {
+   "date": "2026-12-24",
+   "qui": [],
+   "texte": "Le gouvernement pronostique un taux de participation record pour l'élection présidentielle d'avril, malgré les vacances scolaires.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/"
+  },
   {
    "date": "2026-12-24",
    "qui": [
@@ -527,16 +534,6 @@
    "texte": "Selon Le Monde, Amine Kessaci se rapproche de Raphaël Glucksmann.",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html"
-  },
-  {
-   "date": "2026-12-21",
-   "qui": [
-    "lepen",
-    "melenchon"
-   ],
-   "texte": "Après le projet d'attentat déjoué, La France insoumise accuse Laurent Nuñez de « minimiser » les menaces. Selon Marine Le Pen, « des personnalités du RN » étaient également visées.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html"
   }
  ]
 }
