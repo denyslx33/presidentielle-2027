@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php",
+"d": "2026-12-25T09:30:44Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Faire du chantage affectif à Noël « est une stratégie risquée »",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee?at_medium=display&at_campaign=149",
@@ -1715,15 +1724,6 @@
 "attal",
 "lisnard"
 ]
-},
-{
-"t": "Amine Kessaci, ancien porte-parole des Écologistes, se dit \"ravi d'accueillir Raphaël Glucksmann à Marseille\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-ancien-porte-parole-des-ecologistes-se-dit-ravi-d-accueillir-raphael-glucksmann-a-marseille_VN-202612220224.html",
-"d": "2026-12-22T08:36:55Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1731,7 +1731,7 @@
 "franceinfo": 8,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 56,
+"Le Parisien": 57,
 "20 Minutes": 18,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1740,5 +1740,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T09:15:49Z"
+"maj": "2026-12-25T09:30:44Z"
 }
