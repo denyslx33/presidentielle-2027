@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : François Hollande publie une vidéo de vœux pour Noël aux allures de clip de campagne",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-hollande-publie-une-video-de-vux-pour-noel-aux-allures-de-clip-de-campagne-86daae06-0078-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-25T16:50:12Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
@@ -1711,16 +1718,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
-"d": "2026-12-22T11:24:37Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1730,12 +1727,12 @@
 "Le Figaro": 7,
 "Le Parisien": 59,
 "20 Minutes": 17,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 16,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T16:48:30Z"
+"maj": "2026-12-25T17:00:33Z"
 }
