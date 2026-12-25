@@ -47,7 +47,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : qui est Amine Kessaci, l’écologiste qui soutient Raphaël Glucksmann ?",
+"t": "Présidentielle 2027 : qui est Amine Kessaci, figure de la lutte contre le narcotrafic, qui soutient Raphaël Glucksmann ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/presidentielle-2027-qui-est-amine-kessaci-lecologiste-qui-soutient-raphael-glucksmann-25-12-2026-VC6EBZRUEZFEBO4CMXCKOZGMTQ.php",
 "d": "2026-12-25T12:00:00Z",
@@ -62,6 +62,24 @@
 "d": "2026-12-25T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Teddy Riner est filmé en train de s’interposer dans une bagarre à Saint-Ouen et dément toute mise en scène",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-est-filme-en-train-de-sinterposer-dans-une-bagarre-a-saint-ouen-et-dement-toute-mise-en-scene-25-12-2026-FFWOLPFKEBHLDMFCQSPW2KJ5BI.php",
+"d": "2026-12-25T12:00:00Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
+"d": "2026-12-25T12:00:00Z",
+"qui": [
+"retailleau"
 ]
 },
 {
@@ -1703,30 +1721,14 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "\"J'espère que tu vas y arriver\": Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle de 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html",
-"d": "2026-12-22T10:22:18Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Faut-il climatiser massivement la France? Ce qu’en pensent les candidats à la présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
-"d": "2026-12-22T09:56:47Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": 7,
+"franceinfo": 6,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 58,
+"Le Parisien": 59,
 "20 Minutes": 17,
 "Ouest-France": 0,
 "BFMTV": 16,
@@ -1735,5 +1737,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T15:00:34Z"
+"maj": "2026-12-25T16:30:35Z"
 }
