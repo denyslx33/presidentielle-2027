@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Il reste encore un frère », Amine Kessaci visé par de nouvelles menaces de mort après son soutien à Raphaël Glucksmann",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php",
-"d": "2026-12-25T11:45:42Z",
+"d": "2026-12-25T12:00:00Z",
 "qui": [
 "glucksmann"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
-"d": "2026-12-25T11:45:42Z",
+"d": "2026-12-25T12:00:00Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -489,16 +489,6 @@
 "u": "https://www.la-croix.com/politique/dates-de-la-presidentielle-2027-comment-les-candidats-reagissent-au-changement-du-calendrier-20261223",
 "d": "2026-12-23T16:58:51Z",
 "qui": []
-},
-{
-"t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\",  déclare Agnès Pannier-Runacher",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T16:47:46Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 },
 {
 "t": "Les dates importantes de l’élection présidentielle 2027",
@@ -1512,16 +1502,6 @@
 ]
 },
 {
-"t": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
-"d": "2026-12-22T13:40:33Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
 "t": "Raphaël Glucksmann en visite à Marseille avec Amine Kessaci après l'annonce de son départ des Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-raphael-glucksmann-en-visite-a-marseille-avec-amine-kessaci-apres-l-annonce-de-son-depart-des-ecologistes_VN-202612220403.html",
@@ -1720,21 +1700,40 @@
 "qui": [
 "lisnard"
 ]
+},
+{
+"t": "Présidentielle 2027 : Kessaci dénonce l’accord avec LFI… Le résumé de ce lundi 21 décembre",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-118-candidats-programmes-propositions-election-aujourdhui-20261221",
+"d": "2026-12-21T20:19:11Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne de Teddy Riner",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/je-veux-tenir-mon-cap-a-paris-le-discret-deplacement-de-campagne-teddy-riner-21-12-2026-5IRVE54T2VHJNKI4KQK3MTTRYE.php",
+"d": "2026-12-21T12:00:00Z",
+"qui": [
+"riner"
+]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 8,
+"franceinfo": "erreur: HTTPError",
 "Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 18,
-"Ouest-France": 0,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 16,
-"France 24": 8,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
-"RFI": 10
+"RFI": "erreur: HTTPError"
 },
-"maj": "2026-12-25T11:45:42Z"
+"maj": "2026-12-25T12:00:46Z"
 }
