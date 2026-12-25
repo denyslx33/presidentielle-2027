@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen?at_medium=display&at_campaign=149",
+"d": "2026-12-25T18:19:17Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+"d": "2026-12-25T18:11:54Z",
+"qui": []
+},
+{
 "t": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats?",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261225-pr%C3%A9sidentielle-en-france-les-vid%C3%A9os-de-no%C3%ABl-un-passage-oblig%C3%A9-pour-les-candidats",
@@ -1700,24 +1716,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : « On a envie d’un côté Chirac, plus tactile », Édouard Philippe sur la corde raide",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-on-a-envie-dun-cote-chirac-plus-tactile-edouard-philippe-sur-la-corde-raide-22-12-2026-6R42DYSMPJGQRE3BUNSYYOCIG4.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": [
-"philippe"
-]
-},
-{
-"t": "Présidentielle 2027 : « Tu es d’extrême France », Patrick Sébastien confirme son soutien à David Lisnard",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-tu-es-dextreme-france-patrick-sebastien-confirme-son-soutien-a-david-lisnard-22-12-2026-VUAVD3P7D5FEBOREB5T5SLKU6U.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1734,5 +1732,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-25T18:00:32Z"
+"maj": "2026-12-25T18:30:32Z"
 }
