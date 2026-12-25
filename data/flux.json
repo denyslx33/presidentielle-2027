@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Élection présidentielle, colère sociale: \"La vie démocratique passe aussi par les mobilisations\", explique Guillaume Roubaud-Quashie, porte-parole du PCF",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html",
+"d": "2026-12-25T18:40:14Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
 "t": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen?at_medium=display&at_campaign=149",
@@ -1707,15 +1717,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci annonce quitter totalement Les Écologistes et rallier la candidature de Raphaël Glucksmann",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-jamais-je-ne-pourrai-militer-pour-lfi-amine-kessaci-annonce-quitter-totalement-les-ecologistes-22-12-2026-LGROJ6PS7JFDLPBWRV2EQP7DJE.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1732,5 +1733,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-25T18:30:32Z"
+"maj": "2026-12-25T18:45:33Z"
 }
