@@ -14,12 +14,12 @@ ETAT = 'data/sondages-veille.json'
 MV = 'https://raw.githubusercontent.com/MieuxVoter/presidentielle2027/refs/heads/main/presidentielle2027.csv'
 TEST = os.environ.get('VEILLE_TEST') == '1'
 INSTITUTS = {  # motif dans un titre -> nom tel qu'il apparaît dans les données
-    r'\bifop\b': 'IFOP', r'harris': 'Harris Interactive', r'toluna': 'Harris Interactive', r'\bipsos\b': 'Ipsos BVA',
+    r'\bifop\b': 'IFOP', r'harris interactive|harris pour|institut harris': 'Harris Interactive', r'toluna': 'Harris Interactive', r'\bipsos\b': 'Ipsos BVA',
     r'\belabe\b': 'Elabe', r'\bodoxa\b': 'Odoxa', r'opinion ?way': 'OpinionWay', r'cluster ?17': 'Cluster17',
     r'\bverian\b': 'Verian', r'\bcsa\b': 'CSA', r'\bbva\b': 'Ipsos BVA', r'\byougov\b': 'YouGov', r'\bviavoice\b': 'Viavoice',
 }
 SONDAGE = re.compile(r"sondage|barometre|intentions? de vote|enquete electorale")
-NON = re.compile(r"popularite|cote de confiance|cote d.adhesion|barometre politique|palmares|personnalites? politiques? preferees?|personnalites? preferee|sondage (sur|concernant) (la|le|les) (?!presidentielle)")
+NON = re.compile(r"etats-unis|americain|kamala|senat americain|popularite|cote de confiance|cote d.adhesion|barometre politique|palmares|personnalites? politiques? preferees?|personnalites? preferee|sondage (sur|concernant) (la|le|les) (?!presidentielle)")
 
 
 def norm(x):
