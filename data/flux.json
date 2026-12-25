@@ -56,6 +56,15 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
+"d": "2026-12-25T12:00:00Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle. Aménagements, accessibilité, sécurité, santé, emploi : les cinq chantiers prioritaires « pour une France cyclable »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-amenagements-accessibilite-securite-sante-emploi-les-cinq-chantiers-prioritaires-pour-une-france-cyclable-5ac4a62a-001c-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1710,15 +1719,6 @@
 "u": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
 "d": "2026-12-22T09:56:47Z",
 "qui": []
-},
-{
-"t": "Présidentielle: Amine Kessaci \"quitte Les Écologistes\" après l'accord avec LFI et évoque \"des désaccords profonds\" avec le parti de Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-amine-kessaci-quitte-les-ecologistes-apres-l-accord-avec-lfi-et-evoque-des-desaccords-profonds-avec-le-parti-de-jean-luc-melenchon_AV-202612220277.html",
-"d": "2026-12-22T09:52:43Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1726,7 +1726,7 @@
 "franceinfo": 7,
 "Libération": 22,
 "Le Figaro": 7,
-"Le Parisien": 57,
+"Le Parisien": 58,
 "20 Minutes": 17,
 "Ouest-France": 1,
 "BFMTV": 16,
@@ -1735,5 +1735,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T14:30:32Z"
+"maj": "2026-12-25T14:45:42Z"
 }
