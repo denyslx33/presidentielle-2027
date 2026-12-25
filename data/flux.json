@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Faire du chantage affectif à Noël « est une stratégie risquée »",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4271800-20261225-presidentielle-2027-faire-chantage-affectif-noel-strategie-risquee?at_medium=display&at_campaign=149",
+"d": "2026-12-25T07:02:37Z",
+"qui": []
+},
+{
 "t": "Changement des dates de la présidentielle: LFI évalue le surcoût pour sa campagne entre 1,4 million et 2 millions d'euross",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/changement-des-dates-de-la-presidentielle-lfi-evalue-le-surcout-pour-sa-campagne-entre-1-4-million-et-2-millions-d-euross_AV-202612240528.html",
@@ -259,7 +266,7 @@
 "qui": []
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Premier meeting en Guadeloupe pour Teddy Riner...",
+"t": "Présidentielle 2027 : L’Intérieur pronostique un taux de participation record en avril, premier meeting en Guadeloupe pour Teddy Riner",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
 "d": "2026-12-24T06:07:35Z",
@@ -1717,16 +1724,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Pour Glucksmann, la présence de Mélenchon au second tour « serait un marchepied pour l’extrême droite »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149",
-"d": "2026-12-22T06:03:27Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1743,5 +1740,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T06:30:33Z"
+"maj": "2026-12-25T07:15:42Z"
 }
