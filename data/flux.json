@@ -2,6 +2,23 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : l'élection avancée d'une semaine, projet d'attentat contre LFI, le récap hebdo",
+"s": "France 24",
+"u": "https://www.france24.com/fr/france/20261225-pr%C3%A9sidentielle-2027-l-%C3%A9lection-avanc%C3%A9e-d-une-semaine-projet-d-attentat-contre-lfi-le-r%C3%A9cap-hebdo",
+"d": "2026-12-25T14:24:54Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/",
+"d": "2026-12-25T14:14:52Z",
+"qui": []
+},
+{
 "t": "Proposition polémique de David Lisnard sur la Bretagne : « Ce découpage va tout à fait dans le sens des attentes des Bretons »",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/politique/david-lisnard/proposition-polemique-de-david-lisnard-sur-la-bretagne-ce-decoupage-va-tout-a-fait-dans-le-sens-des-attentes-des-bretons-a86a1204-febc-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -27,6 +44,15 @@
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Présidentielle 2027 : qui est Amine Kessaci, l’écologiste qui soutient Raphaël Glucksmann ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/presidentielle-2027-qui-est-amine-kessaci-lecologiste-qui-soutient-raphael-glucksmann-25-12-2026-VC6EBZRUEZFEBO4CMXCKOZGMTQ.php",
+"d": "2026-12-25T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1693,33 +1719,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/",
-"d": "2026-12-22T09:51:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Présidentielle: Bruno Le Maire renonce à sa candidature et dit partager les \"diagnostics\" de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-bruno-le-maire-renonce-a-sa-candidature-et-dit-partager-les-diagnostics-de-david-lisnard_AP-202612220275.html",
-"d": "2026-12-22T09:50:31Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
-"d": "2026-12-22T09:42:51Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1731,10 +1730,10 @@
 "20 Minutes": 17,
 "Ouest-France": 1,
 "BFMTV": 16,
-"France 24": 8,
+"France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-25T14:00:43Z"
+"maj": "2026-12-25T14:30:32Z"
 }
