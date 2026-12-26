@@ -1232,6 +1232,60 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "9h02",
+   "type": "emission",
+   "titre": "La séance est ouverte ! : Loi intégrale contre les violences sexuelles et sexistes : vote solennel",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "10h24",
+   "type": "emission",
+   "titre": "Le prix de la photographie politique de LCP et de l'Assemblée nationale : Agnès Dherbeys, lauréate (avec Raphaël Glucksmann)",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "glucksmann"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "10h27",
+   "type": "emission",
+   "titre": "Conversation française : Conversation française : Marine Le Pen et Marc Lévy",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "lepen"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "16h",
+   "type": "emission",
+   "titre": "Conversation française : Edouard Philippe et Olivier Norek",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "philippe"
+   ],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
