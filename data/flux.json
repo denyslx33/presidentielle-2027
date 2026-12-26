@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : Équinoxe, le pari d’une démocratie renouvelée",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-equinoxe-le-pari-d-une-democratie-renouvelee-20261225",
+"d": "2026-12-26T12:23:23Z",
+"qui": []
+},
+{
 "t": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226",
@@ -1706,16 +1713,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
-"d": "2026-12-22T13:40:33Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1727,10 +1724,10 @@
 "20 Minutes": 17,
 "Ouest-France": 0,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T12:00:34Z"
+"maj": "2026-12-26T12:30:34Z"
 }
