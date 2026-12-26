@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe, sa terre natale",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-sa-terre-natale_VN-202612260218.html",
+"d": "2026-12-26T18:46:57Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Teddy Riner est arrivé en Guadeloupe, où il doit tenir le premier meeting de sa campagne présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-le-premier-meeting-de-sa-campagne-presidentielle_AV-202612260216.html",
+"d": "2026-12-26T18:42:12Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Une plainte contre CNews pour des propos visant la militante associative qui a reçu Bruno Retailleau à dîner pour une émission de LCI",
 "s": "Ouest-France",
 "u": "https://programmetv.ouest-france.fr/chaines/programme-tv-cnews-226/une-plainte-contre-cnews-pour-des-propos-visant-la-militante-associative-qui-a-recu-bruno-retailleau-a-diner-pour-une-emission-de-lci-c5e6d5d4-0136-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1695,24 +1713,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-"d": "2026-12-22T14:31:12Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle: depuis Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-depuis-marseille-amine-kessaci-annonce-son-ralliement-a-raphael-glucksmann_VN-202612220440.html",
-"d": "2026-12-22T14:17:15Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1729,5 +1729,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T18:15:33Z"
+"maj": "2026-12-26T19:00:35Z"
 }
