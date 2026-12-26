@@ -2,6 +2,24 @@
  "maj": "2026-12-26",
  "items": [
   {
+   "date": "2026-12-26",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Des militants socialistes critiquent Raphaël Glucksmann après qu'il a mis « un signe égal entre LFI et l'extrême droite ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php"
+  },
+  {
+   "date": "2026-12-26",
+   "qui": [
+    "retailleau"
+   ],
+   "texte": "La militante insultée sur CNews après une émission où elle dînait avec Bruno Retailleau porte plainte pour cyberharcèlement.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/"
+  },
+  {
    "date": "2026-12-25",
    "qui": [
     "lisnard"
@@ -505,25 +523,6 @@
    "texte": "Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "attal",
-    "lisnard"
-   ],
-   "texte": "Xavier Iacovelli, soutien de Gabriel Attal, estime que les propositions de David Lisnard « risquent de mettre à mal l'accessibilité à la Sécurité sociale ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-propositions-de-david-lisnard-risquent-de-mettre-a-mal-l-accessibilite-a-la-securite-sociale-estime-xavier-iacovelli-soutien-de-gabriel-attal_VN-202612220240.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Après le projet d'attentat déjoué visant La France insoumise, Jean-Luc Mélenchon interpelle le ministre de l'Intérieur, Laurent Nuñez.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
   }
  ]
 }
