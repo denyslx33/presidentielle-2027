@@ -636,6 +636,16 @@
 "qui": []
 },
 {
+"t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\",  déclare Agnès Pannier-Runacher",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T16:47:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Les dates importantes de l’élection présidentielle 2027",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM/",
@@ -1647,6 +1657,16 @@
 ]
 },
 {
+"t": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
+"d": "2026-12-22T13:40:33Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Raphaël Glucksmann en visite à Marseille avec Amine Kessaci après l'annonce de son départ des Écologistes",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-raphael-glucksmann-en-visite-a-marseille-avec-amine-kessaci-apres-l-annonce-de-son-depart-des-ecologistes_VN-202612220403.html",
@@ -1695,37 +1715,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Jean-Luc Mélenchon a « déclaré la guerre aux médias », accuse le directeur de Reporters sans frontières dans une tribune",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/societe/jean-luc-melenchon-a-declare-la-guerre-aux-medias-accuse-le-directeur-de-reporters-sans-frontieres-dans-une-tribune-22-12-2026-MHZMP63R55HEPNEUJ5D4YQRUUQ.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : avec le départ d’Amine Kessaci, la fuite des Écologistes se poursuit",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/presidentielle-2027-avec-le-depart-damine-kessaci-la-fuite-des-ecologistes-se-poursuit-22-12-2026-FVDQETXBCFFZ3AFXPXLFMAJ6FQ.php",
-"d": "2026-12-22T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 4,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 6,
 "Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 17,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 1,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 31,
 "LCP": 40,
-"RFI": "erreur: HTTPError"
+"RFI": 12
 },
-"maj": "2026-12-26T01:51:11Z"
+"maj": "2026-12-26T02:00:32Z"
 }
