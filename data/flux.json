@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226",
+"d": "2026-12-26T10:36:43Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "L'ÉDITO POLITIQUE - \"Il est clair que la bataille politique ne fait que commencer\": pourquoi la campagne pour la présidentielle 2027 va s'accélérer en janvier",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-il-est-clair-que-la-bataille-politique-ne-fait-que-commencer-pourquoi-la-campagne-pour-la-presidentielle-2027-va-s-accelerer-en-janvier_VN-202612260068.html",
@@ -1704,15 +1716,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Raphaël Glucksmann en visite à Marseille avec Amine Kessaci après l'annonce de son départ des Écologistes",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-raphael-glucksmann-en-visite-a-marseille-avec-amine-kessaci-apres-l-annonce-de-son-depart-des-ecologistes_VN-202612220403.html",
-"d": "2026-12-22T13:23:23Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1720,7 +1723,7 @@
 "franceinfo": 6,
 "Libération": 19,
 "Le Figaro": 7,
-"Le Parisien": 58,
+"Le Parisien": 57,
 "20 Minutes": 17,
 "Ouest-France": 0,
 "BFMTV": 18,
@@ -1729,5 +1732,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T10:15:51Z"
+"maj": "2026-12-26T11:00:33Z"
 }
