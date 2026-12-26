@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-26T06:00:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-ce-samedi_VN-202612260023.html",
@@ -1706,13 +1715,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Le tour de passe-passe de Marine Le Pen sur l’usage du référendum n’admet aucun échec : ni le non du peuple ni celui du juge »",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/idees/article/2026/12/22/presidentielle-2027-le-tour-de-passe-passe-de-marine-le-pen-sur-l-usage-du-referendum-n-admet-aucun-echec-ni-le-non-du-peuple-ni-celui-du-juge_6824507_3232.html",
-"d": "2026-12-22T13:00:07Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1729,5 +1731,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T05:45:32Z"
+"maj": "2026-12-26T06:15:34Z"
 }
