@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
+"d": "2026-12-26T19:05:52Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Teddy Riner, candidat à l'élection présidentielle est arrivé en Guadeloupe: \"Je ne m'attendais pas à un tel accueil\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-je-ne-m-attendais-pas-a-un-tel-accueil_VN-202612260221.html",
+"d": "2026-12-26T19:03:02Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe_VN-202612260220.html",
@@ -1694,25 +1712,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl",
-"d": "2026-12-22T14:37:47Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027: «Lisnard est la bouée de sauvetage du macronisme», dénonce Edwige Diaz, présidente du groupe RN au Sénat",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261222-pr%C3%A9sidentielle-2027-lisnard-est-la-bou%C3%A9e-de-sauvetage-du-macronisme-d%C3%A9nonce-edwige-diaz-pr%C3%A9sidente-du-groupe-rn-au-s%C3%A9nat",
-"d": "2026-12-22T14:31:13Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1723,11 +1722,11 @@
 "Le Parisien": 57,
 "20 Minutes": 17,
 "Ouest-France": 1,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T19:03:13Z"
+"maj": "2026-12-26T19:15:32Z"
 }
