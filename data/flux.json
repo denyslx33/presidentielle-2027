@@ -769,6 +769,16 @@
 "qui": []
 },
 {
+"t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\",  déclare Agnès Pannier-Runacher",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-23T16:47:46Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Les dates importantes de l’élection présidentielle 2027",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/les-dates-importantes-de-lelection-presidentielle-2027-20260720_OPOG36RJAREFRNMYZIKJJ2E6JM/",
@@ -1702,30 +1712,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-"d": "2026-12-22T14:31:12Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 2,
-"franceinfo": "erreur: HTTPError",
+"franceinfo": 6,
 "Libération": 19,
 "Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 17,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 1,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 31,
 "LCP": 40,
-"RFI": "erreur: HTTPError"
+"RFI": 12
 },
-"maj": "2026-12-26T19:30:42Z"
+"maj": "2026-12-26T19:45:35Z"
 }
