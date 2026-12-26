@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "items": [
+  {
+   "date": "2026-12-25",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Ouest-France revient sur le débat suscité en Bretagne par la proposition de David Lisnard de remplacer les régions et les départements par des provinces.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/politique/david-lisnard/proposition-polemique-de-david-lisnard-sur-la-bretagne-ce-decoupage-va-tout-a-fait-dans-le-sens-des-attentes-des-bretons-a86a1204-febc-11f1-941a-fad2d65d6924"
+  },
+  {
+   "date": "2026-12-25",
+   "qui": [],
+   "texte": "Selon Le Monde, Bercy missionne quatre économistes, dont Jean-Luc Tavernier et Natacha Valla, pour faire des propositions concrètes afin de réduire le déficit.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
+  },
   {
    "date": "2026-12-25",
    "qui": [
@@ -508,26 +524,6 @@
    "texte": "Après le projet d'attentat déjoué visant La France insoumise, Jean-Luc Mélenchon interpelle le ministre de l'Intérieur, Laurent Nuñez.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
-   "auto": true,
-   "titre": true
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Selon Le Parisien, Raphaël Glucksmann prépare sa rentrée, présentée comme « le début d'une deuxième campagne ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-le-debut-dune-deuxieme-campagne-comment-raphael-glucksmann-prepare-sa-rentree-22-12-2026-AMD2COKASBFM5BEC3OTAQ53T6Y.php"
   }
  ]
 }

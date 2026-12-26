@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-26",
  "note": "Chaque position vient d'une mesure publiée, affichée sous la question avec un lien vers le programme du candidat. Quand un candidat ne s'est pas clairement prononcé, sa position est inconnue et la question ne compte pas pour lui.",
  "questions": [
   {
@@ -1523,13 +1523,18 @@
    "theme": "Institutions",
    "q": "Il faut supprimer un échelon de collectivités locales.",
    "pos": {
-    "attal": 1
+    "attal": 1,
+    "lisnard": 1
    },
    "src": {
-    "attal": "Supprimer un échelon de collectivité"
+    "attal": "Supprimer un échelon de collectivité",
+    "lisnard": "Remplacer les régions et les départements par des provinces"
    },
    "id": "q92",
-   "exp": "Entre la commune et l'État, il existe plusieurs niveaux : intercommunalités, départements et régions. On parle souvent de millefeuille administratif."
+   "exp": "Entre la commune et l'État, il existe plusieurs niveaux : intercommunalités, départements et régions. On parle souvent de millefeuille administratif.",
+   "srcu": {
+    "lisnard": "https://www.ouest-france.fr/politique/david-lisnard/proposition-polemique-de-david-lisnard-sur-la-bretagne-ce-decoupage-va-tout-a-fait-dans-le-sens-des-attentes-des-bretons-a86a1204-febc-11f1-941a-fad2d65d6924"
+   }
   },
   {
    "theme": "Institutions",
