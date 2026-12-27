@@ -5,10 +5,19 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T06:45:33Z",
+"d": "2026-12-27T07:00:33Z",
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
+"d": "2026-12-27T07:00:33Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1700,18 +1709,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Opposé à l'accord des Écologistes avec LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
-"s": "France 24",
-"u": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann",
-"d": "2026-12-22T15:17:44Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1719,7 +1716,7 @@
 "franceinfo": 6,
 "Libération": 19,
 "Le Figaro": 7,
-"Le Parisien": 56,
+"Le Parisien": 57,
 "20 Minutes": 17,
 "Ouest-France": 0,
 "BFMTV": 17,
@@ -1728,5 +1725,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T06:45:33Z"
+"maj": "2026-12-27T07:00:33Z"
 }
