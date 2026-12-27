@@ -2832,7 +2832,7 @@ async function load() {
   if (fx.t) { try { FLUX = JSON.parse(fx.t); } catch (e) {} }
   const st = $('status');
   if (!POLLS) { st.textContent = 'Impossible de charger les sondages. Vérifiez la connexion.'; st.className = 'muted err'; }
-  else st.textContent = (mv.live ? 'Mis à jour à ' + new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) : 'Hors ligne : derniers chiffres enregistrés') + ' · premier tour le 18 avril 2027';
+  else st.textContent = (mv.live ? 'Mis à jour à ' + new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) : 'Hors ligne : derniers chiffres enregistrés') + ' · premier tour le 11 avril 2027';
   renderSondages(); renderCandidats(); renderProgrammes(); renderActu(); renderAgenda(); renderCredits(); renderFiche(); renderDuels(); countdown(); renderTP(); renderAccueil(); renderKeyDates();
   if (PMODE === 'cmp') renderCmp(); if (!$('quiz').firstChild || $('quiz').textContent === 'Chargement…') renderQuiz();
 }
