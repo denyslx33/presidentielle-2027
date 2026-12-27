@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T09:00:43Z",
+"d": "2026-12-27T09:15:34Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -15,9 +15,18 @@
 "t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
-"d": "2026-12-27T09:00:43Z",
+"d": "2026-12-27T09:15:34Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+"d": "2026-12-27T09:05:31Z",
+"qui": [
+"villepin"
 ]
 },
 {
@@ -1697,15 +1706,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann?at_medium=display&at_campaign=149",
-"d": "2026-12-22T16:01:39Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1722,5 +1722,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T09:00:43Z"
+"maj": "2026-12-27T09:15:34Z"
 }
