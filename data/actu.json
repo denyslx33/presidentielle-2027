@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-26",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner tient son premier meeting de campagne en Guadeloupe et déclare vouloir « une France qui n'oublie aucun de ses territoires ».",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/"
+  },
+  {
+   "date": "2026-12-26",
+   "qui": [
+    "riner"
+   ],
+   "texte": "En Guadeloupe, Teddy Riner fait de l'accès à l'eau sa priorité pour le territoire.",
+   "source": "Outre-mer La 1ère",
+   "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html"
+  },
   {
    "date": "2026-12-26",
    "qui": [
@@ -18,6 +36,13 @@
    "texte": "La militante insultée sur CNews après une émission où elle dînait avec Bruno Retailleau porte plainte pour cyberharcèlement.",
    "source": "Libération",
    "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/"
+  },
+  {
+   "date": "2026-12-25",
+   "qui": [],
+   "texte": "Bercy confie à quatre économistes, dont Jean-Luc Tavernier et Natacha Valla, une mission chargée de faire des propositions concrètes pour réduire le déficit avant la présidentielle.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
   },
   {
    "date": "2026-12-25",
@@ -500,15 +525,6 @@
    "texte": "Selon le porte-parole du gouvernement, le choix des dates du scrutin sera connu « dans les prochains jours ».",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/politique/direct-presidentielle-2027-raphael-glucksmann-attendu-a-marseille-les-dates-du-scrutin-seront-connues-dans-les-prochains-jours-22-12-2026-QHFRGUEBMVHI3CNZYPGTBVCPBI.php"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "Patrick Sébastien apporte son soutien à David Lisnard pour la présidentielle.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/j-espere-que-tu-vas-y-arriver-patrick-sebastien-apporte-son-soutien-a-david-lisnard-pour-la-presidentielle-de-2027_AV-202612220299.html"
   }
  ]
 }
