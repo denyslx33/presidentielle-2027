@@ -1716,12 +1716,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 15,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 20,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T15:45:34Z"
+"maj": "2026-12-27T16:00:36Z"
 }
