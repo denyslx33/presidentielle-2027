@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-27T16:59:02Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
@@ -1698,15 +1707,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "David Lisnard veut réformer l'assurance-maladie: \"On voit que le système, aujourd'hui, ne fonctionne plus\", explique Florian Dussoulier, soutien de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-on-voit-que-le-systeme-aujourd-hui-ne-fonctionne-plus-explique-florian-dussoulier-soutien-de-david-lisnard_VN-202612220582.html",
-"d": "2026-12-22T18:00:47Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1723,5 +1723,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T16:45:32Z"
+"maj": "2026-12-27T17:00:35Z"
 }
