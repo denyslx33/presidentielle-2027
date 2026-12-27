@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Teddy Riner: \"Tout le monde a le droit de se présenter, mais ce qui lui manque c'est le travail\", déclare Romain Eskenazi, député Socialistes et apparentés",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-tout-le-monde-a-le-droit-de-se-presenter-mais-ce-qui-lui-manque-c-est-le-travail-declare-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612270294.html",
+"d": "2026-12-27T22:27:37Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Teddy Riner: \"Il a le droit de se présenter, c'est la démocratie, sauf qu’il ne m'a jamais convaincu\", raconte Richard Ramos, député Modem",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-il-a-le-droit-de-se-presenter-c-est-la-democratie-sauf-qu-il-ne-m-a-jamais-convaincu-raconte-richard-ramos-depute-modem_VN-202612270292.html",
+"d": "2026-12-27T22:26:04Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Raphaël Glucksmann",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
@@ -1692,26 +1710,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Programme politique de David Lisnard: \"Aujourd'hui, il n'est pas chiffré\", lance Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html",
-"d": "2026-12-22T19:59:04Z",
-"qui": [
-"lepen",
-"lisnard"
-]
-},
-{
-"t": "Présidentielle: “Il y a un flou manifeste”, réagit Charles Alloncle, porte-parole de la campagne de Marine Le Pen, à propos de la candidature de David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-presidentielle-il-y-a-un-flou-manifeste-reagit-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen-a-propos-de-la-candidature-de-david-lisnard_VN-202612220632.html",
-"d": "2026-12-22T19:58:22Z",
-"qui": [
-"lepen",
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1722,11 +1720,11 @@
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 0,
-"BFMTV": 20,
+"BFMTV": 22,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-27T21:45:33Z"
+"maj": "2026-12-27T22:30:33Z"
 }
