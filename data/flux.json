@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "« L’eau est un bien public, l’État doit prendre ses responsabilités » : Teddy Riner a tenu son premier meeting de campagne en Guadeloupe",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-27T15:07:55Z",
+"qui": [
+"riner"
+]
+},
+{
 "t": "Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
@@ -1698,16 +1707,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard veut réformer l'assurance-maladie: \"Il y a des économies à faire dans la Sécurité sociale mais pas en changeant le mode de gestion\", affirme Jérôme Guedj, député PS de l’Essonne et porte-parole de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-il-y-a-des-economies-a-faire-dans-la-securite-sociale-mais-pas-en-changeant-le-mode-de-gestion-affirme-jerome-guedj-depute-ps-de-l-essonne-et-porte-parole-de-raphael-glucksmann_VN-202612220576.html",
-"d": "2026-12-22T17:56:55Z",
-"qui": [
-"glucksmann",
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1717,12 +1716,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 15,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 20,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T15:00:35Z"
+"maj": "2026-12-27T15:15:32Z"
 }
