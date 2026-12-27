@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+"d": "2026-12-27T13:06:52Z",
+"qui": [
+"villepin"
+]
+},
+{
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
@@ -1701,13 +1710,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Un million d’euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
-"d": "2026-12-22T16:31:55Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1715,7 +1717,7 @@
 "franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 58,
+"Le Parisien": 57,
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 19,
@@ -1724,5 +1726,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T12:00:37Z"
+"maj": "2026-12-27T13:15:33Z"
 }
