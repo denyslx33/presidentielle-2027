@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Salle</title>
+<meta name="apple-mobile-web-app-title" content="Salle">
+<link rel="apple-touch-icon" sizes="180x180" href="icone-180.png">
+<link rel="icon" type="image/png" href="icone-180.png">
+<script>
+// Ouverte depuis l'icône de l'écran d'accueil : on va directement à l'appli.
+// Première visite dans le navigateur : on affiche la page, et l'adresse à ajouter devient « ?go ».
+const APP='https://claude.ai/artifact/HktUXx3spiXNNXCG8FDFsk';
+if(navigator.standalone||new URLSearchParams(location.search).has('go'))location.replace(APP);
+else history.replaceState(null,'','?go');
+</script>
+<style>
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px;box-sizing:border-box;text-align:center;background:#1b1b1f;color:#fff;font:18px/1.5 -apple-system,system-ui,sans-serif}
+img{width:140px;height:140px;border-radius:32px}h1{margin:0;font-size:36px;line-height:1.1}p{margin:0;max-width:20em}
+a{background:#ffcf1a;color:#17171a;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:99px}
+</style>
+</head>
+<body>
+<img src="icone-512.png" alt="">
+<h1>Salle</h1>
+<p>Touche Partager, puis « Sur l'écran d'accueil ».</p>
+<a href="https://claude.ai/artifact/HktUXx3spiXNNXCG8FDFsk">Ouvrir l'appli</a>
+</body>
+</html>
