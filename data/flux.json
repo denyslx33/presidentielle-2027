@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T08:45:34Z",
+"d": "2026-12-27T09:00:43Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -15,7 +15,16 @@
 "t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
-"d": "2026-12-27T08:45:34Z",
+"d": "2026-12-27T09:00:43Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : « Dois-je m’excuser d’être noir, sportif et d’avoir réussi ? », interroge Riner en Guadeloupe",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe?at_medium=display&at_campaign=149",
+"d": "2026-12-27T08:48:45Z",
 "qui": [
 "riner"
 ]
@@ -1697,16 +1706,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027. Après l’alliance des Écologistes avec Jean-Luc Mélenchon, Amine Kessaci quitte le parti et soutient Raphaël Glucksmann",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-apres-lalliance-des-ecologistes-avec-jean-luc-melenchon-amine-kessaci-quitte-le-parti-et-soutient-raphael-glucksmann-ba56d548-fe11-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-22T15:51:51Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1717,11 +1716,11 @@
 "Le Parisien": 57,
 "20 Minutes": 17,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T08:45:34Z"
+"maj": "2026-12-27T09:00:43Z"
 }
