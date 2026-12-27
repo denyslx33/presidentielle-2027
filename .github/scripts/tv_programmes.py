@@ -98,7 +98,12 @@ def main():
         actuel = bool(qui) or bool(re.search(r'\b2027\b', t))
         # le titre parle de la présidentielle, ou le résumé en parle ET la rattache à 2027 ou à un candidat actuel
         # (écarte les documentaires d'archive : « Balladur - Chirac »)
-        if not ((SUJET.search(tt) and not re.search(r'(?<!\d)(19\d\d|20[01]\d)(?!\d)', tt)) or (SUJET.search(t) and actuel) or (actuel and POLITIQUE.search(t))):
+        # un candidat cité seulement dans le résumé ne suffit pas : il doit être dans le titre de l'émission
+        qui_titre = any(norm(noms[c]) in tt for c in qui)
+        if not ((SUJET.search(tt) and not re.search(r'(?<!\d)(19\d\d|20[01]\d)(?!\d)', tt)) or (SUJET.search(t) and actuel) or (qui_titre and POLITIQUE.search(t))):
+            continue
+        # séances de l'Assemblée et magazines parlementaires : ce n'est pas la campagne présidentielle
+        if re.search(r"seance est ouverte|questions au gouvernement|seance publique|hemicycle|prix de la photographie", tt):
             continue
         if re.search(r"\brediffusion\b|\(r\)", t):
             continue
@@ -107,6 +112,8 @@ def main():
         if any(a < now.year for a in ans):
             continue
         libelle = titre + (' : ' + sous if sous and norm(sous) not in norm(titre) else '')
+        if sous and norm(sous).startswith(norm(titre)):
+            libelle = sous
         if qui and not any(norm(noms[c]) in norm(libelle) for c in qui):
             libelle += ' (avec ' + ', '.join(noms[c] for c in qui) + ')'
         trouves.append({'date': debut.date().isoformat(), 'heure': f"{debut.hour}h{debut.minute:02d}".replace('h00', 'h'),
