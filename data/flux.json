@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "« La politique, c’est un sujet compliqué… » : Paul Seixas préfère ne pas prendre position pour la présidentielle 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/sport/cyclisme/paul-seixas/la-politique-cest-un-sujet-complique-paul-seixas-prefere-ne-pas-prendre-position-pour-la-presidentielle-2027-4ca78d6c-0221-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-27T18:39:27Z",
+"qui": []
+},
+{
 "t": "« La menace qui pèse sur l’Europe »… Glucksmann et les Écologistes mettent en garde contre la Russie",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie?at_medium=display&at_campaign=149",
@@ -1698,15 +1705,6 @@
 "u": "https://www.bfmtv.com/politique/video-election-presidentielle-il-faudra-un-seul-candidat-du-centre-et-de-la-droite-affirme-karl-olive-depute-erp_VN-202612220606.html",
 "d": "2026-12-22T18:56:17Z",
 "qui": []
-},
-{
-"t": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/",
-"d": "2026-12-22T18:18:19Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1716,12 +1714,12 @@
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T18:00:32Z"
+"maj": "2026-12-27T18:45:33Z"
 }
