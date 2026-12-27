@@ -5,10 +5,28 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T05:30:34Z",
+"d": "2026-12-27T05:45:33Z",
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027: Teddy Riner défend sa candidature lors de son premier meeting en Guadeloupe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-en-guadeloupe_VN-202612270019.html",
+"d": "2026-12-27T05:24:46Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Après des débuts difficiles, Teddy Riner tente de remettre sa campagne sur les rails avec un premier meeting en Guadeloupe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/apres-des-debuts-difficiles-teddy-riner-tente-de-remettre-sa-campagne-sur-les-rails-avec-un-premier-meeting-en-guadeloupe_AD-202612270017.html",
+"d": "2026-12-27T05:18:38Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1694,25 +1712,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
-"d": "2026-12-22T15:06:40Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Raphaël Glucksmann estime que la qualification de Jean-Luc Mélenchon au second tour de la présidentielle “serait en fait un marchepied pour l’extrême droite”",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-estime-que-la-qualification-de-jean-luc-melenchon-au-second-tour-de-la-presidentielle-serait-en-fait-un-marchepied-pour-l-extreme-droite_VN-202612220450.html",
-"d": "2026-12-22T14:45:40Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1729,5 +1728,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T05:30:34Z"
+"maj": "2026-12-27T05:45:33Z"
 }
