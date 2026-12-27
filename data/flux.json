@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
+"d": "2026-12-27T18:58:10Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "« La politique, c’est un sujet compliqué… » : Paul Seixas préfère ne pas prendre position pour la présidentielle 2027",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/cyclisme/paul-seixas/la-politique-cest-un-sujet-complique-paul-seixas-prefere-ne-pas-prendre-position-pour-la-presidentielle-2027-4ca78d6c-0221-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1698,19 +1707,12 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Élection présidentielle: \"Il faudra un seul candidat\" du centre et de la droite, affirme Karl Olive, député ERP",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-election-presidentielle-il-faudra-un-seul-candidat-du-centre-et-de-la-droite-affirme-karl-olive-depute-erp_VN-202612220606.html",
-"d": "2026-12-22T18:56:17Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 6,
-"Libération": 21,
+"Libération": 22,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 16,
@@ -1721,5 +1723,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T18:45:33Z"
+"maj": "2026-12-27T19:00:34Z"
 }
