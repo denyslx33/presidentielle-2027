@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
+"d": "2026-12-27T16:16:45Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1698,21 +1707,12 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "David Lisnard veut réformer l'assurance-maladie: \"Cela pourrait créer un système à deux vitesses\", déclare Guilhem Carayon, vice-président délégué de l'UDR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-cela-pourrait-creer-un-systeme-a-deux-vitesses-declare-guilhem-carayon-vice-president-delegue-de-l-udr_VN-202612220579.html",
-"d": "2026-12-22T17:58:16Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 6,
-"Libération": 20,
+"Libération": 21,
 "Le Figaro": 7,
 "Le Parisien": 58,
 "20 Minutes": 15,
@@ -1723,5 +1723,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T16:15:35Z"
+"maj": "2026-12-27T16:30:35Z"
 }
