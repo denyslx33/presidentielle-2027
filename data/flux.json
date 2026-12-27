@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
+"d": "2026-12-27T04:45:33Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
 "t": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
@@ -1703,15 +1713,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
-"d": "2026-12-22T14:38:09Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1728,5 +1729,5 @@
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-26T21:45:38Z"
+"maj": "2026-12-27T04:45:33Z"
 }
