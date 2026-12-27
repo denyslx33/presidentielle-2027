@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-27T14:59:14Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Classement des personnalités préférées des Français en 2026 : Léon Marchand a le vent en poupe, Teddy Riner dégringole",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/classement-des-personnalites-preferees-des-francais-en-2026-leon-marchand-a-le-vent-en-poupe-teddy-riner-degringole-1cc31d54-01f5-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -54,6 +63,15 @@
 "d": "2026-12-27T12:00:00Z",
 "qui": [
 "villepin"
+]
+},
+{
+"t": "Présidentielle 2027 : Raphaël Glucksmann affirme que des candidats veulent « soumettre » la France à Vladimir Poutine",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-affirme-que-des-candidats-veulent-soumettre-la-france-a-vladimir-poutine-27-12-2026-S5W6SR24ZJEPVHDIAUDPHVWB3E.php",
+"d": "2026-12-27T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1070,15 +1088,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-23T15:23:12Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Marine Le Pen",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
@@ -1699,16 +1708,6 @@
 "glucksmann",
 "lisnard"
 ]
-},
-{
-"t": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-amine-kessaci-rejoint-raphael-glucksmann-c-est-aussi-courageux-de-rallier-le-projet-de-jean-luc-melenchon-que-celui-de-raphael-glucksmann-pointe-benoit-biteau-depute-ecologiste-et-social_VN-202612220562.html",
-"d": "2026-12-22T17:33:34Z",
-"qui": [
-"glucksmann",
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1716,14 +1715,14 @@
 "franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 57,
+"Le Parisien": 58,
 "20 Minutes": 15,
 "Ouest-France": 1,
-"BFMTV": 19,
+"BFMTV": 20,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 12
 },
-"maj": "2026-12-27T14:15:35Z"
+"maj": "2026-12-27T15:00:35Z"
 }
