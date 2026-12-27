@@ -1,4 +1,4 @@
-const CACHE = 'presidentielle-2027-v185';
+const CACHE = 'presidentielle-2027-v186';
 const IMG = 'nous-votons-images';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'logo-header.svg', 'logo-appli.svg', 'favicon-32.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))); self.skipWaiting(); });
@@ -7,6 +7,9 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const u = new URL(e.request.url);
   if (u.origin !== location.origin) return;
+  // Seuls les fichiers de Nous votons passent par ici : tout autre dossier du dépôt (pages perso) est ignoré
+  const rel = u.pathname.slice(new URL(self.registration.scope).pathname.length);
+  if (rel.includes('/') && !/^(data|fonts)\//.test(rel)) return;
   // Photos et logos : affichés tout de suite depuis le téléphone, rafraîchis en arrière-plan
   if (/\/data\/(portraits|partis)\/.+\.(jpe?g|png|svg|webp)$/i.test(u.pathname)) {
     e.respondWith(caches.open(IMG).then((c) => c.match(e.request).then((hit) => {
