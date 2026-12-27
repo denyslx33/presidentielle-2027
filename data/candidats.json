@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "principaux": [
   {
    "id": "arthaud",
@@ -1605,11 +1605,11 @@
    "nom": "Jean Lassalle",
    "parti": "Résistons !",
    "role": "Ancien député des Pyrénées-Atlantiques, candidat en 2017 (1,2 %) et 2022 (3,1 %).",
-   "annonce": "Candidature pas encore officialisée : cagnotte lancée en juillet 2026, objectif de 100 000 € avant de se déclarer.",
+   "annonce": "Candidat déclaré : a lancé une cagnotte en juillet 2026 pour financer sa troisième candidature.",
    "mesures": [],
    "source_mesures": {
-    "nom": "Europe 1 et Pleinchamp",
-    "url": "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar"
+    "nom": "Europe 1",
+    "url": "https://www.europe1.fr/node/970134"
    },
    "parrainages": {
     "texte": "Aucun chiffre revendiqué.",
@@ -1624,9 +1624,9 @@
     "themes": []
    },
    "bloc": null,
-   "a_verifier": "À passer en fiche seulement s'il officialise sa candidature.",
+   "a_verifier": "Pas encore de mesures sourcées par un média fiable.",
    "vu_sondage": "2024-12-09",
-   "officiel": false
+   "officiel": true
   },
   {
    "id": "kazib",
@@ -1749,10 +1749,13 @@
    "id": "egger",
    "nom": "Clara Egger",
    "parti": "Solution démocratique",
-   "role": "Porte-parole de Solution démocratique.",
+   "role": "Politiste, présidente de Solution démocratique, candidate en 2022.",
    "annonce": "Candidate déclarée.",
    "mesures": [],
-   "source_mesures": null,
+   "source_mesures": {
+    "nom": "Le Temps",
+    "url": "https://www.letemps.ch/en/world/france/clara-egger-the-only-french-candidate-who-truly-understands-the-referendum"
+   },
    "parrainages": {
     "texte": "Aucun chiffre revendiqué.",
     "source": null,
@@ -1766,8 +1769,8 @@
     "themes": []
    },
    "bloc": null,
-   "a_verifier": "Seule source : le site de son parti. Trouver un média fiable avant toute mise en ligne.",
-   "officiel": false
+   "a_verifier": "Pas encore de mesures sourcées par un média fiable.",
+   "officiel": true
   },
   {
    "id": "markovic",
@@ -1849,6 +1852,60 @@
    "bloc": null,
    "a_verifier": "Pas encore de mesures sourcées par un média fiable.",
    "officiel": true
+  },
+  {
+   "mesures": [],
+   "parrainages": {
+    "texte": "Assure que ses parrainages « avancent pas mal » (24 décembre 2026).",
+    "source": "BFMTV, 24 déc. 2026",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html"
+   },
+   "finances": null,
+   "programme": {
+    "url": null,
+    "note": "Programme 2027 pas encore publié : ces positions viennent de ses déclarations publiques.",
+    "recap": null,
+    "themes": []
+   },
+   "bloc": null,
+   "a_verifier": "Pas encore de mesures sourcées par un média fiable. Photo à ajouter.",
+   "officiel": true,
+   "id": "batho",
+   "nom": "Delphine Batho",
+   "parti": "Génération écologie",
+   "role": "Députée des Deux-Sèvres, présidente de Génération écologie, ancienne ministre de l'Écologie (2012-2013).",
+   "annonce": "Candidature annoncée dans L'Obs.",
+   "source_mesures": {
+    "nom": "AFP via L'info durable",
+    "url": "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie"
+   }
+  },
+  {
+   "mesures": [],
+   "parrainages": {
+    "texte": "Dit avoir entre « 200 et 250 » promesses de parrainage (annonce du 23 décembre 2026).",
+    "source": "Le Parisien, 23 déc. 2026",
+    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php"
+   },
+   "finances": null,
+   "programme": {
+    "url": null,
+    "note": "Programme 2027 pas encore publié : ces positions viennent de ses déclarations publiques.",
+    "recap": null,
+    "themes": []
+   },
+   "bloc": null,
+   "a_verifier": "Pas encore de mesures sourcées par un média fiable. Photo à ajouter.",
+   "officiel": true,
+   "id": "becht",
+   "nom": "Olivier Becht",
+   "parti": "Sans étiquette",
+   "role": "Député du Haut-Rhin, ancien ministre délégué au Commerce extérieur (2022-2024).",
+   "annonce": "Candidat depuis le 24 septembre 2026.",
+   "source_mesures": {
+    "nom": "Toute l'Europe",
+    "url": "https://touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares"
+   }
   }
  ]
 }
