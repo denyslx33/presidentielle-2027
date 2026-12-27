@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T10:00:39Z",
+"d": "2026-12-27T10:15:35Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -15,7 +15,16 @@
 "t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
-"d": "2026-12-27T10:00:39Z",
+"d": "2026-12-27T10:15:35Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027: en Guadeloupe, Teddy Riner passe à l'offensive pour son premier meeting",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-presidentielle-2027-en-guadeloupe-teddy-riner-passe-a-l-offensive-pour-son-premier-meeting_VN-202612270099.html",
+"d": "2026-12-27T09:59:13Z",
 "qui": [
 "riner"
 ]
@@ -1697,15 +1706,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
 "d": "2026-12-22T16:23:24Z",
 "qui": []
-},
-{
-"t": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
-"d": "2026-12-22T16:19:08Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1716,11 +1716,11 @@
 "Le Parisien": 57,
 "20 Minutes": 16,
 "Ouest-France": 0,
-"BFMTV": 17,
+"BFMTV": 19,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T10:00:39Z"
+"maj": "2026-12-27T10:15:35Z"
 }
