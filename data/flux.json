@@ -5,10 +5,19 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T05:45:33Z",
+"d": "2026-12-27T06:00:34Z",
 "qui": [
 "lisnard",
 "retailleau"
+]
+},
+{
+"t": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+"d": "2026-12-27T05:55:29Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1703,19 +1712,10 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "\"On ira traquer les narcotrafiquants où qu'ils soient\", promet Raphaël Glucksmann depuis Marseille",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-on-ira-traquer-les-narcotrafiquants-ou-qu-ils-soient-promet-raphael-glucksmann-depuis-marseille_VN-202612220465.html",
-"d": "2026-12-22T15:10:40Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
-"Le Monde": 2,
+"Le Monde": 3,
 "franceinfo": 6,
 "Libération": 19,
 "Le Figaro": 7,
@@ -1726,7 +1726,7 @@
 "France 24": 9,
 "La Croix": 31,
 "LCP": 40,
-"RFI": 12
+"RFI": 11
 },
-"maj": "2026-12-27T05:45:33Z"
+"maj": "2026-12-27T06:00:34Z"
 }
