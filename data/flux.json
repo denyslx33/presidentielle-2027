@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T11:45:33Z",
+"d": "2026-12-27T12:00:00Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -15,9 +15,18 @@
 "t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
-"d": "2026-12-27T11:45:33Z",
+"d": "2026-12-27T12:00:00Z",
 "qui": [
 "riner"
+]
+},
+{
+"t": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
+"d": "2026-12-27T12:00:00Z",
+"qui": [
+"villepin"
 ]
 },
 {
@@ -1699,15 +1708,6 @@
 "u": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout?at_medium=display&at_campaign=149",
 "d": "2026-12-22T16:31:55Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
-"d": "2026-12-22T16:30:20Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
@@ -1715,7 +1715,7 @@
 "franceinfo": 6,
 "Libération": 20,
 "Le Figaro": 7,
-"Le Parisien": 57,
+"Le Parisien": 58,
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 19,
@@ -1724,5 +1724,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T11:45:33Z"
+"maj": "2026-12-27T12:00:37Z"
 }
