@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-"d": "2026-12-27T07:45:32Z",
+"d": "2026-12-27T08:00:33Z",
 "qui": [
 "lisnard",
 "retailleau"
@@ -15,7 +15,16 @@
 "t": "Présidentielle 2027 : « Est-ce que je dois m’excuser d’être noir, sportif et d’avoir réussi ? », Teddy Riner défend sa candidature en meeting en Guadeloupe",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-est-ce-que-je-dois-mexcuser-detre-noir-sportif-et-davoir-reussi-teddy-riner-defend-sa-candidature-en-meeting-en-guadeloupe-27-12-2026-KAG64QJ7SNBNDNYF5W2RHINLWI.php",
-"d": "2026-12-27T07:45:32Z",
+"d": "2026-12-27T08:00:33Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "«Je veux une France qui n’oublie aucun de ses territoires» : en Guadeloupe, Teddy Riner tient son premier meeting",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/",
+"d": "2026-12-27T07:40:11Z",
 "qui": [
 "riner"
 ]
@@ -1698,21 +1707,12 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_VN-202612220489.html",
-"d": "2026-12-22T15:44:59Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 6,
-"Libération": 19,
+"Libération": 20,
 "Le Figaro": 7,
 "Le Parisien": 57,
 "20 Minutes": 17,
@@ -1723,5 +1723,5 @@
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-27T07:45:32Z"
+"maj": "2026-12-27T08:00:33Z"
 }
