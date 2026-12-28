@@ -1,6 +1,35 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "items": [
+  {
+   "date": "2026-12-28",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Selon Libération, le RN envisage de transformer la Commission européenne en « secrétariat » et se prépare à un bras de fer avec Bruxelles.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/",
+   "parti": true
+  },
+  {
+   "date": "2026-12-28",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le Monde revient sur les questions encore en suspens après le ralliement de Marine Le Pen à une part de retraite par capitalisation.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+  },
+  {
+   "date": "2026-12-27",
+   "qui": [
+    "melenchon",
+    "roussel"
+   ],
+   "texte": "Face à la menace d'une intervention américaine à Cuba, Jean-Luc Mélenchon, Fabien Roussel, les Écologistes et le PS appellent la France à agir. Fabien Roussel estime que « le droit international est pleinement mis en cause ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/politique/menace-americaine-contre-cuba-jean-luc-melenchon-fabien-roussel-les-ecologistes-et-le-ps-exhortent-la-france-agir-27-12-2026-V4QA2WILARG3DNXXFVWRCVPU6Q.php"
+  },
   {
    "date": "2026-12-27",
    "qui": [
@@ -499,33 +528,6 @@
    "texte": "Selon Le Monde, les ministres sont priés de reporter après l'élection présidentielle les « engagements structurants » liés au budget 2027.",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "François Bayrou, président du MoDem, dit rechercher des « candidats nouveaux » et se pose en adversaire de David Lisnard.",
-   "source": "Le Figaro",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Un faux « gouvernement » de Raphaël Glucksmann, avec Sébastien Lecornu et Gérald Darmanin, circule sur X.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4271642-20261222-presidentielle-2027-lecornu-darmanin-faux-gouvernement-grossier-glucksmann-circule-x"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Après les propos de Marine Le Pen la qualifiant de « ramassis de gauchistes », la Ligue des droits de l'homme indique recevoir une vague d'adhésions.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/"
   }
  ]
 }
