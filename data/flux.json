@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027. David Lisnard, candidat de Nouvelle Énergie, favorable à un septennat renouvelable une fois",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T08:18:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -1693,15 +1702,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
-"d": "2026-12-22T21:08:53Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1711,12 +1711,12 @@
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 24,
 "France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T08:15:35Z"
+"maj": "2026-12-28T08:30:33Z"
 }
