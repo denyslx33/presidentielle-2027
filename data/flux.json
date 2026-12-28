@@ -1709,7 +1709,7 @@
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": "erreur: URLError",
 "franceinfo": 6,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1722,5 +1722,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T05:00:35Z"
+"maj": "2026-12-28T05:45:34Z"
 }
