@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Frappes américaines à Cuba: \"Il n'y a aucune raison militaire d'attaquer Cuba\", lance Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-frappes-americaines-a-cuba-il-n-y-a-aucune-raison-militaire-d-attaquer-cuba-lance-jean-luc-melenchon_VN-202612280446.html",
+"d": "2026-12-28T18:35:54Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/",
+"d": "2026-12-28T18:29:27Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027: Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour",
@@ -107,6 +125,15 @@
 "d": "2026-12-28T12:00:00Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+"d": "2026-12-28T12:00:00Z",
+"qui": [
+"glucksmann"
 ]
 },
 {
@@ -1673,46 +1700,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Ho ho ho, le bingo de Noël de la présidentielle 2027",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/societe/4271683-20261223-ho-ho-ho-bingo-noel-presidentielle-2027?at_medium=display&at_campaign=149",
-"d": "2026-12-23T10:02:36Z",
-"qui": []
-},
-{
-"t": "Budget, calendrier présidentiel, David Lisnard... Le \"8h30 franceinfo\" d''Agnès Pannier-Runacher",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T09:09:41Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
-"d": "2026-12-23T08:25:15Z",
-"qui": [
-"philippe"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 5,
-"Libération": 24,
+"Libération": 25,
 "Le Figaro": 6,
 "Le Parisien": 58,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 21,
+"BFMTV": 22,
 "France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-28T18:30:34Z"
+"maj": "2026-12-28T18:45:34Z"
 }
