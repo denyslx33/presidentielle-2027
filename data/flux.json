@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle en France: comment David Lisnard envisage son mandat s'il est élu",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu",
+"d": "2026-12-28T14:45:05Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+"d": "2026-12-28T14:42:39Z",
+"qui": [
+"riner"
+]
+},
+{
+"t": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+"d": "2026-12-28T14:27:14Z",
+"qui": []
+},
+{
 "t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
 "s": "Le Figaro",
 "u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
@@ -1669,52 +1694,21 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : Le scrutin avancé d’une semaine, « insupportable » pour Mélenchon, « incompétence » pour le RN",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271769-20261223-direct-presidentielle-2027-amine-kessaci-rejoint-glucksmann-nunez-veut-proteger-campagne-liberte-reunion?at_medium=display&at_campaign=149",
-"d": "2026-12-23T05:59:08Z",
-"qui": [
-"melenchon"
-],
-"camp": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : pourquoi l’état de droit devient la cible des candidats",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-pourquoi-l-etat-de-droit-devient-la-cible-des-candidats-20261222",
-"d": "2026-12-23T05:31:14Z",
-"qui": []
-},
-{
-"t": "Amine Kessaci avec Raphaël Glucksmann: \"Je salue l'acte courageux d'Amine Kessaci qui fait respecter ses valeurs\", déclare Julien Odoul, député de l'Yonne et porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-salue-l-acte-courageux-d-amine-kessaci-qui-fait-respecter-ses-valeurs-declare-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220722.html",
-"d": "2026-12-22T22:50:11Z",
-"qui": [
-"glucksmann"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 15,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 21,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
-"RFI": 10
+"RFI": 11
 },
-"maj": "2026-12-28T14:30:48Z"
+"maj": "2026-12-28T14:45:35Z"
 }
