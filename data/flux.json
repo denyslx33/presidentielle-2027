@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
-"d": "2026-12-28T11:45:32Z",
+"d": "2026-12-28T12:00:00Z",
 "qui": [
 "lisnard"
 ]
@@ -14,8 +14,28 @@
 "t": "Présidentielle 2027 : qui est Rodolphe Hirsch, lisnardmaniaque et autodidacte de l’intelligence artificielle ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-rodolphe-hirsch-lisnardmaniaque-et-autodidacte-de-lintelligence-artificielle-28-12-2026-RPFCN56ZCRFLDCY5MYYYPUKR3Y.php",
-"d": "2026-12-28T11:45:32Z",
+"d": "2026-12-28T12:00:00Z",
 "qui": []
+},
+{
+"t": "Cuba : l’attaque américaine unanimement condamnée par les candidats à la présidentielle française 2027, de Mélenchon à Le Pen",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T11:53:34Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
+"t": "Frappes américaines à Cuba : de Mélenchon à Le Pen, une attaque unanimement condamnée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/frappes-americaines-a-cuba-de-melenchon-a-le-pen-une-attaque-unanimement-condamnee-20261228_5DBQJ5YBHJBPZJYOR7EOWUHRWY/",
+"d": "2026-12-28T11:45:58Z",
+"qui": [
+"lepen",
+"melenchon"
+]
 },
 {
 "t": "Marine Le Pen",
@@ -1684,24 +1704,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Quel est le projet de David Lisnard pour la Sécurité sociale?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-quel-est-le-projet-de-david-lisnard-pour-la-securite-sociale_VN-202612220710.html",
-"d": "2026-12-22T22:20:27Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "Sécurité sociale: \"On est dans une impasse sur le système de soins\", déclare Céline Imart, députée européenne \"Les Républicains\" et porte-parole de Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-securite-sociale-on-est-dans-une-impasse-sur-le-systeme-de-soins-declare-celine-imart-deputee-europeenne-les-republicains-et-porte-parole-de-bruno-retailleau_VN-202612220709.html",
-"d": "2026-12-22T22:20:00Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1711,12 +1713,12 @@
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T11:45:32Z"
+"maj": "2026-12-28T12:00:36Z"
 }
