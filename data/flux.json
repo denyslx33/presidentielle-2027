@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "« Devoir moral » pour Milei, « invasion violente et destructive » pour Mélenchon… La possible intervention américaine à Cuba fait réagir",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/monde/cuba/devoir-moral-pour-milei-invasion-violente-et-destructive-pour-melenchon-la-possible-intervention-americaine-a-cuba-fait-reagir-55475f6e-0254-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T01:08:57Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Tensions entre les États-Unis et Cuba: \"Le droit international est pleinement mis en cause\", déclare Fabien Roussel, candidat PCF à l'élection présidentielle",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-tensions-entre-les-etats-unis-et-cuba-le-droit-international-est-pleinement-mis-en-cause-declare-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612270301.html",
@@ -1701,15 +1710,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann et Amine Kessaci affichent leur entente",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-a-marseille-raphael-glucksmann-et-amine-kessaci-affichent-leur-entente-20261222",
-"d": "2026-12-22T20:22:05Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1719,12 +1719,12 @@
 "Le Figaro": 7,
 "Le Parisien": 59,
 "20 Minutes": 16,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 22,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-27T23:45:38Z"
+"maj": "2026-12-28T01:15:32Z"
 }
