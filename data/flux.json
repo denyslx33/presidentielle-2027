@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Frappes américaines à Cuba : de Mélenchon à Le Pen en passant par Macron, une attaque unanimement condamnée",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/frappes-americaines-a-cuba-de-melenchon-a-le-pen-une-attaque-unanimement-condamnee-20261228_5DBQJ5YBHJBPZJYOR7EOWUHRWY/",
+"d": "2026-12-28T12:14:40Z",
+"qui": [
+"lepen",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
@@ -22,16 +32,6 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-28T11:53:34Z",
-"qui": [
-"lepen",
-"melenchon"
-]
-},
-{
-"t": "Frappes américaines à Cuba : de Mélenchon à Le Pen, une attaque unanimement condamnée",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/frappes-americaines-a-cuba-de-melenchon-a-le-pen-une-attaque-unanimement-condamnee-20261228_5DBQJ5YBHJBPZJYOR7EOWUHRWY/",
-"d": "2026-12-28T11:45:58Z",
 "qui": [
 "lepen",
 "melenchon"
@@ -1714,11 +1714,11 @@
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 21,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T12:00:36Z"
+"maj": "2026-12-28T12:15:36Z"
 }
