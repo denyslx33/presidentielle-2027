@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Raphaël Glucksmann",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+"d": "2026-12-28T09:05:24Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/",
@@ -111,15 +120,6 @@
 "d": "2026-12-27T22:26:04Z",
 "qui": [
 "riner"
-]
-},
-{
-"t": "Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-"d": "2026-12-27T20:30:34Z",
-"qui": [
-"glucksmann"
 ]
 },
 {
@@ -1705,18 +1705,18 @@
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 3,
 "franceinfo": 6,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 1,
-"BFMTV": 24,
+"BFMTV": 22,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T09:00:34Z"
+"maj": "2026-12-28T09:15:44Z"
 }
