@@ -1713,10 +1713,10 @@
 "20 Minutes": 16,
 "Ouest-France": 1,
 "BFMTV": 22,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T09:15:44Z"
+"maj": "2026-12-28T09:30:32Z"
 }
