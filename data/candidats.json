@@ -1143,7 +1143,9 @@
    "mesures": [
     "Réformer les retraites",
     "Augmenter le salaire net en allégeant les charges",
-    "Permettre de travailler plus sans remettre en cause les 35 heures"
+    "Permettre de travailler plus sans remettre en cause les 35 heures",
+    "Un plan pour l'eau en Guadeloupe",
+    "Plafonner les prix de dix produits essentiels en Guadeloupe"
    ],
    "source_mesures": {
     "nom": "Le Parisien via La Libre et Paris Match",
@@ -1161,7 +1163,7 @@
    },
    "programme": {
     "url": null,
-    "note": "Pas encore de programme publié : orientations données dans Le Parisien le 9 novembre.",
+    "note": "Pas encore de programme publié : orientations données dans Le Parisien le 9 novembre et premières mesures présentées en Guadeloupe le 26 décembre.",
     "recap": null,
     "themes": [
      {
@@ -1170,13 +1172,20 @@
        "Augmenter le salaire net en allégeant les charges",
        "Pouvoir travailler plus sans remettre en cause les 35 heures",
        "Réformer les retraites",
-       "Dépenser moins et mieux réinvestir pour réduire la dette"
+       "Dépenser moins et mieux réinvestir pour réduire la dette",
+       "Plafonner les prix de dix produits essentiels en Guadeloupe"
       ]
      },
      {
       "theme": "Éducation",
       "mesures": [
        "Plus de sport à l'école"
+      ]
+     },
+     {
+      "theme": "Écologie et énergie",
+      "mesures": [
+       "Un plan pour l'eau en Guadeloupe"
       ]
      },
      {
