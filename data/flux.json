@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Le Parti communiste vendéen s’oppose à la tenue de trois banquets du Canon français aux Herbiers en mars 2027",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/pays-de-la-loire/les-herbiers-85500/le-parti-communiste-vendeen-soppose-a-la-tenue-de-trois-banquets-du-canon-francais-en-mars-2027-f7581574-02a3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T12:33:24Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
 "t": "Frappes américaines à Cuba : de Mélenchon à Le Pen en passant par Macron, une attaque unanimement condamnée",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/frappes-americaines-a-cuba-de-melenchon-a-le-pen-une-attaque-unanimement-condamnee-20261228_5DBQJ5YBHJBPZJYOR7EOWUHRWY/",
@@ -1697,15 +1707,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "\"Je souhaiterais qu'il n'y ait plus que des Ehpad publics\", affirme François Kalfon, député européen PS-Place publique, soutien de Raphaël Glucksmann",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-je-souhaiterais-qu-il-n-y-ait-plus-que-des-ehpad-publics-affirme-francois-kalfon-depute-europeen-ps-place-publique-soutien-de-raphael-glucksmann_VN-202612220711.html",
-"d": "2026-12-22T22:21:01Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1715,12 +1716,12 @@
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 16,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 21,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T12:30:33Z"
+"maj": "2026-12-28T12:45:34Z"
 }
