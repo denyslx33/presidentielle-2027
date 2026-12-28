@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "L'ÉDITO POLITIQUE - Une alliance entre David Lisnard et Sarah Knafo est-elle possible?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-une-alliance-entre-david-lisnard-et-sarah-knafo-est-elle-possible_VN-202612280056.html",
+"d": "2026-12-28T06:05:44Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "REPORTAGE. Présidentielle 2027 : dans ce village des bords de Loire où « c’est les vacances toute l’année », la campagne fait soupirer",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/reportage-presidentielle-2027-dans-ce-village-des-bords-de-loire-ou-cest-les-vacances-toute-lannee-la-campagne-fait-soupirer-edead206-fb0a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T06:00:27Z",
+"qui": []
+},
+{
 "t": "Transformer la Commission européenne en «secrétariat» : le RN prêt au bras de fer avec Bruxelles",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/",
@@ -1688,24 +1704,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T20:46:08Z",
-"qui": [
-"glucksmann"
-]
-},
-{
-"t": "Présidentielle 2027 : Bruno Le Maire flatte David Lisnard, mais se garde de le soutenir",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-bruno-le-maire-flatte-david-lisnard-mais-se-garde-de-le-soutenir_6824567_823448.html",
-"d": "2026-12-22T20:36:15Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1716,11 +1714,11 @@
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 1,
-"BFMTV": 22,
+"BFMTV": 23,
 "France 24": 10,
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T05:59:08Z"
+"maj": "2026-12-28T06:15:34Z"
 }
