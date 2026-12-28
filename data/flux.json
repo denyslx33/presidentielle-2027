@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+"d": "2026-12-28T13:06:22Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Le Parti communiste vendéen s’oppose à la tenue de trois banquets du Canon français aux Herbiers en mars 2027",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/pays-de-la-loire/les-herbiers-85500/le-parti-communiste-vendeen-soppose-a-la-tenue-de-trois-banquets-du-canon-francais-en-mars-2027-f7581574-02a3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -74,6 +83,15 @@
 "d": "2026-12-28T09:05:24Z",
 "qui": [
 "glucksmann"
+]
+},
+{
+"t": "EN DIRECT Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français...",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais?at_medium=display&at_campaign=149",
+"d": "2026-12-28T08:49:15Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1682,31 +1700,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Amine Kessaci avec Raphaël Glucksmann: \"Je me réjouis de ce choix de monsieur Kessaci de ne pas servir, comme d'autres chez les Verts, de serpillère biodégradable à la propagande de LFI\", lance Céline Imart, porte-parole de Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/la-france-insoumise/video-amine-kessaci-avec-raphael-glucksmann-je-me-rejouis-de-ce-choix-de-monsieur-kessaci-de-ne-pas-servir-comme-d-autres-chez-les-verts-de-serpillere-biodegradable-a-la-propagande-de-lfi-lance-celine-imart-porte-parole-de-bruno-retailleau_VN-202612220717.html",
-"d": "2026-12-22T22:38:13Z",
-"qui": [
-"glucksmann",
-"retailleau"
-],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "David Lisnard veut réformer l'assurance-maladie: \"Ses solutions ne règlent aucun problème\", affirme Julien Odoul, député de l'Yonne et porte-parole du RN",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-david-lisnard-veut-reformer-l-assurance-maladie-ses-solutions-ne-reglent-aucun-probleme-affirme-julien-odoul-depute-de-l-yonne-et-porte-parole-du-rn_VN-202612220716.html",
-"d": "2026-12-22T22:37:15Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1715,13 +1708,13 @@
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 59,
-"20 Minutes": 16,
-"Ouest-France": 1,
+"20 Minutes": 15,
+"Ouest-France": 0,
 "BFMTV": 21,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T13:00:40Z"
+"maj": "2026-12-28T13:30:32Z"
 }
