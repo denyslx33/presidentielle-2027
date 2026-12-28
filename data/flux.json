@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Transformer la Commission européenne en «secrétariat» : le RN prêt au bras de fer avec Bruxelles",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/",
+"d": "2026-12-28T04:19:00Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
@@ -1696,18 +1706,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-parrainages-du-rn-david-lisnard-charles-alloncle-porte-parole-de-la-campagne-du-rn-s-exprime_VN-202612220654.html",
-"d": "2026-12-22T20:27:20Z",
-"qui": [
-"lisnard"
-],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1724,5 +1722,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T04:15:46Z"
+"maj": "2026-12-28T04:30:34Z"
 }
