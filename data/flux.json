@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+"d": "2026-12-28T04:00:04Z",
+"qui": []
+},
+{
 "t": "« Devoir moral » pour Milei, « invasion violente et destructive » pour Mélenchon… La possible intervention américaine à Cuba fait réagir",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/monde/cuba/devoir-moral-pour-milei-invasion-violente-et-destructive-pour-melenchon-la-possible-intervention-americaine-a-cuba-fait-reagir-55475f6e-0254-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1701,19 +1708,10 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Michel Sardou, Patrick Sébastien, Yanns... \"Je trouve ça assez courageux que quelques artistes s'affichent avec des personnalités de droite\", déclare Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-michel-sardou-patrick-sebastien-yanns-je-trouve-ca-assez-courageux-que-quelques-artistes-s-affichent-avec-des-personnalites-de-droite-declare-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220650.html",
-"d": "2026-12-22T20:23:46Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 6,
 "Libération": 22,
 "Le Figaro": 7,
@@ -1726,5 +1724,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T01:15:32Z"
+"maj": "2026-12-28T04:15:46Z"
 }
