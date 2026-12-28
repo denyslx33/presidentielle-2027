@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
+"s": "Libération",
+"u": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/",
+"d": "2026-12-28T07:55:08Z",
+"qui": []
+},
+{
 "t": "L'ÉDITO POLITIQUE - Une alliance entre David Lisnard et Sarah Knafo est-elle possible?",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-une-alliance-entre-david-lisnard-et-sarah-knafo-est-elle-possible_VN-202612280056.html",
@@ -1695,30 +1702,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-22T21:00:16Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
 "franceinfo": 6,
-"Libération": 22,
+"Libération": 23,
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 0,
-"BFMTV": 22,
-"France 24": 10,
+"BFMTV": 23,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T07:45:34Z"
+"maj": "2026-12-28T08:00:32Z"
 }
