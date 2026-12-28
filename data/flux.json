@@ -2,6 +2,17 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: Le Pen et Mélenchon en tête, Lisnard s'invite, Philippe décroche à trois mois du premier tour",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-2027-le-pen-et-m%C3%A9lenchon-en-t%C3%AAte-lisnard-s-invite-philippe-d%C3%A9croche-%C3%A0-trois-mois-du-premier-tour",
+"d": "2026-12-28T17:47:47Z",
+"qui": [
+"lepen",
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
@@ -1687,15 +1698,6 @@
 "qui": [
 "philippe"
 ]
-},
-{
-"t": "Présidentielle en France: à Marseille, Raphaël Glucksmann place la lutte contre le narcotrafic au cœur de sa campagne",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-%C3%A0-marseille-rapha%C3%ABl-glucksmann-place-la-lutte-contre-le-narcotrafic-au-c%C5%93ur-de-sa-campagne",
-"d": "2026-12-23T08:11:26Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1710,7 +1712,7 @@
 "France 24": 10,
 "La Croix": 31,
 "LCP": 41,
-"RFI": 11
+"RFI": 12
 },
-"maj": "2026-12-28T17:45:33Z"
+"maj": "2026-12-28T18:00:38Z"
 }
