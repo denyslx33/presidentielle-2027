@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Frappes américaines à Cuba: Jean-Luc Mélenchon propose de déployer \"la marine nationale française\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-jean-luc-melenchon-propose-de-deployer-la-marine-nationale-francaise_VN-202612280492.html",
+"d": "2026-12-28T21:01:51Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Frappes américaines à Cuba: \"Il n'y a aucune raison militaire d'attaquer Cuba\", lance Jean-Luc Mélenchon",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/la-france-insoumise/video-frappes-americaines-a-cuba-il-n-y-a-aucune-raison-militaire-d-attaquer-cuba-lance-jean-luc-melenchon_VN-202612280446.html",
@@ -1691,15 +1700,6 @@
 "lepen",
 "melenchon"
 ]
-},
-{
-"t": "ÉDITO. David Lisnard : le casting de ses soutiens",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T10:46:12Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1711,10 +1711,10 @@
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 20,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-28T20:45:39Z"
+"maj": "2026-12-28T21:15:38Z"
 }
