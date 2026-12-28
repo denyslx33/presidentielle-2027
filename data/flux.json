@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Élection présidentielle 2027 : quel est le mode de scrutin en France ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-quel-est-le-mode-de-scrutin-en-france-b1fd6fa0-ee3b-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-28T15:03:46Z",
+"qui": []
+},
+{
 "t": "Présidentielle en France: comment David Lisnard envisage son mandat s'il est élu",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261228-pr%C3%A9sidentielle-en-france-comment-david-lisnard-envisage-son-mandat-s-il-est-%C3%A9lu",
@@ -65,7 +72,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : qui est Rodolphe Hirsch, ce prof de 48 ans qui booste la cote de David Lisnard avec ses vidéos IA ?",
+"t": "Présidentielle 2027 : qui est Rodolphe Hirsch, ce prof de 48 ans derrière les vidéos IA à la gloire de David Lisnard ?",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-rodolphe-hirsch-lisnardmaniaque-et-autodidacte-de-lintelligence-artificielle-28-12-2026-RPFCN56ZCRFLDCY5MYYYPUKR3Y.php",
 "d": "2026-12-28T12:00:00Z",
@@ -1685,30 +1692,21 @@
 "u": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html",
 "d": "2026-12-23T07:31:33Z",
 "qui": []
-},
-{
-"t": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-david-lisnard-n-en-finit-pas-d-engranger-les-soutiens-pour-la-presidentielle_8314695.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T06:52:40Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 3,
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 6,
 "Le Parisien": 59,
 "20 Minutes": 15,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 21,
 "France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 11
 },
-"maj": "2026-12-28T14:45:35Z"
+"maj": "2026-12-28T15:15:33Z"
 }
