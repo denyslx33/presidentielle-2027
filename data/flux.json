@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+"d": "2026-12-28T16:12:59Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+"s": "LCP",
+"u": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+"d": "2026-12-28T16:01:15Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Élection présidentielle 2027 : quel est le mode de scrutin en France ?",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-2027-quel-est-le-mode-de-scrutin-en-france-b1fd6fa0-ee3b-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -32,15 +50,6 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
 "d": "2026-12-28T14:27:14Z",
 "qui": []
-},
-{
-"t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
-"d": "2026-12-28T13:53:24Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "« Des valeurs populaires détournées » : la tenue de trois banquets du Canon français en Vendée en mars 2027 dénoncée par le Parti communiste",
@@ -1685,13 +1694,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-continue-a-dire-qu-il-faut-un-candidat-de-la-droite-et-du-centre-indique-catherine-vautrin-ministre-des-armees_VN-202612230217.html",
 "d": "2026-12-23T08:00:25Z",
 "qui": []
-},
-{
-"t": "L'ÉDITO POLITIQUE - Le changement des dates de l'élection présidentielle est la \"piste privilégiée\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html",
-"d": "2026-12-23T07:31:33Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1705,8 +1707,8 @@
 "BFMTV": 21,
 "France 24": 10,
 "La Croix": 31,
-"LCP": 40,
+"LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-28T16:00:52Z"
+"maj": "2026-12-28T16:15:35Z"
 }
