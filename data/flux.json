@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-28T08:01:44Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+"d": "2026-12-28T08:01:44Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
 "s": "Libération",
 "u": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/",
@@ -106,7 +124,7 @@
 ]
 },
 {
-"t": "Quoi qu’en dise le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
+"t": "Quoi qu’en disent le RN et Marine Le Pen, l’Europe reste un rêve pertinent",
 "s": "Libération",
 "u": "https://www.liberation.fr/idees-et-debats/editorial/quoi-quen-dise-le-rn-et-marine-le-pen-leurope-reste-un-reve-pertinent-20261227_CAPD25BYFRDMVPGBM4CESCRJ7E/",
 "d": "2026-12-27T18:58:10Z",
@@ -1230,15 +1248,6 @@
 ]
 },
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-23T15:23:12Z",
-"qui": [
-"lisnard"
-]
-},
-{
 "t": "Fabien Roussel",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
@@ -1693,15 +1702,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-"d": "2026-12-22T21:06:17Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1712,11 +1712,11 @@
 "Le Parisien": 59,
 "20 Minutes": 16,
 "Ouest-France": 0,
-"BFMTV": 23,
+"BFMTV": 24,
 "France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T08:00:32Z"
+"maj": "2026-12-28T08:15:35Z"
 }
