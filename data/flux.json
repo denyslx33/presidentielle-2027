@@ -1710,11 +1710,11 @@
 "Le Parisien": 58,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 20,
-"France 24": 10,
+"BFMTV": 21,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-28T21:30:34Z"
+"maj": "2026-12-28T22:00:35Z"
 }
