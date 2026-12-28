@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+"s": "Le Figaro",
+"u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+"d": "2026-12-28T13:53:24Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "« Des valeurs populaires détournées » : la tenue de trois banquets du Canon français en Vendée en mars 2027 dénoncée par le Parti communiste",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/pays-de-la-loire/les-herbiers-85500/le-parti-communiste-vendeen-soppose-a-la-tenue-de-trois-banquets-du-canon-francais-en-mars-2027-f7581574-02a3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -9,15 +18,6 @@
 "qui": [],
 "camp": [
 "roussel"
-]
-},
-{
-"t": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
-"s": "Le Figaro",
-"u": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
-"d": "2026-12-28T13:06:22Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1711,10 +1711,10 @@
 "20 Minutes": 15,
 "Ouest-France": 1,
 "BFMTV": 21,
-"France 24": 10,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-28T14:00:33Z"
+"maj": "2026-12-28T14:15:34Z"
 }
