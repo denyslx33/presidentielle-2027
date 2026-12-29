@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Crise Bardella-Le Pen, disques antisémites et «brebis galeuses» : retour sur les révélations de Frontal qui ont marqué 2026",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/crise-bardella-le-pen-disques-antisemites-et-brebis-galeuses-retour-sur-les-revelations-de-frontal-qui-ont-marque-2026-20261229_4AGWWGZOVBAIRKDVUEBAOIQR6Q/",
+"d": "2026-12-29T14:27:41Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
@@ -15,6 +24,13 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-29T14:12:00Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
+"d": "2026-12-29T14:11:20Z",
 "qui": []
 },
 {
@@ -48,6 +64,13 @@
 "qui": [
 "riner"
 ]
+},
+{
+"t": "Vigipirate : le niveau d’alerte, actuellement intermédiaire « vigilance renforcée », restera inchangé jusqu’à l’élection présidentielle de 2027, annonce Sébastien Lecornu",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+"d": "2026-12-29T11:07:34Z",
+"qui": []
 },
 {
 "t": "Retailleau, Mélenchon, Le Pen, Glucksmann… Avec quelle figure politique souhaiteriez-vous dîner ?",
@@ -1679,36 +1702,10 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "À Mayotte, le recensement de la population une nouvelle fois attaqué par Marine Le Pen et des élus locaux",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-23T13:58:00Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
-"d": "2026-12-23T12:51:45Z",
-"qui": []
-},
-{
-"t": "Budget 2027 : Le RN saisit à son tour le Conseil constitutionnel",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
-"d": "2026-12-23T12:25:38Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 3,
+"Le Monde": 4,
 "franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 5,
@@ -1717,9 +1714,9 @@
 "Ouest-France": 1,
 "BFMTV": 18,
 "France 24": 9,
-"La Croix": 31,
+"La Croix": 30,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T14:15:32Z"
+"maj": "2026-12-29T14:30:34Z"
 }
