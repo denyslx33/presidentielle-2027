@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "items": [
+  {
+   "date": "2026-12-28",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Après les frappes américaines sur Cuba, Jean-Luc Mélenchon propose de déployer « la marine nationale française ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-jean-luc-melenchon-propose-de-deployer-la-marine-nationale-francaise_VN-202612280492.html"
+  },
+  {
+   "date": "2026-12-28",
+   "qui": [
+    "glucksmann"
+   ],
+   "texte": "Selon Le Parisien, Raphaël Glucksmann dépasse les 1 000 promesses de parrainage d'élus.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php"
+  },
   {
    "date": "2026-12-28",
    "qui": [
@@ -512,22 +530,6 @@
    "texte": "Charles Alloncle, porte-parole de la campagne de Marine Le Pen, estime que le programme de David Lisnard « n'est pas chiffré ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "À Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann, après avoir quitté Les Écologistes.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [],
-   "texte": "Le ministre de l'Intérieur, Laurent Nuñez, demande aux préfets qu'« aucun déplacement » ni « aucune réunion politique » ne soient empêchés pendant la campagne.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html"
   }
  ]
 }
