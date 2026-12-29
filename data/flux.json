@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+"d": "2026-12-29T05:00:46Z",
+"qui": []
+},
+{
 "t": "Frappes américaines à Cuba: Jean-Luc Mélenchon propose de déployer \"la marine nationale française\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-jean-luc-melenchon-propose-de-deployer-la-marine-nationale-francaise_VN-202612280492.html",
@@ -1690,23 +1697,13 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Le Pen et Mélenchon sont les deux favoris de Poutine », Garry Kasparov en est « convaincu »",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu?at_medium=display&at_campaign=149",
-"d": "2026-12-23T10:58:47Z",
-"qui": [
-"lepen",
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 3,
 "franceinfo": 5,
 "Libération": 25,
-"Le Figaro": 6,
+"Le Figaro": 5,
 "Le Parisien": 58,
 "20 Minutes": 15,
 "Ouest-France": 0,
@@ -1716,5 +1713,5 @@
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T04:00:42Z"
+"maj": "2026-12-29T05:15:34Z"
 }
