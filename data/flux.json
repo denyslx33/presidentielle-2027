@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-29T08:50:12Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Une ligne rouge\": soutien de David Lisnard, Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo en raison de son \"alliance\" avec l'AFD au Parlement européen",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html",
+"d": "2026-12-29T08:50:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle 2027 : qui sont les candidats en lice pour le premier tour prévu le 11 avril ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-qui-sont-les-candidats-en-lice-pour-le-premier-tour-cc661d54-e4dd-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-29T08:46:30Z",
+"qui": []
+},
+{
 "t": "Présidentielle. Emmanuel Macron cache son jeu : il caresse l’espoir d’un retour à l’Elysée en 2032",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -228,15 +253,6 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-28T08:18:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-28T08:01:44Z",
 "qui": [
 "lisnard"
 ]
@@ -1683,20 +1699,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/insupportable-pertinent-plaisanterie-le-changement-des-dates-de-lelection-presidentielle-de-2027-agite-la-classe-politique-23-12-2026-RIPB4I4TQVCARB534BA6SKY57I.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : le marathon de Nantes contraint de reporter sa 45e édition en raison du changement des dates du scrutin",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/sports/running/presidentielle-2027-le-marathon-de-nantes-contraint-de-reporter-sa-45e-edition-en-raison-du-changement-des-dates-du-scrutin-23-12-2026-CINZSEZHHJET3C2JJQ4VLKGEZU.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
-},
-{
-"t": "Paris-Roubaix : les organisateurs s’activent pour « trouver la meilleure solution possible » après le changement des dates de la présidentielle 2027",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/sports/cyclisme/paris-roubaix/paris-roubaix-les-organisateurs-sactivent-pour-trouver-la-meilleure-solution-possible-apres-le-changement-des-dates-de-la-presidentielle-2027-23-12-2026-6FUIX7DCJNCXTG2HRPUU566MBE.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1706,12 +1708,12 @@
 "Le Figaro": 5,
 "Le Parisien": 58,
 "20 Minutes": 15,
-"Ouest-France": 1,
-"BFMTV": 22,
+"Ouest-France": 2,
+"BFMTV": 20,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T08:45:51Z"
+"maj": "2026-12-29T09:00:36Z"
 }
