@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
+"d": "2026-12-29T18:21:35Z",
+"qui": [
+"lepen"
+]
+},
+{
+"t": "LIGNE ROUGE - \"Raphaël Glucksmann, une course de fond à travers la France\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/parti-socialiste/video-ligne-rouge-raphael-glucksmann-une-course-de-fond-a-travers-la-france_VN-202612290441.html",
+"d": "2026-12-29T18:11:43Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "LIGNE ROUGE - \"Marine Le Pen: opération séducton auprès du monde rural\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-ligne-rouge-marine-le-pen-operation-seducton-aupres-du-monde-rural_VN-202612290419.html",
@@ -1702,20 +1720,6 @@
 "qui": [
 "zemmour"
 ]
-},
-{
-"t": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_VN-202612230466.html",
-"d": "2026-12-23T15:21:35Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : les équipes des candidats ont-elles misé sur le made in France pour leurs produits dérivés ?",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T15:17:57Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1732,5 +1736,5 @@
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-29T18:15:34Z"
+"maj": "2026-12-29T18:30:36Z"
 }
