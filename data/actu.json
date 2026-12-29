@@ -2,6 +2,40 @@
  "maj": "2026-12-29",
  "items": [
   {
+   "date": "2026-12-29",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Guillaume Kasbarian, soutien de David Lisnard, exclut un rapprochement avec Sarah Knafo et évoque une « ligne rouge ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "David Lisnard envisage de démissionner s'il est élu à l'Élysée mais perd les élections législatives qui suivraient.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_medium=display&at_campaign=149"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Teddy Riner poursuit sa tournée de campagne en Martinique.",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [],
+   "texte": "Marc Fesneau espère une « solution » « dans le mois de janvier » sur le candidat que soutiendra le MoDem à la présidentielle.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html"
+  },
+  {
    "date": "2026-12-28",
    "qui": [
     "melenchon"
@@ -493,43 +527,6 @@
    "texte": "La ministre des Armées, Catherine Vautrin, répète qu'« il faut un candidat de la droite et du centre ».",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-continue-a-dire-qu-il-faut-un-candidat-de-la-droite-et-du-centre-indique-catherine-vautrin-ministre-des-armees_VN-202612230217.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Selon Le Monde, Marine Le Pen réfléchit au retrait de son pourvoi en cassation, ce qui rendrait sa condamnation définitive.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon détaille son projet institutionnel : Constituante, Banque de France, « rétropantouflage », autonomie de la Corse.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/"
-  },
-  {
-   "date": "2026-12-22",
-   "qui": [
-    "lepen",
-    "lisnard"
-   ],
-   "texte": "Charles Alloncle, porte-parole de la campagne de Marine Le Pen, estime que le programme de David Lisnard « n'est pas chiffré ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html"
   }
  ]
 }
