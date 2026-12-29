@@ -59,6 +59,16 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+"d": "2026-12-29T12:00:00Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
 "t": "Dates de l’élection, inscription sur les listes électorales… Le calendrier de la présidentielle 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/dates-de-l-election-inscription-sur-les-listes-electorales-le-calendrier-de-la-presidentielle-2027_AN-202610150601.html",
@@ -1693,15 +1703,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-23T15:03:34Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027 : Amine Kessaci soutient Raphaël Glucksmann… Le résumé de ce mardi 22 décembre",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
-"d": "2026-12-23T14:35:19Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1709,14 +1710,14 @@
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 5,
-"Le Parisien": 60,
+"Le Parisien": 61,
 "20 Minutes": 15,
-"Ouest-France": 2,
+"Ouest-France": 1,
 "BFMTV": 18,
 "France 24": 9,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T14:45:35Z"
+"maj": "2026-12-29T15:15:48Z"
 }
