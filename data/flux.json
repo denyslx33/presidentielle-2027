@@ -2,6 +2,31 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-29T09:51:28Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
+"d": "2026-12-29T09:51:28Z",
+"qui": []
+},
+{
+"t": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-29T09:47:32Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027 : Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_medium=display&at_campaign=149",
@@ -253,15 +278,6 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-28T08:18:40Z",
-"qui": [
-"lisnard"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-28T08:01:44Z",
 "qui": [
 "lisnard"
 ]
@@ -1687,35 +1703,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : parrainages, inscription sur les listes électorales… Quelles sont les conséquences du changement des dates sur le calendrier ?",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-parrainages-inscription-sur-les-listes-electorales-quelles-sont-les-consequences-du-changement-des-dates-sur-le-calendrier-23-12-2026-RWENVPPVNVC75AIB7NRLIV3HYY.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027 : Laurent Nuñez exige qu’« aucun déplacement, aucune réunion politique », ne soit empêché durant la campagne",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-exige-qu-aucun-deplacement-aucune-reunion-politique-ne-soit-empeche-durant-la-campagne-23-12-2026-VXNWQ74FJBAXTETBVNMSETFARA.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
 "Le Monde": 3,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 5,
 "Le Parisien": 58,
 "20 Minutes": 15,
-"Ouest-France": 1,
-"BFMTV": 20,
+"Ouest-France": 0,
+"BFMTV": 18,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T09:45:51Z"
+"maj": "2026-12-29T10:00:34Z"
 }
