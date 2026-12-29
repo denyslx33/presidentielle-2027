@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle. Emmanuel Macron cache son jeu : il caresse l’espoir d’un retour à l’Elysée en 2032",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-29T08:22:00Z",
+"qui": []
+},
+{
 "t": "Plus autoritaire que libéral, David Lisnard se montre réactionnaire et contradictoire",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/plus-autoritaire-que-liberal-david-lisnard-se-montre-reactionnaire-et-contradictoire-20261229_GI4VLZEIZ5BNNAZMAPAW7KMNKY/",
@@ -1690,13 +1697,6 @@
 "u": "https://www.leparisien.fr/sports/cyclisme/paris-roubaix/paris-roubaix-les-organisateurs-sactivent-pour-trouver-la-meilleure-solution-possible-apres-le-changement-des-dates-de-la-presidentielle-2027-23-12-2026-6FUIX7DCJNCXTG2HRPUU566MBE.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
-},
-{
-"t": "Budget 2027 : le gouvernement renforce le gel de crédits des ministères avant l’élection présidentielle",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-gouvernement-renforce-le-gel-de-credits-des-ministeres-avant-lelection-presidentielle-f0e8b616-fec1-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-23T11:44:10Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1706,12 +1706,12 @@
 "Le Figaro": 5,
 "Le Parisien": 58,
 "20 Minutes": 15,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 20,
 "France 24": 9,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T08:00:50Z"
+"maj": "2026-12-29T08:30:32Z"
 }
