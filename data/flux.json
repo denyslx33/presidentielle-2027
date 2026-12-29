@@ -2,6 +2,18 @@
 "v": 4,
 "items": [
 {
+"t": "Retailleau, Mélenchon, Le Pen, Glucksmann… Avec quelle figure politique souhaiteriez-vous dîner ?",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272529-20261229-retailleau-melenchon-pen-glucksmann-figure-politique-souhaiteriez-diner?at_medium=display&at_campaign=149",
+"d": "2026-12-29T10:13:40Z",
+"qui": [
+"glucksmann",
+"lepen",
+"melenchon",
+"retailleau"
+]
+},
+{
 "t": "David Lisnard",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
@@ -27,7 +39,7 @@
 ]
 },
 {
-"t": "Présidentielle 2027 : Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
+"t": "Présidentielle 2027 : David Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_medium=display&at_campaign=149",
 "d": "2026-12-29T09:25:27Z",
@@ -1694,15 +1706,6 @@
 "qui": [
 "lisnard"
 ]
-},
-{
-"t": "Présidentielle 2027 : « Cette situation est insupportable », s'indigne Jean-Luc Mélenchon après le changement des dates du scrutin",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-lelection-presidentielle-avancees-dune-semaine-annonce-lelysee-23-12-2026-Q33SCV2WBFFNTHBIRM4WQM3AP4.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1719,5 +1722,5 @@
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T10:00:34Z"
+"maj": "2026-12-29T10:15:35Z"
 }
