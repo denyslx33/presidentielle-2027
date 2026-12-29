@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : ces anciens tweets qui embarrassent les candidats",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-ces-anciens-tweets-qui-embarrassent-les-candidats-20261229",
+"d": "2026-12-29T17:13:03Z",
+"qui": []
+},
+{
 "t": "Frappes à Cuba : des trotskistes à LFI, ces partis français qui ménagent le régime castriste",
 "s": "La Croix",
 "u": "https://www.la-croix.com/politique/frappes-a-cuba-des-trotskistes-a-lfi-ces-partis-francais-qui-menagent-le-regime-castriste-20261229",
@@ -1705,13 +1712,6 @@
 "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
 "d": "2026-12-23T15:11:07Z",
 "qui": []
-},
-{
-"t": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T15:10:13Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1723,10 +1723,10 @@
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 16,
-"France 24": 9,
-"La Croix": 30,
+"France 24": 8,
+"La Croix": 31,
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-29T17:00:38Z"
+"maj": "2026-12-29T17:15:34Z"
 }
