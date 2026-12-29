@@ -2,10 +2,10 @@
 "v": 4,
 "items": [
 {
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-29T08:50:12Z",
+"t": "Présidentielle 2027 : Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
+"s": "20 Minutes",
+"u": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_medium=display&at_campaign=149",
+"d": "2026-12-29T09:25:27Z",
 "qui": [
 "lisnard"
 ]
@@ -231,7 +231,7 @@
 ]
 },
 {
-"t": "EN DIRECT Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français...",
+"t": "Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français…",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais?at_medium=display&at_campaign=149",
 "d": "2026-12-28T08:49:15Z",
@@ -253,6 +253,15 @@
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-28T08:18:40Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-28T08:01:44Z",
 "qui": [
 "lisnard"
 ]
@@ -1692,13 +1701,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-laurent-nunez-exige-qu-aucun-deplacement-aucune-reunion-politique-ne-soit-empeche-durant-la-campagne-23-12-2026-VXNWQ74FJBAXTETBVNMSETFARA.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
-},
-{
-"t": "« Insupportable », « pertinent », « plaisanterie »… Le changement des dates de l’élection présidentielle de 2027 agite la classe politique",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/insupportable-pertinent-plaisanterie-le-changement-des-dates-de-lelection-presidentielle-de-2027-agite-la-classe-politique-23-12-2026-RIPB4I4TQVCARB534BA6SKY57I.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1710,10 +1712,10 @@
 "20 Minutes": 15,
 "Ouest-France": 2,
 "BFMTV": 20,
-"France 24": 9,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T09:00:36Z"
+"maj": "2026-12-29T09:30:36Z"
 }
