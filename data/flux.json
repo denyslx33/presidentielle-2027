@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : vers un rapprochement entre Lisnard et Knafo ? Il y a une « ligne rouge », assure Guillaume Kasbarian",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
+"d": "2026-12-29T11:00:39Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Retailleau, Mélenchon, Le Pen, Glucksmann… Avec quelle figure politique souhaiteriez-vous dîner ?",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272529-20261229-retailleau-melenchon-pen-glucksmann-figure-politique-souhaiteriez-diner?at_medium=display&at_campaign=149",
@@ -1697,15 +1706,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi »",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-critique-ceux-dont-il-combat-la-politique-et-qui-desormais-regardent-vers-moi-23-12-2026-34CQOH6PRVFXTJIK6PUKNU3TCM.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": [
-"lisnard"
-]
 }
 ],
 "sources": {
@@ -1713,7 +1713,7 @@
 "franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 5,
-"Le Parisien": 58,
+"Le Parisien": 59,
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 18,
@@ -1722,5 +1722,5 @@
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T10:15:35Z"
+"maj": "2026-12-29T11:00:39Z"
 }
