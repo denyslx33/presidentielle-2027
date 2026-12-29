@@ -3,6 +3,47 @@
  "items": [
   {
    "date": "2026-12-29",
+   "qui": [],
+   "texte": "Sébastien Lecornu annonce que le niveau d'alerte Vigipirate, « vigilance renforcée », restera inchangé jusqu'à l'élection présidentielle.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "villepin"
+   ],
+   "texte": "Après les frappes à Cuba, Dominique de Villepin accuse Washington de « déstabiliser l'ordre mondial ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-dominique-de-villepin-accuse-washington-de-destabiliser-lordre-mondial-apres-les-frappes-a-cuba-29-12-2026-UVXARBZBOJDXRDTQKS2R76WMLU.php"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Après les frappes américaines sur Cuba, Teddy Riner estime qu'« une ligne rouge a été franchie ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-ligne-rouge-a-ete-franchie-fustige-teddy-riner-apres-les-frappes-americaines-sur-cuba-29-12-2026-AQRDROWGIFE4BDVGD76AXBX2MY.php"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon reprend sa campagne en mettant en avant la défense de Cuba et rappelle son admiration pour Fidel Castro.",
+   "source": "RFI",
+   "url": "https://www.rfi.fr/fr/france/20261229-france-en-premi%C3%A8re-ligne-pour-soutenir-cuba-jean-luc-m%C3%A9lenchon-rappelle-son-admiration-pour-fidel-castro"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [],
+   "texte": "Un maire de Dordogne annonce qu'il ne parrainera aucun candidat, en dénonçant le « harcèlement » des équipes de campagne.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne"
+  },
+  {
+   "date": "2026-12-29",
    "qui": [
     "lisnard"
    ],
@@ -485,48 +526,6 @@
    "texte": "L'équipe de campagne de David Lisnard dénonce les propos d'un de ses sympathisants.",
    "source": "20 Minutes",
    "url": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "À Mayotte, Marine Le Pen conteste de nouveau le recensement de la population, comme plusieurs élus locaux.",
-   "source": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/a-mayotte-le-recensement-de-la-population-une-nouvelle-fois-attaque-par-marine-le-pen-et-des-elus-locaux-6d539dc6-fa1f-11f1-bbd0-6bb8f0abefa4"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [],
-   "texte": "Olivier Becht, candidat indépendant, dit avoir entre « 200 et 250 » promesses de parrainage, en plein tour de France.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "attal",
-    "lisnard"
-   ],
-   "texte": "Sur franceinfo, Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, dit se méfier de David Lisnard et de ses « ambiguïtés » avec l'extrême droite.",
-   "source": "Libération",
-   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "philippe"
-   ],
-   "texte": "Selon Le Monde, Édouard Philippe est confronté à un conflit social au Havre, dont il est maire.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [],
-   "texte": "La ministre des Armées, Catherine Vautrin, répète qu'« il faut un candidat de la droite et du centre ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-continue-a-dire-qu-il-faut-un-candidat-de-la-droite-et-du-centre-indique-catherine-vautrin-ministre-des-armees_VN-202612230217.html"
   }
  ]
 }
