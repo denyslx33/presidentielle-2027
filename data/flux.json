@@ -5,9 +5,18 @@
 "t": "Présidentielle 2027 : vers un rapprochement entre Lisnard et Knafo ? Il y a une « ligne rouge », assure Guillaume Kasbarian",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
-"d": "2026-12-29T11:00:39Z",
+"d": "2026-12-29T11:15:51Z",
 "qui": [
 "lisnard"
+]
+},
+{
+"t": "Présidentielle en France: en Martinique, Teddy Riner veut propulser sa campagne malgré un accueil mitigé",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
+"d": "2026-12-29T11:08:55Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1696,16 +1705,6 @@
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
 "d": "2026-12-23T12:00:00Z",
 "qui": []
-},
-{
-"t": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
-"s": "Le Parisien",
-"u": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
-"d": "2026-12-23T12:00:00Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1722,5 +1721,5 @@
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T11:00:39Z"
+"maj": "2026-12-29T11:15:51Z"
 }
