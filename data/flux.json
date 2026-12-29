@@ -11,6 +11,13 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php",
+"d": "2026-12-29T12:00:00Z",
+"qui": []
+},
+{
 "t": "Dates de l’élection, inscription sur les listes électorales… Le calendrier de la présidentielle 2027",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/dates-de-l-election-inscription-sur-les-listes-electorales-le-calendrier-de-la-presidentielle-2027_AN-202610150601.html",
@@ -1698,13 +1705,6 @@
 "camp": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: calendrier et mode d’emploi",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-2027-calendrier-et-mode-d-emploi",
-"d": "2026-12-23T12:21:31Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1712,14 +1712,14 @@
 "franceinfo": 5,
 "Libération": 25,
 "Le Figaro": 5,
-"Le Parisien": 59,
+"Le Parisien": 60,
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T13:00:37Z"
+"maj": "2026-12-29T13:30:35Z"
 }
