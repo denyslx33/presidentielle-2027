@@ -2,6 +2,22 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
+"s": "La Croix",
+"u": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
+"d": "2026-12-29T14:12:34Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Présidentielle. « Il est trop tôt pour savoir » : Emmanuel Macron caresse l’espoir d’un retour à l’Élysée en 2032",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-29T14:12:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027 : vers un rapprochement entre Lisnard et Knafo ? Il y a une « ligne rouge », assure Guillaume Kasbarian",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
@@ -96,13 +112,6 @@
 "qui": []
 },
 {
-"t": "Présidentielle. Emmanuel Macron cache son jeu : il caresse l’espoir d’un retour à l’Elysée en 2032",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-29T08:22:00Z",
-"qui": []
-},
-{
 "t": "Plus autoritaire que libéral, David Lisnard se montre réactionnaire et contradictoire",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/plus-autoritaire-que-liberal-david-lisnard-se-montre-reactionnaire-et-contradictoire-20261229_GI4VLZEIZ5BNNAZMAPAW7KMNKY/",
@@ -154,15 +163,6 @@
 "lepen",
 "lisnard",
 "melenchon"
-]
-},
-{
-"t": "Présidentielle 2027 : David Lisnard, ses réseaux et ses soutiens",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-david-lisnard-ses-reseaux-et-ses-soutiens-20261228",
-"d": "2026-12-28T17:37:42Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1714,12 +1714,12 @@
 "Le Figaro": 5,
 "Le Parisien": 60,
 "20 Minutes": 15,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 18,
-"France 24": "erreur: HTTPError",
+"France 24": 9,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T14:00:36Z"
+"maj": "2026-12-29T14:15:32Z"
 }
