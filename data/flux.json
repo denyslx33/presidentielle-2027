@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : l’équipe de campagne de Raphaël Glucksmann annonce avoir dépassé les 1 000 promesses de parrainage d’élus",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-29T14:43:25Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "Crise Bardella-Le Pen, disques antisémites et «brebis galeuses» : retour sur les révélations de Frontal qui ont marqué 2026",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/crise-bardella-le-pen-disques-antisemites-et-brebis-galeuses-retour-sur-les-revelations-de-frontal-qui-ont-marque-2026-20261229_4AGWWGZOVBAIRKDVUEBAOIQR6Q/",
@@ -1693,30 +1702,21 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "INFO BFMTV. Teddy Riner va se rendre en Outre-mer pour faire campagne à partir de samedi",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html",
-"d": "2026-12-23T14:03:04Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 4,
 "franceinfo": 5,
-"Libération": 25,
+"Libération": 24,
 "Le Figaro": 5,
 "Le Parisien": 60,
 "20 Minutes": 15,
-"Ouest-France": 1,
+"Ouest-France": 2,
 "BFMTV": 18,
 "France 24": 9,
 "La Croix": 30,
 "LCP": 41,
 "RFI": 11
 },
-"maj": "2026-12-29T14:30:34Z"
+"maj": "2026-12-29T14:45:35Z"
 }
