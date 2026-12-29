@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html",
+"d": "2026-12-29T20:39:51Z",
+"qui": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
@@ -1709,15 +1718,6 @@
 "qui": [
 "attal"
 ]
-},
-{
-"t": "Nathalie Arthaud",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-"d": "2026-12-23T15:23:12Z",
-"qui": [
-"arthaud"
-]
 }
 ],
 "sources": {
@@ -1734,5 +1734,5 @@
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-29T18:45:34Z"
+"maj": "2026-12-29T21:00:42Z"
 }
