@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "LIGNE ROUGE - Ambition Élysée: Raphaël Glucksmann, la fabrique d’un candidat",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-raphael-glucksmann-la-fabrique-d-un-candidat_VN-202612290515.html",
+"d": "2026-12-29T21:27:28Z",
+"qui": [
+"glucksmann"
+]
+},
+{
 "t": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html",
@@ -1709,15 +1718,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Gabriel Attal",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-"d": "2026-12-23T15:23:12Z",
-"qui": [
-"attal"
-]
 }
 ],
 "sources": {
@@ -1728,11 +1728,11 @@
 "Le Parisien": 63,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": 8,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 12
 },
-"maj": "2026-12-29T21:00:42Z"
+"maj": "2026-12-29T22:00:34Z"
 }
