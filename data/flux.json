@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+"d": "2026-12-30T18:20:48Z",
+"qui": []
+},
+{
 "t": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/",
@@ -57,6 +64,13 @@
 "camp": [
 "melenchon"
 ]
+},
+{
+"t": "Le Conseil constitutionnel valide l’essentiel du budget de l’Etat pour 2027",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/politique/le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-pour-2027-30-12-2026-WYXKD7PM2VCYJPKP5NEOVOMHGE.php",
+"d": "2026-12-30T12:00:00Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
@@ -1620,26 +1634,10 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
 "d": "2026-12-23T18:56:00Z",
 "qui": []
-},
-{
-"t": "Présidentielle avancée aux 11 et 25 avril: Marine Le Pen pourra-t-elle se présenter après cette modification de dates?",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-marine-le-pen-pourra-t-elle-se-presenter-apres-cette-modification-de-dates_VN-202612230583.html",
-"d": "2026-12-23T18:25:31Z",
-"qui": [
-"lepen"
-]
-},
-{
-"t": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
-"d": "2026-12-23T18:21:16Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 5,
@@ -1652,5 +1650,5 @@
 "LCP": 41,
 "RFI": 8
 },
-"maj": "2026-12-30T18:15:36Z"
+"maj": "2026-12-30T18:30:34Z"
 }
