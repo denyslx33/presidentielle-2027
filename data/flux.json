@@ -2,7 +2,14 @@
 "v": 4,
 "items": [
 {
-"t": "Budget 2027 : le Conseil constitutionnel valide quasi intégralement la copie du gouvernement",
+"t": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
+"d": "2026-12-30T19:56:01Z",
+"qui": []
+},
+{
+"t": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
 "d": "2026-12-30T19:39:41Z",
@@ -87,7 +94,7 @@
 ]
 },
 {
-"t": "Le Conseil constitutionnel valide l’essentiel du budget de l’État pour 2027",
+"t": "Fiscalité des indemnités de licenciement, contrats de rachat d’électricité photovoltaïque… : le Conseil constitutionnel valide l’essentiel du budget 2027",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-pour-2027-30-12-2026-WYXKD7PM2VCYJPKP5NEOVOMHGE.php",
 "d": "2026-12-30T12:00:00Z",
@@ -1634,18 +1641,18 @@
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 7,
 "franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 5,
 "Le Parisien": 63,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 13,
+"BFMTV": 14,
 "France 24": 6,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 8
 },
-"maj": "2026-12-30T19:45:32Z"
+"maj": "2026-12-30T20:00:33Z"
 }
