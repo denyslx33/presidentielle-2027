@@ -2,6 +2,20 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : le Conseil constitutionnel valide quasi intégralement la copie du gouvernement",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+"d": "2026-12-30T19:39:41Z",
+"qui": []
+},
+{
+"t": "Budget 2027 : qu’est-ce que la « taxe lapin », censurée par le Conseil constitutionnel ?",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-quest-ce-que-la-taxe-lapin-censuree-par-le-conseil-constitutionnel-522c0e86-0481-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-30T19:34:42Z",
+"qui": []
+},
+{
 "t": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
 "s": "France 24",
 "u": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
@@ -1617,31 +1631,21 @@
 "u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
 "d": "2026-12-23T20:03:18Z",
 "qui": []
-},
-{
-"t": "Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T19:31:33Z",
-"qui": [],
-"camp": [
-"lepen"
-]
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 5,
-"Le Parisien": 64,
+"Le Parisien": 63,
 "20 Minutes": 11,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 13,
 "France 24": 6,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 8
 },
-"maj": "2026-12-30T19:15:35Z"
+"maj": "2026-12-30T19:45:32Z"
 }
