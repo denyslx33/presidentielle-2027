@@ -67,7 +67,7 @@ def main():
     noms = [norm(c['nom'].split()[-1]) for c in cands['principaux']]
     etat = json.load(open(ETAT, encoding='utf-8')) if os.path.exists(ETAT) else {}
     now = dt.datetime.now(dt.timezone.utc)
-    vus = {}
+    vus, medias = {}, {}
     for t, u, s, d in titres():
         if not d: continue
         try: quand = dt.datetime.fromisoformat(d.replace('Z', '+00:00'))
@@ -82,8 +82,12 @@ def main():
         # déjà dans l'appli : un sondage de cet institut terminé dans les 21 jours avant l'article
         if connus.get(inst, '') >= (quand - dt.timedelta(days=21)).date().isoformat(): continue
         vus.setdefault(inst, (t, u, s, quand))
+        medias.setdefault(inst, set()).add(norm(s))
+    # un vrai nouveau sondage est repris par plusieurs médias : un seul article isolé (souvent un vieux sondage
+    # recyclé) ne suffit pas à alerter
+    vus = {k: v for k, v in vus.items() if len(medias.get(k, ())) >= 2}
     for inst, (t, u, s, quand) in vus.items():
-        print('NOUVEAU ?', inst, '|', s, '|', t[:120])
+        print('NOUVEAU ?', inst, '|', s, '|', t[:120], '|', len(medias[inst]), 'médias')
         der = etat.get(inst)
         if der and now - dt.datetime.fromisoformat(der) < dt.timedelta(days=4): continue
         if TEST: continue
