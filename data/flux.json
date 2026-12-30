@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
+"s": "Libération",
+"u": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/",
+"d": "2026-12-30T14:37:50Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
@@ -1709,15 +1719,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-en-2027-les-dates-avanc%C3%A9es-par-l-elys%C3%A9e",
 "d": "2026-12-23T16:24:36Z",
 "qui": []
-},
-{
-"t": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
-"d": "2026-12-23T16:19:12Z",
-"qui": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1728,11 +1729,11 @@
 "Le Parisien": 66,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 14,
+"BFMTV": 15,
 "France 24": 7,
 "La Croix": 31,
 "LCP": 42,
 "RFI": 8
 },
-"maj": "2026-12-30T14:30:34Z"
+"maj": "2026-12-30T14:45:34Z"
 }
