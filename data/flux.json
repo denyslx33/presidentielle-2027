@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+"s": "RFI",
+"u": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+"d": "2026-12-30T23:14:38Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
@@ -1617,7 +1626,7 @@
 "France 24": 6,
 "La Croix": 31,
 "LCP": 41,
-"RFI": 9
+"RFI": 10
 },
-"maj": "2026-12-30T23:00:34Z"
+"maj": "2026-12-30T23:15:34Z"
 }
