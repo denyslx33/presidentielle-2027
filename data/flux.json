@@ -39,6 +39,16 @@
 ]
 },
 {
+"t": "Présidentielle 2027 : LFI souhaite remplacer les congés maternité et paternité par un congé d’accueil de l’enfant d’une durée de 20 semaines",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-souhaite-remplacer-les-conges-maternite-et-paternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-30-12-2026-P2EALXFBF5HNLNWUZFXCHT77JU.php",
+"d": "2026-12-30T12:00:00Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
@@ -1708,13 +1718,6 @@
 "qui": [
 "glucksmann"
 ]
-},
-{
-"t": "Présidentielle 2027 :  Le premier tour avancé au 11 avril, le second tour au 25 avril",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
-"d": "2026-12-23T16:00:14Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1722,14 +1725,14 @@
 "franceinfo": 5,
 "Libération": 23,
 "Le Figaro": 5,
-"Le Parisien": 65,
+"Le Parisien": 66,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 14,
 "France 24": 7,
 "La Croix": 31,
 "LCP": 42,
 "RFI": 8
 },
-"maj": "2026-12-30T14:15:50Z"
+"maj": "2026-12-30T14:30:34Z"
 }
