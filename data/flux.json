@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-30T21:17:11Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
+"d": "2026-12-30T21:17:10Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
@@ -94,7 +112,7 @@
 ]
 },
 {
-"t": "Fiscalité des indemnités de licenciement, contrats de rachat d’électricité photovoltaïque… : le Conseil constitutionnel valide l’essentiel du budget 2027",
+"t": "Fiscalité des indemnités de licenciement, contrats de rachat d’électricité photovoltaïque… le Conseil constitutionnel valide l’essentiel du budget 2027",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/politique/le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-pour-2027-30-12-2026-WYXKD7PM2VCYJPKP5NEOVOMHGE.php",
 "d": "2026-12-30T12:00:00Z",
@@ -384,15 +402,6 @@
 "lepen",
 "melenchon",
 "retailleau"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-29T09:51:28Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1631,11 +1640,11 @@
 "Le Parisien": 62,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 12,
-"France 24": 6,
+"BFMTV": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 8
 },
-"maj": "2026-12-30T21:15:47Z"
+"maj": "2026-12-30T21:30:34Z"
 }
