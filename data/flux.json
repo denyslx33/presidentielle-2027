@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
-"d": "2026-12-30T11:45:36Z",
+"d": "2026-12-30T12:00:00Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
-"d": "2026-12-30T11:45:36Z",
+"d": "2026-12-30T12:00:00Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -24,9 +24,18 @@
 "t": "Présidentielle 2027 : « Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php",
-"d": "2026-12-30T11:45:36Z",
+"d": "2026-12-30T12:00:00Z",
 "qui": [
 "attal"
+]
+},
+{
+"t": "Candidat déclaré à la présidentielle, Teddy Riner dévisse dans le classement des personnalités préférées des Français",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/candidat-declare-a-la-presidentielle-teddy-riner-devisse-dans-le-classement-des-personnalites-preferees-des-francais-30-12-2026-A6HFDDK5HNGBVI3GLLQOYA6I4E.php",
+"d": "2026-12-30T12:00:00Z",
+"qui": [
+"riner"
 ]
 },
 {
@@ -1706,15 +1715,6 @@
 "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
 "d": "2026-12-23T16:00:14Z",
 "qui": []
-},
-{
-"t": "Présidentielle avancée aux 11 et 25 avril: \"Le gouvernement a fait preuve, une fois de plus, de naïveté\", affirme Yoann Gillet, député RN et directeur adjoint de la campagne de Marine Le Pen",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html",
-"d": "2026-12-23T15:55:08Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
@@ -1722,14 +1722,14 @@
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 5,
-"Le Parisien": 64,
+"Le Parisien": 65,
 "20 Minutes": 15,
 "Ouest-France": 0,
-"BFMTV": 16,
-"France 24": 7,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 42,
 "RFI": 10
 },
-"maj": "2026-12-30T11:45:36Z"
+"maj": "2026-12-30T12:00:35Z"
 }
