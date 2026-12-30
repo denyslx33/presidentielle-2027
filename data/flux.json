@@ -5,9 +5,38 @@
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
-"d": "2026-12-30T07:30:43Z",
+"d": "2026-12-30T07:45:35Z",
 "qui": [
 "philippe"
+]
+},
+{
+"t": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
+"d": "2026-12-30T07:45:35Z",
+"qui": [],
+"camp": [
+"melenchon"
+]
+},
+{
+"t": "L'ÉDITO POLITIQUE - La bataille pour le second tour entre David Lisnard et Jean-Luc Mélenchon toujours d'actualité?",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-l-edito-politique-la-bataille-pour-le-second-tour-entre-david-lisnard-et-jean-luc-melenchon-toujours-d-actualite_VN-202612300143.html",
+"d": "2026-12-30T07:31:10Z",
+"qui": [
+"lisnard",
+"melenchon"
+]
+},
+{
+"t": "Mesures floues, revirements et \"convergences\" avec Sarah Knafo… La mauvaise passe médiatique de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-30T07:28:31Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -1689,45 +1718,21 @@
 "camp": [
 "glucksmann"
 ]
-},
-{
-"t": "Dates de la présidentielle: \"Un tel changement de dernière minute est la marque d’un mépris pour nos règles démocratiques\", réagit Manuel Bompard, coordinateur national de LFI",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-un-tel-changement-de-derniere-minute-est-la-marque-d-un-mepris-pour-nos-regles-democratiques-reagit-manuel-bompard-coordinateur-national-de-lfi_VN-202612230474.html",
-"d": "2026-12-23T15:37:15Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
-},
-{
-"t": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
-"s": "LCP",
-"u": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
-"d": "2026-12-23T15:34:41Z",
-"qui": []
-},
-{
-"t": "Présidentielle 2027. L’Elysée annonce que les dates du premier et second tours sont avancées d’une semaine",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-annonce-que-les-dates-du-premier-et-second-tours-sont-avancees-dune-semaine-2e2daa92-fee3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-23T15:25:48Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 5,
-"franceinfo": 4,
+"Le Monde": 4,
+"franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 5,
-"Le Parisien": 63,
-"20 Minutes": 15,
+"Le Parisien": 64,
+"20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 15,
+"BFMTV": 16,
 "France 24": 7,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-30T07:30:43Z"
+"maj": "2026-12-30T07:45:35Z"
 }
