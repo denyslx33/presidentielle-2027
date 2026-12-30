@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Présidentielle 2027 : les contraintes que créent les nouvelles dates du scrutin",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html",
+"d": "2026-12-30T04:30:10Z",
+"qui": []
+},
+{
 "t": "LIGNE ROUGE - Ambition Élysée: Raphaël Glucksmann, la fabrique d’un candidat",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-raphael-glucksmann-la-fabrique-d-un-candidat_VN-202612290515.html",
@@ -1709,19 +1716,10 @@
 "qui": [
 "roussel"
 ]
-},
-{
-"t": "Bruno Retailleau",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-"d": "2026-12-23T15:23:12Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 5,
@@ -1734,5 +1732,5 @@
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-30T02:46:59Z"
+"maj": "2026-12-30T04:45:34Z"
 }
