@@ -1729,11 +1729,11 @@
 "Le Parisien": 66,
 "20 Minutes": 14,
 "Ouest-France": 0,
-"BFMTV": 15,
-"France 24": 7,
+"BFMTV": 14,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 42,
 "RFI": 8
 },
-"maj": "2026-12-30T15:00:36Z"
+"maj": "2026-12-30T15:15:34Z"
 }
