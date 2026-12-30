@@ -1621,27 +1621,11 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-ce-qui-est-inquietant-dans-une-grande-democratie-comme-la-france-c-est-qu-on-se-pose-la-question-le-23-decembre-de-changer-les-dates-lance-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612230669.html",
 "d": "2026-12-23T22:47:15Z",
 "qui": []
-},
-{
-"t": "Présidentielle avancée aux 11 et 25 avril: \"Je pense que c'est une bonne décision\", déclare Marc Ferracci, député EPR",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-je-pense-que-c-est-une-bonne-decision-declare-marc-ferracci-depute-epr_VN-202612230664.html",
-"d": "2026-12-23T22:40:12Z",
-"qui": []
-},
-{
-"t": "Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-"d": "2026-12-23T22:38:04Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
 "Le Monde": 7,
-"franceinfo": 5,
+"franceinfo": 4,
 "Libération": 23,
 "Le Figaro": 5,
 "Le Parisien": 61,
@@ -1653,5 +1637,5 @@
 "LCP": 41,
 "RFI": 9
 },
-"maj": "2026-12-30T22:15:32Z"
+"maj": "2026-12-30T22:45:35Z"
 }
