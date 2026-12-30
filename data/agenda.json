@@ -1277,6 +1277,18 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+  },
+  {
+   "date": "2027-01-04",
+   "heure": "19h31",
+   "type": "emission",
+   "titre": "Controverse : Présidentielle : Faut-il interdire les sondages ?",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
