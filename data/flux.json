@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
-"d": "2026-12-30T11:00:36Z",
+"d": "2026-12-30T11:15:33Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
-"d": "2026-12-30T11:00:36Z",
+"d": "2026-12-30T11:15:33Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -24,10 +24,17 @@
 "t": "Présidentielle 2027 : « Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php",
-"d": "2026-12-30T11:00:36Z",
+"d": "2026-12-30T11:15:33Z",
 "qui": [
 "attal"
 ]
+},
+{
+"t": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+"d": "2026-12-30T11:00:02Z",
+"qui": []
 },
 {
 "t": "Présidentielle 2027 : Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines",
@@ -1708,19 +1715,10 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
-"d": "2026-12-23T15:49:37Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
-"Le Monde": 4,
+"Le Monde": 5,
 "franceinfo": 5,
 "Libération": 24,
 "Le Figaro": 5,
@@ -1728,10 +1726,10 @@
 "20 Minutes": 15,
 "Ouest-France": 0,
 "BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 31,
 "LCP": 42,
 "RFI": 10
 },
-"maj": "2026-12-30T11:00:36Z"
+"maj": "2026-12-30T11:15:33Z"
 }
