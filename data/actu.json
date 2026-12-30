@@ -44,6 +44,41 @@
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-et-legislatives-jusqua-quand-peut-on-sinscrire-sur-les-listes-electorales-pour-pouvoir-voter-en-2027-on-vous-repond-a48e6dc8-0368-11f2-a857-f1736a6d7287"
   },
   {
+   "date": "2026-12-30",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Selon Libération, La France insoumise est accusée par ses adversaires d'un « deux poids, deux mesures » entre ses positions sur Cuba et sur l'Ukraine.",
+   "source": "Libération",
+   "url": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/",
+   "parti": true
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Selon Le Parisien, le mois de janvier est présenté comme décisif pour la campagne d'Édouard Philippe.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php"
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Ouest-France détaille l'immunité judiciaire dont bénéficierait Marine Le Pen pendant son mandat si elle était élue.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-condamnee-a-gagner-pour-beneficier-de-limmunite-judiciaire-9d2cd116-0433-11f2-9efb-48a3d252f214"
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [],
+   "texte": "La Croix consacre une enquête à l'usage de l'intelligence artificielle dans la campagne présidentielle.",
+   "source": "La Croix",
+   "url": "https://www.la-croix.com/politique/presidentielle-2027-comment-l-intelligence-artificielle-bouleverse-la-campagne-electorale-20261229"
+  },
+  {
    "date": "2026-12-29",
    "qui": [
     "lisnard"
@@ -217,6 +252,15 @@
    "texte": "Le Monde revient sur les questions encore en suspens après le ralliement de Marine Le Pen à une part de retraite par capitalisation.",
    "source": "Le Monde",
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+  },
+  {
+   "date": "2026-12-28",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Selon Le Figaro, le publicitaire Frank Tapiro, qui a travaillé pour les campagnes de François Mitterrand, Nicolas Sarkozy et Emmanuel Macron, participe à celle de David Lisnard.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228"
   },
   {
    "date": "2026-12-27",
@@ -478,54 +522,6 @@
    "texte": "Le changement des dates de l'élection pourrait remettre en cause la tenue du Paris-Roubaix, prévu le 11 avril 2027.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-changement-de-dates-de-la-presidentielle-pourrait-remettre-en-cause-la-tenue-du-paris-roubaix-le-11-avril-prochain_VN-202612240279.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Le Rassemblement national demande que les frais de campagne liés au changement des dates du scrutin « soient pris en charge par l'État ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-   "parti": true
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Selon Le Monde, Jean-Luc Mélenchon assume, pour passer à la VIe République, de passer outre l'avis du Conseil constitutionnel.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "David Lisnard critique « ceux dont il combat la politique et qui désormais regardent vers moi ».",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-critique-ceux-dont-il-combat-la-politique-et-qui-desormais-regardent-vers-moi-23-12-2026-34CQOH6PRVFXTJIK6PUKNU3TCM.php"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "roussel"
-   ],
-   "texte": "Roubaud Quashie, porte-parole du PCF, estime à propos des nouvelles dates qu'« il n'y avait pas d'enjeux à les décaler ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvelles-dates-de-l-election-presidentielle-je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-roubaud-quashie-porte-parole-du-pcf_VN-202612230465.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "glucksmann"
-   ],
-   "texte": "Arthur Delaporte, député PS, estime que « la responsabilité de l'État, c'est de communiquer massivement » sur les nouvelles dates du scrutin.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
-   "parti": "Parti socialiste"
   }
  ]
 }
