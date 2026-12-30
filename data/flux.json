@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
-"d": "2026-12-30T10:00:35Z",
+"d": "2026-12-30T10:15:34Z",
 "qui": [
 "philippe"
 ]
@@ -14,7 +14,7 @@
 "t": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
-"d": "2026-12-30T10:00:35Z",
+"d": "2026-12-30T10:15:34Z",
 "qui": [],
 "camp": [
 "melenchon"
@@ -24,9 +24,25 @@
 "t": "Présidentielle 2027 : « Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php",
-"d": "2026-12-30T10:00:35Z",
+"d": "2026-12-30T10:15:34Z",
 "qui": [
 "attal"
+]
+},
+{
+"t": "Présidentielle 2027. Marine Le Pen condamnée à gagner pour bénéficier de l’immunité judiciaire",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-condamnee-a-gagner-pour-beneficier-de-limmunite-judiciaire-9d2cd116-0433-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-30T10:01:11Z",
+"qui": []
+},
+{
+"t": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-30T09:56:00Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -51,15 +67,6 @@
 "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-conseil-constitutionnel-se-prononce-ce-mercredi-apres-onze-recours-9cdfaf6e-0427-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-30T08:26:20Z",
 "qui": []
-},
-{
-"t": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-30T08:23:07Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "L'ÉDITO POLITIQUE - La bataille pour le second tour entre David Lisnard et Jean-Luc Mélenchon toujours d'actualité?",
@@ -1710,15 +1717,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "\"Mieux vaut tard que jamais\": Bruno Retailleau, candidat LR, salue le changement des dates de la présidentielle 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html",
-"d": "2026-12-23T15:47:51Z",
-"qui": [
-"retailleau"
-]
 }
 ],
 "sources": {
@@ -1728,12 +1726,12 @@
 "Le Figaro": 5,
 "Le Parisien": 64,
 "20 Minutes": 14,
-"Ouest-France": 0,
+"Ouest-France": 1,
 "BFMTV": 16,
-"France 24": "erreur: HTTPError",
+"France 24": 7,
 "La Croix": 31,
-"LCP": 41,
+"LCP": 42,
 "RFI": 10
 },
-"maj": "2026-12-30T10:00:35Z"
+"maj": "2026-12-30T10:15:34Z"
 }
