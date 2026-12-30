@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Janvier, c’est le money time » d’Édouard Philippe, qui a un mois pour tout changer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-janvier-cest-le-money-time-dedouard-philippe-qui-a-un-mois-pour-tout-changer-30-12-2026-NY6F7U24EFER3MNRKUYJDA2GP4.php",
-"d": "2026-12-30T08:15:33Z",
+"d": "2026-12-30T08:30:33Z",
 "qui": [
 "philippe"
 ]
@@ -14,10 +14,26 @@
 "t": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
-"d": "2026-12-30T08:15:33Z",
+"d": "2026-12-30T08:30:33Z",
 "qui": [],
 "camp": [
 "melenchon"
+]
+},
+{
+"t": "Budget 2027 : le Conseil constitutionnel se prononce ce mercredi, après onze recours",
+"s": "Ouest-France",
+"u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-conseil-constitutionnel-se-prononce-ce-mercredi-apres-onze-recours-9cdfaf6e-0427-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"d": "2026-12-30T08:26:20Z",
+"qui": []
+},
+{
+"t": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-30T08:23:07Z",
+"qui": [
+"lisnard"
 ]
 },
 {
@@ -28,15 +44,6 @@
 "qui": [
 "lisnard",
 "melenchon"
-]
-},
-{
-"t": "Mesures floues, revirements et \"convergences\" avec Sarah Knafo… La mauvaise passe médiatique de David Lisnard",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-30T07:28:31Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1708,16 +1715,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-de-2027-avancee-ca-donne-l-impression-d-avoir-cede-a-certains-partis-et-pas-a-d-autres-observe-john-christopher-rolland-constitutionnaliste_VN-202612230479.html",
 "d": "2026-12-23T15:42:11Z",
 "qui": []
-},
-{
-"t": "Présidentielle avancée aux 11 et 25 avril: \"La responsabilité de l'État, c'est de communiquer massivement sur ces dates\", affirme Arthur Delaporte (député PS)",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
-"d": "2026-12-23T15:40:11Z",
-"qui": [],
-"camp": [
-"glucksmann"
-]
 }
 ],
 "sources": {
@@ -1727,12 +1724,12 @@
 "Le Figaro": 5,
 "Le Parisien": 64,
 "20 Minutes": 14,
-"Ouest-France": 0,
-"BFMTV": 15,
+"Ouest-France": 1,
+"BFMTV": 16,
 "France 24": 7,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-30T08:15:33Z"
+"maj": "2026-12-30T08:30:33Z"
 }
