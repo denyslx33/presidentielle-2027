@@ -1631,13 +1631,6 @@
 "glucksmann",
 "melenchon"
 ]
-},
-{
-"t": "Les dates de l’élection présidentielle avancées aux 11 et 25 avril",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-aux-11-et-25-avril_8342012.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-23T20:03:18Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1648,11 +1641,11 @@
 "Le Parisien": 63,
 "20 Minutes": 11,
 "Ouest-France": 1,
-"BFMTV": 14,
-"France 24": 6,
+"BFMTV": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 31,
 "LCP": 41,
 "RFI": 8
 },
-"maj": "2026-12-30T20:00:33Z"
+"maj": "2026-12-30T20:15:35Z"
 }
