@@ -1,6 +1,51 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Antoine Léaument, député LFI, affirme que La France insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
+   "parti": true
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [],
+   "texte": "Pour voter à l'élection présidentielle, l'inscription sur les listes électorales est possible jusqu'au 5 mars 2027.",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-et-legislatives-jusqua-quand-peut-on-sinscrire-sur-les-listes-electorales-pour-pouvoir-voter-en-2027-on-vous-repond-a48e6dc8-0368-11f2-a857-f1736a6d7287"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Le MoDem estime que « David Lisnard n'est pas la solution » face à la perspective d'un duel entre Marine Le Pen et Jean-Luc Mélenchon.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [
+    "philippe",
+    "attal",
+    "retailleau",
+    "lisnard"
+   ],
+   "texte": "Selon Le Parisien, l'idée d'un débat entre les candidats de la droite et du centre ne se concrétise pas.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-faut-arreter-de-sobstiner-lidee-dun-debat-entre-les-candidats-de-la-droite-et-du-centre-fait-pschitt-29-12-2026-RFPNZCPCNVB2VBGCG4XX3FXDNI.php"
+  },
+  {
+   "date": "2026-12-29",
+   "qui": [],
+   "texte": "Interrogé sur un éventuel retour à l'Élysée en 2032, Emmanuel Macron répond : « Il est trop tôt pour savoir ».",
+   "source": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-emmanuel-macron-cache-son-jeu-il-caresse-lespoir-dun-retour-a-lelysee-en-2032-1c3e662c-035d-11f2-9efb-48a3d252f214"
+  },
   {
    "date": "2026-12-29",
    "qui": [],
@@ -480,52 +525,6 @@
    "texte": "Jean-Luc Mélenchon qualifie de « situation insupportable » le changement des dates de l'élection présidentielle.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-jean-luc-melenchon-parle-d-une-situation-insupportable_VN-202612230486.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Manuel Bompard, coordinateur national de La France insoumise, estime qu'« un tel changement de dernière minute est la marque d'un mépris pour nos règles démocratiques ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-un-tel-changement-de-derniere-minute-est-la-marque-d-un-mepris-pour-nos-regles-democratiques-reagit-manuel-bompard-coordinateur-national-de-lfi_VN-202612230474.html",
-   "parti": true
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Bruno Retailleau salue le changement des dates de l'élection présidentielle : « Mieux vaut tard que jamais ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mieux-vaut-tard-que-jamais-bruno-retailleau-candidat-lr-salue-le-changement-des-dates-de-la-presidentielle-2027_VN-202612230485.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen, estime à propos des nouvelles dates que « le gouvernement a fait preuve, une fois de plus, de naïveté ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-le-gouvernement-a-fait-preuve-une-fois-de-plus-de-naivete-affirme-yoann-gillet-depute-rn-et-directeur-adjoint-de-la-campagne-de-marine-le-pen_VN-202612230488.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Selon BFMTV, Teddy Riner se rendra en Outre-mer pour faire campagne à partir du samedi 26 décembre.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/info-bfmtv-teddy-riner-va-se-rendre-en-outre-mer-pour-faire-campagne-a-partir-de-samedi_AN-202612230421.html"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "lisnard"
-   ],
-   "texte": "L'équipe de campagne de David Lisnard dénonce les propos d'un de ses sympathisants.",
-   "source": "20 Minutes",
-   "url": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant"
   }
  ]
 }
