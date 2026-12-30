@@ -6,6 +6,31 @@
    "qui": [
     "melenchon"
    ],
+   "texte": "Jean-Luc Mélenchon propose de remplacer les congés maternité et paternité par un congé d'accueil de l'enfant obligatoire de 20 semaines pour chacun des deux parents.",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/politique/4272696-20261230-presidentielle-2027-melenchon-veut-conge-maternite-paternite-obligatoire-deux-parents-20-semaines?at_medium=display&at_campaign=149"
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "attal"
+   ],
+   "texte": "Prisca Thevenot, soutien de Gabriel Attal, assure qu'« il y aura un bulletin Gabriel Attal au premier tour ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-30-12-2026-RPSAMD6QJNBYJHKHVM36MYV7OE.php"
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [],
+   "texte": "Le Monde détaille les contraintes créées par l'avancement des deux tours de l'élection aux 11 et 25 avril 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "melenchon"
+   ],
    "texte": "Antoine Léaument, député LFI, affirme que La France insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php",
@@ -501,30 +526,6 @@
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-la-responsabilite-de-l-etat-c-est-de-communiquer-massivement-sur-ces-dates-affirme-arthur-delaporte-depute-ps_VN-202612230478.html",
    "parti": "Parti socialiste"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [],
-   "texte": "Le marathon de Nantes reporte sa 45e édition en raison du changement des dates de l'élection présidentielle.",
-   "source": "Le Parisien",
-   "url": "https://www.leparisien.fr/sports/running/presidentielle-2027-le-marathon-de-nantes-contraint-de-reporter-sa-45e-edition-en-raison-du-changement-des-dates-du-scrutin-23-12-2026-CINZSEZHHJET3C2JJQ4VLKGEZU.php"
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [],
-   "texte": "L'Élysée annonce que les deux tours de l'élection présidentielle sont avancés d'une semaine : le premier tour aura lieu le 11 avril 2027 et le second le 25 avril 2027.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
-   "majeur": true
-  },
-  {
-   "date": "2026-12-23",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Jean-Luc Mélenchon qualifie de « situation insupportable » le changement des dates de l'élection présidentielle.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-jean-luc-melenchon-parle-d-une-situation-insupportable_VN-202612230486.html"
   }
  ]
 }

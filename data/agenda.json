@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-30",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -1115,6 +1115,21 @@
    "dep": "56"
   },
   {
+   "date": "2027-01-16",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de campagne de Natacha Polony",
+   "lieu": "Palais des congrès, Bordeaux (Gironde)",
+   "chaine": null,
+   "qui": [
+    "polony"
+   ],
+   "url": "https://presseagence.fr/bordeaux-natacha-polony-en-meeting-de-campagne-le-16-janvier-au-palais-des-congres/",
+   "source": "Presse Agence",
+   "commune": "Bordeaux",
+   "dep": "33"
+  },
+  {
    "date": "2027-01-24",
    "heure": null,
    "type": "meeting",
@@ -1129,6 +1144,19 @@
    "dep": "62",
    "lat": 50.2893,
    "lon": 2.7679
+  },
+  {
+   "date": "2027-01-26",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Venue d'Éric Zemmour dans le Rhône",
+   "lieu": "Rhône, près de Lyon",
+   "chaine": null,
+   "qui": [
+    "zemmour"
+   ],
+   "url": "https://www.lyoncapitale.fr/actualite/eric-zemmour-attendu-dans-le-rhone-le-26-janvier-prochain",
+   "source": "Lyon Capitale"
   },
   {
    "date": "2027-01-31",
