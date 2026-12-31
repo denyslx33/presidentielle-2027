@@ -1589,15 +1589,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-"d": "2026-12-24T05:30:08Z",
-"qui": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1607,12 +1598,12 @@
 "Le Figaro": 5,
 "Le Parisien": 61,
 "20 Minutes": 10,
-"Ouest-France": "erreur: HTTPError",
+"Ouest-France": 0,
 "BFMTV": 13,
 "France 24": 6,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T05:15:47Z"
+"maj": "2026-12-31T05:30:32Z"
 }
