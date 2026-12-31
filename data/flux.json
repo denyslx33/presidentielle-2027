@@ -5,7 +5,7 @@
 "t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T16:29:50Z",
+"d": "2026-12-31T17:12:53Z",
 "qui": [
 "roussel"
 ]
@@ -48,14 +48,11 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle : Hollande, Philippe, Bardella, Roussel... Ils formulent leurs vœux pour 2027",
+"t": "DIRECT. Présidentielle : Marine Le Pen souhaite une «renaissance de la France» lors de ses voeux pour 2027",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
 "d": "2026-12-31T12:00:00Z",
 "qui": [
-"roussel"
-],
-"camp": [
 "lepen"
 ]
 },
@@ -1481,13 +1478,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : parrainages, candidatures… Le nouveau calendrier de l’élection",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-parrainages-candidatures-le-nouveau-calendrier-de-l-election-20261224",
-"d": "2026-12-24T17:10:21Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1495,7 +1485,7 @@
 "franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 4,
-"Le Parisien": 57,
+"Le Parisien": 56,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 3,
@@ -1504,5 +1494,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-31T17:00:33Z"
+"maj": "2026-12-31T17:15:29Z"
 }
