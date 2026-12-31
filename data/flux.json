@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+"d": "2026-12-31T22:43:42Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "\"Ce soir j'ai vu un homme blessé parce qu'il n'a pas été toujours compris par les Français\", déclare Patrick Vignal, conseiller politique de Gabriel Attal, ancien député \"Renaissance\".",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-ce-soir-j-ai-vu-un-homme-blesse-parce-qu-il-n-a-pas-ete-toujours-compris-par-les-francais-declare-patrick-vignal-conseiller-politique-de-gabriel-attal-ancien-depute-renaissance_VN-202612310498.html",
@@ -18,6 +27,26 @@
 "qui": []
 },
 {
+"t": "Derniers vœux d'Emmanuel Macron: Ian Brossat (PCF) fustige un \"nouveau numéro d'auto-justification\"",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elysee/video-derniers-v-ux-d-emmanuel-macron-ian-brossat-pcf-fustige-un-nouveau-numero-d-auto-justification_VN-202612310473.html",
+"d": "2026-12-31T19:55:13Z",
+"qui": [],
+"camp": [
+"roussel"
+]
+},
+{
+"t": "Vœux d'Emmanuel Macron: \"Il est dans le déni total\", estime Arthur Delaporte, député PS",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-v-ux-d-emmanuel-macron-il-est-dans-le-deni-total-estime-arthur-delaporte-depute-ps_VN-202612310471.html",
+"d": "2026-12-31T19:49:14Z",
+"qui": [],
+"camp": [
+"glucksmann"
+]
+},
+{
 "t": "Présidentielle 2027: Emmanuel Macron appelle à préférer \"l'avenir aux rancœurs du passé et aux colères du présent\"",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-presidentielle-2027-emmanuel-macron-appelle-a-preferer-l-avenir-aux-ranc-urs-du-passe-et-aux-coleres-du-present_VN-202612310464.html",
@@ -30,15 +59,6 @@
 "u": "https://www.bfmtv.com/politique/elysee/presidentielle-reseaux-sociaux-bilan-ce-qu-il-faut-retenir-des-derniers-v-ux-d-emmanuel-macron-pour-l-annee-2027_AN-202612310462.html",
 "d": "2026-12-31T19:20:14Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T17:27:20Z",
-"qui": [
-"roussel"
-]
 },
 {
 "t": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
@@ -1486,11 +1506,11 @@
 "Le Parisien": 53,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 3,
+"BFMTV": 7,
 "France 24": 4,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2026-12-31T22:30:30Z"
+"maj": "2026-12-31T22:45:42Z"
 }
