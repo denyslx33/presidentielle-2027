@@ -5,16 +5,23 @@
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-"d": "2026-12-31T07:30:34Z",
+"d": "2026-12-31T07:45:33Z",
 "qui": [
 "riner"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : la campagne se poursuit alors qu'Emmanuel Macron présente ses derniers vœux aux Français",
+"t": "DIRECT. Présidentielle 2027 : au lendemain de sa démission, Sabrina Roubache « ne soutiendra personne » sauf Emmanuel Macron",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
-"d": "2026-12-31T07:30:34Z",
+"d": "2026-12-31T07:45:33Z",
+"qui": []
+},
+{
+"t": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+"d": "2026-12-31T06:31:01Z",
 "qui": []
 },
 {
@@ -1602,7 +1609,7 @@
 }
 ],
 "sources": {
-"Le Monde": 5,
+"Le Monde": 6,
 "franceinfo": 4,
 "Libération": 22,
 "Le Figaro": 5,
@@ -1615,5 +1622,5 @@
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T07:30:34Z"
+"maj": "2026-12-31T07:45:33Z"
 }
