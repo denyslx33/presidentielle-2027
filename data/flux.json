@@ -1598,28 +1598,21 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : C’est quoi la « théorie de la dinde » qui annonce la période de Noël comme décisive pour le vote ?",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote?at_medium=display&at_campaign=149",
-"d": "2026-12-24T05:02:36Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 7,
+"Le Monde": 5,
 "franceinfo": 4,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 61,
 "20 Minutes": 10,
-"Ouest-France": 0,
+"Ouest-France": "erreur: HTTPError",
 "BFMTV": 13,
 "France 24": 6,
 "La Croix": 31,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T04:30:34Z"
+"maj": "2026-12-31T05:15:47Z"
 }
