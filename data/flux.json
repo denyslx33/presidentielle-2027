@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-"d": "2026-12-31T08:30:33Z",
+"d": "2026-12-31T08:45:33Z",
 "qui": [
 "riner"
 ]
@@ -14,8 +14,17 @@
 "t": "DIRECT. Présidentielle 2027 : Emmanuel Macron « ne doit pas se positionner sur l'élection à venir », estime Sylvain Maillard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
-"d": "2026-12-31T08:30:33Z",
+"d": "2026-12-31T08:45:33Z",
 "qui": []
+},
+{
+"t": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat, directeur de campagne du communiste",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-31T08:37:27Z",
+"qui": [
+"roussel"
+]
 },
 {
 "t": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
@@ -1581,39 +1590,21 @@
 "camp": [
 "roussel"
 ]
-},
-{
-"t": "Présidentielle 2027: Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que \"le changement de date ne provoquera pas un désintérêt\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-charles-orsucci-porte-parole-de-gabriel-attal-espere-que-le-changement-de-date-ne-provoquera-pas-un-desinteret_VN-202612240211.html",
-"d": "2026-12-24T08:43:44Z",
-"qui": [
-"attal"
-]
-},
-{
-"t": "Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
-"s": "franceinfo",
-"u": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html#xtor=RSS-3-%5Bpolitique%5D",
-"d": "2026-12-24T08:41:40Z",
-"qui": [
-"lepen"
-]
 }
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 59,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 7,
+"BFMTV": 6,
 "France 24": 6,
 "La Croix": 29,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T08:30:33Z"
+"maj": "2026-12-31T08:45:33Z"
 }
