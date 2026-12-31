@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. \"Rassembler les Français et ne jamais renoncer\": Édouard Philippe présente ses vœux pour la nouvelle année 2027",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+"d": "2026-12-31T12:35:21Z",
+"qui": [
+"philippe"
+]
+},
+{
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
@@ -46,15 +55,6 @@
 ],
 "camp": [
 "lepen"
-]
-},
-{
-"t": "DIRECT. \"Rassembler les Français et ne jamais renoncer\": Édouard Philippe présente ses vœux pour la nouvelle année 2027",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T11:43:23Z",
-"qui": [
-"philippe"
 ]
 },
 {
@@ -1515,7 +1515,7 @@
 "Libération": 18,
 "Le Figaro": 5,
 "Le Parisien": 61,
-"20 Minutes": 10,
+"20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 5,
 "France 24": 5,
@@ -1523,5 +1523,5 @@
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T12:15:32Z"
+"maj": "2026-12-31T12:45:29Z"
 }
