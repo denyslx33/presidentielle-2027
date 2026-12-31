@@ -4,6 +4,40 @@
   {
    "date": "2026-12-31",
    "qui": [
+    "roussel"
+   ],
+   "texte": "Ian Brossat, directeur de campagne de Fabien Roussel, assure qu'« il y aura bien un bulletin de vote Fabien Roussel au premier tour ».",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [
+    "philippe"
+   ],
+   "texte": "Édouard Philippe présente ses vœux pour 2027 : « Rassembler les Français et ne jamais renoncer ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [],
+   "texte": "Le Premier ministre Sébastien Lecornu veut mettre le logement au cœur de la campagne présidentielle.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sebastien-lecornu-veut-mettre-le-logement-au-coeur-de-la-campagne-31-12-2026-SYHRESFOKFGP5ONBYFXYGVCINA.php"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Le député RN Franck Allisio estime que « le moment Lisnard est déjà passé ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-le-depute-rn-franck-allisio-31-12-2026-YAPF3RLV5NDLJMCUQHBEJC6VZA.php"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [
     "riner"
    ],
    "texte": "Après son déplacement outre-mer, Teddy Riner se dit « plus déterminé que jamais ».",
@@ -490,43 +524,6 @@
    "texte": "Plusieurs cadres marseillais du parti d'Emmanuel Maurel cessent de soutenir Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plusieurs-cadres-marseillais-du-parti-demmanuel-maurel-lachent-raphael-glucksmann-et-rejoignent-jean-luc-melenchon-24-12-2026-FJP52ZR3PNEUTAUMH6MNM423BU.php"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "lepen"
-   ],
-   "texte": "Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, estime : « On a un dilemme qui est assez grave ».",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "riner"
-   ],
-   "texte": "Teddy Riner tiendra son premier meeting de campagne samedi 26 décembre en Guadeloupe, avant des déplacements en Martinique et en Guyane.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "retailleau",
-    "roussel"
-   ],
-   "texte": "Bruno Retailleau propose d'inscrire dans la Constitution « nos racines judéo-chrétiennes ». Guillaume Roubaud-Quashie, porte-parole du PCF, juge l'idée « ridicule ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "attal"
-   ],
-   "texte": "Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que « le changement de date ne provoquera pas un désintérêt » pour l'élection.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-charles-orsucci-porte-parole-de-gabriel-attal-espere-que-le-changement-de-date-ne-provoquera-pas-un-desinteret_VN-202612240211.html"
   }
  ]
 }
