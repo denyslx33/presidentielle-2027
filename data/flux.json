@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2026-12-31T05:23:53Z",
+"qui": [],
+"camp": [
+"lepen"
+]
+},
+{
 "t": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
 "s": "RFI",
 "u": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
@@ -1593,7 +1603,7 @@
 ],
 "sources": {
 "Le Monde": 5,
-"franceinfo": 4,
+"franceinfo": 5,
 "Libération": 22,
 "Le Figaro": 5,
 "Le Parisien": 61,
@@ -1605,5 +1615,5 @@
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T05:30:32Z"
+"maj": "2026-12-31T05:45:32Z"
 }
