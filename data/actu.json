@@ -1,6 +1,41 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-31",
+   "qui": [
+    "riner"
+   ],
+   "texte": "Après son déplacement outre-mer, Teddy Riner se dit « plus déterminé que jamais ».",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [],
+   "texte": "Au lendemain de sa démission du gouvernement, l'ancienne ministre déléguée Sabrina Roubache annonce qu'elle « ne soutiendra personne » à la présidentielle, sauf Emmanuel Macron.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [
+    "lepen"
+   ],
+   "texte": "Le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html",
+   "parti": true
+  },
+  {
+   "date": "2026-12-30",
+   "qui": [
+    "lisnard"
+   ],
+   "texte": "Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo : « Je ne fixe pas de frontière ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html"
+  },
   {
    "date": "2026-12-30",
    "qui": [
@@ -492,36 +527,6 @@
    "texte": "Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que « le changement de date ne provoquera pas un désintérêt » pour l'élection.",
    "source": "BFMTV",
    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-jean-charles-orsucci-porte-parole-de-gabriel-attal-espere-que-le-changement-de-date-ne-provoquera-pas-un-desinteret_VN-202612240211.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "attal"
-   ],
-   "texte": "L'équipe de campagne de Gabriel Attal lance pour Noël « Joël », une intelligence artificielle de campagne.",
-   "source": "Site de campagne de Gabriel Attal",
-   "url": "https://attalpresident.fr/actualites/joel-intelligence-artificielle-campagne-gabriel-attal-noel"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [],
-   "texte": "Delphine Batho, candidate de Génération écologie, assure que ses parrainages « avancent pas mal ».",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [],
-   "texte": "Selon France 24, plusieurs candidats misent sur des jeux et des outils numériques pour toucher les électeurs pendant les fêtes de Noël.",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [],
-   "texte": "Le changement des dates de l'élection pourrait remettre en cause la tenue du Paris-Roubaix, prévu le 11 avril 2027.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-changement-de-dates-de-la-presidentielle-pourrait-remettre-en-cause-la-tenue-du-paris-roubaix-le-11-avril-prochain_VN-202612240279.html"
   }
  ]
 }
