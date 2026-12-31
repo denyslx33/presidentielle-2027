@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+"d": "2026-12-31T16:11:21Z",
+"qui": [
+"roussel"
+]
+},
+{
 "t": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
@@ -14,15 +23,6 @@
 "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-fraternite-union-tradition-ambition-ordre-les-candidats-expriment-leurs-vux-en-video-df77d3ec-0508-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "d": "2026-12-31T15:16:00Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T14:31:15Z",
-"qui": [
-"roussel"
-]
 },
 {
 "t": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
@@ -1497,13 +1497,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : après l’attaque raciste de Lisieux, la gauche pointe les dangers de l’extrême droite",
-"s": "Libération",
-"u": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
-"d": "2026-12-24T16:07:31Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1520,5 +1513,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-31T16:00:44Z"
+"maj": "2026-12-31T16:15:32Z"
 }
