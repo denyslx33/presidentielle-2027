@@ -1289,6 +1289,18 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
   }
  ],
  "rendezvous": [
