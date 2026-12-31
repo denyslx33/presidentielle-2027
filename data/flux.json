@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-"d": "2026-12-31T09:15:32Z",
+"d": "2026-12-31T09:30:47Z",
 "qui": [
 "riner"
 ]
@@ -14,7 +14,14 @@
 "t": "DIRECT. Présidentielle 2027 : Emmanuel Macron « ne doit pas se positionner sur l'élection à venir », estime Sylvain Maillard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
-"d": "2026-12-31T09:15:32Z",
+"d": "2026-12-31T09:30:47Z",
+"qui": []
+},
+{
+"t": "Présidentielle 2027 : « C’est une folie », un maire de Dordogne « harcelé » par les candidats ne donnera son parrainage à personne",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-une-folie-un-maire-de-dordogne-harcele-par-les-candidats-ne-donnera-son-parrainage-a-personne-31-12-2026-VU64KY47SFG47PACZUMJBXLES4.php",
+"d": "2026-12-31T09:30:47Z",
 "qui": []
 },
 {
@@ -1577,16 +1584,6 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
-"d": "2026-12-24T09:24:58Z",
-"qui": [],
-"camp": [
-"melenchon"
-]
 }
 ],
 "sources": {
@@ -1594,7 +1591,7 @@
 "franceinfo": 5,
 "Libération": 19,
 "Le Figaro": 5,
-"Le Parisien": 59,
+"Le Parisien": 60,
 "20 Minutes": 10,
 "Ouest-France": 0,
 "BFMTV": 6,
@@ -1603,5 +1600,5 @@
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T09:15:32Z"
+"maj": "2026-12-31T09:30:47Z"
 }
