@@ -5,7 +5,7 @@
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-"d": "2026-12-31T10:15:33Z",
+"d": "2026-12-31T10:30:32Z",
 "qui": [
 "riner"
 ]
@@ -14,22 +14,34 @@
 "t": "DIRECT. Présidentielle 2027 : Emmanuel Macron « ne doit pas se positionner sur l'élection à venir », estime Sylvain Maillard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
-"d": "2026-12-31T10:15:33Z",
+"d": "2026-12-31T10:30:32Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : « C’est une folie », un maire de Dordogne « harcelé » par les candidats ne donnera son parrainage à personne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-cest-une-folie-un-maire-de-dordogne-harcele-par-les-candidats-ne-donnera-son-parrainage-a-personne-31-12-2026-VU64KY47SFG47PACZUMJBXLES4.php",
-"d": "2026-12-31T10:15:33Z",
+"d": "2026-12-31T10:30:32Z",
 "qui": []
 },
 {
 "t": "Présidentielle 2027 : Sébastien Lecornu veut mettre le logement au cœur de la campagne",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sebastien-lecornu-veut-mettre-le-logement-au-coeur-de-la-campagne-31-12-2026-SYHRESFOKFGP5ONBYFXYGVCINA.php",
-"d": "2026-12-31T10:15:33Z",
+"d": "2026-12-31T10:30:32Z",
 "qui": []
+},
+{
+"t": "Présidentielle 2027 : « Le moment Lisnard est déjà passé » selon le député RN Franck Allisio",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-le-depute-rn-franck-allisio-31-12-2026-YAPF3RLV5NDLJMCUQHBEJC6VZA.php",
+"d": "2026-12-31T10:30:32Z",
+"qui": [
+"lisnard"
+],
+"camp": [
+"lepen"
+]
 },
 {
 "t": "Frappes américaines à Cuba, relations avec Jean-Luc Mélenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
@@ -1568,20 +1580,6 @@
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-changement-de-dates-de-la-presidentielle-pourrait-remettre-en-cause-la-tenue-du-paris-roubaix-le-11-avril-prochain_VN-202612240279.html",
 "d": "2026-12-24T10:39:18Z",
 "qui": []
-},
-{
-"t": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
-"d": "2026-12-24T10:28:14Z",
-"qui": []
-},
-{
-"t": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-"s": "Le Monde",
-"u": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-"d": "2026-12-24T10:24:59Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1589,14 +1587,14 @@
 "franceinfo": 5,
 "Libération": 19,
 "Le Figaro": 5,
-"Le Parisien": 60,
+"Le Parisien": 61,
 "20 Minutes": 10,
 "Ouest-France": 0,
-"BFMTV": 6,
+"BFMTV": 5,
 "France 24": 5,
 "La Croix": 29,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T10:15:33Z"
+"maj": "2026-12-31T10:30:32Z"
 }
