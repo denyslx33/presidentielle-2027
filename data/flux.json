@@ -2,6 +2,24 @@
 "v": 4,
 "items": [
 {
+"t": "DIRECT. Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+"d": "2026-12-31T21:28:59Z",
+"qui": [
+"melenchon"
+]
+},
+{
+"t": "\"Ce soir j'ai vu un homme blessé parce qu'il n'a pas été toujours compris par les Français\", déclare Patrick Vignal, conseiller politique de Gabriel Attal, ancien député \"Renaissance\".",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-ce-soir-j-ai-vu-un-homme-blesse-parce-qu-il-n-a-pas-ete-toujours-compris-par-les-francais-declare-patrick-vignal-conseiller-politique-de-gabriel-attal-ancien-depute-renaissance_VN-202612310498.html",
+"d": "2026-12-31T21:24:07Z",
+"qui": [
+"attal"
+]
+},
+{
 "t": "Présidentielle 2027: \"N'oublions jamais que le vote est un acte de résistance\", déclare Emmanuel Macron",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-n-oublions-jamais-que-le-vote-est-un-acte-de-resistance-declare-emmanuel-macron_VN-202612310479.html",
@@ -41,15 +59,6 @@
 "u": "https://www.bfmtv.com/politique/elysee/presidentielle-reseaux-sociaux-bilan-ce-qu-il-faut-retenir-des-derniers-v-ux-d-emmanuel-macron-pour-l-annee-2027_AN-202612310462.html",
 "d": "2026-12-31T19:20:14Z",
 "qui": []
-},
-{
-"t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T17:27:20Z",
-"qui": [
-"roussel"
-]
 },
 {
 "t": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
@@ -1497,11 +1506,11 @@
 "Le Parisien": 53,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 5,
-"France 24": 4,
+"BFMTV": 7,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2026-12-31T21:15:30Z"
+"maj": "2026-12-31T21:30:29Z"
 }
