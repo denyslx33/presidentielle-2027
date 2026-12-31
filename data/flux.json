@@ -5,16 +5,16 @@
 "t": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php",
-"d": "2026-12-31T08:15:51Z",
+"d": "2026-12-31T08:30:33Z",
 "qui": [
 "riner"
 ]
 },
 {
-"t": "DIRECT. Présidentielle 2027 : au lendemain de sa démission, Sabrina Roubache annonce qu'elle « ne soutiendra personne » sauf Emmanuel Macron",
+"t": "DIRECT. Présidentielle 2027 : Emmanuel Macron « ne doit pas se positionner sur l'élection à venir », estime Sylvain Maillard",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
-"d": "2026-12-31T08:15:51Z",
+"d": "2026-12-31T08:30:33Z",
 "qui": []
 },
 {
@@ -1599,28 +1599,21 @@
 "qui": [
 "lepen"
 ]
-},
-{
-"t": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique",
-"d": "2026-12-24T08:16:00Z",
-"qui": []
 }
 ],
 "sources": {
-"Le Monde": 6,
+"Le Monde": 5,
 "franceinfo": 3,
-"Libération": 20,
+"Libération": 19,
 "Le Figaro": 5,
 "Le Parisien": 59,
 "20 Minutes": 10,
-"Ouest-France": "erreur: HTTPError",
-"BFMTV": 8,
+"Ouest-France": 0,
+"BFMTV": 7,
 "France 24": 6,
 "La Croix": 29,
 "LCP": 41,
 "RFI": 10
 },
-"maj": "2026-12-31T08:15:51Z"
+"maj": "2026-12-31T08:30:33Z"
 }
