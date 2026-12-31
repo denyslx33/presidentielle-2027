@@ -5,7 +5,7 @@
 "t": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-"d": "2026-12-31T13:42:36Z",
+"d": "2026-12-31T14:31:15Z",
 "qui": [
 "roussel"
 ]
@@ -1507,13 +1507,6 @@
 "u": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
 "d": "2026-12-24T15:10:42Z",
 "qui": []
-},
-{
-"t": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
-"s": "France 24",
-"u": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
-"d": "2026-12-24T14:32:03Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1521,7 +1514,7 @@
 "franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 5,
-"Le Parisien": 60,
+"Le Parisien": 59,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 5,
@@ -1530,5 +1523,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-31T14:30:46Z"
+"maj": "2026-12-31T14:45:34Z"
 }
