@@ -34,12 +34,12 @@
 ]
 },
 {
-"t": "DIRECT. Présidentielle : Hollande, Philippe, Bardella, Arthaud... Ils formulent leurs vœux pour 2027",
+"t": "DIRECT. Présidentielle : Hollande, Philippe, Bardella, Roussel... Ils formulent leurs vœux pour 2027",
 "s": "Le Parisien",
 "u": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
 "d": "2026-12-31T12:00:00Z",
 "qui": [
-"arthaud"
+"roussel"
 ],
 "camp": [
 "lepen"
@@ -1500,13 +1500,6 @@
 "camp": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
-"d": "2026-12-24T15:10:42Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1523,5 +1516,5 @@
 "LCP": 40,
 "RFI": 10
 },
-"maj": "2026-12-31T14:45:34Z"
+"maj": "2026-12-31T15:15:32Z"
 }
