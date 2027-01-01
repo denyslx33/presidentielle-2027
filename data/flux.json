@@ -1433,14 +1433,14 @@
 "franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 4,
-"Le Parisien": 52,
+"Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 11,
-"France 24": 3,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T17:45:29Z"
+"maj": "2027-01-01T18:00:30Z"
 }
