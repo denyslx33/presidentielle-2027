@@ -26,6 +26,13 @@
 "qui": []
 },
 {
+"t": "Présidentielle 2027 : doit-on craindre des cyberattaques sur le vote électronique ?",
+"s": "Le Parisien",
+"u": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-doit-on-craindre-des-cyberattaques-sur-le-vote-electronique-01-01-2027-O5HRCMPLJNCI3MNXIYJBM33A5I.php",
+"d": "2027-01-01T12:00:00Z",
+"qui": []
+},
+{
 "t": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-enjeux-qui-sont-devant-nous-vont-etre-existentiels-pour-la-france-affirme-thierry-breton-ancien-commissaire-europeen-ancien-ministre-de-l-economie_VN-202701010150.html",
@@ -1453,13 +1460,6 @@
 "qui": [
 "melenchon"
 ]
-},
-{
-"t": "Présidentielle 2027 : François Hollande publie une vidéo de vœux pour Noël aux allures de clip de campagne",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-hollande-publie-une-video-de-vux-pour-noel-aux-allures-de-clip-de-campagne-86daae06-0078-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-25T16:50:12Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1476,5 +1476,5 @@
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T15:54:08Z"
+"maj": "2027-01-01T17:00:30Z"
 }
