@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+"s": "franceinfo",
+"u": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-%5Bpolitique%5D",
+"d": "2027-01-01T06:04:13Z",
+"qui": []
+},
+{
 "t": "Élection présidentielle, mondiaux de rugby et de foot, Céline Dion, U2, Astérix… Voici les 227 dates importantes à cocher sur l’agenda 2027",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/elections/presidentielle/election-presidentielle-mondiaux-de-rugby-et-de-foot-celine-dion-u2-asterix-voici-les-227-dates-importantes-a-cocher-sur-lagenda-2027-5e651428-0435-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1507,17 +1514,17 @@
 ],
 "sources": {
 "Le Monde": 2,
-"franceinfo": 3,
+"franceinfo": 4,
 "Libération": 18,
 "Le Figaro": 4,
 "Le Parisien": 52,
 "20 Minutes": 9,
-"Ouest-France": 1,
+"Ouest-France": 0,
 "BFMTV": 7,
 "France 24": 3,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T06:00:29Z"
+"maj": "2027-01-01T06:15:29Z"
 }
