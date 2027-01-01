@@ -105,6 +105,24 @@
 ]
 },
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2026-12-31T17:00:50Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Jean-Luc Mélenchon",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+"d": "2026-12-31T17:00:50Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
@@ -233,15 +251,6 @@
 "u": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
 "d": "2026-12-30T22:01:06Z",
 "qui": []
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-30T21:17:11Z",
-"qui": [
-"lisnard"
-]
 },
 {
 "t": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
@@ -1041,15 +1050,6 @@
 ]
 },
 {
-"t": "Jean-Luc Mélenchon",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-"d": "2026-12-27T14:59:14Z",
-"qui": [
-"melenchon"
-]
-},
-{
 "t": "Classement des personnalités préférées des Français en 2026 : Léon Marchand a le vent en poupe, Teddy Riner dégringole",
 "s": "Ouest-France",
 "u": "https://www.ouest-france.fr/sport/classement-des-personnalites-preferees-des-francais-en-2026-leon-marchand-a-le-vent-en-poupe-teddy-riner-degringole-1cc31d54-01f5-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1534,11 +1534,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 7,
+"BFMTV": 12,
 "France 24": 4,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T07:45:46Z"
+"maj": "2027-01-01T08:00:30Z"
 }
