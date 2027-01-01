@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "LIGNE ROUGE - Ambition Élysée: Jean-Luc Mélenchon, le tribun insoumis",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-jean-luc-melenchon-le-tribun-insoumis_VN-202701010358.html",
+"d": "2027-01-01T20:58:52Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "En campagne pour sa 4e présidentielle, Jean-Luc Mélenchon fait salle comble au Havre, sur les terres d’Édouard Philippe",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/video-en-campagne-pour-sa-4e-presidentielle-jean-luc-melenchon-fait-salle-comble-au-havre-sur-les-terres-d-edouard-philippe_VN-202701010274.html",
@@ -1384,13 +1393,6 @@
 "u": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
 "d": "2026-12-26T05:00:08Z",
 "qui": []
-},
-{
-"t": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
-"s": "RFI",
-"u": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
-"d": "2026-12-25T21:06:13Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1401,11 +1403,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 12,
 "France 24": 3,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 7
 },
-"maj": "2027-01-01T20:45:29Z"
+"maj": "2027-01-01T21:15:28Z"
 }
