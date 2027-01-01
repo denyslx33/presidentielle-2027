@@ -1,6 +1,20 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "items": [
+  {
+   "date": "2027-01-01",
+   "qui": [],
+   "texte": "Le Premier ministre Sébastien Lecornu avertit qu'« il est possible que le pire quinquennat de la Ve République soit le prochain ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sebastien-lecornu-avertit-qu-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain_AD-202701010121.html"
+  },
+  {
+   "date": "2026-12-31",
+   "qui": [],
+   "texte": "Lors de ses derniers vœux aux Français, Emmanuel Macron évoque la présidentielle et déclare : « N'oublions jamais que le vote est un acte de résistance ».",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-n-oublions-jamais-que-le-vote-est-un-acte-de-resistance-declare-emmanuel-macron_VN-202612310479.html"
+  },
   {
    "date": "2026-12-31",
    "qui": [
@@ -503,24 +517,6 @@
    "texte": "Le gouvernement pronostique un taux de participation record pour l'élection présidentielle d'avril, malgré les vacances scolaires.",
    "source": "Libération",
    "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "La France insoumise estime que la modification des dates de l'élection entraînera un surcoût de « 1,4 à 2 millions d'euros » pour la campagne de Jean-Luc Mélenchon.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html"
-  },
-  {
-   "date": "2026-12-24",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Gabrielle Cathala, députée LFI, estime à propos des nouvelles dates que « le président a cédé à la pression de la droite et de l'extrême droite ».",
-   "source": "RFI",
-   "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261224-dates-de-la-pr%C3%A9sidentielle-le-pr%C3%A9sident-a-c%C3%A9d%C3%A9-%C3%A0-la-pression-de-la-droite-et-de-l-extr%C3%AAme-droite-d%C3%A9nonce-gabrielle-cathala-d%C3%A9put%C3%A9e-lfi"
   }
  ]
 }
