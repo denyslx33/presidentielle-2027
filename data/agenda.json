@@ -1076,7 +1076,21 @@
    "lieu": null,
    "chaine": "LCP",
    "qui": [],
-   "url": null,
+   "url": "https://lcp.fr/programmes/controverse/presidentielle-faut-il-interdire-les-sondages-442423",
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
+   "date": "2027-01-04",
+   "heure": "20h30",
+   "type": "emission",
+   "titre": "Conversation française : Marine Le Pen et Marc Lévy",
+   "lieu": null,
+   "chaine": "LCP",
+   "qui": [
+    "lepen"
+   ],
+   "url": "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412",
    "source": "Programme TV",
    "auto": true
   },
@@ -1315,20 +1329,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
-  },
-  {
-   "date": "2027-01-04",
-   "heure": "20h30",
-   "type": "emission",
-   "titre": "Conversation française : Marine Le Pen et Marc Lévy",
-   "lieu": null,
-   "chaine": "LCP",
-   "qui": [
-    "lepen"
-   ],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
