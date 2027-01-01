@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2027-01-01",
  "evenements": [
   {
    "date": "2026-08-27",
@@ -1047,6 +1047,18 @@
    "image": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/field_media_image-47449-00330938_P0223446.jpg?itok=778Aqzig"
   },
   {
+   "date": "2027-01-03",
+   "heure": "11h",
+   "type": "emission",
+   "titre": "Objectif 2027 dimanche",
+   "lieu": null,
+   "chaine": "LCI",
+   "qui": [],
+   "url": null,
+   "source": "Programme TV",
+   "auto": true
+  },
+  {
    "date": "2027-01-04",
    "heure": null,
    "type": "cle",
@@ -1140,6 +1152,20 @@
    "source": "Presse Agence",
    "commune": "Bordeaux",
    "dep": "33"
+  },
+  {
+   "date": "2027-01-22",
+   "heure": null,
+   "type": "meeting",
+   "titre": "Meeting de Raphaël Glucksmann",
+   "lieu": "Elbeuf (Seine-Maritime)",
+   "chaine": null,
+   "qui": [
+    "glucksmann"
+   ],
+   "url": "https://glucks2027.fr/meetings/elbeuf/",
+   "commune": "Elbeuf",
+   "dep": "76"
   },
   {
    "date": "2027-01-24",
@@ -1289,18 +1315,6 @@
    "chaine": null,
    "qui": [],
    "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
-  },
-  {
-   "date": "2027-01-03",
-   "heure": "11h",
-   "type": "emission",
-   "titre": "Objectif 2027 dimanche",
-   "lieu": null,
-   "chaine": "LCI",
-   "qui": [],
-   "url": null,
-   "source": "Programme TV",
-   "auto": true
   }
  ],
  "rendezvous": [
