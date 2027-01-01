@@ -2,6 +2,16 @@
 "v": 4,
 "items": [
 {
+"t": "En campagne pour sa 4e présidentielle, Jean-Luc Mélenchon fait salle comble au Havre, sur les terres d’Édouard Philippe",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-en-campagne-pour-sa-4e-presidentielle-jean-luc-melenchon-fait-salle-comble-au-havre-sur-les-terres-d-edouard-philippe_VN-202701010274.html",
+"d": "2027-01-01T15:46:07Z",
+"qui": [
+"melenchon",
+"philippe"
+]
+},
+{
 "t": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
 "s": "Libération",
 "u": "https://www.liberation.fr/politique/elections/2027-entre-turbulences-et-surprises-une-campagne-presidentielle-plus-que-jamais-indecise-20270101_MANZ4Z3HGFGBJLXC23ETQSR5MU/",
@@ -1460,11 +1470,11 @@
 "Le Parisien": 52,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 10,
+"BFMTV": 11,
 "France 24": 3,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T14:30:30Z"
+"maj": "2027-01-01T15:54:08Z"
 }
