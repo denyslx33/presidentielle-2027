@@ -1410,21 +1410,12 @@
 "camp": [
 "roussel"
 ]
-},
-{
-"t": "« Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à Saint-Ouen",
-"s": "20 Minutes",
-"u": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen?at_medium=display&at_campaign=149",
-"d": "2026-12-25T18:19:17Z",
-"qui": [
-"riner"
-]
 }
 ],
 "sources": {
 "Le Monde": 2,
 "franceinfo": 4,
-"Libération": 18,
+"Libération": 17,
 "Le Figaro": 4,
 "Le Parisien": 51,
 "20 Minutes": 9,
@@ -1435,5 +1426,5 @@
 "LCP": 40,
 "RFI": 8
 },
-"maj": "2027-01-01T18:15:29Z"
+"maj": "2027-01-01T18:30:30Z"
 }
