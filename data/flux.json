@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "LIGNE ROUGE - Ambition Élysée: David Lisnard, le dynamiteur de la campagne",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-david-lisnard-le-dynamiteur-de-la-campagne_VN-202701010366.html",
+"d": "2027-01-01T21:21:46Z",
+"qui": [
+"lisnard"
+]
+},
+{
 "t": "LIGNE ROUGE - Ambition Élysée: Jean-Luc Mélenchon, le tribun insoumis",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-jean-luc-melenchon-le-tribun-insoumis_VN-202701010358.html",
@@ -1403,11 +1412,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 11,
+"BFMTV": 13,
 "France 24": 3,
 "La Croix": 27,
 "LCP": 40,
 "RFI": 7
 },
-"maj": "2027-01-01T21:30:29Z"
+"maj": "2027-01-01T22:00:29Z"
 }
