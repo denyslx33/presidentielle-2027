@@ -1373,14 +1373,14 @@
 "franceinfo": 3,
 "Libération": 15,
 "Le Figaro": 4,
-"Le Parisien": 51,
+"Le Parisien": 50,
 "20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 15,
-"France 24": 3,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2027-01-02T13:30:28Z"
+"maj": "2027-01-02T13:45:40Z"
 }
