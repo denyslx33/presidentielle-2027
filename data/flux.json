@@ -2,6 +2,15 @@
 "v": 4,
 "items": [
 {
+"t": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+"d": "2027-01-02T05:24:24Z",
+"qui": [
+"melenchon"
+]
+},
+{
 "t": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
@@ -1395,13 +1404,6 @@
 "qui": [
 "riner"
 ]
-},
-{
-"t": "Le dessin de Chaunu : la « surprise » François Hollande pour une candidature à la présidentielle ?",
-"s": "Ouest-France",
-"u": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-la-surprise-francois-hollande-pour-une-candidature-a-la-presidentielle-0d0fa37c-0093-11f2-ae12-6b4bd79765f6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"d": "2026-12-26T05:30:10Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1412,11 +1414,11 @@
 "Le Parisien": 51,
 "20 Minutes": 9,
 "Ouest-France": 0,
-"BFMTV": 12,
-"France 24": 3,
+"BFMTV": 13,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 40,
 "RFI": 7
 },
-"maj": "2027-01-02T05:00:29Z"
+"maj": "2027-01-02T05:30:30Z"
 }
