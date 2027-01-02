@@ -2,6 +2,13 @@
 "v": 4,
 "items": [
 {
+"t": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+"s": "Le Monde",
+"u": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+"d": "2027-01-02T04:30:12Z",
+"qui": []
+},
+{
 "t": "LIGNE ROUGE - Ambition Élysée: David Lisnard, le dynamiteur de la campagne",
 "s": "BFMTV",
 "u": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-david-lisnard-le-dynamiteur-de-la-campagne_VN-202701010366.html",
@@ -1405,7 +1412,7 @@
 }
 ],
 "sources": {
-"Le Monde": 2,
+"Le Monde": 3,
 "franceinfo": 3,
 "Libération": 17,
 "Le Figaro": 4,
@@ -1418,5 +1425,5 @@
 "LCP": 40,
 "RFI": 7
 },
-"maj": "2027-01-02T02:30:30Z"
+"maj": "2027-01-02T04:30:29Z"
 }
