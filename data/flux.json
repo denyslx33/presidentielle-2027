@@ -21,7 +21,7 @@
 "t": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
 "s": "Le Monde",
 "u": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
-"d": "2027-01-02T04:30:12Z",
+"d": "2027-01-02T04:30:10Z",
 "qui": []
 },
 {
@@ -1397,10 +1397,10 @@
 "20 Minutes": 9,
 "Ouest-France": 0,
 "BFMTV": 13,
-"France 24": 3,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2027-01-02T09:15:46Z"
+"maj": "2027-01-02T10:15:29Z"
 }
