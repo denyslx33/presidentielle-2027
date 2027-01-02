@@ -1356,13 +1356,6 @@
 "qui": [
 "retailleau"
 ]
-},
-{
-"t": "Présidentielle 2027 : Équinoxe, le pari d’une démocratie renouvelée",
-"s": "La Croix",
-"u": "https://www.la-croix.com/politique/presidentielle-2027-equinoxe-le-pari-d-une-democratie-renouvelee-20261225",
-"d": "2026-12-26T12:23:23Z",
-"qui": []
 }
 ],
 "sources": {
@@ -1371,13 +1364,13 @@
 "Libération": 15,
 "Le Figaro": 4,
 "Le Parisien": 51,
-"20 Minutes": 9,
+"20 Minutes": 8,
 "Ouest-France": 0,
 "BFMTV": 13,
-"France 24": 3,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2027-01-02T12:00:30Z"
+"maj": "2027-01-02T12:30:29Z"
 }
