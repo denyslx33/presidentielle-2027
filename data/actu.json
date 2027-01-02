@@ -1,6 +1,22 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-02",
+   "qui": [
+    "melenchon"
+   ],
+   "texte": "Jean-Luc Mélenchon condamne la reprise des « activités d'agressions militaires » d'Israël et des États-Unis après de nouvelles frappes en Iran.",
+   "source": "BFMTV",
+   "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html"
+  },
+  {
+   "date": "2027-01-01",
+   "qui": [],
+   "texte": "Le Parisien récapitule les dates clés de la présidentielle : collecte des parrainages, inscription sur les listes électorales et procurations.",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/elections/presidentielle/parrainages-inscriptions-sur-les-listes-procurations-les-dates-cles-de-la-presidentielle-2027-01-01-2027-NIWMIFANWJE2XFRTVW6HVVXTAI.php"
+  },
   {
    "date": "2027-01-01",
    "qui": [],
@@ -497,24 +513,6 @@
    "texte": "Amine Kessaci, qui a annoncé son soutien à Raphaël Glucksmann, est visé par de nouvelles menaces de mort.",
    "source": "Le Parisien",
    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-il-reste-encore-un-frere-amine-kessaci-vise-par-de-nouvelles-menaces-de-mort-apres-son-soutien-a-raphael-glucksmann-25-12-2026-QYGGHKFZ3BDKRJYK52BXDGPXFM.php"
-  },
-  {
-   "date": "2026-12-25",
-   "qui": [
-    "melenchon"
-   ],
-   "texte": "Jean-Luc Mélenchon déclare sur X avoir atteint 550 000 parrainages citoyens.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sur-x-jean-luc-melenchon-candidat-lfi-a-la-presidentielle-declare-avoir-atteint-les-550-000-parrainages-citoyens_VN-202612250249.html"
-  },
-  {
-   "date": "2026-12-25",
-   "qui": [
-    "retailleau"
-   ],
-   "texte": "Jennyfer Haas, soutien de Bruno Retailleau, estime qu'il est « un peu trop tard » pour organiser une primaire de la droite et du centre.",
-   "source": "BFMTV",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-c-est-un-peu-trop-tard-pour-pouvoir-l-organiser-estime-jennyfer-haas-soutien-de-bruno-retailleau_VN-202612250252.html"
   }
  ]
 }
