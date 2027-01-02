@@ -2,6 +2,34 @@
 "v": 4,
 "items": [
 {
+"t": "David Lisnard",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+"d": "2027-01-02T12:45:36Z",
+"qui": [
+"lisnard"
+]
+},
+{
+"t": "Bruno Retailleau",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+"d": "2027-01-02T12:45:36Z",
+"qui": [
+"retailleau"
+]
+},
+{
+"t": "\"Plus de temps à perdre\": le trésorier de Bruno Retailleau rejoint David Lisnard pour la campagne présidentielle",
+"s": "BFMTV",
+"u": "https://www.bfmtv.com/politique/elections/presidentielle/plus-de-temps-a-perdre-le-tresorier-de-bruno-retailleau-rejoint-david-lisnard-pour-la-campagne-presidentielle_AN-202701020174.html",
+"d": "2027-01-02T12:45:35Z",
+"qui": [
+"lisnard",
+"retailleau"
+]
+},
+{
 "t": "« Une datcha » pour Le Pen, « un camping-car » pour Attal… Pour 2027, Raffarin adresse ses vœux avec un brin d’humour",
 "s": "20 Minutes",
 "u": "https://www.20minutes.fr/high-tech/by-the-web/4273080-20270102-casino-lisnard-camping-car-attal-2027-raffarin-adresse-voeux-brin-humour?at_medium=display&at_campaign=149",
@@ -191,15 +219,6 @@
 "d": "2026-12-31T17:00:50Z",
 "qui": [
 "lepen"
-]
-},
-{
-"t": "David Lisnard",
-"s": "BFMTV",
-"u": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-"d": "2026-12-31T17:00:50Z",
-"qui": [
-"lisnard"
 ]
 },
 {
@@ -1366,11 +1385,11 @@
 "Le Parisien": 51,
 "20 Minutes": 8,
 "Ouest-France": 0,
-"BFMTV": 13,
-"France 24": 3,
+"BFMTV": 15,
+"France 24": "erreur: HTTPError",
 "La Croix": 27,
 "LCP": 41,
 "RFI": 7
 },
-"maj": "2027-01-02T12:45:28Z"
+"maj": "2027-01-02T13:00:29Z"
 }
